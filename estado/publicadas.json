@@ -88,5 +88,19 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/11/Yailin--1200x675.webp",
   "huella": "313131212169b9b5"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-11-28T14:23:20+00:00",
+  "tema": "Romeo Santos y Prince Royce anuncian tercer y último concierto en Santiago tras gran demanda",
+  "titulo": "Romeo Santos y Prince Royce anunciaron su tercer concierto en Santiago",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/11/27/romeo-santos-y-prince-royce-anuncian-concierto-en-santiago/3733857",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/romeo-santos-prince-royce-abren-tercera-funcion-santiago-14-febrero_587396.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0a23e678973.r_d.656-354-10118.jpeg",
+  "huella": "0f3b393b3b331323"
  }
 ]
