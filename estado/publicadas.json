@@ -133,5 +133,20 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/09/20/6ab00189c62e7.jpeg",
   "huella": "3f2d4b17151213de"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-11-29T14:25:17+00:00",
+  "tema": "Fallece a los 85 años Mike Love, cofundador y legendario vocalista de The Beach Boys",
+  "titulo": "Muere a los 85 años Mike Love, legendario cofundador de The Beach Boys",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/11/29/muerte-de-mike-love-miembro-de-the-beach-boys/3734657",
+   "https://www.tmz.com/2026/11/28/mike-love-dead/"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/11/29/muerte-de-mike-love-miembro-de-the-beach-boys-7354ef70-focus-0-0-1200-675.jpg",
+  "huella": "e5646008242c295b"
  }
 ]
