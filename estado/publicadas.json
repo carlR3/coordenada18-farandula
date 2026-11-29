@@ -119,5 +119,19 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/11/Melissa-Nunez-2-1200x675.webp",
   "huella": "cecf8dcfcfcfcfd7"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-11-29T01:59:18+00:00",
+  "tema": "Alejandra Guzmán sufre lesión de cadera en pleno concierto en México y debe abandonar el escenario en camilla",
+  "titulo": "Alejandra Guzmán sufre doloroso percance y suspende concierto en México",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/alejandra-guzman-suspende-concierto-lesion-cadera-equipo-informa-sobre-salud_587446.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/09/20/6ab00189c62e7.jpeg",
+  "huella": "3f2d4b17151213de"
  }
 ]
