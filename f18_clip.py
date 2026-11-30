@@ -122,10 +122,11 @@ def bajar(url, carpeta, dias_max=None):
     for f in os.listdir(carpeta):
         if f.startswith("original."):
             os.remove(os.path.join(carpeta, f))
-    filtro = f"!duration | duration < {MAX_ORIGINAL}"
+    # «<?» y «>=?» dejan pasar los videos que no dicen su duración o su fecha
+    filtro = f"duration <? {MAX_ORIGINAL}"
     if dias_max:
         desde = (dt.date.today() - dt.timedelta(days=dias_max)).strftime("%Y%m%d")
-        filtro += f" & upload_date >= {desde}"
+        filtro += f" & upload_date >=? {desde}"
     cmd = _ytdlp(url) + ["--quiet", "-S", "res:1080,ext:mp4:m4a", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
                       "--max-filesize", "300M", "--match-filter", filtro,
                       "-o", os.path.join(carpeta, "original.%(ext)s"), url]

@@ -716,8 +716,11 @@ def revisar_guion(guion, fuentes):
         "2. ¿Las primeras 8 palabras son el dato más fuerte, con el nombre del famoso?\n"
         "3. ¿Todo lo que dice está en las fuentes y va atribuido? ¿Respeta la presunción de inocencia?\n"
         "4. ¿Tiene entre 65 y 85 palabras, frases cortas, y termina con una pregunta corta?\n"
+        "5. ¿Está en español correcto, con todas sus tildes y los signos ¿? de las preguntas? ¿Evita nombrar a "
+        "otros medios (nada de \"según Diario Libre\"; se dice \"según reportes de prensa\")?\n"
         "Si cumple todo, devuelve el mismo guion. Si no, reescríbelo para que cumpla, con las mismas reglas "
-        "(sin emojis ni símbolos, cifras con números y su unidad, sin llamados a seguir la cuenta).\n"
+        "(español correcto con tildes y ¿?, sin emojis ni símbolos, cifras con números y su unidad, sin llamados "
+        "a seguir la cuenta).\n"
         'Responde solo con JSON: {"cumple": true/false, "faltaba": "qué le faltaba, en pocas palabras", "guion": "..."}'
     )
     try:
@@ -728,6 +731,10 @@ def revisar_guion(guion, fuentes):
     nuevo = limpiar_voz(str(d.get("guion") or ""))
     if d.get("cumple") or len(nuevo.split()) < 45:
         log("    guion revisado: cumple")
+        return guion
+    tildes = lambda t: len(re.findall(r"[áéíóúñ¿]", t.lower()))  # noqa: E731
+    if tildes(guion) >= 3 and tildes(nuevo) < tildes(guion) / 3:
+        log("    el guion reescrito vino sin tildes; se queda el original")
         return guion
     log(f"    guion reescrito (le faltaba: {str(d.get('faltaba') or '')[:120]})")
     return nuevo
@@ -1263,7 +1270,7 @@ def ronda(cantidad, sin_enviar=False):
                 # las del cuerpo de las noticias (muchas son de otras notas de la página)
                 pagina = {u for a in articulos for u in a.get("fotos_pagina", [])}
                 principales = [f for f in fotos if f[0] not in pagina]
-                mas = (principales + fotos_bing(" ".join(nota.get("famosos", [])[:1]) or nota.get("busqueda_video", ""))
+                mas = (principales + fotos_bing(" ".join(nota.get("famosos", [])[:2]) or nota.get("busqueda_video", ""))
                        + [f for f in fotos if f[0] in pagina])
                 extra = fotos_extra(mas, directos[0]["titulo"], url_foto, usadas["huellas"])
                 principal = (Image.open(ruta_foto).convert("RGB"), foco[0], foco[1])
