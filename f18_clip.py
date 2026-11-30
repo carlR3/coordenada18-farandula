@@ -507,10 +507,12 @@ def encaje(w, h, area_h, foco_x=0.5):
     """Cómo meter el video en la zona de arriba (1080 x area_h): llenándola si se pierde poco, o a lo
     ancho con negro arriba y abajo si es muy horizontal (como hace Carlos)."""
     s = max(W / w, area_h / h)
-    if 1 - W / (w * s) <= 0.35 and 1 - area_h / (h * s) <= 0.35:
+    vertical = h > w * 1.2  # los videos verticales se llenan a lo ancho (sin negro a los lados)
+    if vertical or (1 - W / (w * s) <= 0.35 and 1 - area_h / (h * s) <= 0.35):
         sw, sh = int(w * s + 0.5) // 2 * 2, int(h * s + 0.5) // 2 * 2
         cx = int(min(max(foco_x * sw - W / 2, 0), sw - W)) // 2 * 2
-        cy = (sh - area_h) // 2 // 2 * 2
+        # en los verticales se corta más abajo que arriba: las caras suelen estar en la parte de arriba
+        cy = (int((sh - area_h) * (0.35 if vertical else 0.5))) // 2 * 2
         return {"scale": (sw, sh), "crop": (W, area_h, cx, cy), "pad_y": 0}
     s = W / (w * 0.65) if w / h > W / area_h else area_h / h
     sw, sh = int(w * s + 0.5) // 2 * 2, int(h * s + 0.5) // 2 * 2
@@ -522,6 +524,24 @@ def encaje(w, h, area_h, foco_x=0.5):
     return {"scale": (sw, sh), "crop": (cw, ch, cx, cy), "pad_y": pad_y, "pad_x": pad_x}
 
 
+def bordes_negros(video, inicio, w, h):
+    """Si el video trae franjas negras pegadas (muy común en videos reposteados), devuelve el recorte
+    "ancho:alto:x:y" sin ellas; si no, None."""
+    try:
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", f"{inicio + 0.5:.2f}", "-t", "4", "-i", video,
+                            "-vf", "fps=4,cropdetect=limit=24:round=2:reset=0", "-f", "null", "-"],
+                           capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        return None
+    m = re.findall(r"crop=(\d+):(\d+):(\d+):(\d+)", r.stderr or "")
+    if not m:
+        return None
+    cw, ch, cx, cy = map(int, m[-1])
+    if cw < 100 or ch < 100 or (cw >= w * 0.92 and ch >= h * 0.92):
+        return None
+    return cw, ch, cx, cy
+
+
 def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=None, carpeta="."):
     """Arma el reel con el pedazo que empieza en «inicio» y dura «largo» segundos. Devuelve (ruta, duración)."""
     info = info_video(video)
@@ -530,13 +550,20 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
     ruta_capa = os.path.join(carpeta, "capa.png")
     banda_y = capa(titulo, categoria, ruta_capa)
     area_h = (banda_y + 10) // 2 * 2
+    sin_bordes = bordes_negros(video, float(inicio or 0), info["w"], info["h"])
+    previo = ""
+    if sin_bordes:  # primero se quitan las franjas negras que trae el video
+        bw, bh, bx, by = sin_bordes
+        previo = f"crop={bw}:{bh}:{bx}:{by},"
+        log(f"    se quitan las franjas negras del video ({info['w']}x{info['h']} → {bw}x{bh})")
+        info = {**info, "w": bw, "h": bh}
     e = encaje(info["w"], info["h"], area_h, foco_x)
     total = info["dur"] or TOPE_REEL
     inicio = max(0.0, min(float(inicio or 0), max(0.0, total - 2)))
     dur = min(total - inicio, float(largo or TOPE_REEL), TOPE_REEL)
     kbps = int(min(4500, max(700, (MAX_MB * 8 * 1000 / max(dur, 1)) - 140)))
     cw, ch, cx, cy = e["crop"]
-    filtro = (f"[0:v]scale={e['scale'][0]}:{e['scale'][1]}:flags=lanczos,crop={cw}:{ch}:{cx}:{cy},"
+    filtro = (f"[0:v]{previo}scale={e['scale'][0]}:{e['scale'][1]}:flags=lanczos,crop={cw}:{ch}:{cx}:{cy},"
               f"pad={W}:{H}:{e.get('pad_x', 0)}:{e['pad_y']}:black,setsar=1,fps={min(30, round(info['fps']) or 30)}[v];"
               f"[v][1:v]overlay=0:0:format=auto,format=yuv420p[out]")
     if info["audio"]:  # entrada y salida suaves para que el corte no suene a golpe
