@@ -60,6 +60,9 @@ jobs:
           VOZ: ${{ vars.VOZ }}
           CANTIDAD: ${{ inputs.cantidad || '1' }}
           MUESTRA: ${{ inputs.muestra && 'true' || 'false' }}
+          # opcionales: sesión de una cuenta SECUNDARIA (cookies.txt) para bajar videos de YouTube e Instagram
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          IG_COOKIES: ${{ secrets.IG_COOKIES }}
         run: python bot_farandula.py
 
       - name: Guardar historial (para no repetir historias)

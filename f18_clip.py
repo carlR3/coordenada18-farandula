@@ -88,8 +88,26 @@ def videos_en_pagina(pagina):
 
 # ----------------------------------------------------------------------------- bajar
 
-def _ytdlp():
-    cmd = [sys.executable, "-m", "yt_dlp", "--no-playlist", "--no-warnings", "--no-progress"]
+def _cookies(url):
+    """Si hay una cuenta secundaria conectada (secreto YT_COOKIES o IG_COOKIES, en formato cookies.txt),
+    se usa para YouTube o Instagram, que a las máquinas de GitHub les piden iniciar sesión."""
+    if not url:
+        return []
+    var = "YT_COOKIES" if re.search(r"youtube\.com|youtu\.be|^ytsearch", url) else (
+        "IG_COOKIES" if "instagram.com" in url else "")
+    contenido = os.getenv(var, "").strip() if var else ""
+    if not contenido:
+        return []
+    ruta = os.path.join("/tmp", f"{var.lower()}.txt")
+    if not os.path.exists(ruta):
+        with open(ruta, "w", encoding="utf-8") as f:
+            f.write(contenido + "\n")
+        os.chmod(ruta, 0o600)
+    return ["--cookies", ruta]
+
+
+def _ytdlp(url=""):
+    cmd = [sys.executable, "-m", "yt_dlp", "--no-playlist", "--no-warnings", "--no-progress"] + _cookies(url)
     if shutil.which("node"):  # YouTube pide un intérprete de JavaScript
         cmd += ["--js-runtimes", "node"]
     # YouTube les pide "iniciar sesión" a las máquinas de GitHub; con estos clientes a veces deja pasar
@@ -108,7 +126,7 @@ def bajar(url, carpeta, dias_max=None):
     if dias_max:
         desde = (dt.date.today() - dt.timedelta(days=dias_max)).strftime("%Y%m%d")
         filtro += f" & upload_date >= {desde}"
-    cmd = _ytdlp() + ["--quiet", "-S", "res:1080,ext:mp4:m4a", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
+    cmd = _ytdlp(url) + ["--quiet", "-S", "res:1080,ext:mp4:m4a", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
                       "--max-filesize", "300M", "--match-filter", filtro,
                       "-o", os.path.join(carpeta, "original.%(ext)s"), url]
     try:
@@ -199,7 +217,7 @@ def buscar_youtube(consulta, nombres, maximo=2):
     """Videos de YouTube de los últimos días cuyo título nombra al famoso. Devuelve [("YouTube", url)]."""
     if not consulta:
         return []
-    cmd = _ytdlp() + ["--flat-playlist", "--dump-json", "--quiet", f"ytsearch8:{consulta}"]
+    cmd = _ytdlp("ytsearch") + ["--flat-playlist", "--dump-json", "--quiet", f"ytsearch8:{consulta}"]
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
     except subprocess.TimeoutExpired:
