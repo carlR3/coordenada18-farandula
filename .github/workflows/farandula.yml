@@ -65,6 +65,18 @@ jobs:
           IG_COOKIES: ${{ secrets.IG_COOKIES }}
         run: python bot_farandula.py
 
+      # En las muestras se guarda el reel y su guion por 3 días (para revisarlos en GitHub → Actions)
+      - name: Guardar la muestra
+        if: always() && inputs.muestra
+        uses: actions/upload-artifact@v4
+        with:
+          name: muestra
+          path: |
+            salida/reel*.mp4
+            salida/carrusel*.txt
+          retention-days: 3
+          if-no-files-found: ignore
+
       - name: Guardar historial (para no repetir historias)
         if: always()
         run: |

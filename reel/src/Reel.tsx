@@ -50,7 +50,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 // ------------------------------------------------------------------ cortes de imagen
 
-type Corte = { ini: number; fin: number; foto: number; modo: number };
+type Corte = { ini: number; fin: number; foto: number; modo: number; apretada: boolean };
 
 function cortes(palabras: Palabra[], total: number, nFotos: number): Corte[] {
   const marcas = [0];
@@ -68,7 +68,15 @@ function cortes(palabras: Palabra[], total: number, nFotos: number): Corte[] {
   return marcas.map((ini, i) => {
     const fin = i + 1 < marcas.length ? marcas[i + 1] : total;
     const ultimo = i === marcas.length - 1 && i > 0;
-    return { ini, fin, foto: ultimo ? 0 : i % nFotos, modo: ultimo ? -1 : i % 5 };
+    // cada foto sale una vez abierta; cuando se repite, sale de cerca (otro encuadre, otro movimiento)
+    const vuelta = Math.floor(i / nFotos);
+    return {
+      ini,
+      fin,
+      foto: ultimo ? 0 : i % nFotos,
+      modo: ultimo ? -1 : (i + vuelta * 2) % 5,
+      apretada: !ultimo && vuelta % 2 === 1,
+    };
   });
 }
 
@@ -156,7 +164,7 @@ const Fondo: React.FC<{ lista: Corte[]; fotos: Foto[]; unaSola: boolean; zona: n
       >
         {lista.map((c, i) => (
           <Sequence key={`f${i}`} from={Math.round(c.ini * fps)} durationInFrames={Math.max(1, Math.round((c.fin - c.ini) * fps))}>
-            <FotoMovida foto={fotos[c.foto]} corte={c} apretada={unaSola && i % 2 === 1} />
+            <FotoMovida foto={fotos[c.foto]} corte={c} apretada={c.apretada} />
           </Sequence>
         ))}
       </div>

@@ -3,7 +3,7 @@
 Mismo estilo que los reels del noticiero de Coordenada 18, con los colores de Farándula:
 gancho en el primer segundo, un cambio de imagen cada ~2 segundos, la foto a pantalla completa
 en movimiento, subtítulos palabra por palabra (los nombres resaltados en magenta), la cifra
-clave en grande y un cierre que empalma con el inicio. Entre 15 y 20 segundos.
+un cierre que empalma con el inicio. Entre 25 y 35 segundos, con hasta 6 fotos.
 
 Reemplaza al reel viejo (f18_video.render_reel), que eran las láminas del carrusel en video.
 """
@@ -24,9 +24,9 @@ import f18_video
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 CARPETA = os.path.join(AQUI, "reel")
-MAX_SEG = 20.0          # el reel debe quedar entre 15 y 20 segundos
+MAX_SEG = 36.0          # el reel debe quedar entre 25 y 35 segundos
 VELOCIDAD = "+15%"      # Ramona con energía de presentadora
-VELOCIDAD_MAX = "+28%"  # si aun así pasa de 20 segundos
+VELOCIDAD_MAX = "+25%"  # si aun así pasa de 36 segundos
 PORTADA_SEG = 0.8       # segundo en que el gancho ya está quieto en pantalla: sirve de portada
 
 
@@ -243,7 +243,7 @@ def render(fotos, nota, salida, voz=None):
         else:
             audio, palabras, dur_voz = preparar_voz(nota["guion_reel"], run)
         lista = []
-        for n, (img, fx, fy) in enumerate(fotos[:3], 1):
+        for n, (img, fx, fy) in enumerate(fotos[:6], 1):
             nombre, fondo = preparar_foto(img, run, n, fx, fy)
             lista.append({"src": f"{rel}/{nombre}", "fondo": f"{rel}/{fondo}", "fx": fx, "fy": fy})
         props = {

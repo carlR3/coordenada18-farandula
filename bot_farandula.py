@@ -399,20 +399,54 @@ def seleccionar(items, historial, cantidad):
 
 # ----------------------------------------------------------------------------- artículos y fotos
 
+_NO_FOTO = re.compile(r"logo|icon|avatar|sprite|banner|placeholder|pixel|blank|emoji|favicon|publicidad|"
+                      r"/ads?/|\.svg|\.gif|1x1|thumb(?:nail)?s?/|-150x|-100x|-75x|-300x", re.I)
+
+
+def fotos_de_pagina(pagina, url, maximo=14):
+    """Las fotos de la página de una noticia (og:image, JSON-LD y las <img> del cuerpo, la versión más
+    grande de cada una). Gemini después revisa cuáles sirven."""
+    t = html.unescape(pagina or "")
+    out = []
+    out += re.findall(r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\'][^>]+content=["\']([^"\']+)', t)
+    out += re.findall(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)', t)
+    out += re.findall(r'"image"\s*:\s*(?:\{[^}]*?"url"\s*:\s*)?"(https?:[^"]+\.(?:jpe?g|png|webp)[^"]*)"', t, re.I)
+    for tag in re.findall(r"<img\b[^>]*>", t, re.I):
+        srcset = re.search(r'(?:data-)?srcset=["\']([^"\']+)', tag)
+        if srcset:  # la más ancha del srcset
+            partes = [p.strip().split() for p in srcset.group(1).split(",") if p.strip()]
+            partes = [(p[0], int(re.sub(r"\D", "", p[1]) or 0) if len(p) > 1 else 0) for p in partes]
+            if partes:
+                out.append(max(partes, key=lambda x: x[1])[0])
+                continue
+        m = (re.search(r'(?:data-src|data-lazy-src|data-original)=["\']([^"\']+)', tag)
+             or re.search(r'\ssrc=["\']([^"\']+)', tag))
+        if m:
+            out.append(m.group(1))
+    limpias, vistas = [], set()
+    for u in out:
+        u = requests.compat.urljoin(url, u.replace("\\/", "/").strip())
+        if not u.startswith("http") or _NO_FOTO.search(u) or u in vistas:
+            continue
+        vistas.add(u)
+        limpias.append(u)
+    return limpias[:maximo]
+
+
 def leer_articulo(url):
     try:
         r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es"}, timeout=(8, 20))
         r.raise_for_status()
     except requests.RequestException as e:
         log(f"    no se pudo abrir {url[:80]} ({e})")
-        return {"texto": "", "imagen": None, "videos": []}
+        return {"texto": "", "imagen": None, "videos": [], "fotos_pagina": []}
     pagina = r.text
     texto = trafilatura.extract(pagina, url=url, include_comments=False, include_tables=False,
                                 favor_precision=True) or ""
     m = re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', pagina) \
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', pagina)
     return {"texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None,
-            "videos": f18_clip.videos_en_pagina(pagina)}
+            "videos": f18_clip.videos_en_pagina(pagina), "fotos_pagina": fotos_de_pagina(pagina, url)}
 
 
 def descargar_imagen(url, referer):
@@ -506,19 +540,20 @@ def buscar_foto(candidatas, titular, destino, usadas):
     return None, None, None, None, None
 
 
-def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=2):
-    """Hasta 2 fotos limpias más de la misma historia (de otros medios) para los cortes del reel.
+def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5):
+    """Hasta 5 fotos limpias más de la misma historia (de los mismos medios o de otros) para los
+    cortes del reel, todas distintas entre sí.
     Devuelve [(imagen, foco_x, foco_y)]."""
     out, vistas, revisadas = [], {principal_url}, 0
     huellas = list(huellas_usadas)
     for url, medio, referer in candidatas:
-        if len(out) >= maximo or revisadas >= maximo + 1:
+        if len(out) >= maximo or revisadas >= maximo + 4:
             break
         if not url or url in vistas:
             continue
         vistas.add(url)
         img = descargar_imagen(url, referer)
-        if img is None or img.height < 450 or img.width < 600:
+        if img is None or img.height < 450 or img.width < 450:
             continue
         h = huella(img)
         if any(misma_foto(h, x) for x in huellas):
@@ -533,6 +568,7 @@ def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=2):
             continue
         huellas.append(h)
         out.append((img, fx, fy))
+    log(f"    fotos para el reel: {1 + len(out)} (revisé {revisadas} más)")
     return out
 
 
@@ -566,8 +602,15 @@ Carrusel:
 Texto de la publicación ("pie"): 2 párrafos cortos (máximo 500 caracteres en total) que resumen la historia con gancho, y al final la misma pregunta. Puedes usar de 2 a 4 emojis. Sin hashtags dentro del texto.
 Hashtags: de 3 a 4 sobre el tema (nombres de los famosos, el programa o el tema), sin tildes ni espacios. No incluyas #Coordenada18Farandula; ese se agrega solo.
 
-Reel (un video aparte de 15 a 20 segundos con la foto en movimiento; NO es el carrusel leído):
-- "guion_reel": lo que dirá en voz alta una presentadora dominicana de farándula. Entre 35 y 45 palabras. Las primeras 6 palabras son el dato más fuerte y llevan el nombre del famoso (sin saludos, sin "atención", sin "hoy te contamos", sin "¿sabías que?"). Frases cortas, con energía y picardía (respetuoso si la historia es triste). Termina con una pregunta corta para que la gente comente (máximo 7 palabras). Sin llamados a seguir la cuenta.
+Reel (un video aparte de 25 a 35 segundos con varias fotos en movimiento; NO es el carrusel leído):
+- "guion_reel": lo que dirá en voz alta una presentadora dominicana de farándula. Entre 65 y 85 palabras. Tiene que contar la historia COMPLETA: alguien que no sabe nada del tema tiene que entender qué pasó, a quién, cuándo y dónde, solo con escucharlo. En este orden:
+  1. Gancho (primeras 8 palabras): el dato más fuerte, con el nombre del famoso. Sin saludos, sin "atención", sin "hoy te contamos", sin "¿sabías que?".
+  2. Qué pasó: el hecho, con cuándo y dónde (según las fuentes).
+  3. Los detalles que más sorprenden: cifras, quién estaba, qué se sabe.
+  4. Lo que dijo o hizo el famoso, atribuido ("contó en una entrevista", "escribió en sus redes").
+  5. Qué pasa ahora o qué falta por saberse.
+  6. Cierre: una pregunta corta para que la gente comente (máximo 7 palabras).
+  Nunca des por sabido algo que no explicaste antes: no digas "el incidente", "lo ocurrido" o "la polémica" sin haber dicho qué fue. Frases cortas, con energía y picardía (respetuoso si la historia es triste). Sin llamados a seguir la cuenta.
 - En el guion escribe las cifras con números y la palabra de la unidad ("3 conciertos", "85 años", "20 mil personas"). Sin símbolos (RD$, US$, %, #) y sin emojis. Mismas reglas: nada inventado, todo atribuido.
 - "gancho": de 2 a 5 palabras (máximo 24 letras) que salen en grande en el primer segundo del video, fieles a los hechos ("¡SE ARMÓ CON YAILIN!", "¡ROMEO LO HIZO OTRA VEZ!").
 - "cifra": la cifra más llamativa de la historia para mostrarla en grande: {"valor": "3", "texto": "conciertos llenos"} (texto de 2 a 4 palabras). Si no hay una cifra que llame la atención, null.
@@ -603,6 +646,41 @@ def limpiar_voz(t):
     t = t.replace("%", " por ciento").replace("US$", "").replace("#", "").replace("@", "")
     t = re.sub(r"[\U0001F300-\U0001FAFF☀-➿]", "", t)
     return " ".join(t.split())
+
+
+def fuentes_texto(historia, articulos):
+    return "\n\n".join(f"### {a['medio']}: {a['titulo']}\n{(a['texto'] or a['resumen'])[:2500]}" for a in articulos)
+
+
+SISTEMA_REVISOR = """Eres el editor jefe de Coordenada 18 Farándula. Revisas el guion de un reel antes de que la presentadora lo grabe. Eres exigente: si el guion no se entiende solo, no sale."""
+
+
+def revisar_guion(guion, fuentes):
+    """Segunda pasada de Gemini: comprueba que el guion cuente la historia completa y sin inventos;
+    si no, lo reescribe. Si Gemini falla, se queda el guion como estaba."""
+    prompt = (
+        f"Guion del reel:\n«{guion}»\n\nFuentes (lo único que se puede afirmar):\n{fuentes[:7000]}\n\n"
+        "Revisa, como si fueras alguien que NO sabe nada de esta historia:\n"
+        "1. ¿Se entiende qué pasó, a quién, cuándo y dónde? ¿Nombra el hecho antes de hablar de él "
+        "(nada de \"el incidente\" o \"lo ocurrido\" sin decir qué fue)?\n"
+        "2. ¿Las primeras 8 palabras son el dato más fuerte, con el nombre del famoso?\n"
+        "3. ¿Todo lo que dice está en las fuentes y va atribuido? ¿Respeta la presunción de inocencia?\n"
+        "4. ¿Tiene entre 65 y 85 palabras, frases cortas, y termina con una pregunta corta?\n"
+        "Si cumple todo, devuelve el mismo guion. Si no, reescríbelo para que cumpla, con las mismas reglas "
+        "(sin emojis ni símbolos, cifras con números y su unidad, sin llamados a seguir la cuenta).\n"
+        'Responde solo con JSON: {"cumple": true/false, "faltaba": "qué le faltaba, en pocas palabras", "guion": "..."}'
+    )
+    try:
+        d = como_objeto(gemini(prompt, sistema=SISTEMA_REVISOR, temperatura=0.3))
+    except ErrorGemini as e:
+        log(f"    no se pudo revisar el guion ({str(e)[:80]}); se queda como estaba")
+        return guion
+    nuevo = limpiar_voz(str(d.get("guion") or ""))
+    if d.get("cumple") or len(nuevo.split()) < 45:
+        log("    guion revisado: cumple")
+        return guion
+    log(f"    guion reescrito (le faltaba: {str(d.get('faltaba') or '')[:120]})")
+    return nuevo
 
 
 def redactar(historia, articulos):
@@ -650,11 +728,12 @@ def redactar(historia, articulos):
 
     # Reel: guion corto aparte (15 a 20 s), gancho de pantalla, cifra y palabras que se resaltan
     guion = limpiar_voz(str(d.get("guion_reel") or ""))
-    if len(guion.split()) < 20:  # sin guion útil: titular + primera lámina + pregunta
-        guion = limpiar_voz(f"{_limpio(portada)}. {laminas[0]['texto']} {pregunta}")
+    if len(guion.split()) < 45:  # sin guion útil: titular + la historia de las láminas + pregunta
+        guion = limpiar_voz(f"{_limpio(portada)}. " + " ".join(l["texto"] for l in laminas[:4]) + f" {pregunta}")
+    guion = revisar_guion(guion, fuentes_texto(historia, articulos))
     palabras = guion.split()
-    if len(palabras) > 55:  # más largo no cabe en 20 segundos
-        corte = " ".join(palabras[:55])
+    if len(palabras) > 100:  # más largo no cabe en 35 segundos
+        corte = " ".join(palabras[:100])
         guion = corte[:corte.rfind(".") + 1] if "." in corte[len(corte) // 2:] else corte
     gancho = " ".join(limpiar_voz(str(d.get("gancho") or "")).split())[:30] or _limpio(d.get("antetitulo"), 30)
     cifra = d.get("cifra") if isinstance(d.get("cifra"), dict) else None
@@ -1082,6 +1161,10 @@ def ronda(cantidad, sin_enviar=False):
         n = len(hechas) + 1
         fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
         fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
+        # el reel necesita varias fotos: las del cuerpo de cada noticia, intercaladas entre medios
+        por_medio = [[(u, a["medio"], a["link"]) for u in a.get("fotos_pagina", [])] for a in articulos]
+        fotos += [f for grupo in zip(*[g + [None] * (14 - len(g)) for g in por_medio]) for f in grupo if f] \
+            if por_medio else []
         ruta_foto, foco, medio_foto, url_foto, huella_foto = buscar_foto(
             fotos, directos[0]["titulo"], os.path.join(SALIDA, f"foto{n}.jpg"), usadas)
         if not ruta_foto:
