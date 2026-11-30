@@ -18,6 +18,7 @@ import unicodedata
 
 from PIL import ImageEnhance, ImageFilter
 
+import f18_clip
 import f18_render
 import f18_video
 
@@ -219,8 +220,11 @@ def momento_cifra(cifra, palabras, dur):
 # ----------------------------------------------------------------------------- render
 
 def render(fotos, nota, salida, voz=None):
-    """fotos: lista de (imagen PIL, foco_x, foco_y), la principal primero.
-    nota: dict con guion_reel, gancho, categoria, cifra, claves.
+    """Reel de fotos en la plantilla de Farándula (4:5): las fotos en movimiento arriba, con el gancho
+    y los subtítulos, y encima la banda con el título, la pestaña y el logo (la misma capa de los
+    reels con video real).
+    fotos: lista de (imagen PIL, foco_x, foco_y), la principal primero.
+    nota: dict con guion_reel, gancho, categoria, claves y portada (el titular con <a>).
     voz: (audio, palabras, duración) ya hecha; si falta, se hace aquí.
     Devuelve (ruta del video, duración en segundos)."""
     if not disponible():
@@ -228,6 +232,9 @@ def render(fotos, nota, salida, voz=None):
     asegurar()
     run = tempfile.mkdtemp(prefix="run_", dir=os.path.join(CARPETA, "public"))
     rel = os.path.basename(run)
+    capa = os.path.join(run, "capa.png")
+    zona = f18_clip.capa(nota.get("portada") or nota.get("titulo_limpio", ""), nota["categoria"], capa)
+    sin_capa = salida.replace(".mp4", "_sin_capa.mp4")
     try:
         if voz:
             audio, palabras, dur_voz = voz
@@ -239,10 +246,6 @@ def render(fotos, nota, salida, voz=None):
         for n, (img, fx, fy) in enumerate(fotos[:3], 1):
             nombre, fondo = preparar_foto(img, run, n, fx, fy)
             lista.append({"src": f"{rel}/{nombre}", "fondo": f"{rel}/{fondo}", "fx": fx, "fy": fy})
-        cifra = nota.get("cifra")
-        if cifra:
-            cifra = {"valor": cifra["valor"], "texto": cifra.get("texto", ""),
-                     "ini": momento_cifra(cifra, palabras, dur_voz)}
         props = {
             "voz": f"{rel}/{os.path.basename(audio)}" if audio else None,
             "fotos": lista,
@@ -250,15 +253,17 @@ def render(fotos, nota, salida, voz=None):
             "gancho": nota.get("gancho", ""),
             "categoria": nota["categoria"],
             "alerta": False,
-            "cifra": cifra,
+            "cifra": None,
             "claves": nota.get("claves", []),
             "musica": os.getenv("REEL_MUSICA", "si").strip().lower() not in ("no", "0", "false"),
             "duracion": round(dur_voz + 1.0, 2),
+            "alto": f18_clip.H,
+            "zona": zona,
         }
         ruta_props = os.path.join(run, "props.json")
         with open(ruta_props, "w", encoding="utf-8") as f:
             json.dump(props, f, ensure_ascii=False)
-        cmd = ["npx", "remotion", "render", "src/index.ts", "Reel", os.path.abspath(salida),
+        cmd = ["npx", "remotion", "render", "src/index.ts", "Reel", os.path.abspath(sin_capa),
                f"--props={ruta_props}", f"--concurrency={os.cpu_count() or 2}", "--crf=23",
                "--x264-preset=veryfast", "--log=error"]
         navegador = os.getenv("REMOTION_BROWSER", "").strip()
@@ -266,10 +271,17 @@ def render(fotos, nota, salida, voz=None):
             cmd.append(f"--browser-executable={navegador}")
         log(f"    armando el reel ({len(lista)} foto(s), {dur_voz:.1f} s de voz)…")
         r = subprocess.run(cmd, cwd=CARPETA, capture_output=True, text=True, timeout=900)
-        if r.returncode != 0 or not os.path.exists(salida):
+        if r.returncode != 0 or not os.path.exists(sin_capa):
             raise RuntimeError(("Remotion: " + (r.stderr or r.stdout)[-600:]).strip())
+        # encima: la banda con el título, la pestaña y el logo
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", sin_capa, "-i", capa, "-filter_complex",
+                        "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]", "-map", "[v]", "-map", "0:a?",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-c:a", "copy",
+                        "-movflags", "+faststart", salida], check=True, timeout=600)
     finally:
         shutil.rmtree(run, ignore_errors=True)
+        if os.path.exists(sin_capa):
+            os.remove(sin_capa)
     if os.path.getsize(salida) > 18_000_000:  # Telegram deja bajar hasta 20 MB
         menor = salida.replace(".mp4", "_c.mp4")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", salida, "-c:v", "libx264", "-preset",

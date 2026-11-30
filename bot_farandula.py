@@ -557,7 +557,7 @@ Lo que nunca se hace (reglas legales y éticas de República Dominicana):
 - No menciones a Coordenada 18 salvo en el cierre del guion.
 
 Carrusel:
-- "portada": titular de 6 a 14 palabras que obligue a deslizar. Encierra entre <a> y </a> la parte más fuerte (el nombre del famoso o la frase clave); eso sale en amarillo. No uses otras etiquetas.
+- "portada": titular de 6 a 14 palabras que obligue a deslizar. Lleva el nombre del famoso (la gente tiene que saber de quién es en un segundo) y no empieza con exclamaciones como "¡Ay, mi madre!" (eso va en el antetítulo o en el texto). Encierra entre <a> y </a> la parte más fuerte (el nombre del famoso o la frase clave); eso sale en amarillo. No uses otras etiquetas.
 - "antetitulo": gancho corto de 2 a 5 palabras arriba del titular (por ejemplo "SE ARMÓ EL LÍO", "LO CONFIRMÓ", "NADIE LO ESPERABA"). Tiene que ser cierto según las fuentes.
 - "laminas": de 3 a 5 láminas que cuentan la historia en orden. Cada una con "titulo" (2 a 5 palabras) y "texto" (de 18 a 34 palabras, frases cortas). La primera lámina es un segundo gancho: el dato más sorprendente. La última cuenta qué viene o qué se sabe hasta ahora.
 - "pregunta": pregunta para que la gente comente, de máximo 12 palabras.
@@ -572,12 +572,12 @@ Reel (un video aparte de 15 a 20 segundos con la foto en movimiento; NO es el ca
 - "gancho": de 2 a 5 palabras (máximo 24 letras) que salen en grande en el primer segundo del video, fieles a los hechos ("¡SE ARMÓ CON YAILIN!", "¡ROMEO LO HIZO OTRA VEZ!").
 - "cifra": la cifra más llamativa de la historia para mostrarla en grande: {"valor": "3", "texto": "conciertos llenos"} (texto de 2 a 4 palabras). Si no hay una cifra que llame la atención, null.
 - "claves": de 1 a 3 palabras sueltas del guion que se resaltan en pantalla (el nombre del famoso o la palabra más fuerte).
-- "busqueda_video": de 3 a 6 palabras para encontrar en YouTube un video de ESTE hecho (nombre del famoso y el hecho, sin fechas ni signos). "famosos": los nombres completos de los famosos de la historia.
+- "busqueda_video": de 3 a 6 palabras para encontrar en YouTube un video de ESTE hecho (nombre del famoso y el hecho, sin fechas ni signos). "famosos": los nombres completos de los famosos de la historia. "tiktok_famoso": el usuario de TikTok del famoso principal (sin @), solo si lo sabes con seguridad; si no, null.
 
 Categoría: "FARÁNDULA RD" si el protagonista es dominicano o la historia pasó en RD; si no, "FARÁNDULA INTERNACIONAL".
 
 Responde solo con JSON con esta forma:
-{"categoria": "...", "antetitulo": "...", "portada": "...", "laminas": [{"titulo": "...", "texto": "..."}], "pregunta": "...", "mandar": "...", "pie": "párrafo 1\\n\\npárrafo 2\\n\\npregunta", "hashtags": ["#...", "#..."], "guion_reel": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "busqueda_video": "...", "famosos": ["..."]}"""
+{"categoria": "...", "antetitulo": "...", "portada": "...", "laminas": [{"titulo": "...", "texto": "..."}], "pregunta": "...", "mandar": "...", "pie": "párrafo 1\\n\\npárrafo 2\\n\\npregunta", "hashtags": ["#...", "#..."], "guion_reel": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "busqueda_video": "...", "famosos": ["..."], "tiktok_famoso": "..."}"""
 
 
 def _limpio(t, maximo=None):
@@ -681,6 +681,8 @@ def redactar(historia, articulos):
         "claves": claves,
         "busqueda_video": busqueda,
         "famosos": famosos,
+        "tiktok_famoso": re.sub(r"[^\w.]", "", str(d.get("tiktok_famoso") or "").lstrip("@"))
+        if str(d.get("tiktok_famoso") or "").lower() not in ("", "null", "none") else "",
     }
 
 
@@ -1111,7 +1113,8 @@ def ronda(cantidad, sin_enviar=False):
             video, dur, nota["clip"] = f18_clip.reel_con_video(
                 candidatos, nota["titulo_limpio"], " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500],
                 nota["portada"], nota["categoria"], os.path.join(SALIDA, f"reel{n}.mp4"),
-                os.path.join(SALIDA, f"video{n}"), gemini, nota.get("busqueda_video", ""), nota.get("famosos", []))
+                os.path.join(SALIDA, f"video{n}"), gemini, nota.get("busqueda_video", ""), nota.get("famosos", []),
+                nota.get("tiktok_famoso", ""))
         except Exception as e:  # noqa: BLE001
             log(f"    la búsqueda de video falló ({e})")
             video, nota["clip"] = None, {"motivos": [str(e)[:200]]}

@@ -24,7 +24,8 @@ const AMARILLO = "rgb(245, 196, 48)";
 const BLANCO = "#ffffff";
 const FUENTE = "Montserrat, sans-serif";
 
-const FOTO_ALTO = 1500; // zona de la foto nítida, arriba
+// Plantilla de Coordenada 18 Farándula (4:5): la foto arriba y, encima, la banda con el título,
+// la pestaña y el logo (capa.png, que el bot pone después con ffmpeg). «zona» es donde empieza la banda.
 const SEGMENTO = 2.1; // un cambio de imagen cada ~2 segundos
 const GANCHO_SEG = 1.7; // lo que dura el gancho en pantalla
 
@@ -41,6 +42,8 @@ export type ReelProps = {
   claves: string[];
   musica: boolean;
   duracion: number;
+  alto: number;
+  zona: number;
 };
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -128,7 +131,7 @@ const FotoMovida: React.FC<{ foto: Foto; corte: Corte; apretada: boolean; borros
   );
 };
 
-const Fondo: React.FC<{ lista: Corte[]; fotos: Foto[]; unaSola: boolean }> = ({ lista, fotos, unaSola }) => {
+const Fondo: React.FC<{ lista: Corte[]; fotos: Foto[]; unaSola: boolean; zona: number }> = ({ lista, fotos, unaSola, zona }) => {
   const { fps } = useVideoConfig();
   return (
     <>
@@ -147,10 +150,8 @@ const Fondo: React.FC<{ lista: Corte[]; fotos: Foto[]; unaSola: boolean }> = ({ 
           left: 0,
           top: 0,
           width: 1080,
-          height: FOTO_ALTO,
+          height: zona + 60,
           overflow: "hidden",
-          maskImage: "linear-gradient(to bottom, black 74%, transparent 100%)",
-          WebkitMaskImage: "linear-gradient(to bottom, black 74%, transparent 100%)",
         }}
       >
         {lista.map((c, i) => (
@@ -159,11 +160,15 @@ const Fondo: React.FC<{ lista: Corte[]; fotos: Foto[]; unaSola: boolean }> = ({ 
           </Sequence>
         ))}
       </div>
-      {/* oscurecido arriba y abajo para que se lea el texto */}
-      <AbsoluteFill
+      {/* oscurecido suave abajo de la foto, para que se lean los subtítulos */}
+      <div
         style={{
-          background:
-            "linear-gradient(to bottom, rgba(14,12,38,0.7) 0%, rgba(14,12,38,0) 17%, rgba(14,12,38,0) 48%, rgba(40,10,60,0.6) 64%, rgba(30,8,50,0.9) 82%, rgba(14,12,38,0.95) 100%)",
+          position: "absolute",
+          left: 0,
+          top: zona - 460,
+          width: 1080,
+          height: 470,
+          background: "linear-gradient(to bottom, rgba(14,12,38,0) 0%, rgba(14,12,38,0.45) 55%, rgba(14,12,38,0.7) 100%)",
         }}
       />
     </>
@@ -241,7 +246,7 @@ const Cabecera: React.FC<{ categoria: string; alerta: boolean }> = ({ categoria 
 
 // ------------------------------------------------------------------ gancho
 
-const Gancho: React.FC<{ texto: string; fin: number }> = ({ texto, fin }) => {
+const Gancho: React.FC<{ texto: string; fin: number; zona: number }> = ({ texto, fin, zona }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ff = Math.round(fin * fps);
@@ -255,7 +260,7 @@ const Gancho: React.FC<{ texto: string; fin: number }> = ({ texto, fin }) => {
   const lineas = partir(limpio, limpio.length <= 12 ? 12 : 14);
   if (frame > ff) return null;
   return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 300 }}>
+    <AbsoluteFill style={{ height: zona, justifyContent: "center", alignItems: "center" }}>
       <div
         style={{
           display: "flex",
@@ -339,7 +344,7 @@ const esClave = (t: string, claves: string[]) => {
   return /\d/.test(n) || claves.some((c) => c && n === c.toLowerCase().replace(/[^\p{L}\p{N}]/gu, ""));
 };
 
-const Subtitulos: React.FC<{ grupos: Grupo[]; claves: string[] }> = ({ grupos, claves }) => {
+const Subtitulos: React.FC<{ grupos: Grupo[]; claves: string[]; zona: number }> = ({ grupos, claves, zona }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -353,7 +358,7 @@ const Subtitulos: React.FC<{ grupos: Grupo[]; claves: string[] }> = ({ grupos, c
         position: "absolute",
         left: 60,
         right: 150,
-        top: 1215,
+        top: zona - 250,
         display: "flex",
         flexWrap: "wrap",
         justifyContent: "center",
@@ -372,7 +377,7 @@ const Subtitulos: React.FC<{ grupos: Grupo[]; claves: string[] }> = ({ grupos, c
             style={{
               fontFamily: FUENTE,
               fontWeight: 900,
-              fontSize: 96,
+              fontSize: 84,
               lineHeight: 1.12,
               textTransform: "uppercase",
               color: clave ? BLANCO : activa ? AMARILLO : BLANCO,
@@ -439,12 +444,12 @@ const Cifra: React.FC<{ valor: string; texto: string; largo: number }> = ({ valo
 
 // ------------------------------------------------------------------ cierre
 
-const Siguenos: React.FC = () => {
+const Siguenos: React.FC<{ zona: number }> = ({ zona }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const entra = spring({ frame, fps, config: { damping: 12, stiffness: 200 } });
   return (
-    <AbsoluteFill style={{ alignItems: "center", top: 1225 }}>
+    <AbsoluteFill style={{ alignItems: "center", top: zona - 190 }}>
       <div
         style={{
           display: "flex",
@@ -467,8 +472,9 @@ const Siguenos: React.FC = () => {
 // ------------------------------------------------------------------ video completo
 
 export const Reel: React.FC<ReelProps> = (props) => {
-  const { fps, durationInFrames } = useVideoConfig();
+  const { fps, durationInFrames, height } = useVideoConfig();
   const total = durationInFrames / fps;
+  const zona = props.zona || Math.round(height * 0.8);
   const fotos = props.fotos.length ? props.fotos : [{ src: "emblema_f18.png", fx: 0.5, fy: 0.5 }];
   const lista = cortes(props.palabras, total, fotos.length);
   const ganchoFin = props.gancho ? GANCHO_SEG : 0;
@@ -480,22 +486,15 @@ export const Reel: React.FC<ReelProps> = (props) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: NAVY_2 }}>
-      <Fondo lista={lista} fotos={fotos} unaSola={fotos.length === 1} />
+      <Fondo lista={lista} fotos={fotos} unaSola={fotos.length === 1} zona={zona} />
       <Destellos lista={lista} />
-      <Cabecera categoria={props.categoria} alerta={props.alerta} />
-      {props.cifra && cifraIni > 0 ? (
-        <Sequence from={Math.round(cifraIni * fps)} durationInFrames={cifraLargo}>
-          <Cifra valor={props.cifra.valor} texto={props.cifra.texto} largo={cifraLargo} />
-        </Sequence>
-      ) : null}
       <Sequence durationInFrames={Math.round(cierreIni * fps)}>
-        <Subtitulos grupos={grupos} claves={props.claves} />
+        <Subtitulos grupos={grupos} claves={props.claves} zona={zona} />
       </Sequence>
       <Sequence from={Math.round(cierreIni * fps)}>
-        <Siguenos />
+        <Siguenos zona={zona} />
       </Sequence>
-      {props.gancho ? <Gancho texto={props.gancho} fin={ganchoFin} /> : null}
-      <Barra />
+      {props.gancho ? <Gancho texto={props.gancho} fin={ganchoFin} zona={zona} /> : null}
 
       {/* sonido */}
       {props.voz ? <Audio src={staticFile(props.voz)} /> : null}
@@ -512,11 +511,6 @@ export const Reel: React.FC<ReelProps> = (props) => {
           <Audio src={staticFile("sfx/whoosh.wav")} volume={0.45} />
         </Sequence>
       ))}
-      {props.cifra && cifraIni > 0 ? (
-        <Sequence from={Math.round(cifraIni * fps)} durationInFrames={24}>
-          <Audio src={staticFile("sfx/ding.wav")} volume={0.55} />
-        </Sequence>
-      ) : null}
     </AbsoluteFill>
   );
 };

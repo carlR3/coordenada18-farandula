@@ -123,26 +123,76 @@ def bajar(url, carpeta, dias_max=None):
     return os.path.join(carpeta, sorted(hechos)[0])
 
 
-def buscar_tiktok(consulta, nombres, maximo=3):
-    """Videos de TikTok del hecho, buscados en DuckDuckGo y Bing (TikTok no deja buscar sin cuenta).
-    Devuelve [("TikTok", url)]."""
+def _enlaces_de_buscador(pagina):
+    """Los buscadores esconden los enlaces (Bing en base64 dentro de «u=a1…», Yahoo en «RU=…»):
+    se sacan para que videos_en_pagina los vea."""
+    import base64
+    extra = []
+    for m in re.finditer(r"[?&;]u=a1([A-Za-z0-9_-]{10,})", pagina or ""):
+        b64 = m.group(1)
+        try:
+            extra.append(base64.urlsafe_b64decode(b64 + "=" * (-len(b64) % 4)).decode("utf-8", "ignore"))
+        except ValueError:
+            pass
+    return (pagina or "") + "\n" + "\n".join(extra)
+
+
+def buscar_en_web(consulta, sitio, red, maximo=3):
+    """Videos de un sitio (tiktok.com, facebook.com) sobre el hecho, buscados en Bing, DuckDuckGo o Yahoo
+    (TikTok y Facebook no dejan buscar sin cuenta). Devuelve [(red, url)]."""
     if not consulta:
         return []
-    q = f"{consulta} site:tiktok.com"
-    motores = [("DuckDuckGo", f"https://html.duckduckgo.com/html/?q={quote_plus(q)}&kl=xl-es"),
-               ("Bing", f"https://www.bing.com/search?q={quote_plus(q)}&setlang=es&count=20")]
+    q = quote_plus(f"{consulta} site:{sitio}")
+    motores = [("Bing", f"https://www.bing.com/search?q={q}&setlang=es&count=20"),
+               ("DuckDuckGo", f"https://lite.duckduckgo.com/lite/?q={q}&kl=xl-es"),
+               ("Yahoo", f"https://search.yahoo.com/search?p={q}&n=20")]
     for motor, url in motores:
         try:
-            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es"}, timeout=20)
+            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es-419,es;q=0.9"}, timeout=20)
             r.raise_for_status()
         except requests.RequestException as e:
-            log(f"    TikTok por {motor}: no respondió ({str(e)[:80]})")
+            log(f"    {red} por {motor}: no respondió ({str(e)[:80]})")
             continue
-        out = [(red, u) for red, u in videos_en_pagina(r.text) if red == "TikTok"]
-        log(f"    TikTok por {motor}: {len(out)} video(s)")
+        out = [(rd, u) for rd, u in videos_en_pagina(_enlaces_de_buscador(r.text)) if rd == red]
+        log(f"    {red} por {motor}: {len(out)} video(s)"
+            + ("" if out else f" (respuesta de {len(r.text) // 1024} KB)"))
         if out:
             return out[:maximo]
     return []
+
+
+def buscar_tiktok(consulta, nombres, maximo=3):
+    return buscar_en_web(consulta, "tiktok.com", "TikTok", maximo)
+
+
+def buscar_facebook(consulta, nombres, maximo=2):
+    return buscar_en_web(consulta, "facebook.com", "Facebook", maximo)
+
+
+def tiktok_del_famoso(usuario, dias=4, maximo=4):
+    """Los videos de los últimos días de la cuenta de TikTok del famoso. Devuelve [("TikTok", url)]."""
+    usuario = re.sub(r"[^\w.]", "", (usuario or "").lstrip("@"))
+    if not usuario:
+        return []
+    cmd = _ytdlp() + ["--dump-json", "--skip-download", "--quiet", "--ignore-errors", "-I", "1:8",
+                      f"https://www.tiktok.com/@{usuario}"]
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        log(f"    TikTok de @{usuario}: tardó demasiado")
+        return []
+    desde = (dt.date.today() - dt.timedelta(days=dias)).strftime("%Y%m%d")
+    out = []
+    for linea in (r.stdout or "").splitlines():
+        try:
+            v = json.loads(linea)
+        except json.JSONDecodeError:
+            continue
+        if str(v.get("upload_date") or "") >= desde and v.get("webpage_url"):
+            out.append(("TikTok", v["webpage_url"]))
+    log(f"    TikTok de @{usuario}: {len(out)} video(s) de los últimos {dias} días"
+        + ("" if r.returncode == 0 or out else f" ({(r.stderr or '').strip().splitlines()[-1:]})"))
+    return out[:maximo]
 
 
 def buscar_youtube(consulta, nombres, maximo=2):
@@ -399,22 +449,14 @@ def capa(titulo, categoria, salida):
             x = R.dibujar_txt(d, x, y, w, f, c, trk) - trk
         y += m["alto_linea"]
 
-    # logo de Farándula arriba a la derecha: el círculo y la cinta FARÁNDULA debajo
+    # logo arriba a la derecha: solo el círculo (la palabra FARÁNDULA ya va en la pestaña)
     em = f18_render.emblema(150)
-    fp = R.fuente("Montserrat.ttf", 24, 900)
-    wp = int(R.ancho_txt(fp, "FARÁNDULA", 2.5)) + 30
-    marca = Image.new("RGBA", (max(em.width, wp), em.height + 30), (0, 0, 0, 0))
-    marca.alpha_composite(em, ((marca.width - em.width) // 2, 0))
-    dm = ImageDraw.Draw(marca)
-    px = (marca.width - wp) // 2
-    dm.rounded_rectangle([px, em.height - 14, px + wp, em.height + 26], radius=12, fill=MAGENTA)
-    R.dibujar_txt(dm, px + 15, em.height - 8, "FARÁNDULA", fp, R.BLANCO, 2.5)
-    pos = (W - 44 - marca.width, 140)
-    alfa = marca.split()[3]
+    pos = (W - 44 - em.width, 130)
+    alfa = em.split()[3]
     sm = Image.new("RGBA", lienzo.size, (0, 0, 0, 0))
-    sm.paste(Image.new("RGBA", marca.size, (0, 0, 0, 140)), (pos[0] + 3, pos[1] + 5), alfa)
+    sm.paste(Image.new("RGBA", em.size, (0, 0, 0, 140)), (pos[0] + 3, pos[1] + 5), alfa)
     lienzo = Image.alpha_composite(lienzo, sm.filter(ImageFilter.GaussianBlur(6)))
-    lienzo.alpha_composite(marca, pos)
+    lienzo.alpha_composite(em, pos)
 
     lienzo.save(salida)
     return banda_y
@@ -482,14 +524,17 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
 # ----------------------------------------------------------------------------- todo junto
 
 def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, carpeta, gemini,
-                   consulta="", nombres=()):
+                   consulta="", nombres=(), tiktok_usuario=""):
     """Prueba los videos de la historia hasta que uno sirva: primero los de las noticias (candidatos),
-    después TikTok y al final YouTube (estos dos, solo de los últimos días).
+    después TikTok y Facebook buscados en la web (de los últimos días), la cuenta de TikTok del famoso
+    y al final YouTube.
     Devuelve (ruta, duración, datos) o (None, 0, {"motivos": [...]})."""
     inicio_t = time.time()
     motivos, probados, revisados = [], set(), 0
     etapas = [("noticias", lambda: list(candidatos), None),
               ("TikTok", lambda: buscar_tiktok(consulta, nombres), DIAS_BUSQUEDA),
+              ("Facebook", lambda: buscar_facebook(consulta, nombres), DIAS_BUSQUEDA),
+              ("TikTok del famoso", lambda: tiktok_del_famoso(tiktok_usuario), None),
               ("YouTube", lambda: buscar_youtube(consulta, nombres), DIAS_BUSQUEDA)]
     for etapa, sacar, dias in etapas:
         if etapa != "noticias" and not consulta:

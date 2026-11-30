@@ -16,12 +16,14 @@ const ejemplo: ReelProps = {
   claves: [],
   musica: true,
   duracion: 6,
+  alto: 1350,
+  zona: 1080,
 };
 
 const calcular: CalculateMetadataFunction<ReelProps> = ({ props }) => {
   const ultima = props.palabras.length ? props.palabras[props.palabras.length - 1].fin : 0;
   const segundos = Math.max(props.duracion || 0, ultima + 1.2, 4);
-  return { durationInFrames: Math.ceil(segundos * FPS) };
+  return { durationInFrames: Math.ceil(segundos * FPS), height: props.alto || 1350 };
 };
 
 export const RemotionRoot: React.FC = () => (
@@ -31,7 +33,7 @@ export const RemotionRoot: React.FC = () => (
     durationInFrames={FPS * 18}
     fps={FPS}
     width={1080}
-    height={1920}
+    height={1350}
     defaultProps={ejemplo}
     calculateMetadata={calcular}
   />
