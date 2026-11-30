@@ -90,6 +90,13 @@ FUENTES = [
     ("El Nacional", ["https://elnacional.com.do/feed/"]),
     ("Noticias SIN", ["https://noticiassin.com/feed/"]),
     ("CDN", ["https://cdn.com.do/feed/"]),
+    # Portales que sí responden en GitHub (los lee el bot de Coordenada 18): más medios para confirmar
+    # cada historia en al menos 2. Las secciones de farándula de Listín, Hoy, El Nuevo Diario, El Día y
+    # N Digital ya no tienen RSS.
+    ("De Último Minuto", ["https://www.deultimominuto.net/feed/"]),
+    ("Al Momento", ["https://almomento.net/feed/"]),
+    ("Remolacha", ["https://remolacha.net/feed/"]),
+    ("Panorama", ["https://panorama.com.do/feed/"]),
 ]
 # Google Noticias solo sirve para confirmar que otros medios también tienen la historia.
 GOOGLE_NEWS = [
