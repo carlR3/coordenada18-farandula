@@ -156,6 +156,9 @@ def _enlaces_de_buscador(pagina):
     return (pagina or "") + "\n" + "\n".join(extra)
 
 
+PERFILES_TIKTOK = []  # cuentas de TikTok que salieron en el buscador (para «TikTok del famoso»)
+
+
 def buscar_en_web(consulta, sitio, red, maximo=3):
     """Videos de un sitio (tiktok.com, facebook.com) sobre el hecho, buscados en Bing, DuckDuckGo o Yahoo
     (TikTok y Facebook no dejan buscar sin cuenta). Devuelve [(red, url)]."""
@@ -174,6 +177,10 @@ def buscar_en_web(consulta, sitio, red, maximo=3):
             continue
         texto = _enlaces_de_buscador(r.text)
         out = [(rd, u) for rd, u in videos_en_pagina(texto) if rd == red]
+        if red == "TikTok":
+            for h in re.findall(r"tiktok\.com/@([\w.]{2,30})", unquote(texto)):
+                if h not in PERFILES_TIKTOK:
+                    PERFILES_TIKTOK.append(h)
         pista = ""
         if not out:  # para entender qué devolvió el buscador
             vistos = list(dict.fromkeys(re.findall(rf"{re.escape(sitio)}/[^\s\"'<>&]{{0,60}}", unquote(texto))))[:3]
@@ -190,6 +197,17 @@ def buscar_tiktok(consulta, nombres, maximo=3):
 
 def buscar_facebook(consulta, nombres, maximo=2):
     return buscar_en_web(consulta, "facebook.com", "Facebook", maximo)
+
+
+def perfil_del_famoso(nombres):
+    """De las cuentas de TikTok que salieron en el buscador, la que lleva el nombre del famoso."""
+    claves = [w for n in nombres for w in _palabras(n) if len(w) >= 4]
+    for h in PERFILES_TIKTOK:
+        hh = "".join(_palabras(h))
+        if any(c in hh for c in claves):
+            log(f"    TikTok: la cuenta del famoso sería @{h}")
+            return h
+    return ""
 
 
 def tiktok_del_famoso(usuario, dias=4, maximo=4):
@@ -553,11 +571,12 @@ def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, car
     y al final YouTube.
     Devuelve (ruta, duración, datos) o (None, 0, {"motivos": [...]})."""
     inicio_t = time.time()
+    PERFILES_TIKTOK.clear()
     motivos, probados, revisados = [], set(), 0
     etapas = [("noticias", lambda: list(candidatos), None),
               ("TikTok", lambda: buscar_tiktok(consulta, nombres), DIAS_BUSQUEDA),
               ("Facebook", lambda: buscar_facebook(consulta, nombres), DIAS_BUSQUEDA),
-              ("TikTok del famoso", lambda: tiktok_del_famoso(tiktok_usuario), None),
+              ("TikTok del famoso", lambda: tiktok_del_famoso(tiktok_usuario or perfil_del_famoso(nombres)), None),
               ("YouTube", lambda: buscar_youtube(consulta, nombres), DIAS_BUSQUEDA)]
     for etapa, sacar, dias in etapas:
         if etapa != "noticias" and not consulta:

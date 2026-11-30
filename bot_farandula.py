@@ -208,8 +208,8 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
     if imagen_jpg:
         partes.append({"inlineData": {"mimeType": "image/jpeg",
                                       "data": base64.b64encode(imagen_jpg).decode()}})
-    if media:
-        partes.append({"inlineData": {"mimeType": media[0], "data": base64.b64encode(media[1]).decode()}})
+    for tipo, datos in ([media] if isinstance(media, tuple) else (media or [])):
+        partes.append({"inlineData": {"mimeType": tipo, "data": base64.b64encode(datos).decode()}})
     cuerpo = {"contents": [{"role": "user", "parts": partes}],
               "generationConfig": {"responseMimeType": "application/json", "temperature": temperatura}}
     if sistema:
@@ -494,14 +494,26 @@ def descargar_imagen(url, referer):
         return None
 
 
-def revisar_foto(img, titular):
-    """Pide a Gemini que revise la foto. Devuelve (apta, foco_x, foco_y, motivo)."""
+def _jpg(img, lado=1024):
     vista = img.copy()
-    vista.thumbnail((1024, 1024))
+    vista.thumbnail((lado, lado))
     buf = io.BytesIO()
-    vista.save(buf, "JPEG", quality=85)
+    vista.convert("RGB").save(buf, "JPEG", quality=85)
+    return buf.getvalue()
+
+
+def revisar_foto(img, titular, referencia=None):
+    """Pide a Gemini que revise la foto. Devuelve (apta, foco_x, foco_y, motivo).
+    referencia: la foto principal de la historia; si se da, la foto tiene que mostrar a alguien de ella
+    (para no usar a otra persona que se llama igual)."""
+    ref = ""
+    media = None
+    if referencia is not None:
+        media = [("image/jpeg", _jpg(referencia, 768)), ("image/jpeg", _jpg(img))]
+        ref = ("Te paso DOS fotos: la primera es la foto de referencia de la historia y la segunda es la que se "
+               "revisa. Todas las preguntas son sobre la SEGUNDA.\n")
     prompt = (
-        f'Esta foto se usaría en un carrusel de farándula con el titular: "{titular}".\n'
+        ref + f'Esta foto se usaría en un carrusel de farándula con el titular: "{titular}".\n'
         "Analízala y responde solo con JSON:\n"
         '{"relacionada": true/false (¿muestra a la persona o el hecho de la historia?),\n'
         '"logo_o_marca_de_agua": true/false (¿tiene encima el logo, la marca de agua o el nombre de un '
@@ -514,13 +526,20 @@ def revisar_foto(img, titular):
         '"desnudo_o_sugerente": true/false,\n'
         '"contenido_grafico": true/false (sangre, heridas o cadáveres),\n'
         '"foco_x": número de 0 a 1 (posición horizontal de la cara o sujeto principal),\n'
-        '"foco_y": número de 0 a 1 (posición vertical de la cara o sujeto principal)}'
+        '"foco_y": número de 0 a 1 (posición vertical de la cara o sujeto principal)'
+        + (',\n"misma_persona": true/false (¿sale en la segunda foto alguna de las MISMAS personas de la foto de '
+           'referencia? Compara las caras: otra persona que se llama igual NO cuenta)' if media else "") + "}"
     )
-    d = como_objeto(gemini(prompt, imagen_jpg=buf.getvalue(), temperatura=0.0, rapido=True))
+    if media:
+        d = como_objeto(gemini(prompt, media=media, temperatura=0.0, rapido=True))
+    else:
+        d = como_objeto(gemini(prompt, imagen_jpg=_jpg(img), temperatura=0.0, rapido=True))
     problemas = [k for k in ("logo_o_marca_de_agua", "texto_encima", "es_arte_o_montaje",
                              "menor_identificable", "desnudo_o_sugerente", "contenido_grafico") if d.get(k)]
     if not d.get("relacionada", True):
         problemas.append("no_relacionada")
+    if media and not d.get("misma_persona"):
+        problemas.append("otra_persona")
 
     def num(v, defecto):
         try:
@@ -590,7 +609,7 @@ def fotos_bing(consulta, maximo=12):
     return [(u, "Bing Imágenes", u) for u in urls[:maximo] if not _NO_FOTO.search(u)]
 
 
-def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5):
+def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5, referencia=None):
     """Hasta 5 fotos limpias más de la misma historia (de los mismos medios o de otros) para los
     cortes del reel, todas distintas entre sí.
     Devuelve [(imagen, foco_x, foco_y)]."""
@@ -610,7 +629,7 @@ def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5):
             continue
         revisadas += 1
         try:
-            apta, fx, fy, motivo = revisar_foto(img, titular)
+            apta, fx, fy, motivo = revisar_foto(img, titular, referencia if medio == "Bing Imágenes" else None)
         except ErrorGemini:
             continue
         if not apta:
@@ -759,7 +778,8 @@ def redactar(historia, articulos):
     if len(laminas) < 3:
         raise ErrorGemini("el carrusel salió con menos de 3 láminas")
 
-    portada = re.sub(r"</?(?!a\b)[a-zA-Z][^>]*>", "", str(d.get("portada", ""))).strip()
+    portada = re.sub(r"<\s*/\s*a\s*>", "</a>", re.sub(r"<\s*a\s*>", "<a>", str(d.get("portada", "")), flags=re.I), flags=re.I)
+    portada = re.sub(r"</?(?!a>)[a-zA-Z][^>]*>", "", portada).strip()
     if not portada:
         raise ErrorGemini("el carrusel salió sin titular")
     if "<a>" not in portada.lower():
@@ -1272,8 +1292,8 @@ def ronda(cantidad, sin_enviar=False):
                 principales = [f for f in fotos if f[0] not in pagina]
                 mas = (principales + fotos_bing(" ".join(nota.get("famosos", [])[:2]) or nota.get("busqueda_video", ""))
                        + [f for f in fotos if f[0] in pagina])
-                extra = fotos_extra(mas, directos[0]["titulo"], url_foto, usadas["huellas"])
                 principal = (Image.open(ruta_foto).convert("RGB"), foco[0], foco[1])
+                extra = fotos_extra(mas, directos[0]["titulo"], url_foto, usadas["huellas"], referencia=principal[0])
                 video, dur = f18_reel.render([principal] + extra, nota, os.path.join(SALIDA, f"reel{n}.mp4"))
                 log(f"    reel de fotos listo: {dur:.1f} s, {1 + len(extra)} foto(s)")
                 log(f"    guion del reel ({len(nota['guion_reel'].split())} palabras): {nota['guion_reel']}")
