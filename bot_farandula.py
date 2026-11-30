@@ -1112,6 +1112,12 @@ def ronda(cantidad, sin_enviar=False):
 
     log(f"Escogiendo historias entre {len(items)} titulares…")
     candidatas = seleccionar(items, historial, cantidad)
+    if not candidatas:
+        # pasa cuando los modelos buenos de Gemini están saturados y responde uno más flojo
+        log("  Gemini no dio historias que sirvan; pruebo otra vez en 30 segundos…")
+        time.sleep(30)
+        MOTIVOS.clear()
+        candidatas = seleccionar(items, historial, cantidad)
     log(f"  {len(candidatas)} candidatas ({time.time() - inicio:.0f} s)")
 
     hace4 = ahora_utc() - dt.timedelta(days=4)
