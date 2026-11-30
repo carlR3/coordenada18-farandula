@@ -5,15 +5,16 @@ editor): video de verdad, que en el primer segundo se vea una cara hablando o al
 45 segundos, con la banda, el título en blanco y amarillo y el logo encima. El audio es el original.
 
 Cómo lo consigue solo:
-  1. Saca los videos que vienen dentro de las noticias que el bot ya leyó (Instagram, TikTok,
-     YouTube, X o Facebook incrustados en el artículo). Si no hay, busca en YouTube.
+  1. Prueba, en este orden: los videos incrustados en las noticias que el bot ya leyó (TikTok,
+     YouTube, X, Facebook, Instagram), el video que trae la propia página de la noticia, videos
+     de TikTok del hecho (buscados en la web, de los últimos días) y, al final, YouTube.
   2. Lo baja con yt-dlp.
   3. Gemini lo ve y lo escucha: confirma que es de esta historia, escoge el pedazo más fuerte y
      revisa que no haya menores, desnudos, sangre ni marca de agua de TikTok.
   4. Lo arma en la plantilla (4:5, como los reels de Carlos).
 Si ningún video sirve, devuelve None y el bot hace el reel de fotos con voz (f18_reel).
 """
-import base64
+import datetime as dt
 import html
 import json
 import os
@@ -22,6 +23,9 @@ import shutil
 import subprocess
 import sys
 import time
+from urllib.parse import quote_plus, unquote
+
+import requests
 
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -33,7 +37,10 @@ MAX_MB = 18               # Telegram deja a los bots bajar hasta 20 MB
 MAX_ORIGINAL = 20 * 60    # no se bajan videos de más de 20 minutos
 MAX_ANALISIS = 10 * 60    # Gemini ve hasta 10 minutos del video
 MAX_INTENTOS = 3          # videos que Gemini revisa por historia
-MAX_BAJADAS = 6           # enlaces que se intentan bajar por historia
+MAX_BAJADAS = 8           # enlaces que se intentan bajar por historia
+DIAS_BUSQUEDA = 7         # los videos encontrados buscando tienen que ser de los últimos días
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 TIEMPO_MAX = 6 * 60       # tiempo máximo buscando video por historia
 TOPE_ESCENA, TOPE_ARGUMENTO, TOPE_REEL = 20, 45, 60
 
@@ -66,7 +73,7 @@ _PATRONES = [
 def videos_en_pagina(pagina):
     """Enlaces limpios de los videos incrustados en la página de una noticia, en el orden en que salen."""
     t = html.unescape(pagina or "").replace("\\/", "/")
-    t = re.sub(r"%2F", "/", re.sub(r"%3A", ":", t, flags=re.I), flags=re.I)  # plugins/video.php?href=…
+    t = unquote(unquote(t))  # enlaces escondidos en plugins/video.php?href=… o en los buscadores
     hallados = []
     for red, patron, limpio in _PATRONES:
         for m in re.finditer(patron, t, re.I):
@@ -85,17 +92,24 @@ def _ytdlp():
     cmd = [sys.executable, "-m", "yt_dlp", "--no-playlist", "--no-warnings", "--no-progress"]
     if shutil.which("node"):  # YouTube pide un intérprete de JavaScript
         cmd += ["--js-runtimes", "node"]
+    # YouTube les pide "iniciar sesión" a las máquinas de GitHub; con estos clientes a veces deja pasar
+    cmd += ["--extractor-args", "youtube:player_client=web_embedded,tv_simply,default"]
     return cmd
 
 
-def bajar(url, carpeta):
-    """Baja el video con yt-dlp. Devuelve la ruta o lanza RuntimeError con el motivo."""
+def bajar(url, carpeta, dias_max=None):
+    """Baja el video con yt-dlp. Devuelve la ruta o lanza RuntimeError con el motivo.
+    dias_max: si se da, el video tiene que ser de esos últimos días."""
     os.makedirs(carpeta, exist_ok=True)
     for f in os.listdir(carpeta):
         if f.startswith("original."):
             os.remove(os.path.join(carpeta, f))
+    filtro = f"!duration | duration < {MAX_ORIGINAL}"
+    if dias_max:
+        desde = (dt.date.today() - dt.timedelta(days=dias_max)).strftime("%Y%m%d")
+        filtro += f" & upload_date >= {desde}"
     cmd = _ytdlp() + ["--quiet", "-S", "res:1080,ext:mp4:m4a", "-f", "bv*+ba/b", "--merge-output-format", "mp4",
-                      "--max-filesize", "300M", "--match-filter", f"!duration | duration < {MAX_ORIGINAL}",
+                      "--max-filesize", "300M", "--match-filter", filtro,
                       "-o", os.path.join(carpeta, "original.%(ext)s"), url]
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, timeout=240)
@@ -104,8 +118,31 @@ def bajar(url, carpeta):
     hechos = [f for f in os.listdir(carpeta) if f.startswith("original.") and not f.endswith((".part", ".ytdl"))]
     if r.returncode != 0 or not hechos:
         error = (r.stderr or r.stdout or "").strip().splitlines()
-        raise RuntimeError(error[-1][:160] if error else "no trae video (o es muy largo)")
+        raise RuntimeError(error[-1][:160] if error else
+                           "no trae video" + (" de los últimos días" if dias_max else "") + " (o es muy largo)")
     return os.path.join(carpeta, sorted(hechos)[0])
+
+
+def buscar_tiktok(consulta, nombres, maximo=3):
+    """Videos de TikTok del hecho, buscados en DuckDuckGo y Bing (TikTok no deja buscar sin cuenta).
+    Devuelve [("TikTok", url)]."""
+    if not consulta:
+        return []
+    q = f"{consulta} site:tiktok.com"
+    motores = [("DuckDuckGo", f"https://html.duckduckgo.com/html/?q={quote_plus(q)}&kl=xl-es"),
+               ("Bing", f"https://www.bing.com/search?q={quote_plus(q)}&setlang=es&count=20")]
+    for motor, url in motores:
+        try:
+            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es"}, timeout=20)
+            r.raise_for_status()
+        except requests.RequestException as e:
+            log(f"    TikTok por {motor}: no respondió ({str(e)[:80]})")
+            continue
+        out = [(red, u) for red, u in videos_en_pagina(r.text) if red == "TikTok"]
+        log(f"    TikTok por {motor}: {len(out)} video(s)")
+        if out:
+            return out[:maximo]
+    return []
 
 
 def buscar_youtube(consulta, nombres, maximo=2):
@@ -192,7 +229,7 @@ Lo que se sabe por la prensa: {resumen}
 
 El video dura {dur} segundos. Los tiempos van en segundos desde el inicio del video.
 
-Primero di si el video de verdad es de esta historia: que salga la persona famosa de la historia hablando o en el hecho del que se habla (el concierto, la entrevista, la declaración, el anuncio). Un video viejo o de otro tema de la misma persona NO sirve. Un resumen de noticias de otro medio con presentadores tampoco.
+Primero di si el video de verdad es de esta historia: que salga la persona famosa de la historia hablando o en el hecho del que se habla (el concierto, la entrevista, la declaración, el anuncio). Un video viejo o de otro tema de la misma persona NO sirve. Tampoco sirve un video que ya editó otra página o medio (con sus títulos, su logo, su narrador o presentadores contando la noticia): tiene que ser el material original (el famoso hablando, la entrevista, el momento grabado).
 
 Si sirve, escoge el pedazo que mejor funciona como reel. Lo que se sabe de estas cuentas:
 - El primer segundo lo decide todo: tiene que verse una cara hablando con emoción, el famoso haciendo algo o algo raro. Logos, presentaciones, gente de espaldas o escenas quietas hacen que la gente pase de largo.
@@ -211,6 +248,7 @@ Responde solo con JSON:
  "primer_cuadro": "qué se ve en el primer segundo del pedazo escogido",
  "gancho_visual": true/false (ese primer segundo muestra una cara hablando con emoción, al famoso en acción o algo raro),
  "video_propio_de_famoso": true/false (lo grabó y lo subió la persona famosa en sus propias redes),
+ "editado_por_otra_pagina": true/false (otra página o medio ya le puso títulos, logo, narración o presentadores),
  "sujeto_x": número de 0 a 1 (dónde está la persona principal, de izquierda a derecha),
  "marca_de_agua": "TikTok", "logo de un canal o medio (cuál)" o null,
  "menor_identificable": true/false (se ve la cara de un niño o niña de forma reconocible),
@@ -237,6 +275,8 @@ def problemas(a):
     out = []
     if not a.get("es_de_la_historia"):
         out.append("no es de esta historia" + (f" ({a.get('por_que')})" if a.get("por_que") else ""))
+    if a.get("editado_por_otra_pagina"):
+        out.append("ya lo editó otra página (con sus títulos o narrador)")
     if a.get("menor_identificable"):
         out.append("sale un menor")
     if a.get("desnudo_o_sexual"):
@@ -442,56 +482,56 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
 # ----------------------------------------------------------------------------- todo junto
 
 def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, carpeta, gemini,
-                   consulta_youtube="", nombres=()):
-    """Prueba los videos de la historia (y si no hay, YouTube) hasta que uno sirva.
+                   consulta="", nombres=()):
+    """Prueba los videos de la historia hasta que uno sirva: primero los de las noticias (candidatos),
+    después TikTok y al final YouTube (estos dos, solo de los últimos días).
     Devuelve (ruta, duración, datos) o (None, 0, {"motivos": [...]})."""
     inicio_t = time.time()
     motivos, probados, revisados = [], set(), 0
-    lista = list(candidatos)
-    buscado = False
-    i = 0
-    while True:
-        if i >= len(lista):
-            if buscado or not consulta_youtube:
-                break
-            buscado = True
-            nuevos = [c for c in buscar_youtube(consulta_youtube, nombres) if c[1] not in probados]
-            log(f"    YouTube: {len(nuevos)} video(s) con el nombre en el título")
-            lista += nuevos
-            if i >= len(lista):
-                break
-        red, url = lista[i]
-        i += 1
-        if url in probados:
-            continue
-        probados.add(url)
-        if len(probados) > MAX_BAJADAS or revisados >= MAX_INTENTOS or time.time() - inicio_t > TIEMPO_MAX:
-            motivos.append("se acabó el tiempo para buscar video")
+    etapas = [("noticias", lambda: list(candidatos), None),
+              ("TikTok", lambda: buscar_tiktok(consulta, nombres), DIAS_BUSQUEDA),
+              ("YouTube", lambda: buscar_youtube(consulta, nombres), DIAS_BUSQUEDA)]
+    for etapa, sacar, dias in etapas:
+        if etapa != "noticias" and not consulta:
+            break
+        if time.time() - inicio_t > TIEMPO_MAX or revisados >= MAX_INTENTOS:
             break
         try:
-            original = bajar(url, carpeta)
-            info = info_video(original)
-            if info["dur"] and info["dur"] < 5:
-                raise RuntimeError("dura menos de 5 segundos")
-            if not info["w"]:
-                raise RuntimeError("no es un video")
-            revisados += 1
-            a = analizar(original, info, historia, resumen, gemini, carpeta)
-            malos = problemas(a)
-            if malos:
-                raise RuntimeError(", ".join(malos))
-            ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
-            try:
-                fx = min(1.0, max(0.0, float(a.get("sujeto_x", 0.5))))
-            except (TypeError, ValueError):
-                fx = 0.5
-            ruta, dur = armar_reel(original, titulo, categoria, salida, fx, ini, largo, carpeta)
-            nivel, razones = pronostico(a, dur)
-            log(f"    🎥 video de {red} ({url}): {ini:.0f}s a {ini + dur:.0f}s · {nivel}")
-            return ruta, dur, {"red": red, "url": url, "inicio": ini, "pronostico": nivel, "razones": razones,
-                               "que_se_dice": a.get("que_se_dice", "")}
+            lista = sacar()
         except Exception as e:  # noqa: BLE001
-            motivo = f"{red}: {str(e)[:160]}"
-            log(f"    video descartado · {motivo}")
-            motivos.append(motivo)
-    return None, 0, {"motivos": motivos}
+            log(f"    {etapa}: falló la búsqueda ({e})")
+            continue
+        for red, url in lista:
+            if url in probados:
+                continue
+            if len(probados) >= MAX_BAJADAS or revisados >= MAX_INTENTOS or time.time() - inicio_t > TIEMPO_MAX:
+                motivos.append("se acabó el tiempo para buscar video")
+                break
+            probados.add(url)
+            try:
+                original = bajar(url, carpeta, dias)
+                info = info_video(original)
+                if not info["w"]:
+                    raise RuntimeError("no es un video")
+                if info["dur"] and info["dur"] < 5:
+                    raise RuntimeError("dura menos de 5 segundos")
+                revisados += 1
+                a = analizar(original, info, historia, resumen, gemini, carpeta)
+                malos = problemas(a)
+                if malos:
+                    raise RuntimeError(", ".join(malos))
+                ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
+                try:
+                    fx = min(1.0, max(0.0, float(a.get("sujeto_x", 0.5))))
+                except (TypeError, ValueError):
+                    fx = 0.5
+                ruta, dur = armar_reel(original, titulo, categoria, salida, fx, ini, largo, carpeta)
+                nivel, razones = pronostico(a, dur)
+                log(f"    🎥 video de {red} ({url}): {ini:.0f}s a {ini + dur:.0f}s · {nivel}")
+                return ruta, dur, {"red": red, "url": url, "inicio": ini, "pronostico": nivel, "razones": razones,
+                                   "que_se_dice": a.get("que_se_dice", "")}
+            except Exception as e:  # noqa: BLE001
+                motivo = f"{red}: {str(e)[:150]}"
+                log(f"    video descartado · {motivo}")
+                motivos.append(motivo)
+    return None, 0, {"motivos": motivos or ["no apareció ningún video de la historia"]}

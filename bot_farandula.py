@@ -215,7 +215,7 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
                 continue
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
             try:
-                r = requests.post(url, json=cuerpo, timeout=(10, 240 if media else 90),
+                r = requests.post(url, json=cuerpo, timeout=(10, 240 if media else 60),
                                   headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
             except requests.RequestException as e:
                 ultimo = f"{modelo}: {e}"
@@ -1103,8 +1103,10 @@ def ronda(cantidad, sin_enviar=False):
         # el reel de fotos en movimiento con la voz de Ramona.
         video, dur, nota["clip"] = None, 0, {}
         candidatos = list(dict.fromkeys(v for a in articulos for v in a.get("videos", [])))
-        log(f"    buscando video: {len(candidatos)} en las noticias"
-            + (", y si no sirven, en YouTube" if nota.get("busqueda_video") else ""))
+        log(f"    buscando video: {len(candidatos)} incrustado(s) en las noticias, luego el video de la página"
+            + (" de cada noticia, TikTok y YouTube" if nota.get("busqueda_video") else " de cada noticia"))
+        # la propia página de la noticia (muchos medios traen su video con su reproductor)
+        candidatos += [(f"{a['medio']} (página)", a["link"]) for a in articulos]
         try:
             video, dur, nota["clip"] = f18_clip.reel_con_video(
                 candidatos, nota["titulo_limpio"], " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500],
