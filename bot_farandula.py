@@ -34,6 +34,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import traceback
@@ -345,6 +346,17 @@ SISTEMA_EDITOR = (
 )
 
 
+# Temas que la cuenta no toca (regla editorial): se descartan aunque Gemini los proponga.
+TEMAS_PROHIBIDOS = re.compile(
+    r"suicid|quit[oóa]r?(?:se)? la vida|autolesi|abuso sexual|agresi[oó]n sexual|violaci[oó]n|violad[ao]|"
+    r"pedof|asesinat|homicid|feminicid|tiroteo|balacera|baleado|disparos|apu[nñ]al|secuestr|"
+    r"accidente|overdosis|sobredosis|cad[aá]ver", re.I)
+
+
+def tema_prohibido(*textos):
+    return bool(TEMAS_PROHIBIDOS.search(" ".join(t or "" for t in textos)))
+
+
 def seleccionar(items, historial, cantidad):
     temas = [h["tema"] for h in historial
              if dt.datetime.fromisoformat(h["fecha"]) > ahora_utc() - dt.timedelta(hours=72)]
@@ -396,6 +408,9 @@ def seleccionar(items, historial, cantidad):
         directos = [g for g in grupo if g["directo"]]
         if len(medios) < 2 or not directos:
             contar("solo salió en 1 medio")
+            continue
+        if tema_prohibido(n.get("tema", ""), *[g["titulo"] for g in grupo]):
+            contar("tema que no se toca (violencia, suicidio, accidentes o abuso)")
             continue
         cat = str(n.get("categoria", "FARÁNDULA RD")).upper()
         elegidas.append({"tema": n.get("tema", directos[0]["titulo"]), "grupo": grupo,
@@ -549,6 +564,24 @@ def buscar_foto(candidatas, titular, destino, usadas):
     return None, None, None, None, None
 
 
+def fotos_bing(consulta, maximo=12):
+    """Fotos grandes del famoso en Bing Imágenes (para el reel, cuando las noticias traen pocas).
+    Gemini después revisa cada una (que sea la persona, sin marcas de agua ni texto)."""
+    if not consulta:
+        return []
+    url = ("https://www.bing.com/images/search?q=" + requests.utils.quote(consulta)
+           + "&qft=+filterui:imagesize-large+filterui:photo-photo&form=IRFLTR&first=1")
+    try:
+        r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es"}, timeout=20)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        log(f"    Bing Imágenes no respondió ({str(e)[:80]})")
+        return []
+    urls = list(dict.fromkeys(re.findall(r'"murl"\s*:\s*"(https?://[^"]+)"', html.unescape(r.text))))
+    log(f"    Bing Imágenes: {len(urls)} foto(s) de «{consulta}»")
+    return [(u, "Bing Imágenes", u) for u in urls[:maximo] if not _NO_FOTO.search(u)]
+
+
 def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5):
     """Hasta 5 fotos limpias más de la misma historia (de los mismos medios o de otros) para los
     cortes del reel, todas distintas entre sí.
@@ -556,7 +589,7 @@ def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=5):
     out, vistas, revisadas = [], {principal_url}, 0
     huellas = list(huellas_usadas)
     for url, medio, referer in candidatas:
-        if len(out) >= maximo or revisadas >= maximo + 4:
+        if len(out) >= maximo or revisadas >= maximo + 6:
             break
         if not url or url in vistas:
             continue
@@ -1218,10 +1251,17 @@ def ronda(cantidad, sin_enviar=False):
             video, nota["clip"] = None, {"motivos": [str(e)[:200]]}
         if not video:
             try:
-                extra = fotos_extra(fotos, directos[0]["titulo"], url_foto, usadas["huellas"])
+                # orden: las fotos principales de las noticias, fotos del famoso en Bing Imágenes y al final
+                # las del cuerpo de las noticias (muchas son de otras notas de la página)
+                pagina = {u for a in articulos for u in a.get("fotos_pagina", [])}
+                principales = [f for f in fotos if f[0] not in pagina]
+                mas = (principales + fotos_bing(" ".join(nota.get("famosos", [])[:1]) or nota.get("busqueda_video", ""))
+                       + [f for f in fotos if f[0] in pagina])
+                extra = fotos_extra(mas, directos[0]["titulo"], url_foto, usadas["huellas"])
                 principal = (Image.open(ruta_foto).convert("RGB"), foco[0], foco[1])
                 video, dur = f18_reel.render([principal] + extra, nota, os.path.join(SALIDA, f"reel{n}.mp4"))
                 log(f"    reel de fotos listo: {dur:.1f} s, {1 + len(extra)} foto(s)")
+                log(f"    guion del reel ({len(nota['guion_reel'].split())} palabras): {nota['guion_reel']}")
             except Exception as e:  # noqa: BLE001
                 log(f"    el Reel falló ({e}); sale solo el carrusel")
                 video = None
@@ -1234,6 +1274,11 @@ def ronda(cantidad, sin_enviar=False):
         if sin_enviar:
             continue
         primero = enviar(cid, nota, laminas, video, dur)
+        if MUESTRA and video:
+            # hoja con un cuadro cada 2.5 segundos, para revisar la muestra sin abrir Telegram
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-vf",
+                            "fps=1/2.5,scale=216:-2,tile=6x3:padding=6:color=white", "-frames:v", "1",
+                            os.path.join(SALIDA, f"hoja{n}.jpg")], check=False, timeout=120)
         if MUESTRA:
             responder(cid, primero["message_id"],
                       ("🎬 Muestra: no se publicó nada en Instagram ni en Facebook, y la historia queda libre "

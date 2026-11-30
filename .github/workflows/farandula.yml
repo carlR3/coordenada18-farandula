@@ -65,17 +65,18 @@ jobs:
           IG_COOKIES: ${{ secrets.IG_COOKIES }}
         run: python bot_farandula.py
 
-      # En las muestras se guarda el reel y su guion por 3 días (para revisarlos en GitHub → Actions)
+      # En las muestras: la hoja de cuadros del reel y su guion quedan en la rama "muestras" (para revisarlos)
       - name: Guardar la muestra
         if: always() && inputs.muestra
-        uses: actions/upload-artifact@v4
-        with:
-          name: muestra
-          path: |
-            salida/reel*.mp4
-            salida/carrusel*.txt
-          retention-days: 3
-          if-no-files-found: ignore
+        run: |
+          mkdir -p /tmp/muestra
+          cp salida/hoja*.jpg salida/carrusel*.txt /tmp/muestra/ 2>/dev/null || true
+          [ -n "$(ls -A /tmp/muestra)" ] || exit 0
+          cd /tmp/muestra
+          git init -q -b muestras
+          git add -A
+          git -c user.name="farandula-bot" -c user.email="farandula-bot@users.noreply.github.com" commit -qm "Muestra"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" muestras
 
       - name: Guardar historial (para no repetir historias)
         if: always()

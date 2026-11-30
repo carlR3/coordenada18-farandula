@@ -171,9 +171,13 @@ def buscar_en_web(consulta, sitio, red, maximo=3):
         except requests.RequestException as e:
             log(f"    {red} por {motor}: no respondió ({str(e)[:80]})")
             continue
-        out = [(rd, u) for rd, u in videos_en_pagina(_enlaces_de_buscador(r.text)) if rd == red]
-        log(f"    {red} por {motor}: {len(out)} video(s)"
-            + ("" if out else f" (respuesta de {len(r.text) // 1024} KB)"))
+        texto = _enlaces_de_buscador(r.text)
+        out = [(rd, u) for rd, u in videos_en_pagina(texto) if rd == red]
+        pista = ""
+        if not out:  # para entender qué devolvió el buscador
+            vistos = list(dict.fromkeys(re.findall(rf"{re.escape(sitio)}/[^\s\"'<>&]{{0,60}}", unquote(texto))))[:3]
+            pista = f" (respuesta de {len(r.text) // 1024} KB; enlaces de {sitio}: {vistos or 'ninguno'})"
+        log(f"    {red} por {motor}: {len(out)} video(s){pista}")
         if out:
             return out[:maximo]
     return []
