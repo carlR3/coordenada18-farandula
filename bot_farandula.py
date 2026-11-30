@@ -383,7 +383,14 @@ def seleccionar(items, historial, cantidad):
     for n in lista:
         if not isinstance(n, dict):
             continue
-        ids = list(dict.fromkeys(i for i in n.get("ids", []) if isinstance(i, int) and 0 <= i < len(items)))
+        ids = []
+        for i in n.get("ids", []) if isinstance(n.get("ids"), list) else []:
+            try:  # algunos modelos devuelven los ids como texto ("12")
+                i = int(str(i).strip())
+            except ValueError:
+                continue
+            if 0 <= i < len(items) and i not in ids:
+                ids.append(i)
         grupo = [items[i] for i in ids]
         medios = {g["medio"].lower() for g in grupo}
         directos = [g for g in grupo if g["directo"]]
@@ -394,6 +401,8 @@ def seleccionar(items, historial, cantidad):
         elegidas.append({"tema": n.get("tema", directos[0]["titulo"]), "grupo": grupo,
                          "categoria": "FARÁNDULA INTERNACIONAL" if "INTER" in cat else "FARÁNDULA RD",
                          "triste": bool(n.get("triste"))})
+    log(f"  Gemini propuso {len(lista)} historia(s); sirven {len(elegidas)}"
+        + (f" (descartes: {dict(MOTIVOS)})" if MOTIVOS else ""))
     return elegidas
 
 
