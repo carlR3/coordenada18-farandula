@@ -318,7 +318,7 @@ def leer_medios(urls_publicadas):
             link, titulo = e.get("link", ""), limpiar_html(e.get("title", ""))
             if not link or not titulo or link in urls_publicadas or link in vistos:
                 continue
-            if horas_utiles and f and ahora - f > dt.timedelta(hours=HORAS_VENTANA):
+            if horas_utiles and f and ahora - f > dt.timedelta(hours=72 if TEMA_FORZADO else HORAS_VENTANA):
                 continue
             vistos.add(link)
             items.append({"medio": medio, "titulo": titulo, "link": link,
@@ -1191,21 +1191,24 @@ def ronda(cantidad, sin_enviar=False):
         raise RuntimeError("No se pudo leer ningún medio.")
 
     log(f"Escogiendo historias entre {len(items)} titulares…")
-    candidatas = seleccionar(items, historial, cantidad)
-    if not candidatas:
+    if TEMA_FORZADO:
+        # historia escogida a mano: se arma directo con los titulares que la nombran (sin pasar por Gemini)
+        claves_t = [w for w in re.findall(r"[a-z0-9]+", sin_tildes(TEMA_FORZADO.lower())) if len(w) >= 3]
+        grupo = [it for it in items if all(w in sin_tildes(it["titulo"].lower()) for w in claves_t)]
+        directos_f = [g for g in grupo if g["directo"]]
+        log(f"  historia escogida a mano («{TEMA_FORZADO}»): {len(grupo)} titular(es), {len(directos_f)} de medios")
+        for g in grupo[:6]:
+            log(f"    {g['medio']}: {g['titulo'][:100]}")
+        candidatas = ([{"tema": directos_f[0]["titulo"], "grupo": grupo, "categoria": "FARÁNDULA RD",
+                        "triste": False}] if directos_f else [])
+    else:
+        candidatas = seleccionar(items, historial, cantidad)
+    if not candidatas and not TEMA_FORZADO:
         # pasa cuando los modelos buenos de Gemini están saturados y responde uno más flojo
         log("  Gemini no dio historias que sirvan; pruebo otra vez en 30 segundos…")
         time.sleep(30)
         MOTIVOS.clear()
         candidatas = seleccionar(items, historial, cantidad)
-    if TEMA_FORZADO:
-        claves_t = [w for w in re.findall(r"[a-z0-9]+", sin_tildes(TEMA_FORZADO.lower())) if len(w) >= 3]
-
-        def coincide(h):
-            t = sin_tildes((h["tema"] + " " + " ".join(g["titulo"] for g in h["grupo"])).lower())
-            return all(w in t for w in claves_t)
-        candidatas = [h for h in candidatas if coincide(h)]
-        log(f"  historia escogida a mano («{TEMA_FORZADO}»): {'encontrada' if candidatas else 'no apareció'}")
     log(f"  {len(candidatas)} candidatas ({time.time() - inicio:.0f} s)")
 
     hace4 = ahora_utc() - dt.timedelta(days=4)
