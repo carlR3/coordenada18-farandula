@@ -9,7 +9,9 @@ Cada ronda:
      sin menores, sin contenido gráfico).
   3. Escribe el carrusel (portada con gancho, 3 a 5 láminas con la historia, cierre con pregunta),
      el texto de la publicación y el guion del Reel, con tono picante pero sin inventar.
-  4. Arma las láminas (1080x1350) y un Reel con las mismas láminas y la voz de Ramona.
+  4. Arma las láminas (1080x1350) y el Reel: con el VIDEO REAL de la historia si lo encuentra
+     (f18_clip.py: videos dentro de las noticias o en YouTube, revisados por Gemini, en la plantilla
+     de Farándula con el audio original); si no, de fotos en movimiento con la voz de Ramona (f18_reel.py).
   5. Publica el carrusel y el Reel en Instagram y en la página de Facebook, y te avisa en
      Telegram con las láminas, el Reel y los enlaces (o el motivo si algo falla).
 
@@ -22,6 +24,7 @@ Variables de entorno:
   GEMINI_MODEL      (opcional; modelo de Gemini a usar primero)
   VOZ               (opcional; por defecto es-DO-RamonaNeural; es-DO-EmilioNeural = Emilio)
   CANTIDAD          (opcional; carruseles por ronda, por defecto 1)
+  MUESTRA           (opcional; "true" = lo manda solo a Telegram, sin publicar)
 """
 import argparse
 import base64
@@ -42,8 +45,9 @@ import requests
 import trafilatura
 from PIL import Image
 
+import f18_clip
+import f18_reel
 import f18_render
-import f18_video
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(AQUI, "estado")
@@ -101,6 +105,8 @@ HORAS_VENTANA = 20       # historias de las últimas X horas (si el medio trae h
 DIAS_HISTORIAL = 10
 LIMITE_SEGUNDOS = 14 * 60  # después de esto no empieza otra historia (GitHub corta a los 25 min)
 MARCA = "Coordenada 18 Farándula"
+# Muestra: arma todo y lo manda a Telegram, pero no publica nada ni lo marca como publicado
+MUESTRA = os.getenv("MUESTRA", "").strip().lower() in ("true", "si", "sí", "1")
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
 FALLIDOS = []    # medios que no respondieron en esta ronda
@@ -111,7 +117,6 @@ def contar(motivo):
     MOTIVOS[motivo] = MOTIVOS.get(motivo, 0) + 1
 
 ETIQUETA = "#Coordenada18Farandula"
-CIERRE = "Sigue a Coordenada 18 Farándula."
 LIMITE_PIE = 1024  # Telegram no acepta más en el texto de una foto
 
 
@@ -187,13 +192,16 @@ def _modelos(rapido):
     return ([preferido] if preferido else []) + [m for m in lista if m != preferido]
 
 
-def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False):
-    """Llama a Gemini y devuelve el JSON. Si un modelo está saturado, pasa al siguiente."""
+def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None):
+    """Llama a Gemini y devuelve el JSON. Si un modelo está saturado, pasa al siguiente.
+    media: (tipo, bytes) para que vea un video."""
     clave = os.environ["GEMINI_API_KEY"]
     partes = [{"text": prompt}]
     if imagen_jpg:
         partes.append({"inlineData": {"mimeType": "image/jpeg",
                                       "data": base64.b64encode(imagen_jpg).decode()}})
+    if media:
+        partes.append({"inlineData": {"mimeType": media[0], "data": base64.b64encode(media[1]).decode()}})
     cuerpo = {"contents": [{"role": "user", "parts": partes}],
               "generationConfig": {"responseMimeType": "application/json", "temperature": temperatura}}
     if sistema:
@@ -207,7 +215,7 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False)
                 continue
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
             try:
-                r = requests.post(url, json=cuerpo, timeout=(10, 90),
+                r = requests.post(url, json=cuerpo, timeout=(10, 240 if media else 90),
                                   headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
             except requests.RequestException as e:
                 ultimo = f"{modelo}: {e}"
@@ -397,13 +405,14 @@ def leer_articulo(url):
         r.raise_for_status()
     except requests.RequestException as e:
         log(f"    no se pudo abrir {url[:80]} ({e})")
-        return {"texto": "", "imagen": None}
+        return {"texto": "", "imagen": None, "videos": []}
     pagina = r.text
     texto = trafilatura.extract(pagina, url=url, include_comments=False, include_tables=False,
                                 favor_precision=True) or ""
     m = re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', pagina) \
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', pagina)
-    return {"texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None}
+    return {"texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None,
+            "videos": f18_clip.videos_en_pagina(pagina)}
 
 
 def descargar_imagen(url, referer):
@@ -497,6 +506,36 @@ def buscar_foto(candidatas, titular, destino, usadas):
     return None, None, None, None, None
 
 
+def fotos_extra(candidatas, titular, principal_url, huellas_usadas, maximo=2):
+    """Hasta 2 fotos limpias más de la misma historia (de otros medios) para los cortes del reel.
+    Devuelve [(imagen, foco_x, foco_y)]."""
+    out, vistas, revisadas = [], {principal_url}, 0
+    huellas = list(huellas_usadas)
+    for url, medio, referer in candidatas:
+        if len(out) >= maximo or revisadas >= maximo + 1:
+            break
+        if not url or url in vistas:
+            continue
+        vistas.add(url)
+        img = descargar_imagen(url, referer)
+        if img is None or img.height < 450 or img.width < 600:
+            continue
+        h = huella(img)
+        if any(misma_foto(h, x) for x in huellas):
+            continue
+        revisadas += 1
+        try:
+            apta, fx, fy, motivo = revisar_foto(img, titular)
+        except ErrorGemini:
+            continue
+        if not apta:
+            log(f"    foto extra descartada ({medio}): {motivo}")
+            continue
+        huellas.append(h)
+        out.append((img, fx, fy))
+    return out
+
+
 # ----------------------------------------------------------------------------- redacción
 
 SISTEMA_REDACCION = """Eres el equipo de redacción de Coordenada 18 Farándula, una cuenta dominicana de farándula en Instagram y Facebook. Escribes carruseles que la gente quiere leer hasta el final y mandarle a sus amigos.
@@ -527,16 +566,18 @@ Carrusel:
 Texto de la publicación ("pie"): 2 párrafos cortos (máximo 500 caracteres en total) que resumen la historia con gancho, y al final la misma pregunta. Puedes usar de 2 a 4 emojis. Sin hashtags dentro del texto.
 Hashtags: de 3 a 4 sobre el tema (nombres de los famosos, el programa o el tema), sin tildes ni espacios. No incluyas #Coordenada18Farandula; ese se agrega solo.
 
-Guion del Reel ("guion"): una lista con un texto por cada lámina, en el mismo orden: primero la portada, luego una por cada lámina de la historia, y al final el cierre. Es lo que dirá en voz alta una presentadora dominicana de farándula mientras sale cada lámina.
-- En total, entre 55 y 85 palabras. Frases cortas y con energía (respetuoso si la historia es triste).
-- Mismas reglas: nada inventado, todo atribuido.
-- Sin emojis ni símbolos. Escribe las cifras como se dicen en voz alta.
-- El texto del cierre termina siempre con: "Sigue a Coordenada 18 Farándula."
+Reel (un video aparte de 15 a 20 segundos con la foto en movimiento; NO es el carrusel leído):
+- "guion_reel": lo que dirá en voz alta una presentadora dominicana de farándula. Entre 35 y 45 palabras. Las primeras 6 palabras son el dato más fuerte y llevan el nombre del famoso (sin saludos, sin "atención", sin "hoy te contamos", sin "¿sabías que?"). Frases cortas, con energía y picardía (respetuoso si la historia es triste). Termina con una pregunta corta para que la gente comente (máximo 7 palabras). Sin llamados a seguir la cuenta.
+- En el guion escribe las cifras con números y la palabra de la unidad ("3 conciertos", "85 años", "20 mil personas"). Sin símbolos (RD$, US$, %, #) y sin emojis. Mismas reglas: nada inventado, todo atribuido.
+- "gancho": de 2 a 5 palabras (máximo 24 letras) que salen en grande en el primer segundo del video, fieles a los hechos ("¡SE ARMÓ CON YAILIN!", "¡ROMEO LO HIZO OTRA VEZ!").
+- "cifra": la cifra más llamativa de la historia para mostrarla en grande: {"valor": "3", "texto": "conciertos llenos"} (texto de 2 a 4 palabras). Si no hay una cifra que llame la atención, null.
+- "claves": de 1 a 3 palabras sueltas del guion que se resaltan en pantalla (el nombre del famoso o la palabra más fuerte).
+- "busqueda_video": de 3 a 6 palabras para encontrar en YouTube un video de ESTE hecho (nombre del famoso y el hecho, sin fechas ni signos). "famosos": los nombres completos de los famosos de la historia.
 
 Categoría: "FARÁNDULA RD" si el protagonista es dominicano o la historia pasó en RD; si no, "FARÁNDULA INTERNACIONAL".
 
 Responde solo con JSON con esta forma:
-{"categoria": "...", "antetitulo": "...", "portada": "...", "laminas": [{"titulo": "...", "texto": "..."}], "pregunta": "...", "mandar": "...", "pie": "párrafo 1\\n\\npárrafo 2\\n\\npregunta", "hashtags": ["#...", "#..."], "guion": ["portada", "lámina 1", "...", "cierre"]}"""
+{"categoria": "...", "antetitulo": "...", "portada": "...", "laminas": [{"titulo": "...", "texto": "..."}], "pregunta": "...", "mandar": "...", "pie": "párrafo 1\\n\\npárrafo 2\\n\\npregunta", "hashtags": ["#...", "#..."], "guion_reel": "...", "gancho": "...", "cifra": {"valor": "...", "texto": "..."}, "claves": ["..."], "busqueda_video": "...", "famosos": ["..."]}"""
 
 
 def _limpio(t, maximo=None):
@@ -607,15 +648,23 @@ def redactar(historia, articulos):
     if pregunta.lower()[:20] not in pie.lower():
         pie = f"{pie}\n\n{pregunta}"
 
-    total = len(laminas) + 2
-    partes = d.get("guion") if isinstance(d.get("guion"), list) else []
-    partes = [limpiar_voz(str(p)) for p in partes]
-    if len(partes) != total or sum(len(p.split()) for p in partes) < 30:
-        # sin guion útil: se arma con el texto de las láminas
-        partes = ([limpiar_voz(_limpio(portada))] + [limpiar_voz(l["texto"]) for l in laminas]
-                  + [limpiar_voz(pregunta)])
-    if "coordenada 18" not in partes[-1].lower():
-        partes[-1] = f"{partes[-1]} {CIERRE}".strip()
+    # Reel: guion corto aparte (15 a 20 s), gancho de pantalla, cifra y palabras que se resaltan
+    guion = limpiar_voz(str(d.get("guion_reel") or ""))
+    if len(guion.split()) < 20:  # sin guion útil: titular + primera lámina + pregunta
+        guion = limpiar_voz(f"{_limpio(portada)}. {laminas[0]['texto']} {pregunta}")
+    palabras = guion.split()
+    if len(palabras) > 55:  # más largo no cabe en 20 segundos
+        corte = " ".join(palabras[:55])
+        guion = corte[:corte.rfind(".") + 1] if "." in corte[len(corte) // 2:] else corte
+    gancho = " ".join(limpiar_voz(str(d.get("gancho") or "")).split())[:30] or _limpio(d.get("antetitulo"), 30)
+    cifra = d.get("cifra") if isinstance(d.get("cifra"), dict) else None
+    if cifra and not str(cifra.get("valor") or "").strip():
+        cifra = None
+    if cifra:
+        cifra = {"valor": str(cifra["valor"]).strip()[:12], "texto": _limpio(cifra.get("texto"), 40)}
+    claves = [str(c).strip() for c in (d.get("claves") or []) if str(c).strip()][:3]
+    busqueda = " ".join(re.sub(r"[^\w\s]", " ", str(d.get("busqueda_video") or "")).split()[:6])
+    famosos = [str(f).strip() for f in (d.get("famosos") or []) if str(f).strip()][:3] or claves
 
     return {
         "categoria": categoria,
@@ -626,7 +675,12 @@ def redactar(historia, articulos):
         "pregunta": pregunta,
         "mandar": mandar,
         "pie": ajustar_pie(pie, " ".join(etiquetas)),
-        "guion": partes,
+        "guion_reel": guion,
+        "gancho": gancho,
+        "cifra": cifra,
+        "claves": claves,
+        "busqueda_video": busqueda,
+        "famosos": famosos,
     }
 
 
@@ -689,6 +743,16 @@ def enviar(cid, nota, laminas, video, dur):
                                   "duration": int(dur)},
                files={"video": ("farandula.mp4", f, "video/mp4")}, timeout=300)
     return enviados[0]
+
+
+def aviso_video(nota):
+    """Qué video se usó en el reel (para que Carlos lo revise) o por qué salió el de fotos."""
+    c = nota.get("clip") or {}
+    if c.get("url"):
+        return "\n".join([f"🎥 Reel con video real de {c['red']}: {c['url']}", c.get("pronostico", "")]
+                         + [f"• {r}" for r in c.get("razones", [])])
+    motivos = c.get("motivos") or ["no había videos en las noticias ni en YouTube"]
+    return "📷 Reel de fotos: no encontré un video que sirva.\n" + "\n".join(f"• {m}" for m in motivos[:4])
 
 
 def responder(cid, msg_id, texto):
@@ -853,12 +917,29 @@ def publicar_facebook_reel(video, texto, portada=None):
         return f"https://www.facebook.com/{page}/videos/{d['id']}"
 
 
-def publicar_instagram_reel(video, texto):
+def publicar_instagram_reel(video, texto, intentos=3):
+    """Sube y publica el Reel en Instagram. A veces Meta rechaza la subida sin motivo
+    ("ProcessingFailedError"); entonces se prueba otra vez con un contenedor nuevo.
+    Nada se publica hasta el final, así que reintentar no duplica el Reel."""
     _, ig = ids_meta()
-    c = graph("POST", f"{ig}/media", params={
-        "media_type": "REELS", "upload_type": "resumable", "caption": texto, "share_to_feed": "true"})
-    _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{c['id']}", video)
-    return _ig_publicar(c["id"], 30, 10)
+    ultimo = None
+    for n in range(intentos):
+        if n:
+            log(f"  reel en Instagram: intento {n + 1} de {intentos} (el anterior falló: {ultimo})")
+            time.sleep(30)
+        c = graph("POST", f"{ig}/media", params={
+            "media_type": "REELS", "upload_type": "resumable", "caption": texto, "share_to_feed": "true",
+            # portada: el cuadro donde ya se ve el gancho (si no, Instagram usa el primer cuadro)
+            "thumb_offset": str(int(f18_reel.PORTADA_SEG * 1000))})
+        cont = c["id"]
+        try:
+            _rupload(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v27.0/{cont}", video)
+            _esperar(cont, 30, 10)
+        except RuntimeError as e:
+            ultimo = e
+            continue
+        return _ig_publicar(cont, 3, 5)
+    raise RuntimeError(f"{ultimo} (después de {intentos} intentos)")
 
 
 def cupo_instagram():
@@ -922,7 +1003,7 @@ def publicar(laminas, video, texto, historial):
                 lineas.append(f"⚠️ Reel en Instagram no salió: {str(e)[:250]}")
         if reels_fb < LIMITE_REELS_FB - 1:
             try:
-                portada = f18_video.ruta_portada(video)
+                portada = f18_reel.ruta_portada(video)
                 lineas.append(f"🎬 Reel en Facebook: {publicar_facebook_reel(datos, texto, portada)}")
                 info["fb_reel"] = True
             except Exception as e:  # noqa: BLE001
@@ -957,6 +1038,30 @@ def ronda(cantidad, sin_enviar=False):
     usadas = {"urls": {h["foto"] for h in recientes if h.get("foto")},
               "huellas": {h["huella"] for h in recientes if h.get("huella")}}
 
+    leidas = {}
+
+    def articulos_de(h):
+        if id(h) not in leidas:
+            dd = [g for g in h["grupo"] if g["directo"]][:3]
+            with ThreadPoolExecutor(max_workers=3) as ex:
+                ll = list(ex.map(leer_articulo, [g["link"] for g in dd]))
+            leidas[id(h)] = [{**g, **art} for g, art in zip(dd, ll)]
+        return leidas[id(h)]
+
+    # Entre las 3 historias más fuertes, primero las que traen video en sus noticias: el reel con
+    # video real es lo que pega. Instagram casi nunca deja bajar sin cuenta, así que cuenta menos.
+    primeras = candidatas[:3]
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        list(ex.map(articulos_de, primeras))
+
+    def nivel_video(h):
+        redes = {red for a in articulos_de(h) for red, _ in a.get("videos", [])}
+        return 2 if redes - {"Instagram"} else (1 if redes else 0)
+    orden = sorted(range(len(primeras)), key=lambda k: (-nivel_video(primeras[k]), k))
+    if orden != list(range(len(primeras))):
+        log(f"  primero va la que trae video: {primeras[orden[0]]['tema']}")
+    candidatas = [primeras[k] for k in orden] + candidatas[3:]
+
     hechas = []
     for historia in candidatas:
         if len(hechas) >= cantidad:
@@ -965,10 +1070,8 @@ def ronda(cantidad, sin_enviar=False):
             log("\nSe acabó el tiempo de esta ronda; lo demás queda para la próxima.")
             break
         log(f"\n→ {historia['tema']}")
-        directos = [g for g in historia["grupo"] if g["directo"]][:3]
-        with ThreadPoolExecutor(max_workers=3) as ex:
-            leidos = list(ex.map(leer_articulo, [g["link"] for g in directos]))
-        articulos = [{**g, **art} for g, art in zip(directos, leidos)]
+        articulos = articulos_de(historia)
+        directos = [{k: v for k, v in a.items() if k not in ("texto", "imagen", "videos")} for a in articulos]
         if not any(len(a["texto"]) >= 250 for a in articulos):
             log("    sin texto suficiente, se salta")
             contar("no se pudo leer el artículo")
@@ -996,32 +1099,57 @@ def ronda(cantidad, sin_enviar=False):
 
         carpeta = os.path.join(SALIDA, f"carrusel{n}")
         laminas = f18_render.render_carrusel(ruta_foto, nota, carpeta, "lamina", foco)
-        para_reel = f18_render.render_carrusel(ruta_foto, nota, carpeta, "reel", foco, desliza=False)
-        video, dur = os.path.join(SALIDA, f"reel{n}.mp4"), 0
+        # Reel: primero con el VIDEO REAL de la historia (lo que pega); si no hay uno que sirva,
+        # el reel de fotos en movimiento con la voz de Ramona.
+        video, dur, nota["clip"] = None, 0, {}
+        candidatos = list(dict.fromkeys(v for a in articulos for v in a.get("videos", [])))
+        log(f"    buscando video: {len(candidatos)} en las noticias"
+            + (", y si no sirven, en YouTube" if nota.get("busqueda_video") else ""))
         try:
-            video, dur = f18_video.render_reel(para_reel, nota["guion"], video)
+            video, dur, nota["clip"] = f18_clip.reel_con_video(
+                candidatos, nota["titulo_limpio"], " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500],
+                nota["portada"], nota["categoria"], os.path.join(SALIDA, f"reel{n}.mp4"),
+                os.path.join(SALIDA, f"video{n}"), gemini, nota.get("busqueda_video", ""), nota.get("famosos", []))
         except Exception as e:  # noqa: BLE001
-            log(f"    el Reel falló ({e}); sale solo el carrusel")
-            video = None
+            log(f"    la búsqueda de video falló ({e})")
+            video, nota["clip"] = None, {"motivos": [str(e)[:200]]}
+        if not video:
+            try:
+                extra = fotos_extra(fotos, directos[0]["titulo"], url_foto, usadas["huellas"])
+                principal = (Image.open(ruta_foto).convert("RGB"), foco[0], foco[1])
+                video, dur = f18_reel.render([principal] + extra, nota, os.path.join(SALIDA, f"reel{n}.mp4"))
+                log(f"    reel de fotos listo: {dur:.1f} s, {1 + len(extra)} foto(s)")
+            except Exception as e:  # noqa: BLE001
+                log(f"    el Reel falló ({e}); sale solo el carrusel")
+                video = None
         with open(os.path.join(SALIDA, f"carrusel{n}.txt"), "w", encoding="utf-8") as f:
-            f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nGUION:\n" + "\n".join(nota["guion"]) + "\n")
+            f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nGANCHO: " + nota["gancho"]
+                    + "\nGUION DEL REEL:\n" + nota["guion_reel"] + "\n")
         log(f"    ✔ {nota['titulo_limpio']} ({len(laminas)} láminas, {time.time() - inicio:.0f} s)")
         hechas.append((historia, nota, laminas, video))
 
         if sin_enviar:
             continue
         primero = enviar(cid, nota, laminas, video, dur)
+        if MUESTRA:
+            responder(cid, primero["message_id"],
+                      ("🎬 Muestra: no se publicó nada en Instagram ni en Facebook, y la historia queda libre "
+                       "para publicarse en una ronda normal." if video else
+                       "⚠️ Muestra: el reel no salió (mira el registro de la ronda en GitHub).")
+                      + "\n\n" + aviso_video(nota))
+            continue
         publicado = {}
         if meta_activo():
             log("    publicando en Instagram y Facebook…")
             lineas, publicado = publicar(laminas, video, nota["pie"], historial)
-            responder(cid, primero["message_id"], "\n".join(lineas))
+            responder(cid, primero["message_id"], "\n".join(lineas) + "\n\n" + aviso_video(nota))
         historial.append({
             **publicado,
             "fecha": ahora_utc().isoformat(timespec="seconds"),
             "tema": historia["tema"], "titulo": nota["titulo_limpio"],
             "urls": [g["link"] for g in historia["grupo"] if g["directo"]],
             "foto": url_foto, "huella": huella_foto,
+            "video": (nota.get("clip") or {}).get("url"),
         })
         guardar_historial(historial)
 

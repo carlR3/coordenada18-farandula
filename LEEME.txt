@@ -5,14 +5,22 @@ QUÉ HACE (3 veces al día: 9:17 a. m., 2:23 p. m. y 8:41 p. m., hora de RD)
 2. Escoge la historia más caliente que salga en al menos 2 medios y que no se haya publicado.
 3. Busca una foto limpia (sin marcas de agua, sin texto encima, sin menores).
 4. Escribe el carrusel (portada, 3 a 5 láminas, cierre con pregunta) con tono picante, sin inventar.
-5. Arma las láminas y un Reel con las mismas láminas y la voz de Ramona.
+5. Arma las láminas y el Reel. El Reel es con VIDEO REAL de la historia: busca los videos que
+   vienen dentro de las noticias (TikTok, YouTube, X, Facebook, Instagram) y, si no hay, en YouTube.
+   Gemini lo ve, confirma que es de esta historia y escoge el pedazo más fuerte (que arranque con
+   una cara o algo fuerte; de 10 a 45 segundos), y se arma en la plantilla de Farándula con el
+   audio original. Entre las 3 historias más fuertes, va primero la que trae video.
+   Si ningún video sirve: reel de fotos en movimiento con la voz de Ramona (15 a 20 segundos).
+   En Telegram te dice de dónde salió el video y si pinta para pegar.
 6. Publica el carrusel y el Reel en Instagram y en la página de Facebook.
 7. Te manda a Telegram las láminas, el Reel y los enlaces (o el motivo si algo falla).
 
 ARCHIVOS
 - bot_farandula.py: el bot.
 - f18_render.py: el diseño de las láminas.
-- f18_video.py: el Reel.
+- f18_clip.py: el Reel con video real (buscar, bajar, revisar y armar en la plantilla).
+- f18_reel.py y reel/: el Reel de fotos, cuando no hay video (Remotion).
+- f18_video.py: la voz del Reel.
 - c18_render.py, c18_fonts/, logo_c18.png: letras y logo.
 - requirements.txt: lo que hay que instalar.
 - .github/workflows/farandula.yml: el horario (créalo a mano en GitHub si no se sube).
@@ -30,3 +38,4 @@ CAMBIOS FÁCILES (Settings → Secrets and variables → Actions → pestaña Va
 
 PROBAR A MANO
 Actions → Ronda de farándula → Run workflow.
+Marca "Muestra" para que te llegue a Telegram sin publicar nada.
