@@ -115,6 +115,9 @@ LIMITE_SEGUNDOS = 14 * 60  # después de esto no empieza otra historia (GitHub c
 MARCA = "Coordenada 18 Farándula"
 # Muestra: arma todo y lo manda a Telegram, pero no publica nada ni lo marca como publicado
 MUESTRA = os.getenv("MUESTRA", "").strip().lower() in ("true", "si", "sí", "1")
+# Para publicar una historia escogida a mano (Run workflow): palabras de la historia y el enlace del video
+TEMA_FORZADO = os.getenv("TEMA", "").strip()
+VIDEO_FORZADO = os.getenv("VIDEO", "").strip()
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
 FALLIDOS = []    # medios que no respondieron en esta ronda
@@ -1195,6 +1198,14 @@ def ronda(cantidad, sin_enviar=False):
         time.sleep(30)
         MOTIVOS.clear()
         candidatas = seleccionar(items, historial, cantidad)
+    if TEMA_FORZADO:
+        claves_t = [w for w in re.findall(r"[a-z0-9]+", sin_tildes(TEMA_FORZADO.lower())) if len(w) >= 3]
+
+        def coincide(h):
+            t = sin_tildes((h["tema"] + " " + " ".join(g["titulo"] for g in h["grupo"])).lower())
+            return all(w in t for w in claves_t)
+        candidatas = [h for h in candidatas if coincide(h)]
+        log(f"  historia escogida a mano («{TEMA_FORZADO}»): {'encontrada' if candidatas else 'no apareció'}")
     log(f"  {len(candidatas)} candidatas ({time.time() - inicio:.0f} s)")
 
     hace4 = ahora_utc() - dt.timedelta(days=4)
@@ -1280,7 +1291,7 @@ def ronda(cantidad, sin_enviar=False):
                 candidatos, nota["titulo_limpio"], " ".join(a["texto"][:600] for a in articulos if a["texto"])[:1500],
                 nota["portada"], nota["categoria"], os.path.join(SALIDA, f"reel{n}.mp4"),
                 os.path.join(SALIDA, f"video{n}"), gemini, nota.get("busqueda_video", ""), nota.get("famosos", []),
-                nota.get("tiktok_famoso", ""))
+                nota.get("tiktok_famoso", ""), nota.get("guion_reel", ""), nota.get("claves", []), VIDEO_FORZADO)
         except Exception as e:  # noqa: BLE001
             log(f"    la búsqueda de video falló ({e})")
             video, nota["clip"] = None, {"motivos": [str(e)[:200]]}

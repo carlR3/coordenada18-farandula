@@ -322,6 +322,8 @@ El video dura {dur} segundos. Los tiempos van en segundos desde el inicio del vi
 
 Primero di si el video de verdad es de esta historia: que salga la persona famosa de la historia hablando o en el hecho del que se habla (el concierto, la entrevista, la declaración, el anuncio). Un video viejo o de otro tema de la misma persona NO sirve. Tampoco sirve un video que ya editó otra página o medio (con sus títulos, su logo, su narrador o presentadores contando la noticia): tiene que ser el material original (el famoso hablando, la entrevista, el momento grabado).
 
+Derechos de autor: di si es material oficial de un estudio, disquera o canal (tráiler, escena de película o serie, videoclip oficial, pedazo de un programa de televisión con el logo del canal, transmisión deportiva). Ese material NO se puede usar.
+
 Si sirve, escoge el pedazo que mejor funciona como reel. Lo que se sabe de estas cuentas:
 - El primer segundo lo decide todo: tiene que verse una cara hablando con emoción, el famoso haciendo algo o algo raro. Logos, presentaciones, gente de espaldas o escenas quietas hacen que la gente pase de largo.
 - Si es una ESCENA (un momento en el escenario, una llegada, algo que se entiende en segundos): de 10 a 20 segundos.
@@ -344,7 +346,10 @@ Responde solo con JSON:
  "marca_de_agua": "TikTok", "logo de un canal o medio (cuál)" o null,
  "menor_identificable": true/false (se ve la cara de un niño o niña de forma reconocible),
  "desnudo_o_sexual": true/false,
- "contenido_grafico": true/false (sangre, heridas, cadáveres)}}"""
+ "contenido_grafico": true/false (sangre, heridas, cadáveres),
+ "material_protegido": "trailer", "pelicula_o_serie", "videoclip_oficial", "programa_de_tv", "transmision_deportiva" o null,
+ "habla_alguien": true/false (lo principal es alguien hablando: entrevista, declaración, mensaje en sus redes),
+ "musica_de_fondo": true/false (lo que más se oye es música: concierto, canción, baile)}}"""
 
 
 def analizar(video, info, historia, resumen, gemini, carpeta):
@@ -374,6 +379,9 @@ def problemas(a):
         out.append("contenido sexual")
     if a.get("contenido_grafico"):
         out.append("contenido gráfico")
+    protegido = str(a.get("material_protegido") or "").strip().lower()
+    if protegido and protegido not in ("null", "none", "no", "false"):
+        out.append(f"es material con dueño ({protegido.replace('_', ' ')}): riesgo de derechos de autor")
     if "tiktok" in str(a.get("marca_de_agua") or "").lower():
         out.append("tiene la marca de agua de TikTok (Instagram los enseña menos)")
     return out
@@ -412,6 +420,9 @@ def escoger_corte(a, total):
 def pronostico(a, largo):
     """Lo mismo que dice el bot editor, según lo que le funcionó y le fracasó a Coordenada 18."""
     puntos, razones = 2, ["Famosos: da alcance y me gusta."]
+    if a.get("habla_alguien"):
+        puntos += 1
+        razones.append("Habla el famoso: es lo que más se comenta, y tiene menos riesgo de derechos que la música.")
     if a.get("gancho_visual"):
         puntos += 1
         razones.append(f"Arranca con gancho: {str(a.get('primer_cuadro') or '').rstrip('.')}.")
@@ -524,6 +535,17 @@ def encaje(w, h, area_h, foco_x=0.5):
     return {"scale": (sw, sh), "crop": (cw, ch, cx, cy), "pad_y": pad_y, "pad_x": pad_x}
 
 
+def _pulso(carpeta):
+    """Pulso de fondo suave (el mismo del reel de fotos), hecho con ffmpeg."""
+    ruta = os.path.join(carpeta, "pulso.wav")
+    if not os.path.exists(ruta):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                        "aevalsrc='0.55*sin(2*PI*(48+110*exp(-30*mod(t,0.5)))*mod(t,0.5))*exp(-10*mod(t,0.5))"
+                        "+0.05*sin(2*PI*110*t)*(0.6+0.4*sin(2*PI*0.25*t))':s=48000:d=8",
+                        "-af", "lowpass=f=6000,alimiter=limit=0.9", "-ac", "2", ruta], check=True, timeout=60)
+    return ruta
+
+
 def bordes_negros(video, inicio, w, h):
     """Si el video trae franjas negras pegadas (muy común en videos reposteados), devuelve el recorte
     "ancho:alto:x:y" sin ellas; si no, None."""
@@ -542,8 +564,75 @@ def bordes_negros(video, inicio, w, h):
     return cw, ch, cx, cy
 
 
-def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=None, carpeta="."):
-    """Arma el reel con el pedazo que empieza en «inicio» y dura «largo» segundos. Devuelve (ruta, duración)."""
+def _letra_gruesa(carpeta):
+    """libass no sabe escoger el peso de la letra variable: se saca una Montserrat ExtraBold fija."""
+    destino_dir = os.path.join(carpeta, "letra")
+    destino = os.path.join(destino_dir, "Montserrat-ExtraBold.ttf")
+    if not os.path.exists(destino):
+        os.makedirs(destino_dir, exist_ok=True)
+        from fontTools.ttLib import TTFont
+        from fontTools.varLib import instancer
+        R.asegurar_fuentes()
+        fuente = TTFont(os.path.join(R.FD, "Montserrat.ttf"))
+        try:
+            fija = instancer.instantiateVariableFont(fuente, {"wght": 800}, updateFontNames=True)
+        except Exception:  # noqa: BLE001  (sin tabla STAT: se deja el nombre como está)
+            fija = instancer.instantiateVariableFont(TTFont(os.path.join(R.FD, "Montserrat.ttf")), {"wght": 800})
+        fija.save(destino)
+    return destino_dir
+
+
+def _ass_tiempo(t):
+    t = max(0.0, t)
+    return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+def subtitulos_ass(palabras, claves, banda_y, ruta):
+    """Subtítulos de la voz, de 3 en 3 palabras, encima de la banda (las claves en magenta)."""
+    grupos, act = [], []
+    for p in palabras:
+        letras = len(" ".join(x["t"] for x in act + [p]))
+        if act and (len(act) >= 3 or letras > 17):
+            grupos.append(act)
+            act = []
+        act.append(p)
+        if re.search(r"[.,;:!?]$", p["t"]):
+            grupos.append(act)
+            act = []
+    if act:
+        grupos.append(act)
+    claves_n = {"".join(_palabras(c)) for c in claves}
+    lineas = []
+    for i, g in enumerate(grupos):
+        ini = g[0]["ini"]
+        fin = grupos[i + 1][0]["ini"] if i + 1 < len(grupos) else g[-1]["fin"] + 0.4
+        texto = []
+        for p in g:
+            w = re.sub(r"[.,;:]+$", "", p["t"]).upper().replace("{", "").replace("}", "")
+            n = "".join(_palabras(p["t"]))
+            if n in claves_n or re.search(r"\d", n):
+                w = r"{\c&H7818E8&}" + w + r"{\c&HFFFFFF&}"  # magenta (BGR)
+            texto.append(w)
+        lineas.append(f"Dialogue: 0,{_ass_tiempo(ini)},{_ass_tiempo(max(fin, ini + 0.3))},Sub,,0,0,0,,{' '.join(texto)}")
+    cabeza = (
+        "[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1350\nWrapStyle: 0\n\n"
+        "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
+        "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, "
+        "MarginL, MarginR, MarginV, Encoding\n"
+        f"Style: Sub,Montserrat,68,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,70,70,"
+        f"{H - banda_y + 60},1\n\n"
+        "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+    )
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write(cabeza + "\n".join(lineas) + "\n")
+    return ruta
+
+
+def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=None, carpeta=".",
+               voz=None, claves=()):
+    """Arma el reel con el pedazo que empieza en «inicio» y dura «largo» segundos. Devuelve (ruta, duración).
+    voz: (audio, palabras, duración) para poner la voz de Ramona con subtítulos en vez del audio original
+    (videos con música de fondo, para que no los detecten las disqueras); el pedazo dura lo que dure la voz."""
     info = info_video(video)
     if not info["w"]:
         raise RuntimeError("no se pudo leer el video")
@@ -561,19 +650,38 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
     total = info["dur"] or TOPE_REEL
     inicio = max(0.0, min(float(inicio or 0), max(0.0, total - 2)))
     dur = min(total - inicio, float(largo or TOPE_REEL), TOPE_REEL)
+    repetir = False
+    if voz:  # el video dura lo que dure la voz: se toma más video, o se repite si no alcanza
+        dur = min(voz[2] + 0.7, TOPE_REEL)
+        if total - inicio < dur:
+            inicio = max(0.0, total - dur)
+            repetir = total < dur
     kbps = int(min(4500, max(700, (MAX_MB * 8 * 1000 / max(dur, 1)) - 140)))
     cw, ch, cx, cy = e["crop"]
+    subs = ""
+    if voz:
+        ass = subtitulos_ass(voz[1], claves, banda_y, os.path.join(carpeta, "subs.ass"))
+        subs = f",ass={ass}:fontsdir={_letra_gruesa(carpeta)}"
     filtro = (f"[0:v]{previo}scale={e['scale'][0]}:{e['scale'][1]}:flags=lanczos,crop={cw}:{ch}:{cx}:{cy},"
               f"pad={W}:{H}:{e.get('pad_x', 0)}:{e['pad_y']}:black,setsar=1,fps={min(30, round(info['fps']) or 30)}[v];"
-              f"[v][1:v]overlay=0:0:format=auto,format=yuv420p[out]")
-    if info["audio"]:  # entrada y salida suaves para que el corte no suene a golpe
+              f"[v][1:v]overlay=0:0:format=auto,format=yuv420p{subs}[out]")
+    if voz:  # la voz de Ramona y un pulso suave de fondo; nada del audio original
+        filtro += (f";[2:a]apad,atrim=0:{dur:.2f}[vz];[3:a]volume=0.10,atrim=0:{dur:.2f},"
+                   f"afade=t=out:st={max(0.0, dur - 0.6):.2f}:d=0.6[pl];[vz][pl]amix=inputs=2:duration=first:"
+                   "normalize=0,aresample=44100[a]")
+    elif info["audio"]:  # entrada y salida suaves para que el corte no suene a golpe
         filtro += (f";[0:a:0]afade=t=in:d=0.15,afade=t=out:st={max(0.0, dur - 0.4):.2f}:d=0.4,"
                    "aresample=44100[a]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
+    if repetir:
+        cmd += ["-stream_loop", "-1"]
     if inicio > 0:
         cmd += ["-ss", f"{inicio:.2f}"]
     cmd += ["-i", video, "-i", ruta_capa]
-    if info["audio"]:
+    if voz:
+        cmd += ["-i", voz[0], "-stream_loop", "-1", "-i", _pulso(carpeta),
+                "-filter_complex", filtro, "-map", "[out]", "-map", "[a]", "-c:a", "aac", "-b:a", "128k", "-ac", "2"]
+    elif info["audio"]:
         cmd += ["-filter_complex", filtro, "-map", "[out]", "-map", "[a]", "-c:a", "aac", "-b:a", "128k", "-ac", "2"]
     else:  # sin audio: se le pone una pista en silencio (Instagram a veces rechaza videos sin audio)
         cmd += ["-f", "lavfi", "-t", f"{dur:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
@@ -592,19 +700,46 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
 # ----------------------------------------------------------------------------- todo junto
 
 def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, carpeta, gemini,
-                   consulta="", nombres=(), tiktok_usuario=""):
+                   consulta="", nombres=(), tiktok_usuario="", guion_voz="", claves=(), preferido=""):
     """Prueba los videos de la historia hasta que uno sirva: primero los de las noticias (candidatos),
     después TikTok y Facebook buscados en la web (de los últimos días), la cuenta de TikTok del famoso
     y al final YouTube.
+    - Nunca usa material con dueño (tráileres, películas, series, videoclips, televisión, deportes).
+    - Prefiere los videos donde habla el famoso: si el primero que sirve no es así, lo guarda de reserva
+      y sigue buscando uno donde alguien hable.
+    - Los videos con música (un concierto) se quedan con su música original.
+    - preferido: un video escogido a mano (por enlace): se usa aunque nadie hable y aunque Gemini dude
+      de que sea de la historia (Carlos ya lo vio), pero pasa igual las demás revisiones.
     Devuelve (ruta, duración, datos) o (None, 0, {"motivos": [...]})."""
     inicio_t = time.time()
     PERFILES_TIKTOK.clear()
     motivos, probados, revisados = [], set(), 0
+    reserva = None
+    if preferido:
+        candidatos = [(next((r for r, u in videos_en_pagina(preferido)), "Video escogido"), preferido)] + \
+                     [c for c in candidatos if c[1] != preferido]
     etapas = [("noticias", lambda: list(candidatos), None),
               ("TikTok", lambda: buscar_tiktok(consulta, nombres), DIAS_BUSQUEDA),
               ("Facebook", lambda: buscar_facebook(consulta, nombres), DIAS_BUSQUEDA),
               ("TikTok del famoso", lambda: tiktok_del_famoso(tiktok_usuario or perfil_del_famoso(nombres)), None),
               ("YouTube", lambda: buscar_youtube(consulta, nombres), DIAS_BUSQUEDA)]
+
+    def armar(original, info, a, red, url):
+        ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
+        try:
+            fx = min(1.0, max(0.0, float(a.get("sujeto_x", 0.5))))
+        except (TypeError, ValueError):
+            fx = 0.5
+        voz = None  # los videos con música se quedan con su música original (decisión de Carlos)
+        razones_extra = []
+        if a.get("musica_de_fondo") and not a.get("habla_alguien"):
+            razones_extra.append("Lleva música: Instagram o Facebook podrían silenciarlo si la disquera lo detecta.")
+        ruta, dur = armar_reel(original, titulo, categoria, salida, fx, ini, largo, carpeta, voz=voz, claves=claves)
+        nivel, razones = pronostico(a, dur)
+        log(f"    🎥 video de {red} ({url}): {ini:.0f}s, {dur:.0f} s{' con la voz de Ramona' if voz else ''} · {nivel}")
+        return ruta, dur, {"red": red, "url": url, "inicio": ini, "pronostico": nivel,
+                           "razones": razones + razones_extra, "que_se_dice": a.get("que_se_dice", "")}
+
     for etapa, sacar, dias in etapas:
         if etapa != "noticias" and not consulta:
             break
@@ -632,20 +767,25 @@ def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, car
                 revisados += 1
                 a = analizar(original, info, historia, resumen, gemini, carpeta)
                 malos = problemas(a)
+                if url == preferido:
+                    malos = [m for m in malos if not m.startswith("no es de esta historia")]
                 if malos:
                     raise RuntimeError(", ".join(malos))
-                ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
-                try:
-                    fx = min(1.0, max(0.0, float(a.get("sujeto_x", 0.5))))
-                except (TypeError, ValueError):
-                    fx = 0.5
-                ruta, dur = armar_reel(original, titulo, categoria, salida, fx, ini, largo, carpeta)
-                nivel, razones = pronostico(a, dur)
-                log(f"    🎥 video de {red} ({url}): {ini:.0f}s a {ini + dur:.0f}s · {nivel}")
-                return ruta, dur, {"red": red, "url": url, "inicio": ini, "pronostico": nivel, "razones": razones,
-                                   "que_se_dice": a.get("que_se_dice", "")}
+                if a.get("habla_alguien") or url == preferido:
+                    return armar(original, info, a, red, url)
+                if reserva is None:  # sirve, pero se busca uno donde hable el famoso
+                    guardado = os.path.join(carpeta, "reserva" + os.path.splitext(original)[1])
+                    shutil.move(original, guardado)
+                    reserva = (guardado, info, a, red, url)
+                    log(f"    video de {red} sirve (sin nadie hablando); lo guardo y busco uno donde hable el famoso")
             except Exception as e:  # noqa: BLE001
                 motivo = f"{red}: {str(e)[:150]}"
                 log(f"    video descartado · {motivo}")
                 motivos.append(motivo)
+    if reserva:
+        try:
+            return armar(*reserva)
+        except Exception as e:  # noqa: BLE001
+            motivos.append(f"{reserva[3]}: {str(e)[:150]}")
+            log(f"    el video de reserva no se pudo armar ({e})")
     return None, 0, {"motivos": motivos or ["no apareció ningún video de la historia"]}

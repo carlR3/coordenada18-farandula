@@ -16,6 +16,12 @@ on:
         description: "Muestra: lo manda solo a Telegram, sin publicar nada"
         type: boolean
         default: false
+      tema:
+        description: "Opcional: palabras de una historia escogida a mano (por ejemplo: Víctor Roque Alofoke)"
+        default: ""
+      video:
+        description: "Opcional: enlace del video para el reel de esa historia"
+        default: ""
 
 permissions:
   contents: write
@@ -60,6 +66,8 @@ jobs:
           VOZ: ${{ vars.VOZ }}
           CANTIDAD: ${{ inputs.cantidad || '1' }}
           MUESTRA: ${{ inputs.muestra && 'true' || 'false' }}
+          TEMA: ${{ inputs.tema }}
+          VIDEO: ${{ inputs.video }}
           # opcionales: sesión de una cuenta SECUNDARIA (cookies.txt) para bajar videos de YouTube e Instagram
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           IG_COOKIES: ${{ secrets.IG_COOKIES }}
