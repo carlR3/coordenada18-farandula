@@ -162,5 +162,20 @@
   ],
   "foto": "https://imagez.tmz.com/image/6c/16by9/2026/11/29/6cd6efb968304b5a82e1915373010aaa_xl.jpg",
   "huella": "21317b7959713871"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-11-30T18:44:58+00:00",
+  "tema": "Víctor Roque y La Gran Manzana ponen a bailar la Casa de Alofoke 3 al ritmo del merengue",
+  "titulo": "Víctor Roque y La Gran Manzana encendieron la Casa de Alofoke 3 al ritmo del merengue",
+  "urls": [
+   "https://elnuevodiario.com.do/victor-roque-y-la-gran-manzana-ponen-a-bailar-la-casa-de-alofoke-3-al-ritmo-del-merengue/"
+  ],
+  "foto": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-8.55.23-AM.jpeg?resize=960%2C645&ssl=1",
+  "huella": "c1c642216a32b496",
+  "video": "https://www.facebook.com/watch/?v=1675339910635069"
  }
 ]
