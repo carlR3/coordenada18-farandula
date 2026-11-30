@@ -415,6 +415,7 @@ def seleccionar(items, historial, cantidad):
         directos = [g for g in grupo if g["directo"]]
         if len(medios) < 2 or not directos:
             contar("solo salió en 1 medio")
+            log(f"    descartada (medios: {sorted(medios) or 'ninguno'}): {str(n.get('tema', ''))[:90]}")
             continue
         if tema_prohibido(n.get("tema", ""), *[g["titulo"] for g in grupo]):
             contar("tema que no se toca (violencia, suicidio, accidentes o abuso)")
