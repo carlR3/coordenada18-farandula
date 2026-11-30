@@ -118,6 +118,7 @@ MUESTRA = os.getenv("MUESTRA", "").strip().lower() in ("true", "si", "sí", "1")
 # Para publicar una historia escogida a mano (Run workflow): palabras de la historia y el enlace del video
 TEMA_FORZADO = os.getenv("TEMA", "").strip()
 VIDEO_FORZADO = os.getenv("VIDEO", "").strip()
+NOTICIAS_FORZADAS = [u.strip() for u in os.getenv("NOTICIA", "").split(",") if u.strip().startswith("http")]
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
 FALLIDOS = []    # medios que no respondieron en esta ronda
@@ -480,7 +481,10 @@ def leer_articulo(url):
                                 favor_precision=True) or ""
     m = re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', pagina) \
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', pagina)
-    return {"texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None,
+    mt = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', pagina) \
+        or re.search(r"<title[^>]*>([^<]+)</title>", pagina, re.I)
+    return {"titulo_pagina": limpiar_html(html.unescape(mt.group(1))) if mt else "",
+            "texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None,
             "videos": f18_clip.videos_en_pagina(pagina), "fotos_pagina": fotos_de_pagina(pagina, url)}
 
 
@@ -1195,6 +1199,12 @@ def ronda(cantidad, sin_enviar=False):
         # historia escogida a mano: se arma directo con los titulares que la nombran (sin pasar por Gemini)
         claves_t = [w for w in re.findall(r"[a-z0-9]+", sin_tildes(TEMA_FORZADO.lower())) if len(w) >= 3]
         grupo = [it for it in items if all(w in sin_tildes(it["titulo"].lower()) for w in claves_t)]
+        for url in NOTICIAS_FORZADAS:  # la noticia que Carlos pasó por enlace, aunque ya no esté en el RSS
+            dominio = url.split("/")[2].replace("www.", "")
+            medio = next((m for m, us in FUENTES if any(dominio in u for u in us)), dominio)
+            titulo = leer_articulo(url).get("titulo_pagina") or TEMA_FORZADO
+            grupo.insert(0, {"medio": medio, "titulo": titulo, "link": url, "fecha": None, "resumen": "",
+                             "imagenes": [], "directo": True})
         directos_f = [g for g in grupo if g["directo"]]
         log(f"  historia escogida a mano («{TEMA_FORZADO}»): {len(grupo)} titular(es), {len(directos_f)} de medios")
         for g in grupo[:6]:

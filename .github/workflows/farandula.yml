@@ -22,6 +22,9 @@ on:
       video:
         description: "Opcional: enlace del video para el reel de esa historia"
         default: ""
+      noticia:
+        description: "Opcional: enlace de la noticia (si ya no sale en los medios del bot)"
+        default: ""
 
 permissions:
   contents: write
@@ -68,6 +71,7 @@ jobs:
           MUESTRA: ${{ inputs.muestra && 'true' || 'false' }}
           TEMA: ${{ inputs.tema }}
           VIDEO: ${{ inputs.video }}
+          NOTICIA: ${{ inputs.noticia }}
           # opcionales: sesión de una cuenta SECUNDARIA (cookies.txt) para bajar videos de YouTube e Instagram
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
           IG_COOKIES: ${{ secrets.IG_COOKIES }}
