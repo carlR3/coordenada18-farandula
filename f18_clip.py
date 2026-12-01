@@ -70,10 +70,24 @@ _PATRONES = [
 ]
 
 
-def videos_en_pagina(pagina):
-    """Enlaces limpios de los videos incrustados en la página de una noticia, en el orden en que salen."""
+def videos_en_pagina(pagina, texto=""):
+    """Enlaces limpios de los videos incrustados en la página de una noticia, en el orden en que salen.
+    texto: el texto de la noticia (de trafilatura); si se da, solo cuentan los videos que están en el
+    cuerpo de la noticia, no los de la barra lateral (los tuits o videos que el medio pone en todas sus
+    páginas)."""
     t = html.unescape(pagina or "").replace("\\/", "/")
     t = unquote(unquote(t))  # enlaces escondidos en plugins/video.php?href=… o en los buscadores
+    if texto:
+        parrafos = [p.strip() for p in texto.split("\n") if len(p.strip()) > 60]
+        if parrafos:
+            def donde(p):
+                # las palabras pueden venir separadas por etiquetas (<b>, <a>…) en la página
+                patron = r"\s*(?:<[^>]+>\s*)*".join(re.escape(w) for w in p.split()[:6])
+                m = re.search(patron, t)
+                return m.start() if m else -1
+            ini, fin = donde(parrafos[0]), donde(parrafos[-1])
+            if ini >= 0 and fin >= ini:
+                t = t[max(0, ini - 3000):fin + 6000]
     hallados = []
     for red, patron, limpio in _PATRONES:
         for m in re.finditer(patron, t, re.I):
@@ -322,6 +336,8 @@ El video dura {dur} segundos. Los tiempos van en segundos desde el inicio del vi
 
 Primero di si el video de verdad es de esta historia: que salga la persona famosa de la historia hablando o en el hecho del que se habla (el concierto, la entrevista, la declaración, el anuncio). Un video viejo o de otro tema de la misma persona NO sirve. Tampoco sirve un video que ya editó otra página o medio (con sus títulos, su logo, su narrador o presentadores contando la noticia): tiene que ser el material original (el famoso hablando, la entrevista, el momento grabado).
 
+Quién lo grabó o quién habla: sirve si es el protagonista del hecho, una autoridad, un testigo o el momento mismo grabado. NO sirve una persona cualquiera opinando del tema en sus redes, ni un video que promociona un producto, un negocio o una marca (farmacias, tiendas, cremas, ofertas): eso no es la noticia.
+
 Derechos de autor: di si es material oficial de un estudio, disquera o canal (tráiler, escena de película o serie, videoclip oficial, pedazo de un programa de televisión con el logo del canal, transmisión deportiva). Ese material NO se puede usar.
 
 Si sirve, escoge el pedazo que mejor funciona como reel. Lo que se sabe de estas cuentas:
@@ -347,6 +363,7 @@ Responde solo con JSON:
  "menor_identificable": true/false (se ve la cara de un niño o niña de forma reconocible),
  "desnudo_o_sexual": true/false,
  "contenido_grafico": true/false (sangre, heridas, cadáveres),
+ "quien": "protagonista", "autoridad", "testigo", "momento_grabado", "medio", "opinador" o "publicidad",
  "material_protegido": "trailer", "pelicula_o_serie", "videoclip_oficial", "programa_de_tv", "transmision_deportiva" o null,
  "habla_alguien": true/false (lo principal es alguien hablando: entrevista, declaración, mensaje en sus redes),
  "musica_de_fondo": true/false (lo que más se oye es música: concierto, canción, baile)}}"""
@@ -379,6 +396,10 @@ def problemas(a):
         out.append("contenido sexual")
     if a.get("contenido_grafico"):
         out.append("contenido gráfico")
+    quien = str(a.get("quien") or "").strip().lower()
+    if quien in ("opinador", "publicidad"):
+        out.append("es " + ("publicidad de un producto o negocio" if quien == "publicidad"
+                            else "alguien opinando del tema, no el hecho"))
     protegido = str(a.get("material_protegido") or "").strip().lower()
     if protegido and protegido not in ("null", "none", "no", "false"):
         out.append(f"es material con dueño ({protegido.replace('_', ' ')}): riesgo de derechos de autor")
@@ -551,7 +572,7 @@ def bordes_negros(video, inicio, w, h):
     "ancho:alto:x:y" sin ellas; si no, None."""
     try:
         r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", f"{inicio + 0.5:.2f}", "-t", "4", "-i", video,
-                            "-vf", "fps=4,cropdetect=limit=24:round=2:reset=0", "-f", "null", "-"],
+                            "-vf", "fps=4,cropdetect=limit=16:round=2:reset=0", "-f", "null", "-"],
                            capture_output=True, text=True, timeout=120)
     except subprocess.TimeoutExpired:
         return None
@@ -560,6 +581,9 @@ def bordes_negros(video, inicio, w, h):
         return None
     cw, ch, cx, cy = map(int, m[-1])
     if cw < 100 or ch < 100 or (cw >= w * 0.92 and ch >= h * 0.92):
+        return None
+    # las franjas pegadas son parejas (arriba = abajo, izquierda = derecha); si no, es una escena oscura
+    if abs(cy - (h - cy - ch)) > h * 0.05 or abs(cx - (w - cx - cw)) > w * 0.05:
         return None
     return cw, ch, cx, cy
 
@@ -619,7 +643,7 @@ def subtitulos_ass(palabras, claves, banda_y, ruta):
         "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, "
         "MarginL, MarginR, MarginV, Encoding\n"
-        f"Style: Sub,Montserrat,68,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,70,70,"
+        f"Style: Sub,Montserrat ExtraBold,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,8,3,2,60,60,"
         f"{H - banda_y + 60},1\n\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
     )
@@ -629,17 +653,18 @@ def subtitulos_ass(palabras, claves, banda_y, ruta):
 
 
 def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=None, carpeta=".",
-               voz=None, claves=()):
+               voz=None, claves=(), quitar_bordes=True):
     """Arma el reel con el pedazo que empieza en «inicio» y dura «largo» segundos. Devuelve (ruta, duración).
     voz: (audio, palabras, duración) para poner la voz de Ramona con subtítulos en vez del audio original
     (videos con música de fondo, para que no los detecten las disqueras); el pedazo dura lo que dure la voz."""
     info = info_video(video)
     if not info["w"]:
         raise RuntimeError("no se pudo leer el video")
+    os.makedirs(carpeta, exist_ok=True)
     ruta_capa = os.path.join(carpeta, "capa.png")
     banda_y = capa(titulo, categoria, ruta_capa)
     area_h = (banda_y + 10) // 2 * 2
-    sin_bordes = bordes_negros(video, float(inicio or 0), info["w"], info["h"])
+    sin_bordes = bordes_negros(video, float(inicio or 0), info["w"], info["h"]) if quitar_bordes else None
     previo = ""
     if sin_bordes:  # primero se quitan las franjas negras que trae el video
         bw, bh, bx, by = sin_bordes
