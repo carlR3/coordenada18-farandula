@@ -485,7 +485,7 @@ def leer_articulo(url):
         or re.search(r"<title[^>]*>([^<]+)</title>", pagina, re.I)
     return {"titulo_pagina": limpiar_html(html.unescape(mt.group(1))) if mt else "",
             "texto": texto[:6000], "imagen": html.unescape(m.group(1)) if m else None,
-            "videos": f18_clip.videos_en_pagina(pagina), "fotos_pagina": fotos_de_pagina(pagina, url)}
+            "videos": f18_clip.videos_en_pagina(pagina, texto), "fotos_pagina": fotos_de_pagina(pagina, url)}
 
 
 def descargar_imagen(url, referer):
