@@ -355,5 +355,20 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/IMG_5689.JPG-1200x675.webp",
   "huella": "4bc90c0e292c0c4d"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-04T14:40:48+00:00",
+  "tema": "Luis Miguel regresa a la música tras nueve años con el lanzamiento de su tema inédito 'Mi gran amor'",
+  "titulo": "¡El Sol está de regreso! Luis Miguel lanza nueva música tras nueve años",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/04/mi-gran-amor-de-luis-miguel-marca-su-regreso-musical/3739752",
+   "https://www.infobae.com/teleshow/2026/12/04/luis-miguel-lanzo-mi-gran-amor-su-primera-cancion-inedita-en-nueve-anos-la-reaccion-de-sus-fans/",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/luis-miguel-rompe-silencio-musical-anuncia-estreno-despues-nueve-anos_587892.html"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/04/mi-gran-amor-de-luis-miguel-marca-su-regreso-musical-2e041e39-focus-min0.09-0.26-1200-675.jpg",
+  "huella": "da5a51da4341d3d2"
  }
 ]
