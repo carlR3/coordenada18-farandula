@@ -339,5 +339,21 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/03/6b1152ce78d46.jpeg",
   "huella": "6ca4ad2ea8bcb8b9"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-04T02:57:44+00:00",
+  "tema": "Avanzan los preparativos del Festival Presidente 2026 con cartel encabezado por Juan Luis Guerra y Katy Perry",
+  "titulo": "Revelan la cartelera oficial del Festival Presidente 2026",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/03/festival-presidente-2026-con-juan-luis-guerra-y-katy-perry/3739448",
+   "https://www.diariolibre.com/revista/cultura/2026/12/03/avanzan-los-preparativos-para-el-festival-presidente-2026/3739159",
+   "https://eldia.com.do/avanza-montaje-del-festival-presidente-2026/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/IMG_5689.JPG-1200x675.webp",
+  "huella": "4bc90c0e292c0c4d"
  }
 ]
