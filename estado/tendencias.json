@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-06T15:15:24+00:00",
+ "actualizado": "2026-12-06T16:15:10+00:00",
  "actuales": [
   {
    "tema": "athletic - real madrid",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "desde": "2026-12-06T15:15:24+00:00",
    "noticias": [
+    "Athletic Club - Real Madrid hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
     "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
-    "Real Madrid: posible alineación vs Athletic",
-    "La llegada de Mbappé a San Mamés tras saber que es suplente"
-   ]
-  },
-  {
-   "tema": "wellington cepeda",
-   "busquedas": 1000,
-   "desde": "2026-12-06T12:32:29+00:00",
-   "noticias": [
-    "Licey releva de sus funciones a Gilbert Gómez y designa a Wellington Cepeda como interino",
-    "El Licey despide al dirigente Gilbert Gómez y nombra a Wellington Cepeda",
-    "Licey despide a Gilbert Gómez; Wellington Cepeda asumiría de forma interina"
+    "Bellingham vuelve al once y Mbappé es suplente en San Mamés"
    ]
   }
  ],
@@ -99,7 +89,7 @@
    "primera": "2026-12-06T12:32:29+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-06T12:32:29+00:00",
@@ -111,49 +101,55 @@
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "marlyne barrett": {
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "osasuna - elche c. f.": {
    "primera": "2026-12-06T14:28:56+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "lluvia": {
    "primera": "2026-12-06T14:28:56+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "newcastle - sunderland afc": {
    "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "proyecto de ley": {
    "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "athletic - real madrid": {
    "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "junior lake": {
    "primera": "2026-12-06T15:15:24+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T16:15:10+00:00"
+  },
+  "lourdes gurriel jr.": {
+   "primera": "2026-12-06T16:15:10+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-06T16:15:10+00:00"
   }
  }
 }
