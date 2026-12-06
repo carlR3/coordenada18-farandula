@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-06T21:19:29+00:00",
+ "actualizado": "2026-12-06T22:14:42+00:00",
  "actuales": [
   {
    "tema": "atlético madrid - real betis",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "desde": "2026-12-06T19:35:36+00:00",
    "noticias": [
-    "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo",
+    "Atlético de Madrid 5 - 6 Betis: resumen, goles y resultado de LaLiga EA Sports",
     "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo",
     "El once de Simeone, sin Julián Alvarez ni Grimaldo; el Betis, con Deossa de inicio"
+   ]
+  },
+  {
+   "tema": "lotería leidsa",
+   "busquedas": 1000,
+   "desde": "2026-12-06T22:14:42+00:00",
+   "noticias": [
+    "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
+    "¿De quién es el premio de RD$43 millones? Leidsa frena el pago tras disputa judicial por el boleto",
+    "Miguel Ángel Portes archivos"
    ]
   }
  ],
@@ -155,7 +165,7 @@
    "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "primera": {
    "primera": "2026-12-06T17:02:24+00:00",
@@ -167,7 +177,7 @@
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-06T17:52:34+00:00",
@@ -179,43 +189,55 @@
    "primera": "2026-12-06T18:33:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "atlético madrid - real betis": {
    "primera": "2026-12-06T19:35:36+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "getafe - valencia c. f.": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "juventus - udinese": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "rockets - suns": {
    "primera": "2026-12-06T21:19:29+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "comunicador miguel mercedes": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "la liga": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-06T21:19:29+00:00"
+  },
+  "atletico madrid": {
+   "primera": "2026-12-06T22:14:42+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T22:14:42+00:00"
+  },
+  "lotería leidsa": {
+   "primera": "2026-12-06T22:14:42+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-06T22:14:42+00:00"
   }
  }
 }
