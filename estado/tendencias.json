@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-06T20:28:59+00:00",
- "actuales": [],
+ "actualizado": "2026-12-06T21:19:29+00:00",
+ "actuales": [
+  {
+   "tema": "atlético madrid - real betis",
+   "busquedas": 2000,
+   "desde": "2026-12-06T19:35:36+00:00",
+   "noticias": [
+    "Atlético de Madrid - Betis, hoy en directo: última hora de LaLiga EA Sports en vivo",
+    "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo",
+    "El once de Simeone, sin Julián Alvarez ni Grimaldo; el Betis, con Deossa de inicio"
+   ]
+  }
+ ],
  "vistas": {
   "trail blazers - grizzlies": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -144,7 +155,7 @@
    "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "primera": {
    "primera": "2026-12-06T17:02:24+00:00",
@@ -156,37 +167,55 @@
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "laliga": {
    "primera": "2026-12-06T18:33:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "atlético madrid - real betis": {
    "primera": "2026-12-06T19:35:36+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "getafe - valencia c. f.": {
    "primera": "2026-12-06T19:35:36+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "juventus - udinese": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
+   "ultima": "2026-12-06T21:19:29+00:00"
+  },
+  "rockets - suns": {
+   "primera": "2026-12-06T21:19:29+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T21:19:29+00:00"
+  },
+  "comunicador miguel mercedes": {
+   "primera": "2026-12-06T21:19:29+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T21:19:29+00:00"
+  },
+  "la liga": {
+   "primera": "2026-12-06T21:19:29+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T21:19:29+00:00"
   }
  }
 }
