@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-06T12:32:29+00:00",
+ "actualizado": "2026-12-06T13:44:52+00:00",
  "actuales": [
-  {
-   "tema": "ferretería",
-   "busquedas": 5000,
-   "desde": "2026-12-06T06:20:23+00:00",
-   "noticias": [
-    "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
-    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación",
-    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental"
-   ]
-  },
   {
    "tema": "uasd",
    "busquedas": 2000,
@@ -18,7 +8,7 @@
    "noticias": [
     "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
     "¡Un paso más hacia la educación superior pública! UASD inaugura sus oficinas en Punta Cana",
-    "Entre fallas eléctricas y quejas por calor, la UASD gradúa a más de 2,000 profesionales en San Juan"
+    "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana"
    ]
   },
   {
@@ -37,37 +27,37 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "roberto salvarezza": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "leidsa loto": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "pistons - celtics": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "combustible": {
    "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 1000,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -107,15 +97,27 @@
   },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
+   "ultima": "2026-12-06T13:44:52+00:00"
+  },
+  "f1": {
+   "primera": "2026-12-06T13:44:52+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T13:44:52+00:00"
+  },
+  "marlyne barrett": {
+   "primera": "2026-12-06T13:44:52+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T13:44:52+00:00"
   }
  }
 }
