@@ -1,0 +1,42 @@
+name: Alertas de tendencias
+
+on:
+  schedule:
+    # Cada 15 minutos de 7:00 a. m. a 11:45 p. m., hora de RD (11:00 a 03:45 UTC)
+    - cron: "*/15 11-23 * * *"
+    - cron: "*/15 0-3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tendencias
+  cancel-in-progress: false
+
+jobs:
+  tendencias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Revisar tendencias
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TENDENCIA_MIN: ${{ vars.TENDENCIA_MIN }}
+        run: python tendencias.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "coordenada18-bot"
+          git config user.email "coordenada18-bot@users.noreply.github.com"
+          git add estado/tendencias.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Tendencias"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
