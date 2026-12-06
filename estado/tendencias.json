@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-06T13:44:52+00:00",
+ "actualizado": "2026-12-06T14:28:56+00:00",
  "actuales": [
   {
-   "tema": "uasd",
-   "busquedas": 2000,
-   "desde": "2026-12-06T06:20:23+00:00",
+   "tema": "wellington cepeda",
+   "busquedas": 1000,
+   "desde": "2026-12-06T12:32:29+00:00",
    "noticias": [
-    "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
-    "¡Un paso más hacia la educación superior pública! UASD inaugura sus oficinas en Punta Cana",
-    "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana"
+    "Licey releva de sus funciones a Gilbert Gómez y designa a Wellington Cepeda como interino",
+    "El Licey despide al dirigente Gilbert Gómez y nombra a Wellington Cepeda",
+    "Licey despide a Gilbert Gómez; Wellington Cepeda asumiría de forma interina"
    ]
   },
   {
@@ -27,25 +27,25 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "roberto salvarezza": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "leidsa loto": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "pistons - celtics": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "combustible": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -97,27 +97,39 @@
   },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "f1": {
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
   },
   "marlyne barrett": {
    "primera": "2026-12-06T13:44:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T14:28:56+00:00"
+  },
+  "osasuna - elche c. f.": {
+   "primera": "2026-12-06T14:28:56+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-06T14:28:56+00:00"
+  },
+  "lluvia": {
+   "primera": "2026-12-06T14:28:56+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T14:28:56+00:00"
   }
  }
 }
