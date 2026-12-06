@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:14:42+00:00",
+ "actualizado": "2026-12-06T22:58:50+00:00",
  "actuales": [
   {
    "tema": "atlético madrid - real betis",
@@ -7,8 +7,8 @@
    "desde": "2026-12-06T19:35:36+00:00",
    "noticias": [
     "Atlético de Madrid 5 - 6 Betis: resumen, goles y resultado de LaLiga EA Sports",
-    "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo",
-    "El once de Simeone, sin Julián Alvarez ni Grimaldo; el Betis, con Deossa de inicio"
+    "¡Partidazo y locura! Betis vence al Atlético en duelo de 11 goles",
+    "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo"
    ]
   },
   {
@@ -177,7 +177,7 @@
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-06T17:52:34+00:00",
@@ -195,37 +195,37 @@
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "getafe - valencia c. f.": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "juventus - udinese": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "rockets - suns": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "comunicador miguel mercedes": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "la liga": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
   },
   "atletico madrid": {
    "primera": "2026-12-06T22:14:42+00:00",
@@ -237,7 +237,19 @@
    "primera": "2026-12-06T22:14:42+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T22:14:42+00:00"
+   "ultima": "2026-12-06T22:58:50+00:00"
+  },
+  "classement atlético madrid – real betis balompié": {
+   "primera": "2026-12-06T22:58:50+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-06T22:58:50+00:00"
+  },
+  "milan - parma": {
+   "primera": "2026-12-06T22:58:50+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T22:58:50+00:00"
   }
  }
 }
