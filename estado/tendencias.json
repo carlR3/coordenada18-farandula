@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-06T16:15:10+00:00",
+ "actualizado": "2026-12-06T17:02:24+00:00",
  "actuales": [
   {
    "tema": "athletic - real madrid",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-06T15:15:24+00:00",
    "noticias": [
+    "Athletic - Real Madrid en directo: ¡gol de Huijsen! | Última hora de LALIGA EA Sports en vivo hoy",
     "Athletic Club - Real Madrid hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
-    "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
-    "Bellingham vuelve al once y Mbappé es suplente en San Mamés"
+    "Real Madrid: alineaciones vs Athletic de Bilbao"
    ]
   }
  ],
@@ -101,19 +101,19 @@
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "marlyne barrett": {
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "osasuna - elche c. f.": {
    "primera": "2026-12-06T14:28:56+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "lluvia": {
    "primera": "2026-12-06T14:28:56+00:00",
@@ -125,31 +125,43 @@
    "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "proyecto de ley": {
    "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "athletic - real madrid": {
    "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "junior lake": {
    "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
   },
   "lourdes gurriel jr.": {
    "primera": "2026-12-06T16:15:10+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T17:02:24+00:00"
+  },
+  "tottenham - arsenal": {
+   "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-06T17:02:24+00:00"
+  },
+  "primera": {
+   "primera": "2026-12-06T17:02:24+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T17:02:24+00:00"
   }
  }
 }
