@@ -458,5 +458,21 @@
   ],
   "foto": "https://imagez.tmz.com/image/80/16by9/2026/12/05/80bd41adc3cd40a8a33548bc31c09fbe_xl.jpg",
   "huella": "b2ea6c6ce8e96064"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-06T14:24:03+00:00",
+  "tema": "El Licey despide sorpresivamente al dirigente Gilbert Gómez a pesar de su récord ganador y nombra a Wellington Cepeda al mando",
+  "titulo": "El Licey sorprendió a todos y despidió a su mánager Gilbert Gómez",
+  "urls": [
+   "https://www.diariolibre.com/deportes/beisbol/2026/12/06/licey-despide-al-dirigente-gilbert-gomez-y-nombra-a-wellington-cepeda/3741289",
+   "https://eldia.com.do/sin-piedad-el-licey-fulmina-a-gilbert-gomez-pese-a-tener-record-ganador-wellington-cepeda-toma-el-mando/",
+   "https://elnacional.com.do/deportes/licey-refuerza-grandes-ligas-lourdes-gurriel-jr_588060.html"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Gilbert-1024x652.webp",
+  "huella": "cc8c3e333657c74e"
  }
 ]
