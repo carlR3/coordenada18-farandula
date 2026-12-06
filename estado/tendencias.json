@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T11:40:11+00:00",
+ "actualizado": "2026-12-06T12:32:29+00:00",
  "actuales": [
   {
    "tema": "ferretería",
@@ -7,8 +7,8 @@
    "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
     "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
-    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental",
-    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación"
+    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación",
+    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental"
    ]
   },
   {
@@ -37,25 +37,25 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "roberto salvarezza": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "leidsa loto": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "pistons - celtics": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "combustible": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -67,25 +67,25 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "ferretería": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "víctor robles": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
+   "ultima": "2026-12-06T12:32:29+00:00"
   },
   "brentford - manchester city": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -104,6 +104,18 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-06T11:40:11+00:00"
+  },
+  "nayib bukele": {
+   "primera": "2026-12-06T12:32:29+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T12:32:29+00:00"
+  },
+  "wellington cepeda": {
+   "primera": "2026-12-06T12:32:29+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T12:32:29+00:00"
   }
  }
 }
