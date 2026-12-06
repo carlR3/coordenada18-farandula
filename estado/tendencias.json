@@ -1,0 +1,97 @@
+{
+ "actualizado": "2026-12-06T06:20:23+00:00",
+ "actuales": [
+  {
+   "tema": "ferretería",
+   "busquedas": 5000,
+   "desde": "2026-12-06T06:20:23+00:00",
+   "noticias": [
+    "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
+    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación",
+    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental"
+   ]
+  },
+  {
+   "tema": "uasd",
+   "busquedas": 2000,
+   "desde": "2026-12-06T06:20:23+00:00",
+   "noticias": [
+    "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
+    "¡Un paso más hacia la educación superior pública! UASD inaugura sus oficinas en Punta Cana",
+    "UASD inaugura IX Cumbre Internacional de la Juventud y los Derechos Humanos"
+   ]
+  },
+  {
+   "tema": "combustible",
+   "busquedas": 1000,
+   "desde": "2026-12-06T06:20:23+00:00",
+   "noticias": [
+    "El problema de la caída de los precios del petróleo y la inflación dominicana",
+    "Gobierno mantiene congelados seis combustibles y sube el precios de otros cuatro",
+    "Gobierno mantiene congelados los principales combustibles con subsidio de RD$514.6 millones"
+   ]
+  }
+ ],
+ "vistas": {
+  "trail blazers - grizzlies": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "roberto salvarezza": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "leidsa loto": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "pistons - celtics": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "combustible": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "uasd": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "classement fc barcelone – celta vigo": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "ferretería": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "víctor robles": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "brentford - manchester city": {
+   "primera": "2026-12-06T06:20:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-06T06:20:23+00:00"
+  }
+ }
+}
