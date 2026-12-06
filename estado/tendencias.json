@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T06:20:23+00:00",
+ "actualizado": "2026-12-06T11:40:11+00:00",
  "actuales": [
   {
    "tema": "ferretería",
@@ -7,8 +7,8 @@
    "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
     "Multan con RD$55 millones a dueño de 2 ferreterías por vender arena y cemento en la acera",
-    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación",
-    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental"
+    "Condenan a gerente y empresas de Ensanche Quisqueya a pagar RD$55 millones por contaminación ambiental",
+    "Procuraduría de Medio Ambiente logró condena de RD$55 millones por contaminación"
    ]
   },
   {
@@ -18,17 +18,17 @@
    "noticias": [
     "UASD fortalece su presencia en el Este con la inauguración de su Subcentro en Punta Cana",
     "¡Un paso más hacia la educación superior pública! UASD inaugura sus oficinas en Punta Cana",
-    "UASD inaugura IX Cumbre Internacional de la Juventud y los Derechos Humanos"
+    "Entre fallas eléctricas y quejas por calor, la UASD gradúa a más de 2,000 profesionales en San Juan"
    ]
   },
   {
-   "tema": "combustible",
+   "tema": "pistons - celtics",
    "busquedas": 1000,
    "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
-    "El problema de la caída de los precios del petróleo y la inflación dominicana",
-    "Gobierno mantiene congelados seis combustibles y sube el precios de otros cuatro",
-    "Gobierno mantiene congelados los principales combustibles con subsidio de RD$514.6 millones"
+    "Boston Celtics vs. Detroit Pistons Live Score and Stats - December 5, 2026 Gametracker",
+    "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+    "Jayson Tatum News: Scores 27 points in win"
    ]
   }
  ],
@@ -37,25 +37,25 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "roberto salvarezza": {
    "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "leidsa loto": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "pistons - celtics": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "combustible": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -67,31 +67,43 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "ferretería": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "víctor robles": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
+   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "brentford - manchester city": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-06T06:20:23+00:00"
+  },
+  "contaminación": {
+   "primera": "2026-12-06T11:40:11+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-06T11:40:11+00:00"
+  },
+  "fc barcelona": {
+   "primera": "2026-12-06T11:40:11+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T11:40:11+00:00"
   }
  }
 }
