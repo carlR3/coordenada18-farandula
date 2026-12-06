@@ -691,10 +691,30 @@ def enviar(cid, nota, laminas, video, dur):
     return enviados[0]
 
 
+def _botones_like(texto):
+    """Botones "❤️ Dale like" con los enlaces de Instagram, TikTok y Facebook del mensaje."""
+    filas, vistos = [], set()
+    for url in re.findall(r"https?://\S+", texto):
+        url = url.rstrip(").,")
+        red = ("Instagram" if "instagram.com" in url else "TikTok" if "tiktok.com" in url
+               else "Facebook" if "facebook.com" in url else None)
+        if red and url not in vistos and len(filas) < 6:
+            vistos.add(url)
+            filas.append([{"text": f"❤️ Dale like en {red}", "url": url}])
+    return filas
+
+
 def responder(cid, msg_id, texto):
+    if NOTAS_LIKE:
+        texto = texto + "\n" + "\n".join(NOTAS_LIKE)
+        NOTAS_LIKE.clear()
     try:
-        tg("sendMessage", data={"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
-                                "disable_web_page_preview": True})
+        datos = {"chat_id": cid, "text": texto, "reply_to_message_id": msg_id,
+                 "disable_web_page_preview": True}
+        botones = _botones_like(texto)
+        if botones:
+            datos["reply_markup"] = json.dumps({"inline_keyboard": botones})
+        tg("sendMessage", data=datos)
     except Exception as e:  # noqa: BLE001
         log(f"  no se pudo responder en Telegram: {e}")
 
@@ -702,6 +722,11 @@ def responder(cid, msg_id, texto):
 # ----------------------------------------------------------------------------- Meta (Facebook e Instagram)
 
 GRAPH = "https://graph.facebook.com/v27.0"
+# Like de la página apenas se publica: así ninguna publicación sale con 0 reacciones (prueba social).
+# LIKE_PROPIO=no lo apaga. Instagram y TikTok no dejan dar likes por la API: para esos, Telegram
+# trae botones "❤️ Dale like" que abren la publicación.
+LIKE_PROPIO = os.getenv("LIKE_PROPIO", "").strip().lower() not in ("no", "0", "false", "apagado")
+NOTAS_LIKE = []
 LIMITE_IG = 50
 LIMITE_REELS_FB = 30
 _IDS = {}
@@ -759,12 +784,51 @@ def url_foto_facebook(foto_id):
     return max(imgs, key=lambda i: i.get("width", 0))["source"]
 
 
+def dar_like_facebook(*objetos, intentos=3, pausa=10):
+    """La página le da "Me gusta" a su propia publicación. Prueba con cada id (post o video)."""
+    if not LIKE_PROPIO:
+        return False
+    ultimo = None
+    for n in range(intentos):
+        for obj in [o for o in objetos if o]:
+            try:
+                graph("POST", f"{obj}/likes")
+                log(f"  like de la página puesto ({obj})")
+                NOTAS_LIKE.append("👍 La página le dio like en Facebook.")
+                return True
+            except Exception as e:  # noqa: BLE001
+                if "already" in str(e).lower():
+                    return True
+                ultimo = e
+        if n < intentos - 1:
+            time.sleep(pausa)  # un reel recién subido puede estar procesándose todavía
+    log(f"  no se pudo dar el like de la página ({ultimo})")
+    NOTAS_LIKE.append(f"⚠️ El like automático de la página no salió: {str(ultimo)[:160]}")
+    return False
+
+
+def _like_reel(vid):
+    """Like al reel: primero al video y, si no, a la publicación que Facebook le crea."""
+    if not LIKE_PROPIO:
+        return
+    page, _ = ids_meta()
+    post = None
+    try:
+        post = graph("GET", vid, params={"fields": "post_id"}).get("post_id")
+    except Exception:  # noqa: BLE001
+        pass
+    if post and "_" not in str(post):
+        post = f"{page}_{post}"
+    dar_like_facebook(vid, post)
+
+
 def publicar_album_facebook(ids, texto):
     page, _ = ids_meta()
     params = {"message": texto}
     for i, fid in enumerate(ids):
         params[f"attached_media[{i}]"] = json.dumps({"media_fbid": fid})
     d = graph("POST", f"{page}/feed", params=params)
+    dar_like_facebook(d["id"])
     return f"https://www.facebook.com/{d['id']}"
 
 
@@ -842,6 +906,7 @@ def publicar_facebook_reel(video, texto, portada=None):
             "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": texto})
         if portada:
             poner_portada_facebook(vid, portada)
+        _like_reel(vid)
         return f"https://www.facebook.com/reel/{vid}"
     except RuntimeError as e:
         log(f"  reel de Facebook falló ({e}); se intenta como video normal")
@@ -850,6 +915,7 @@ def publicar_facebook_reel(video, texto, portada=None):
             with open(portada, "rb") as f:
                 archivos["thumb"] = ("portada.jpg", f.read(), "image/jpeg")
         d = graph("POST", f"{page}/videos", params={"description": texto}, files=archivos)
+        _like_reel(d["id"])
         return f"https://www.facebook.com/{page}/videos/{d['id']}"
 
 
