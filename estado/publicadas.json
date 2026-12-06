@@ -444,5 +444,19 @@
   ],
   "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/MARLENY-PLANTILLA-19-1200x675.webp",
   "huella": "8e8acec417938ece"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-06T03:43:25+00:00",
+  "tema": "Fallece a los 48 años Marlyne Barrett, actriz destacada de la serie 'Chicago Med'",
+  "titulo": "Falleció la actriz Marlyne Barrett de Chicago Med a los 48 años",
+  "urls": [
+   "https://www.tmz.com/2026/12/05/marlyne-barrett-dead/"
+  ],
+  "foto": "https://imagez.tmz.com/image/80/16by9/2026/12/05/80bd41adc3cd40a8a33548bc31c09fbe_xl.jpg",
+  "huella": "b2ea6c6ce8e96064"
  }
 ]
