@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-06T18:33:59+00:00",
- "actuales": [
-  {
-   "tema": "athletic - real madrid",
-   "busquedas": 10000,
-   "desde": "2026-12-06T15:15:24+00:00",
-   "noticias": [
-    "Athletic Club 1-1 Real Madrid: resume, goles y resultado",
-    "Real Madrid: alineaciones vs Athletic de Bilbao",
-    "Uno a uno del Real Madrid: Huijsen no se vino abajo"
-   ]
-  }
- ],
+ "actualizado": "2026-12-06T19:35:36+00:00",
+ "actuales": [],
  "vistas": {
   "trail blazers - grizzlies": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -125,13 +114,13 @@
    "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "proyecto de ley": {
    "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "athletic - real madrid": {
    "primera": "2026-12-06T15:15:24+00:00",
@@ -155,31 +144,49 @@
    "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "primera": {
    "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "classement ath. bilbao – real madrid": {
    "primera": "2026-12-06T17:52:34+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
   },
   "laliga": {
    "primera": "2026-12-06T18:33:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T18:33:59+00:00"
+   "ultima": "2026-12-06T19:35:36+00:00"
+  },
+  "atlético madrid - real betis": {
+   "primera": "2026-12-06T19:35:36+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T19:35:36+00:00"
+  },
+  "getafe - valencia c. f.": {
+   "primera": "2026-12-06T19:35:36+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T19:35:36+00:00"
+  },
+  "juventus - udinese": {
+   "primera": "2026-12-06T19:35:36+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T19:35:36+00:00"
   }
  }
 }
