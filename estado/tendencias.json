@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-06T14:28:56+00:00",
+ "actualizado": "2026-12-06T15:15:24+00:00",
  "actuales": [
+  {
+   "tema": "athletic - real madrid",
+   "busquedas": 2000,
+   "desde": "2026-12-06T15:15:24+00:00",
+   "noticias": [
+    "Salta la sorpresa con Mbappé: primera suplencia por molestias... y el Madrid busca un '9'",
+    "Real Madrid: posible alineación vs Athletic",
+    "La llegada de Mbappé a San Mamés tras saber que es suplente"
+   ]
+  },
   {
    "tema": "wellington cepeda",
    "busquedas": 1000,
@@ -9,16 +19,6 @@
     "Licey releva de sus funciones a Gilbert Gómez y designa a Wellington Cepeda como interino",
     "El Licey despide al dirigente Gilbert Gómez y nombra a Wellington Cepeda",
     "Licey despide a Gilbert Gómez; Wellington Cepeda asumiría de forma interina"
-   ]
-  },
-  {
-   "tema": "pistons - celtics",
-   "busquedas": 1000,
-   "desde": "2026-12-06T06:20:23+00:00",
-   "noticias": [
-    "Boston Celtics vs. Detroit Pistons Live Score and Stats - December 5, 2026 Gametracker",
-    "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-    "Jayson Tatum News: Scores 27 points in win"
    ]
   }
  ],
@@ -99,37 +99,61 @@
    "primera": "2026-12-06T12:32:29+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-06T12:32:29+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
   },
   "f1": {
    "primera": "2026-12-06T13:44:52+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
   },
   "marlyne barrett": {
    "primera": "2026-12-06T13:44:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
   },
   "osasuna - elche c. f.": {
    "primera": "2026-12-06T14:28:56+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
   },
   "lluvia": {
    "primera": "2026-12-06T14:28:56+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T15:15:24+00:00"
+  },
+  "newcastle - sunderland afc": {
+   "primera": "2026-12-06T15:15:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
+   "ultima": "2026-12-06T15:15:24+00:00"
+  },
+  "proyecto de ley": {
+   "primera": "2026-12-06T15:15:24+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T15:15:24+00:00"
+  },
+  "athletic - real madrid": {
+   "primera": "2026-12-06T15:15:24+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-06T15:15:24+00:00"
+  },
+  "junior lake": {
+   "primera": "2026-12-06T15:15:24+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T15:15:24+00:00"
   }
  }
 }
