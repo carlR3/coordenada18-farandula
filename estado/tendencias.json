@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:58:50+00:00",
+ "actualizado": "2026-12-06T23:38:23+00:00",
  "actuales": [
   {
    "tema": "atlético madrid - real betis",
@@ -7,18 +7,18 @@
    "desde": "2026-12-06T19:35:36+00:00",
    "noticias": [
     "Atlético de Madrid 5 - 6 Betis: resumen, goles y resultado de LaLiga EA Sports",
-    "¡Partidazo y locura! Betis vence al Atlético en duelo de 11 goles",
-    "Atlético - Betis, en directo | Última hora de LaLiga EA Sports hoy en vivo"
+    "¡EN VIVO! Atlético de Madrid y Betis juegan un gran duelo por LaLiga",
+    "Pellegrini: “Lo más importante fue la personalidad del equipo para buscar la victoria desde el inicio”"
    ]
   },
   {
-   "tema": "lotería leidsa",
-   "busquedas": 1000,
-   "desde": "2026-12-06T22:14:42+00:00",
+   "tema": "posiciones de atlético de madrid contra betis",
+   "busquedas": 2000,
+   "desde": "2026-12-06T23:38:23+00:00",
    "noticias": [
-    "Ganó RD$43 millones en el Loto, pero no pudo recibirlos de inmediato: ¿qué pasó?",
-    "¿De quién es el premio de RD$43 millones? Leidsa frena el pago tras disputa judicial por el boleto",
-    "Miguel Ángel Portes archivos"
+    "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis",
+    "Late, late Troy show saves Betis in 11-goal thriller",
+    "Atlético Madrid vs Real Betis: Betis score 99th minute winner at Atletico in 6-5 thriller"
    ]
   }
  ],
@@ -195,31 +195,31 @@
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "ultima": "2026-12-06T23:38:23+00:00"
   },
   "getafe - valencia c. f.": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "ultima": "2026-12-06T23:38:23+00:00"
   },
   "juventus - udinese": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "ultima": "2026-12-06T23:38:23+00:00"
   },
   "rockets - suns": {
    "primera": "2026-12-06T21:19:29+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-06T23:38:23+00:00"
   },
   "comunicador miguel mercedes": {
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "ultima": "2026-12-06T23:38:23+00:00"
   },
   "la liga": {
    "primera": "2026-12-06T21:19:29+00:00",
@@ -249,7 +249,31 @@
    "primera": "2026-12-06T22:58:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-06T22:58:50+00:00"
+   "ultima": "2026-12-06T23:38:23+00:00"
+  },
+  "knicks - wizards": {
+   "primera": "2026-12-06T23:38:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-06T23:38:23+00:00"
+  },
+  "river plate - independiente": {
+   "primera": "2026-12-06T23:38:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T23:38:23+00:00"
+  },
+  "posiciones de atlético de madrid contra betis": {
+   "primera": "2026-12-06T23:38:23+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-06T23:38:23+00:00"
+  },
+  "estados unidos": {
+   "primera": "2026-12-06T23:38:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-06T23:38:23+00:00"
   }
  }
 }
