@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-07T00:55:23+00:00",
+ "actualizado": "2026-12-07T02:18:08+00:00",
  "actuales": [
-  {
-   "tema": "atlético madrid - real betis",
-   "busquedas": 5000,
-   "desde": "2026-12-06T19:35:36+00:00",
-   "noticias": [
-    "Atlético de Madrid 5 - 6 Betis: resumen, goles y resultado de LaLiga EA Sports",
-    "¡EN VIVO! Atlético de Madrid y Betis juegan un gran duelo por LaLiga",
-    "Pellegrini: \"Un partido espectacular; no tiene explicación\""
-   ]
-  },
   {
    "tema": "classement atlético madrid – real betis balompié",
    "busquedas": 1000,
@@ -18,17 +8,7 @@
    "noticias": [
     "Atlético 5-6 Betis (Dec 6, 2026) Game Analysis",
     "Late, late Troy show saves Betis in 11-goal thriller",
-    "Atlético Madrid vs Real Betis: Spanish La Liga stats & head-to-head"
-   ]
-  },
-  {
-   "tema": "rockets - suns",
-   "busquedas": 1000,
-   "desde": "2026-12-06T21:19:29+00:00",
-   "noticias": [
-    "Rockets 121-110 Suns (Dec 6, 2026) Final Score",
-    "Alperen Sengun scores 35 as Rockets beat Suns to sweep homestand",
-    "The Houston Rockets Earn the Win"
+    "Atlético Madrid vs Real Betis: Betis score 99th minute winner at Atletico in 6-5 thriller"
    ]
   }
  ],
@@ -253,7 +233,7 @@
    "primera": "2026-12-06T22:58:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-07T00:55:23+00:00"
+   "ultima": "2026-12-07T02:18:08+00:00"
   },
   "milan - parma": {
    "primera": "2026-12-06T22:58:50+00:00",
@@ -263,15 +243,15 @@
   },
   "knicks - wizards": {
    "primera": "2026-12-06T23:38:23+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T00:55:23+00:00"
+   "ultima": "2026-12-07T02:18:08+00:00"
   },
   "river plate - independiente": {
    "primera": "2026-12-06T23:38:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T00:55:23+00:00"
+   "ultima": "2026-12-07T02:18:08+00:00"
   },
   "posiciones de atlético de madrid contra betis": {
    "primera": "2026-12-06T23:38:23+00:00",
@@ -287,15 +267,51 @@
   },
   "thunder - lakers": {
    "primera": "2026-12-07T00:26:32+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T00:55:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-07T02:18:08+00:00"
   },
   "subsidio": {
    "primera": "2026-12-07T00:55:23+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-07T00:55:23+00:00"
+  },
+  "boca": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
+  },
+  "rosario central - boca juniors": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
+  },
+  "timberwolves - clippers": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
+  },
+  "prisión": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
+  },
+  "xóchitl gálvez": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
+  },
+  "cavaliers - magic": {
+   "primera": "2026-12-07T02:18:08+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T02:18:08+00:00"
   }
  }
 }
