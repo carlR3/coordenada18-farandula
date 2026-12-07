@@ -4,66 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-11-26T19:45:18+00:00",
-  "tema": "El grupo Telemicro suspende su tradicional fiesta de fin de año en el Malecón de Santo Domingo",
-  "titulo": "El cancela su tradicional fiesta de fin de año por razones de seguridad",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/ciudad/2026/11/26/telemicro-suspende-fiesta-fin-de-ano-por-seguridad/3732462",
-   "https://eldia.com.do/otra-suspension-ahora-fue-telemicro-que-pauso-su-tradicional-fiesta-de-fin-de-ano/",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/habra-fiesta-telemicro-anuncia-suspension-tradicional-evento-ano_587275.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/11/Telemicro-1200x675.webp",
-  "huella": "8727242407290704"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-11-26T20:46:04+00:00",
-  "tema": "Duran Duran despide con emotivos tributos al guitarrista Andy Taylor tras su fallecimiento",
-  "titulo": "Muere a los sesenta y cinco años Andy Taylor, guitarrista de Duran Duran",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/11/26/andy-taylor-fallecimiento-y-tributos-de-duran-duran-y-otros-artistas/3732624",
-   "https://eldia.com.do/duran-duran-despide-al-guitarrista-andy-taylor-la-chispa-de-la-banda-britanica/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/26/andy-taylor-fallecimiento-y-tributos-de-duran-duran-y-otros-artistas-f422eb19-focus-min0.23-0.28-1200-675.jpg",
-  "huella": "9a998e9919592b2b"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-11-27T02:02:51+00:00",
-  "tema": "Giannina Azar viste de gala y glamour la edición 75 del certamen Miss Universo con sus diseñadores",
-  "titulo": "Giannina Azar hizo brillar a las candidatas en el Miss Universo",
-  "urls": [
-   "https://www.diariolibre.com/revista/cultura/2026/11/26/giannina-azar-viste-de-glamur-del-miss-universo/3732668",
-   "https://n.com.do/2026/11/26/giannina-azar-puso-a-brillar-la-moda-dominicana-con-sus-disenos-en-los-75-anos-de-miss-universo/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/26/giannina-azar-viste-de-glamur-del-miss-universo-ad0c3bd2-focus-0-0-1200-675.jpg",
-  "huella": "95989894c64e0f2f"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-11-27T14:35:28+00:00",
-  "tema": "Manny Cruz llega hoy a Santiago para celebrar por todo lo alto el Día del Merengue",
-  "titulo": "Manny Cruz lleva gratis el Día del Merengue a Santiago y agota taquillas",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/11/27/natalia-jimenez-y-manny-cruz-destacan-en-conciertos/3732696",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/santiago-recibe-hoy-manny-cruz-celebrar-dia-merengue_587338.html"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/26/natalia-jimenez-y-manny-cruz-destacan-en-conciertos-en-santo-domingo-09d47aef-focus-0-0.26-1200-675.jpg",
-  "huella": "b525252d8d072f89"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-11-27T19:28:38+00:00",
   "tema": "Romeo Santos y Prince Royce agotan entradas en tiempo récord y anuncian segunda función en Santiago",
   "titulo": "Romeo Santos y Prince Royce agotan concierto y abren segunda fecha",
@@ -474,5 +414,20 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Gilbert-1024x652.webp",
   "huella": "cc8c3e333657c74e"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-07T14:40:43+00:00",
+  "tema": "Se anuncian oficialmente las nominaciones para la entrega 2027 de los Globos de Oro",
+  "titulo": "Anuncian nominados a los Globos de Oro con 'The Odyssey' a la cabeza",
+  "urls": [
+   "https://noticiassin.com/vida-y-estilo/cine/2026/12/07/javier-bardem-y-oscar-isaac-nominados-al-globo-de-oro-2183862/",
+   "https://noticiassin.com/vida-y-estilo/cine/2026/12/07/the-odyssey-lidera-los-globos-de-oro-con-nueve-nominaciones-2183838/",
+   "https://cdn.com.do/entretenimiento/globos-de-oro-2027-lista-completa-de-nominados/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/ORO-1280x720.webp",
+  "huella": "cecdd78fb9bf8f9d"
  }
 ]
