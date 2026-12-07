@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T00:26:32+00:00",
+ "actualizado": "2026-12-07T00:55:23+00:00",
  "actuales": [
   {
    "tema": "atlético madrid - real betis",
@@ -27,8 +27,8 @@
    "desde": "2026-12-06T21:19:29+00:00",
    "noticias": [
     "Rockets 121-110 Suns (Dec 6, 2026) Final Score",
-    "NBA: Phoenix Suns at Houston Rockets",
-    "Game Thread: Suns @ Rockets"
+    "Alperen Sengun scores 35 as Rockets beat Suns to sweep homestand",
+    "The Houston Rockets Earn the Win"
    ]
   }
  ],
@@ -205,13 +205,13 @@
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "getafe - valencia c. f.": {
    "primera": "2026-12-06T19:35:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "juventus - udinese": {
    "primera": "2026-12-06T19:35:36+00:00",
@@ -223,7 +223,7 @@
    "primera": "2026-12-06T21:19:29+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "comunicador miguel mercedes": {
    "primera": "2026-12-06T21:19:29+00:00",
@@ -253,25 +253,25 @@
    "primera": "2026-12-06T22:58:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "milan - parma": {
    "primera": "2026-12-06T22:58:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "knicks - wizards": {
    "primera": "2026-12-06T23:38:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "river plate - independiente": {
    "primera": "2026-12-06T23:38:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "posiciones de atlético de madrid contra betis": {
    "primera": "2026-12-06T23:38:23+00:00",
@@ -281,15 +281,21 @@
   },
   "estados unidos": {
    "primera": "2026-12-06T23:38:23+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
   },
   "thunder - lakers": {
    "primera": "2026-12-07T00:26:32+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
+   "ultima": "2026-12-07T00:55:23+00:00"
+  },
+  "subsidio": {
+   "primera": "2026-12-07T00:55:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T00:55:23+00:00"
   }
  }
 }
