@@ -4,22 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-11-27T19:28:38+00:00",
-  "tema": "Romeo Santos y Prince Royce agotan entradas en tiempo récord y anuncian segunda función en Santiago",
-  "titulo": "Romeo Santos y Prince Royce agotan concierto y abren segunda fecha",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/11/27/segunda-funcion-de-romeo-santos-y-prince-royce-en-republica-dominicana/3733560",
-   "https://eldia.com.do/romeo-santos-y-prince-royce-logran-sold-out-en-dos-horas-y-anuncian-segunda-funcion-en-santiago/",
-   "https://cdn.com.do/entretenimiento/romeo-santos-y-prince-royce-anuncian-un-segundo-concierto-en-santiago/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/11/Romeo-y-Pince-1280x720.webp",
-  "huella": "888933362e2e2e4e"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-11-28T02:00:28+00:00",
   "tema": "El abogado de Yailin La Más Viral desmiente que exista una orden de arresto en contra de la cantante",
   "titulo": "Desmienten supuesta orden de arresto contra Yailin La Más Viral tras rumores",
@@ -429,5 +413,19 @@
   ],
   "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/ORO-1280x720.webp",
   "huella": "cecdd78fb9bf8f9d"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-07T19:54:46+00:00",
+  "tema": "Se confirma el regreso de Luis Miguel a República Dominicana en concierto para octubre de 2027",
+  "titulo": "Luis Miguel confirma oficialmente su esperado regreso a República Dominicana",
+  "urls": [
+   "https://cdn.com.do/entretenimiento/luis-miguel-volvera-a-republica-dominicana-en-octubre-de-2027/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/El-cantante-mexicano-Luis-Miguel-1-1280x720.webp",
+  "huella": "1b09cc8c8e9fad8c"
  }
 ]
