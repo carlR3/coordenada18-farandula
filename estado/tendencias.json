@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T21:03:32+00:00",
+ "actualizado": "2026-12-07T22:08:26+00:00",
  "actuales": [
   {
    "tema": "la primera",
@@ -341,7 +341,7 @@
    "primera": "2026-12-07T16:39:48+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "lockheed martin f-16 fighting falcon": {
    "primera": "2026-12-07T16:39:48+00:00",
@@ -359,37 +359,55 @@
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "la primera": {
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "real": {
    "primera": "2026-12-07T18:38:11+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "político": {
    "primera": "2026-12-07T20:09:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
   },
   "darío agrazal": {
    "primera": "2026-12-07T20:09:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
+   "ultima": "2026-12-07T22:08:26+00:00"
+  },
+  "frontera": {
+   "primera": "2026-12-07T22:08:26+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-07T22:08:26+00:00"
+  },
+  "guido gómez": {
+   "primera": "2026-12-07T22:08:26+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-07T22:08:26+00:00"
+  },
+  "emmanuel clase": {
+   "primera": "2026-12-07T22:08:26+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-07T22:08:26+00:00"
   }
  }
 }
