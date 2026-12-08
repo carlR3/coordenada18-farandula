@@ -1,37 +1,6 @@
 {
- "actualizado": "2026-12-08T15:17:07+00:00",
- "actuales": [
-  {
-   "tema": "lidom",
-   "busquedas": 2000,
-   "desde": "2026-12-08T03:33:48+00:00",
-   "noticias": [
-    "Lidom: doce partidos, dos batallas y cuatro boletos en juego en la fase final de la serie regular",
-    "Pelota invernal sigue hoy con tres juegos",
-    "Juegos LIDOM hoy 7 de diciembre: horarios y posiciones"
-   ]
-  },
-  {
-   "tema": "frontera entre haití y la república dominicana",
-   "busquedas": 2000,
-   "desde": "2026-12-08T11:50:30+00:00",
-   "noticias": [
-    "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón",
-    "Cuatro exmilitares estadounidenses se sumarían a labores de control en la frontera haitiana"
-   ]
-  },
-  {
-   "tema": "vaguada",
-   "busquedas": 1000,
-   "desde": "2026-12-08T02:24:35+00:00",
-   "noticias": [
-    "Ocho provincias recibirán impacto de una vaguada que se acerca este martes al país",
-    "Vaguada provocará lluvias en varias provincias este lunes",
-    "Indomet prevé ambiente soleado con chubascos aislados y posibles tronadas en varias provincias"
-   ]
-  }
- ],
+ "actualizado": "2026-12-08T16:32:00+00:00",
+ "actuales": [],
  "vistas": {
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -41,9 +10,9 @@
   },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T15:17:07+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "f1": {
    "primera": "2026-12-06T13:44:52+00:00",
@@ -62,12 +31,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-06T18:33:59+00:00"
-  },
-  "lluvia": {
-   "primera": "2026-12-06T14:28:56+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
   },
   "newcastle - sunderland afc": {
    "primera": "2026-12-06T15:15:24+00:00",
@@ -457,7 +420,7 @@
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T15:17:07+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "lidom": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -475,7 +438,7 @@
    "primera": "2026-12-08T04:45:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "raptors - hornets": {
    "primera": "2026-12-08T04:45:14+00:00",
@@ -505,13 +468,13 @@
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T15:17:07+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "delcy rodríguez": {
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T15:17:07+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "stephen curry": {
    "primera": "2026-12-08T12:58:04+00:00",
@@ -521,9 +484,33 @@
   },
   "empleado público": {
    "primera": "2026-12-08T15:17:07+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T16:32:00+00:00"
+  },
+  "tormenta": {
+   "primera": "2026-12-08T16:32:00+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T16:32:00+00:00"
+  },
+  "al gharafa - al-nassr": {
+   "primera": "2026-12-08T16:32:00+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T16:32:00+00:00"
+  },
+  "barco": {
+   "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T15:17:07+00:00"
+   "ultima": "2026-12-08T16:32:00+00:00"
+  },
+  "warriors": {
+   "primera": "2026-12-08T16:32:00+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T16:32:00+00:00"
   }
  }
 }
