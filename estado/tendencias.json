@@ -1,6 +1,37 @@
 {
- "actualizado": "2026-12-08T16:32:00+00:00",
- "actuales": [],
+ "actualizado": "2026-12-08T17:35:39+00:00",
+ "actuales": [
+  {
+   "tema": "terremoto",
+   "busquedas": 2000,
+   "desde": "2026-12-08T17:35:39+00:00",
+   "noticias": [
+    "Un terremoto de magnitud 5 sacude la turística isla indonesia de Lombok",
+    "Un terremoto de magnitud 5 sacudió la isla turística de Lombok, en Indonesia, y no hubo alerta de tsunami",
+    "RD conoce sus amenazas sísmicas, pero aún debe reforzar sus edificaciones"
+   ]
+  },
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-07T17:39:38+00:00",
+   "noticias": [
+    "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+    "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+    "Licensable video: Protestas contra la ultraderecha en Magdeburgo tras lograr su primer Ejecutivo regional desde 1945"
+   ]
+  },
+  {
+   "tema": "nayib bukele",
+   "busquedas": 1000,
+   "desde": "2026-12-06T12:32:29+00:00",
+   "noticias": [
+    "Los espacios que han perdido las bandas haitianas desde la llegada de las tropas de Bukele",
+    "Haitianos sueñan con una nueva vida mientras se intensifican los ataques contra las pandillas",
+    "Soldados de Bukele en Haití lograron avances sin precedentes, pero los expertos advierten sobre lo que puede ocurrir después"
+   ]
+  }
+ ],
  "vistas": {
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -10,21 +41,9 @@
   },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
-  },
-  "f1": {
-   "primera": "2026-12-06T13:44:52+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T17:02:24+00:00"
-  },
-  "marlyne barrett": {
-   "primera": "2026-12-06T13:44:52+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T17:02:24+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "osasuna - elche c. f.": {
    "primera": "2026-12-06T14:28:56+00:00",
@@ -276,7 +295,7 @@
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-07T23:13:39+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-07T17:39:38+00:00",
@@ -468,13 +487,13 @@
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "delcy rodríguez": {
    "primera": "2026-12-08T12:58:04+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "stephen curry": {
    "primera": "2026-12-08T12:58:04+00:00",
@@ -486,31 +505,43 @@
    "primera": "2026-12-08T15:17:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "tormenta": {
    "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "al gharafa - al-nassr": {
    "primera": "2026-12-08T16:32:00+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "barco": {
    "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
+   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "warriors": {
    "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-08T16:32:00+00:00"
+  },
+  "jennifer barreto": {
+   "primera": "2026-12-08T17:35:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T17:35:39+00:00"
+  },
+  "terremoto": {
+   "primera": "2026-12-08T17:35:39+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-08T17:35:39+00:00"
   }
  }
 }
