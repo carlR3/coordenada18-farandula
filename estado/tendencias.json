@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-07T23:13:39+00:00",
+ "actualizado": "2026-12-08T00:06:04+00:00",
  "actuales": [
   {
-   "tema": "la primera",
+   "tema": "uasd",
    "busquedas": 1000,
-   "desde": "2026-12-07T17:39:38+00:00",
+   "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
-    "Obispo Castro Marte pide no bajar la guardia ante la covid-19 y el cólera",
-    "Salud Pública confirma primera persona positiva al cólera y la primera muerte por dengue en RD",
-    "Salud Pública refuerza vigilancia tras confirmar un caso de cólera en La Altagracia"
+    "UASD inaugura un subcentro en Punta Cana para ampliar el acceso a la educación superior",
+    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar acceso a la educación universitaria",
+    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar oportunidades educativas"
+   ]
+  },
+  {
+   "tema": "emmanuel clase",
+   "busquedas": 1000,
+   "desde": "2026-12-07T22:08:26+00:00",
+   "noticias": [
+    "Emmanuel Clase declarado culpable de cuatro delitos; Luis Ortiz, uno",
+    "Emmanuel Clase y Luis Ortiz, declarados culpables en caso de apuestas",
+    "Declaran culpables a los lanzadores dominicanos Emmanuel Clase y Luis Ortiz en una conspiración vinculada a las apuestas"
    ]
   }
  ],
@@ -45,9 +55,9 @@
   },
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 2000,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-06T13:44:52+00:00"
+   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -395,31 +405,55 @@
    "primera": "2026-12-07T22:08:26+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
+   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "guido gómez": {
    "primera": "2026-12-07T22:08:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
+   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "emmanuel clase": {
    "primera": "2026-12-07T22:08:26+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T22:08:26+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "dólar estadounidense": {
    "primera": "2026-12-07T23:13:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
+   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "tribunal de justicia": {
    "primera": "2026-12-07T23:13:39+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T00:06:04+00:00"
+  },
+  "pacers - heat": {
+   "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
+   "ultima": "2026-12-08T00:06:04+00:00"
+  },
+  "posiciones de sevilla fc contra málaga cf": {
+   "primera": "2026-12-08T00:06:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T00:06:04+00:00"
+  },
+  "delia casanova": {
+   "primera": "2026-12-08T00:06:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T00:06:04+00:00"
+  },
+  "gadi eisenkot": {
+   "primera": "2026-12-08T00:06:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T00:06:04+00:00"
   }
  }
 }
