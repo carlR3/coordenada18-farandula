@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-08T04:45:14+00:00",
+ "actualizado": "2026-12-08T11:50:30+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
    "busquedas": 5000,
    "desde": "2026-12-08T02:24:35+00:00",
-   "noticias": [
-    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-    "Resultados de las loterías de este lunes 7 de diciembre de 2026",
-    "Resultados de la Lotería Nacional en vivo hoy, lunes 7 de diciembre 2026: qué números cayeron en sorteos electrónicos"
-   ]
+   "noticias": []
   },
   {
-   "tema": "pelicans - warriors",
+   "tema": "lidom resultados",
    "busquedas": 2000,
-   "desde": "2026-12-08T00:58:59+00:00",
+   "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
-    "Warriors 120-119 Pelicans (Dec 7, 2026) Game Recap",
-    "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
-    "Stephen Curry returns to play for Warriors after 9-game absence"
+    "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
+    "Gilbert Gómez no estará disponible en Lidom en el presente torneo",
+    "¿Por qué los equipos despiden a los mánagers?"
    ]
   },
   {
@@ -26,9 +22,19 @@
    "busquedas": 1000,
    "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
+    "Ocho provincias recibirán impacto de una vaguada que se acerca este martes al país",
     "Vaguada provocará lluvias en varias provincias este lunes",
-    "Si vives en una de estas 11 provincias, prepárate para los aguaceros de esta tarde",
     "Indomet prevé ambiente soleado con chubascos aislados y posibles tronadas en varias provincias"
+   ]
+  },
+  {
+   "tema": "frontera entre haití y la república dominicana",
+   "busquedas": 1000,
+   "desde": "2026-12-08T11:50:30+00:00",
+   "noticias": [
+    "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
+    "Saludan iniciativa de Haití para reforzar la seguridad en la frontera con República Dominicana",
+    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón"
    ]
   }
  ],
@@ -86,24 +92,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-06T12:32:29+00:00"
-  },
-  "brentford - manchester city": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T06:20:23+00:00"
-  },
-  "contaminación": {
-   "primera": "2026-12-06T11:40:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
-  },
-  "fc barcelona": {
-   "primera": "2026-12-06T11:40:11+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T11:40:11+00:00"
   },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
@@ -493,25 +481,25 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "vaguada": {
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 500,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "huevo": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -529,7 +517,7 @@
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "lidom": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -545,15 +533,33 @@
   },
   "jalen green": {
    "primera": "2026-12-08T04:45:14+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
   },
   "raptors - hornets": {
    "primera": "2026-12-08T04:45:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T04:45:14+00:00"
+   "ultima": "2026-12-08T11:50:30+00:00"
+  },
+  "bulls - nets": {
+   "primera": "2026-12-08T11:50:30+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T11:50:30+00:00"
+  },
+  "tabla de posiciones": {
+   "primera": "2026-12-08T11:50:30+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T11:50:30+00:00"
+  },
+  "frontera entre haití y la república dominicana": {
+   "primera": "2026-12-08T11:50:30+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T11:50:30+00:00"
   }
  }
 }
