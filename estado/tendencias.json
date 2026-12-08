@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T03:33:48+00:00",
+ "actualizado": "2026-12-08T04:45:14+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
@@ -12,43 +12,23 @@
    ]
   },
   {
-   "tema": "pelota invernal",
-   "busquedas": 5000,
-   "desde": "2026-12-08T00:58:59+00:00",
-   "noticias": [
-    "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
-    "Juegos LIDOM hoy 7 de diciembre: horarios y posiciones",
-    "Sin margen de error: Las Águilas y los Toros se juegan su último aliento en el tramo final"
-   ]
-  },
-  {
    "tema": "pelicans - warriors",
    "busquedas": 2000,
    "desde": "2026-12-08T00:58:59+00:00",
    "noticias": [
-    "Stephen Curry targets return as Warriors visit Pelicans",
-    "Steph Curry’s wife Ayesha leaks his injury return status ahead of Warriors game",
-    "NBA Prop Ladders, Escalators for Steph Curry (+390), Mikel Brown (+235) on Monday, Dec. 7"
+    "Warriors 120-119 Pelicans (Dec 7, 2026) Game Recap",
+    "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
+    "Stephen Curry returns to play for Warriors after 9-game absence"
    ]
   },
   {
-   "tema": "lidom",
+   "tema": "vaguada",
    "busquedas": 1000,
-   "desde": "2026-12-08T03:33:48+00:00",
+   "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
-    "Gilbert Gómez o cuando ni el standing es blindaje resistente al filo de la podadora",
-    "Gilbert Gómez no estará disponible en Lidom en el presente torneo",
-    "¿Por qué despidieron a Gilbert Gómez, exmánager de los Tigres del Licey? Audo Vicente responde"
-   ]
-  },
-  {
-   "tema": "lidom hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-08T00:58:59+00:00",
-   "noticias": [
-    "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
-    "Licey se refuerza con el Grandes Ligas Lourdes Gurriel Jr.",
-    "Tigres contratan al cubano Lourdes Gurriel Jr."
+    "Vaguada provocará lluvias en varias provincias este lunes",
+    "Si vives en una de estas 11 provincias, prepárate para los aguaceros de esta tarde",
+    "Indomet prevé ambiente soleado con chubascos aislados y posibles tronadas en varias provincias"
    ]
   }
  ],
@@ -487,15 +467,15 @@
   },
   "lidom hoy": {
    "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 1000,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "pelicans - warriors": {
    "primera": "2026-12-08T00:58:59+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "pelota invernal": {
    "primera": "2026-12-08T00:58:59+00:00",
@@ -513,25 +493,25 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "vaguada": {
    "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 1000,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "huevo": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -547,9 +527,9 @@
   },
   "yaxel lendeborg": {
    "primera": "2026-12-08T03:33:48+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "lidom": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -561,7 +541,19 @@
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T04:45:14+00:00"
+  },
+  "jalen green": {
+   "primera": "2026-12-08T04:45:14+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T04:45:14+00:00"
+  },
+  "raptors - hornets": {
+   "primera": "2026-12-08T04:45:14+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T04:45:14+00:00"
   }
  }
 }
