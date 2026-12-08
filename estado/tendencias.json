@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T19:44:50+00:00",
+ "actualizado": "2026-12-08T20:34:57+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -9,6 +9,16 @@
     "Comprobar Sorteo Extraordinario del Día de la Constitución de Lotería Nacional hoy, en directo: resultados,...",
     "Resultado Lotería Nacional hoy, domingo, 06 de diciembre de 2026",
     "Un primer premio de Lotería Nacional cae en Villarrobledo"
+   ]
+  },
+  {
+   "tema": "barcelona - manchester city",
+   "busquedas": 2000,
+   "desde": "2026-12-08T19:44:50+00:00",
+   "noticias": [
+    "Barcelona - Manchester City, en directo: última hora de la Champions League, hoy en vivo",
+    "Marc Bernal regresa a una convocatoria",
+    "Maresca aclara: no habló de las acusaciones antes de asumir en el City"
    ]
   },
   {
@@ -27,8 +37,8 @@
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
     "Arteta: \"Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional\"",
-    "Real Madrid: posible alineación y lo que debes saber vs Arsenal",
-    "El Real Madrid se refugia en la Champions con una visita al Arsenal"
+    "El Real Madrid se refugia en la Champions con una visita al Arsenal",
+    "Cuándo juegan Arsenal vs. Real Madrid por la UEFA Champions League 2026-27: equipo, fecha, hora y TV en vivo"
    ]
   },
   {
@@ -55,29 +65,11 @@
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
   },
-  "newcastle - sunderland afc": {
-   "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
-  },
-  "proyecto de ley": {
-   "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
-  },
   "tottenham - arsenal": {
    "primera": "2026-12-06T17:02:24+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-06T22:14:42+00:00"
-  },
-  "primera": {
-   "primera": "2026-12-06T17:02:24+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T20:28:59+00:00"
   },
   "classement ath. bilbao – real madrid": {
    "primera": "2026-12-06T17:52:34+00:00",
@@ -281,7 +273,7 @@
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-07T17:39:38+00:00",
@@ -521,49 +513,55 @@
    "primera": "2026-12-08T17:35:39+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "terremoto": {
    "primera": "2026-12-08T17:35:39+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "miguel cabrera": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "barcelona - manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "barcelone – manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T20:34:57+00:00"
   },
   "al gharafa – al-nassr fc": {
    "primera": "2026-12-08T19:44:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T19:44:50+00:00"
+   "ultima": "2026-12-08T20:34:57+00:00"
+  },
+  "aston villa - psg": {
+   "primera": "2026-12-08T20:34:57+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T20:34:57+00:00"
   }
  }
 }
