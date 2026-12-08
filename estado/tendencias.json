@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-08T20:34:57+00:00",
+ "actualizado": "2026-12-08T21:30:54+00:00",
  "actuales": [
+  {
+   "tema": "barcelona - manchester city",
+   "busquedas": 5000,
+   "desde": "2026-12-08T19:44:50+00:00",
+   "noticias": [
+    "Barcelona - Manchester City hoy, en directo: partido de Champions League | Última hora en el Camp Nou, en vivo",
+    "La tocaron todos los hombres de ataque y Fermín adelantó a Barcelona ante Manchester City",
+    "Marc Bernal regresa a una convocatoria"
+   ]
+  },
   {
    "tema": "lotería real",
    "busquedas": 5000,
@@ -12,43 +22,13 @@
    ]
   },
   {
-   "tema": "barcelona - manchester city",
+   "tema": "barcelone – manchester city",
    "busquedas": 2000,
    "desde": "2026-12-08T19:44:50+00:00",
    "noticias": [
-    "Barcelona - Manchester City, en directo: última hora de la Champions League, hoy en vivo",
-    "Marc Bernal regresa a una convocatoria",
-    "Maresca aclara: no habló de las acusaciones antes de asumir en el City"
-   ]
-  },
-  {
-   "tema": "terremoto",
-   "busquedas": 2000,
-   "desde": "2026-12-08T17:35:39+00:00",
-   "noticias": [
-    "Un terremoto de magnitud 5 sacude la turística isla indonesia de Lombok",
-    "Un terremoto de magnitud 5 sacudió la isla turística de Lombok, en Indonesia, y no hubo alerta de tsunami",
-    "RD conoce sus amenazas sísmicas, pero aún debe reforzar sus edificaciones"
-   ]
-  },
-  {
-   "tema": "real de hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": [
-    "Arteta: \"Mourinho es uno de los mejores de la historia, lo que está haciendo es excepcional\"",
-    "El Real Madrid se refugia en la Champions con una visita al Arsenal",
-    "Cuándo juegan Arsenal vs. Real Madrid por la UEFA Champions League 2026-27: equipo, fecha, hora y TV en vivo"
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-07T17:39:38+00:00",
-   "noticias": [
-    "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
-    "Merz pide a los alemanes confiar en la democracia y en los instrumentos para protegerla",
-    "Una sobreviviente del Holocausto asistió a la elección del candidato de ultraderecha en Sajonia: “Es el comienzo del fin”"
+    "Barcelona v Manchester City: Champions League – live",
+    "Barcelona vs Man City LIVE! Champions League lineups, match updates, news, score and analysis",
+    "Barcelona vs Manchester City: UEFA Champions League stats & head-to-head"
    ]
   }
  ],
@@ -76,12 +56,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-06T22:58:50+00:00"
-  },
-  "lotería la suerte": {
-   "primera": "2026-12-06T17:52:34+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T21:19:29+00:00"
   },
   "laliga": {
    "primera": "2026-12-06T18:33:59+00:00",
@@ -513,7 +487,7 @@
    "primera": "2026-12-08T17:35:39+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
   },
   "terremoto": {
    "primera": "2026-12-08T17:35:39+00:00",
@@ -525,13 +499,13 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -541,15 +515,15 @@
   },
   "barcelona - manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
   },
   "barcelone – manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
   },
   "al gharafa – al-nassr fc": {
    "primera": "2026-12-08T19:44:50+00:00",
@@ -559,9 +533,33 @@
   },
   "aston villa - psg": {
    "primera": "2026-12-08T20:34:57+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T21:30:54+00:00"
+  },
+  "aston villa – paris-sg": {
+   "primera": "2026-12-08T21:30:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T20:34:57+00:00"
+   "ultima": "2026-12-08T21:30:54+00:00"
+  },
+  "abogado": {
+   "primera": "2026-12-08T21:30:54+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T21:30:54+00:00"
+  },
+  "uefa champions league": {
+   "primera": "2026-12-08T21:30:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T21:30:54+00:00"
+  },
+  "champions league": {
+   "primera": "2026-12-08T21:30:54+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T21:30:54+00:00"
   }
  }
 }
