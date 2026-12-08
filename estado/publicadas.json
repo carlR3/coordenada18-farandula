@@ -4,51 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-11-28T02:00:28+00:00",
-  "tema": "El abogado de Yailin La Más Viral desmiente que exista una orden de arresto en contra de la cantante",
-  "titulo": "Desmienten supuesta orden de arresto contra Yailin La Más Viral tras rumores",
-  "urls": [
-   "https://eldia.com.do/abogado-de-yailin-desmiente-supuesta-orden-de-arresto-contra-la-artista/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/11/Yailin--1200x675.webp",
-  "huella": "313131212169b9b5"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-11-28T14:23:20+00:00",
-  "tema": "Romeo Santos y Prince Royce anuncian tercer y último concierto en Santiago tras gran demanda",
-  "titulo": "Romeo Santos y Prince Royce anunciaron su tercer concierto en Santiago",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/11/27/romeo-santos-y-prince-royce-anuncian-concierto-en-santiago/3733857",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/romeo-santos-prince-royce-abren-tercera-funcion-santiago-14-febrero_587396.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0a23e678973.r_d.656-354-10118.jpeg",
-  "huella": "0f3b393b3b331323"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-11-28T19:22:23+00:00",
-  "tema": "Melissa Núñez será recibida este domingo por todo lo alto con una gran caravana y celebración en la Plaza España tras representar a la República Dominicana en el Miss Universo",
-  "titulo": "Con caravana y música recibirán a Melissa Núñez este domingo en la Plaza España",
-  "urls": [
-   "https://www.diariolibre.com/revista/cultura/2026/11/28/melissa-nunez-sera-recibida-este-domingo-en-la-plaza-espana/3734260",
-   "https://eldia.com.do/melissa-nunez-sera-recibida-este-domingo-en-rd-con-celebracion-en-la-plaza-espana/",
-   "https://n.com.do/2026/11/28/melissa-nunez-sera-recibida-este-domingo-en-la-plaza-espana-tras-representar-al-pais-en-miss-universo/",
-   "https://elnacional.com.do/fama-y-vida/melissa-nunez-sera-recibida-domingo-plaza-espana_587433.html",
-   "https://elnacional.com.do/fama-y-vida/rivales-corona-amigas-habitacion-historia-melissa-nunez-miss-dinamarca_587429.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/11/Melissa-Nunez-2-1200x675.webp",
-  "huella": "cecf8dcfcfcfcfd7"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-11-29T01:59:18+00:00",
   "tema": "Alejandra Guzmán sufre lesión de cadera en pleno concierto en México y debe abandonar el escenario en camilla",
   "titulo": "Alejandra Guzmán sufre doloroso percance y suspende concierto en México",
@@ -441,5 +396,19 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2026/12/07/joy-huerte-sufre-caida-durante-primer-concierto-sin-jesse-d5b59041-focus-0.1-0.38-1200-675.jpg",
   "huella": "3225159f862b3393"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-08T19:32:38+00:00",
+  "tema": "Karol G encabeza la lista de los 50 mejores álbumes latinos de 2026 según Rolling Stone",
+  "titulo": "Karol G encabeza la lista de los mejores álbumes latinos del año",
+  "urls": [
+   "https://eldia.com.do/karol-g-lidera-la-lista-de-los-50-mejores-albumes-latinos-de-2026-segun-rolling-stone/",
+   "https://noticiassin.com/vida-y-estilo/farandula/2026/12/08/karol-g-lidera-la-lista-de-rolling-stone-de-albumes-latinos-2026-2184816/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/05/18_Es_2p01-1200x675.webp",
+  "huella": "680d032b23324ece"
  }
 ]
