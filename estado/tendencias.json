@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-08T17:35:39+00:00",
+ "actualizado": "2026-12-08T18:30:31+00:00",
  "actuales": [
+  {
+   "tema": "lotería real",
+   "busquedas": 2000,
+   "desde": "2026-12-08T18:30:31+00:00",
+   "noticias": [
+    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
+    "Resultados de las loterías de este lunes 7 de diciembre de 2026",
+    "Resultados de las loterías del domingo 6 de diciembre de 2026"
+   ]
+  },
   {
    "tema": "terremoto",
    "busquedas": 2000,
@@ -17,18 +27,8 @@
    "desde": "2026-12-07T17:39:38+00:00",
    "noticias": [
     "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
-    "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-    "Licensable video: Protestas contra la ultraderecha en Magdeburgo tras lograr su primer Ejecutivo regional desde 1945"
-   ]
-  },
-  {
-   "tema": "nayib bukele",
-   "busquedas": 1000,
-   "desde": "2026-12-06T12:32:29+00:00",
-   "noticias": [
-    "Los espacios que han perdido las bandas haitianas desde la llegada de las tropas de Bukele",
-    "Haitianos sueñan con una nueva vida mientras se intensifican los ataques contra las pandillas",
-    "Soldados de Bukele en Haití lograron avances sin precedentes, pero los expertos advierten sobre lo que puede ocurrir después"
+    "Candidato ultraderechista fracasa en intento de gobernar el estado alemán de Sajonia-Anhalt",
+    "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt"
    ]
   }
  ],
@@ -68,12 +68,6 @@
    "busquedas": 10000,
    "avisada": true,
    "ultima": "2026-12-06T18:33:59+00:00"
-  },
-  "junior lake": {
-   "primera": "2026-12-06T15:15:24+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T17:52:34+00:00"
   },
   "lourdes gurriel jr.": {
    "primera": "2026-12-06T16:15:10+00:00",
@@ -295,7 +289,7 @@
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-07T17:39:38+00:00",
@@ -505,25 +499,25 @@
    "primera": "2026-12-08T15:17:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "tormenta": {
    "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "al gharafa - al-nassr": {
    "primera": "2026-12-08T16:32:00+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "barco": {
    "primera": "2026-12-08T16:32:00+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "warriors": {
    "primera": "2026-12-08T16:32:00+00:00",
@@ -535,13 +529,31 @@
    "primera": "2026-12-08T17:35:39+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
   },
   "terremoto": {
    "primera": "2026-12-08T17:35:39+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T17:35:39+00:00"
+   "ultima": "2026-12-08T18:30:31+00:00"
+  },
+  "miguel cabrera": {
+   "primera": "2026-12-08T18:30:31+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T18:30:31+00:00"
+  },
+  "lotería real": {
+   "primera": "2026-12-08T18:30:31+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-08T18:30:31+00:00"
+  },
+  "real de hoy": {
+   "primera": "2026-12-08T18:30:31+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T18:30:31+00:00"
   }
  }
 }
