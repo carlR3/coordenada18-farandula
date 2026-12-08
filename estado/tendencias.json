@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T02:24:35+00:00",
+ "actualizado": "2026-12-08T03:33:48+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
@@ -7,8 +7,8 @@
    "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
     "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-    "Resultados de la Lotería Nacional en vivo hoy, lunes 7 de diciembre 2026: qué números cayeron en sorteos electrónicos",
-    "Resultados de las loterías de este lunes 7 de diciembre de 2026"
+    "Resultados de las loterías de este lunes 7 de diciembre de 2026",
+    "Resultados de la Lotería Nacional en vivo hoy, lunes 7 de diciembre 2026: qué números cayeron en sorteos electrónicos"
    ]
   },
   {
@@ -22,23 +22,33 @@
    ]
   },
   {
-   "tema": "lidom resultados",
+   "tema": "pelicans - warriors",
+   "busquedas": 2000,
+   "desde": "2026-12-08T00:58:59+00:00",
+   "noticias": [
+    "Stephen Curry targets return as Warriors visit Pelicans",
+    "Steph Curry’s wife Ayesha leaks his injury return status ahead of Warriors game",
+    "NBA Prop Ladders, Escalators for Steph Curry (+390), Mikel Brown (+235) on Monday, Dec. 7"
+   ]
+  },
+  {
+   "tema": "lidom",
    "busquedas": 1000,
-   "desde": "2026-12-08T02:24:35+00:00",
+   "desde": "2026-12-08T03:33:48+00:00",
+   "noticias": [
+    "Gilbert Gómez o cuando ni el standing es blindaje resistente al filo de la podadora",
+    "Gilbert Gómez no estará disponible en Lidom en el presente torneo",
+    "¿Por qué despidieron a Gilbert Gómez, exmánager de los Tigres del Licey? Audo Vicente responde"
+   ]
+  },
+  {
+   "tema": "lidom hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-08T00:58:59+00:00",
    "noticias": [
     "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
     "Licey se refuerza con el Grandes Ligas Lourdes Gurriel Jr.",
     "Tigres contratan al cubano Lourdes Gurriel Jr."
-   ]
-  },
-  {
-   "tema": "uasd",
-   "busquedas": 1000,
-   "desde": "2026-12-06T06:20:23+00:00",
-   "noticias": [
-    "UASD aclara que Edesur no interrumpió el suministro eléctrico durante graduación en San Juan",
-    "Entre fallas eléctricas y quejas por calor, la UASD gradúa a más de 2,000 profesionales en San Juan",
-    "UASD celebra investidura regional en San Juan en el marco de su 30 aniversario"
    ]
   }
  ],
@@ -477,21 +487,21 @@
   },
   "lidom hoy": {
    "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "pelicans - warriors": {
    "primera": "2026-12-08T00:58:59+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "pelota invernal": {
    "primera": "2026-12-08T00:58:59+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "séville – málaga": {
    "primera": "2026-12-08T00:58:59+00:00",
@@ -503,19 +513,19 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "vaguada": {
    "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -527,13 +537,31 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T02:24:35+00:00"
+   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "beisbol invernal": {
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "yaxel lendeborg": {
+   "primera": "2026-12-08T03:33:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T03:33:48+00:00"
+  },
+  "lidom": {
+   "primera": "2026-12-08T03:33:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T03:33:48+00:00"
+  },
+  "donald trump": {
+   "primera": "2026-12-08T03:33:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T03:33:48+00:00"
   }
  }
 }
