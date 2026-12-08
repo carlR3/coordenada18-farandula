@@ -1,40 +1,24 @@
 {
- "actualizado": "2026-12-08T11:50:30+00:00",
+ "actualizado": "2026-12-08T12:58:04+00:00",
  "actuales": [
   {
-   "tema": "lotería nacional",
-   "busquedas": 5000,
-   "desde": "2026-12-08T02:24:35+00:00",
-   "noticias": []
-  },
-  {
-   "tema": "lidom resultados",
+   "tema": "lidom",
    "busquedas": 2000,
-   "desde": "2026-12-08T02:24:35+00:00",
+   "desde": "2026-12-08T03:33:48+00:00",
    "noticias": [
-    "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-    "Gilbert Gómez no estará disponible en Lidom en el presente torneo",
-    "¿Por qué los equipos despiden a los mánagers?"
+    "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
+    "Lidom: doce partidos, dos batallas y cuatro boletos en juego en la fase final de la serie regular",
+    "Pelota invernal sigue hoy con tres juegos"
    ]
   },
   {
-   "tema": "vaguada",
+   "tema": "stephen curry",
    "busquedas": 1000,
-   "desde": "2026-12-08T02:24:35+00:00",
+   "desde": "2026-12-08T12:58:04+00:00",
    "noticias": [
-    "Ocho provincias recibirán impacto de una vaguada que se acerca este martes al país",
-    "Vaguada provocará lluvias en varias provincias este lunes",
-    "Indomet prevé ambiente soleado con chubascos aislados y posibles tronadas en varias provincias"
-   ]
-  },
-  {
-   "tema": "frontera entre haití y la república dominicana",
-   "busquedas": 1000,
-   "desde": "2026-12-08T11:50:30+00:00",
-   "noticias": [
-    "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-    "Saludan iniciativa de Haití para reforzar la seguridad en la frontera con República Dominicana",
-    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón"
+    "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win",
+    "Stephen Curry scores 47 in return to lift Warriors",
+    "Steph Curry scores 47 in return from torn oblique in Warriors win: ‘He’s better than ever’"
    ]
   }
  ],
@@ -75,29 +59,11 @@
    "avisada": true,
    "ultima": "2026-12-08T02:24:35+00:00"
   },
-  "classement fc barcelone – celta vigo": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
-  },
-  "ferretería": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-06T12:32:29+00:00"
-  },
-  "víctor robles": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T12:32:29+00:00"
-  },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-06T16:15:10+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-06T12:32:29+00:00",
@@ -517,13 +483,13 @@
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T11:50:30+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "lidom": {
    "primera": "2026-12-08T03:33:48+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T03:33:48+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "donald trump": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -535,31 +501,49 @@
    "primera": "2026-12-08T04:45:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T11:50:30+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "raptors - hornets": {
    "primera": "2026-12-08T04:45:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T11:50:30+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "bulls - nets": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T11:50:30+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T11:50:30+00:00"
+   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "frontera entre haití y la república dominicana": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T11:50:30+00:00"
+  },
+  "red eléctrica": {
+   "primera": "2026-12-08T12:58:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T12:58:04+00:00"
+  },
+  "delcy rodríguez": {
+   "primera": "2026-12-08T12:58:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T12:58:04+00:00"
+  },
+  "stephen curry": {
+   "primera": "2026-12-08T12:58:04+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T12:58:04+00:00"
   }
  }
 }
