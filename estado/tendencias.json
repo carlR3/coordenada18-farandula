@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T14:12:16+00:00",
+ "actualizado": "2026-12-08T15:17:07+00:00",
  "actuales": [
   {
    "tema": "lidom",
@@ -7,8 +7,8 @@
    "desde": "2026-12-08T03:33:48+00:00",
    "noticias": [
     "Lidom: doce partidos, dos batallas y cuatro boletos en juego en la fase final de la serie regular",
-    "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
-    "Pelota invernal sigue hoy con tres juegos"
+    "Pelota invernal sigue hoy con tres juegos",
+    "Juegos LIDOM hoy 7 de diciembre: horarios y posiciones"
    ]
   },
   {
@@ -17,8 +17,8 @@
    "desde": "2026-12-08T11:50:30+00:00",
    "noticias": [
     "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-    "Saludan iniciativa de Haití para reforzar la seguridad en la frontera con República Dominicana",
-    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón"
+    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón",
+    "Cuatro exmilitares estadounidenses se sumarían a labores de control en la frontera haitiana"
    ]
   },
   {
@@ -26,37 +26,13 @@
    "busquedas": 1000,
    "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
+    "Ocho provincias recibirán impacto de una vaguada que se acerca este martes al país",
     "Vaguada provocará lluvias en varias provincias este lunes",
-    "Vaguada provocará chubascos en sureste",
-    "Vaguada y viento del este provoca aguaceros este domingo"
+    "Indomet prevé ambiente soleado con chubascos aislados y posibles tronadas en varias provincias"
    ]
   }
  ],
  "vistas": {
-  "trail blazers - grizzlies": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
-  },
-  "roberto salvarezza": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
-  },
-  "leidsa loto": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T14:28:56+00:00"
-  },
-  "pistons - celtics": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-06T14:28:56+00:00"
-  },
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
@@ -67,13 +43,7 @@
    "primera": "2026-12-06T12:32:29+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
-  },
-  "wellington cepeda": {
-   "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-06T15:15:24+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "f1": {
    "primera": "2026-12-06T13:44:52+00:00",
@@ -457,7 +427,7 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -487,13 +457,13 @@
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "lidom": {
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "donald trump": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -511,13 +481,13 @@
    "primera": "2026-12-08T04:45:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "bulls - nets": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -529,25 +499,31 @@
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "red eléctrica": {
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "delcy rodríguez": {
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T14:12:16+00:00"
+   "ultima": "2026-12-08T15:17:07+00:00"
   },
   "stephen curry": {
    "primera": "2026-12-08T12:58:04+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T12:58:04+00:00"
+  },
+  "empleado público": {
+   "primera": "2026-12-08T15:17:07+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T15:17:07+00:00"
   }
  }
 }
