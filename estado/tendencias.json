@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-08T21:30:54+00:00",
+ "actualizado": "2026-12-08T22:37:05+00:00",
  "actuales": [
   {
    "tema": "barcelona - manchester city",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-08T19:44:50+00:00",
    "noticias": [
+    "Es la misma historia de siempre",
     "Barcelona - Manchester City hoy, en directo: partido de Champions League | Última hora en el Camp Nou, en vivo",
-    "La tocaron todos los hombres de ataque y Fermín adelantó a Barcelona ante Manchester City",
-    "Marc Bernal regresa a una convocatoria"
+    "La convocatoria oficial del FC Barcelona ante el Manchester City para el partido de la UEFA Champions League"
    ]
   },
   {
-   "tema": "lotería real",
-   "busquedas": 5000,
-   "desde": "2026-12-08T18:30:31+00:00",
+   "tema": "aston villa - psg",
+   "busquedas": 2000,
+   "desde": "2026-12-08T20:34:57+00:00",
    "noticias": [
-    "Comprobar Sorteo Extraordinario del Día de la Constitución de Lotería Nacional hoy, en directo: resultados,...",
-    "Resultado Lotería Nacional hoy, domingo, 06 de diciembre de 2026",
-    "Un primer premio de Lotería Nacional cae en Villarrobledo"
+    "Champions League: Man Utd & Aston Villa both draw as Man City lose at Barca - reaction",
+    "Aston Villa Team News for PSG",
+    "Licensable picture: UEFA Champions League - Aston Villa v Paris St Germain"
    ]
   },
   {
@@ -26,9 +26,19 @@
    "busquedas": 2000,
    "desde": "2026-12-08T19:44:50+00:00",
    "noticias": [
-    "Barcelona v Manchester City: Champions League – live",
     "Barcelona vs Man City LIVE! Champions League lineups, match updates, news, score and analysis",
-    "Barcelona vs Manchester City: UEFA Champions League stats & head-to-head"
+    "Barcelona 2-1 Man City (Dec 8, 2026) Game Analysis",
+    "Barcelona v Manchester City: Champions League – live"
+   ]
+  },
+  {
+   "tema": "champions league",
+   "busquedas": 1000,
+   "desde": "2026-12-08T21:30:54+00:00",
+   "noticias": [
+    "Kompany delivers injury update on Bayern squad ahead of Slavia Prague showdown",
+    "Licensable picture: Fussball International CHL 26/27: FC Bayern Muenchen - Slavia Prag",
+    "Defensive shambles, one Bayern player gets a straight 6! Bayern Munich ratings from Slavia Prague humiliation"
    ]
   }
  ],
@@ -45,23 +55,11 @@
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
   },
-  "tottenham - arsenal": {
-   "primera": "2026-12-06T17:02:24+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
-  },
   "classement ath. bilbao – real madrid": {
    "primera": "2026-12-06T17:52:34+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-06T22:58:50+00:00"
-  },
-  "laliga": {
-   "primera": "2026-12-06T18:33:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "atlético madrid - real betis": {
    "primera": "2026-12-06T19:35:36+00:00",
@@ -98,12 +96,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-06T22:58:50+00:00"
-  },
-  "atletico madrid": {
-   "primera": "2026-12-06T22:14:42+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-06T22:14:42+00:00"
   },
   "lotería leidsa": {
    "primera": "2026-12-06T22:14:42+00:00",
@@ -515,15 +507,15 @@
   },
   "barcelona - manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "barcelone – manchester city": {
    "primera": "2026-12-08T19:44:50+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "al gharafa – al-nassr fc": {
    "primera": "2026-12-08T19:44:50+00:00",
@@ -533,33 +525,51 @@
   },
   "aston villa - psg": {
    "primera": "2026-12-08T20:34:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "aston villa – paris-sg": {
    "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "abogado": {
    "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "uefa champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
   },
   "champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T22:37:05+00:00"
+  },
+  "trevor bauer": {
+   "primera": "2026-12-08T22:37:05+00:00",
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-08T22:37:05+00:00"
+  },
+  "classement fc barcelone – manchester city": {
+   "primera": "2026-12-08T22:37:05+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T22:37:05+00:00"
+  },
+  "champions": {
+   "primera": "2026-12-08T22:37:05+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T22:37:05+00:00"
   }
  }
 }
