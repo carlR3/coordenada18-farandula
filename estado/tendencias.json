@@ -1,24 +1,34 @@
 {
- "actualizado": "2026-12-08T00:06:04+00:00",
+ "actualizado": "2026-12-08T00:58:59+00:00",
  "actuales": [
+  {
+   "tema": "pelota invernal",
+   "busquedas": 2000,
+   "desde": "2026-12-08T00:58:59+00:00",
+   "noticias": [
+    "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
+    "Juegos LIDOM hoy 7 de diciembre: horarios y posiciones",
+    "Sin margen de error: Las Águilas y los Toros se juegan su último aliento en el tramo final"
+   ]
+  },
   {
    "tema": "uasd",
    "busquedas": 1000,
    "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
     "UASD inaugura un subcentro en Punta Cana para ampliar el acceso a la educación superior",
-    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar acceso a la educación universitaria",
-    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar oportunidades educativas"
+    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar oportunidades educativas",
+    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar acceso a la educación universitaria"
    ]
   },
   {
-   "tema": "emmanuel clase",
+   "tema": "frontera",
    "busquedas": 1000,
    "desde": "2026-12-07T22:08:26+00:00",
    "noticias": [
-    "Emmanuel Clase declarado culpable de cuatro delitos; Luis Ortiz, uno",
-    "Emmanuel Clase y Luis Ortiz, declarados culpables en caso de apuestas",
-    "Declaran culpables a los lanzadores dominicanos Emmanuel Clase y Luis Ortiz en una conspiración vinculada a las apuestas"
+    "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
+    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón",
+    "Haití anuncia que inicia pruebas de vigilancia en la frontera con RD"
    ]
   }
  ],
@@ -57,7 +67,7 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -403,9 +413,9 @@
   },
   "frontera": {
    "primera": "2026-12-07T22:08:26+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "guido gómez": {
    "primera": "2026-12-07T22:08:26+00:00",
@@ -423,19 +433,19 @@
    "primera": "2026-12-07T23:13:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "tribunal de justicia": {
    "primera": "2026-12-07T23:13:39+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "pacers - heat": {
    "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "posiciones de sevilla fc contra málaga cf": {
    "primera": "2026-12-08T00:06:04+00:00",
@@ -447,13 +457,37 @@
    "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
+   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "gadi eisenkot": {
    "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-08T00:06:04+00:00"
+  },
+  "lidom hoy": {
+   "primera": "2026-12-08T00:58:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T00:58:59+00:00"
+  },
+  "pelicans - warriors": {
+   "primera": "2026-12-08T00:58:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T00:58:59+00:00"
+  },
+  "pelota invernal": {
+   "primera": "2026-12-08T00:58:59+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-08T00:58:59+00:00"
+  },
+  "séville – málaga": {
+   "primera": "2026-12-08T00:58:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-08T00:58:59+00:00"
   }
  }
 }
