@@ -1,9 +1,19 @@
 {
- "actualizado": "2026-12-08T00:58:59+00:00",
+ "actualizado": "2026-12-08T02:24:35+00:00",
  "actuales": [
   {
+   "tema": "lotería nacional",
+   "busquedas": 5000,
+   "desde": "2026-12-08T02:24:35+00:00",
+   "noticias": [
+    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
+    "Resultados de la Lotería Nacional en vivo hoy, lunes 7 de diciembre 2026: qué números cayeron en sorteos electrónicos",
+    "Resultados de las loterías de este lunes 7 de diciembre de 2026"
+   ]
+  },
+  {
    "tema": "pelota invernal",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "desde": "2026-12-08T00:58:59+00:00",
    "noticias": [
     "Trece juegos para definir el destino de los seis equipos en la pelota dominicana",
@@ -12,23 +22,23 @@
    ]
   },
   {
+   "tema": "lidom resultados",
+   "busquedas": 1000,
+   "desde": "2026-12-08T02:24:35+00:00",
+   "noticias": [
+    "El jardinero Lourdes Gurriel Jr. se integra como refuerzo de los Tigres del Licey",
+    "Licey se refuerza con el Grandes Ligas Lourdes Gurriel Jr.",
+    "Tigres contratan al cubano Lourdes Gurriel Jr."
+   ]
+  },
+  {
    "tema": "uasd",
    "busquedas": 1000,
    "desde": "2026-12-06T06:20:23+00:00",
    "noticias": [
-    "UASD inaugura un subcentro en Punta Cana para ampliar el acceso a la educación superior",
-    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar oportunidades educativas",
-    "UASD inaugura oficinas de su Subcentro en Punta Cana para ampliar acceso a la educación universitaria"
-   ]
-  },
-  {
-   "tema": "frontera",
-   "busquedas": 1000,
-   "desde": "2026-12-07T22:08:26+00:00",
-   "noticias": [
-    "Haití inicia operaciones para asegurar la frontera con RD y amplía ofensiva contra pandillas",
-    "Militares de EE.UU. estarían apoyando seguridad de la Aduana haitiana frente a Dajabón",
-    "Haití anuncia que inicia pruebas de vigilancia en la frontera con RD"
+    "UASD aclara que Edesur no interrumpió el suministro eléctrico durante graduación en San Juan",
+    "Entre fallas eléctricas y quejas por calor, la UASD gradúa a más de 2,000 profesionales en San Juan",
+    "UASD celebra investidura regional en San Juan en el marco de su 30 aniversario"
    ]
   }
  ],
@@ -67,7 +77,7 @@
    "primera": "2026-12-06T06:20:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-08T00:58:59+00:00"
+   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "classement fc barcelone – celta vigo": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -443,9 +453,9 @@
   },
   "pacers - heat": {
    "primera": "2026-12-08T00:06:04+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
+   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "posiciones de sevilla fc contra málaga cf": {
    "primera": "2026-12-08T00:06:04+00:00",
@@ -473,21 +483,57 @@
   },
   "pelicans - warriors": {
    "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "pelota invernal": {
    "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T00:58:59+00:00"
+   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "séville – málaga": {
    "primera": "2026-12-08T00:58:59+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-08T00:58:59+00:00"
+  },
+  "aterrizaje de emergencia": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "vaguada": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "lotería nacional": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "lidom resultados": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "huevo": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T02:24:35+00:00"
+  },
+  "beisbol invernal": {
+   "primera": "2026-12-08T02:24:35+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-08T02:24:35+00:00"
   }
  }
 }
