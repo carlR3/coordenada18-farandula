@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-08T23:39:33+00:00",
+ "actualizado": "2026-12-09T00:37:22+00:00",
  "actuales": [
   {
-   "tema": "licey hoy",
-   "busquedas": 1000,
+   "tema": "posiciones de fc barcelona contra manchester city",
+   "busquedas": 5000,
    "desde": "2026-12-08T23:39:33+00:00",
    "noticias": [
-    "Luis “Pipe” Urueta vuelve como manager del Licey por el resto de la campaña",
-    "LIDOM: Licey necesita más que un cambio de dirigente para clasificar a playoffs",
-    "¿Por qué los equipos despiden a los mánagers?"
+    "Barcelona vs Manchester City: UEFA Champions League stats & head-to-head",
+    "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+    "Barcelona 2-1 Man City (Dec 8, 2026) Game Analysis"
    ]
   },
   {
    "tema": "abogado",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-08T21:30:54+00:00",
    "noticias": [
     "Buscan a abogado desaparecido desde el 15 de noviembre; su vehículo fue hallado en el malecón",
-    "Piden al Presidente disponer de tecnología para dar con abogado desaparecido",
-    "Gabriel José Galván Peral archivos"
-   ]
-  },
-  {
-   "tema": "aston villa - psg",
-   "busquedas": 1000,
-   "desde": "2026-12-08T20:34:57+00:00",
-   "noticias": [
-    "Aston Villa 1-1 PSG: Willian Pacho scores late to earn holders draw",
-    "Unai Emery ‘confused’ by Aston Villa’s inconsistency after Paris St Germain draw",
-    "Goretzka Puts Aston Villa Ahead of PSG"
+    "Buscan a hombre desaparecido desde noviembre en la urbanización Real",
+    "Piden al Presidente disponer de tecnología para dar con abogado desaparecido"
    ]
   }
  ],
@@ -62,12 +52,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-07T00:55:23+00:00"
-  },
-  "comunicador miguel mercedes": {
-   "primera": "2026-12-06T21:19:29+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-07T00:26:32+00:00"
   },
   "classement atlético madrid – real betis balompié": {
    "primera": "2026-12-06T22:58:50+00:00",
@@ -493,13 +477,13 @@
    "primera": "2026-12-08T21:30:54+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "abogado": {
    "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "uefa champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
@@ -517,13 +501,13 @@
    "primera": "2026-12-08T22:37:05+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "classement fc barcelone – manchester city": {
    "primera": "2026-12-08T22:37:05+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "champions": {
    "primera": "2026-12-08T22:37:05+00:00",
@@ -533,27 +517,39 @@
   },
   "licey hoy": {
    "primera": "2026-12-08T23:39:33+00:00",
-   "busquedas": 1000,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "posiciones de fc barcelona contra manchester city": {
    "primera": "2026-12-08T23:39:33+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "barcelona vs. manchester city": {
    "primera": "2026-12-08T23:39:33+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "ligue des champions": {
    "primera": "2026-12-08T23:39:33+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-09T00:37:22+00:00"
+  },
+  "hawks - celtics": {
+   "primera": "2026-12-09T00:37:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T00:37:22+00:00"
+  },
+  "sito miñanco": {
+   "primera": "2026-12-09T00:37:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T00:37:22+00:00"
   }
  }
 }
