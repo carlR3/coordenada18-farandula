@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-09T18:42:13+00:00",
+ "actualizado": "2026-12-09T19:50:54+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 5000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "El Sorteo Mayor de la Lotería Nacional del 8 de diciembre: resultados y números ganadores",
-    "Resultados de la Lotería Nacional Hoy 8 de Diciembre 2026: Ganadores del Sorteo Mayor 4039",
-    "Cae por cuarta ocasión premio de la Lotería en Coatzacoalcos"
+    "¡LOTERÍA AL HILO!",
+    "A través del Sorteo Mayor, Secretaría de las Mujeres y Lotería Nacional llevan a todo el país mensaje contra las violencias de género",
+    "Resultados de la Lotería Nacional en vivo hoy, martes 8 de diciembre 2026: qué números cayeron en Sorteo Mayor 4039 y otros sorteos electrónicos"
+   ]
+  },
+  {
+   "tema": "real betis - como",
+   "busquedas": 2000,
+   "desde": "2026-12-09T17:39:11+00:00",
+   "noticias": [
+    "Betis - Como, en directo: Champions League, en vivo hoy",
+    "Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\"",
+    "Betis - Como en directo | Última hora de Champions League en vivo hoy"
    ]
   }
  ],
@@ -317,7 +327,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -461,7 +471,7 @@
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "cáncer": {
    "primera": "2026-12-09T12:23:24+00:00",
@@ -491,37 +501,49 @@
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "festival presidente": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "narcotráfico": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "yeni berenice reynoso": {
    "primera": "2026-12-09T16:04:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "real betis - como": {
    "primera": "2026-12-09T17:39:11+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
   },
   "salario": {
    "primera": "2026-12-09T18:42:13+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-09T19:50:54+00:00"
+  },
+  "psv - atlético madrid": {
+   "primera": "2026-12-09T19:50:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T18:42:13+00:00"
+   "ultima": "2026-12-09T19:50:54+00:00"
+  },
+  "arsenal - real madrid": {
+   "primera": "2026-12-09T19:50:54+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-09T19:50:54+00:00"
   }
  }
 }
