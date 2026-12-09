@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-09T17:39:11+00:00",
- "actuales": [],
+ "actualizado": "2026-12-09T18:42:13+00:00",
+ "actuales": [
+  {
+   "tema": "lotería real",
+   "busquedas": 5000,
+   "desde": "2026-12-08T18:30:31+00:00",
+   "noticias": [
+    "El Sorteo Mayor de la Lotería Nacional del 8 de diciembre: resultados y números ganadores",
+    "Resultados de la Lotería Nacional Hoy 8 de Diciembre 2026: Ganadores del Sorteo Mayor 4039",
+    "Cae por cuarta ocasión premio de la Lotería en Coatzacoalcos"
+   ]
+  }
+ ],
  "vistas": {
   "uasd": {
    "primera": "2026-12-06T06:20:23+00:00",
@@ -13,24 +24,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
-  },
-  "rosario central - boca juniors": {
-   "primera": "2026-12-07T02:18:08+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T18:38:11+00:00"
-  },
-  "timberwolves - clippers": {
-   "primera": "2026-12-07T02:18:08+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T17:39:38+00:00"
-  },
-  "nuggets - kings": {
-   "primera": "2026-12-07T03:34:26+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T18:38:11+00:00"
   },
   "partido de la liberación dominicana": {
    "primera": "2026-12-07T15:37:00+00:00",
@@ -324,7 +317,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-08T21:30:54+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -468,19 +461,19 @@
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "cáncer": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "haití": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "x": {
    "primera": "2026-12-09T12:23:24+00:00",
@@ -496,33 +489,39 @@
   },
   "kim basinger": {
    "primera": "2026-12-09T16:04:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "festival presidente": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "narcotráfico": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "yeni berenice reynoso": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   },
   "real betis - como": {
    "primera": "2026-12-09T17:39:11+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-09T18:42:13+00:00"
+  },
+  "salario": {
+   "primera": "2026-12-09T18:42:13+00:00",
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
+   "ultima": "2026-12-09T18:42:13+00:00"
   }
  }
 }
