@@ -2,35 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-11-29T01:59:18+00:00",
-  "tema": "Alejandra Guzmán sufre lesión de cadera en pleno concierto en México y debe abandonar el escenario en camilla",
-  "titulo": "Alejandra Guzmán sufre doloroso percance y suspende concierto en México",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/alejandra-guzman-suspende-concierto-lesion-cadera-equipo-informa-sobre-salud_587446.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/09/20/6ab00189c62e7.jpeg",
-  "huella": "3f2d4b17151213de"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-11-29T14:25:17+00:00",
-  "tema": "Fallece a los 85 años Mike Love, cofundador y legendario vocalista de The Beach Boys",
-  "titulo": "Muere a los 85 años Mike Love, legendario cofundador de The Beach Boys",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/11/29/muerte-de-mike-love-miembro-de-the-beach-boys/3734657",
-   "https://www.tmz.com/2026/11/28/mike-love-dead/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/11/29/muerte-de-mike-love-miembro-de-the-beach-boys-7354ef70-focus-0-0-1200-675.jpg",
-  "huella": "e5646008242c295b"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-11-30T02:03:05+00:00",
   "tema": "El príncipe Harry y el rey Carlos III sostienen una reunión secreta en Reino Unido sin Meghan Markle",
@@ -424,5 +395,20 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2026/12/08/premios-soberano-nuevos-presentadores-de-la-alfombra-roja-6f79055e-focus-min0.02-min0.19-1200-675.jpg",
   "huella": "dd565cc6a6a4b810"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-09T15:13:11+00:00",
+  "tema": "Bad Bunny arremete públicamente contra el gobierno de Estados Unidos y la Casa Blanca",
+  "titulo": "Bad Bunny no se guardó nada y criticó al gobierno de Estados Unidos",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/08/bad-bunny-critica-a-la-casa-blanca-como-un-show-de-comedia/3743864",
+   "https://eldia.com.do/bad-bunny-la-casa-blanca-actua-como-un-show-de-comedia-y-el-mundo-se-rie-de-ellos/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/OBJ_20260717T200235S0009I_1_1_1_47_7_8-1200x675.webp",
+  "huella": "64dcdaaa2d4f6f6d"
  }
 ]
