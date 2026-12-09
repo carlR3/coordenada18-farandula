@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-09T12:23:24+00:00",
+ "actualizado": "2026-12-09T14:16:45+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
    "busquedas": 5000,
    "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
-    "Resultados de la Lotería Nacional, Sorteo Mayor 4039: premio mayor y números ganadores de este martes 8 de diciembre",
+    "Resultados Lotería Nacional Sorteo Mayor 4039: Números ganadores del martes 8 de diciembre 2026",
     "Lotería Nacional visibiliza la lucha contra la violencia de género con billetes conmemorativos",
-    "Cae premio de 7 millones de pesos de la Lotería Nacional en Veracruz; en este lugar se vendió el billete ga..."
+    "Cae en Coatzacoalcos, Veracruz Premio de 21MDP de la Lotería Nacional"
+   ]
+  },
+  {
+   "tema": "grizzlies - spurs",
+   "busquedas": 1000,
+   "desde": "2026-12-09T03:57:19+00:00",
+   "noticias": [
+    "Licensable picture: Grizzlies' Zach Edey (14) high fives Grizzlies' Cedric Coward (23) as he waits to be introduced in the starting lineup before",
+    "Tuomas Iisalo on Victor Wembanyama: He has the runway to be the best player ever",
+    "When he comes out and he's scoring the ball like that, …"
    ]
   },
   {
@@ -16,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-09T00:37:22+00:00",
    "noticias": [
-    "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
-    "Jayson Tatum sinks it from the logo at the buzzer",
-    "Dyson Daniels' double-double can't save Hawks' NBA Cup run"
+    "Jayson Tatum respects the Cup",
+    "Jayson Tatum leads Celtics to victory Tuesday night",
+    "'He made it look like light work' - Chiney on Tatum leading Boston to NBA Cup Finals"
    ]
   }
  ],
@@ -52,12 +62,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-07T15:37:00+00:00"
-  },
-  "boca": {
-   "primera": "2026-12-07T02:18:08+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T12:54:13+00:00"
   },
   "rosario central - boca juniors": {
    "primera": "2026-12-07T02:18:08+00:00",
@@ -100,12 +104,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-07T16:39:48+00:00"
-  },
-  "dolar hoy": {
-   "primera": "2026-12-07T12:54:13+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-07T12:54:13+00:00"
   },
   "partido de la liberación dominicana": {
    "primera": "2026-12-07T15:37:00+00:00",
@@ -261,7 +259,7 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -501,7 +499,7 @@
    "primera": "2026-12-09T00:37:22+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "sito miñanco": {
    "primera": "2026-12-09T00:37:22+00:00",
@@ -513,7 +511,7 @@
    "primera": "2026-12-09T01:08:15+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-09T01:08:15+00:00",
@@ -531,43 +529,43 @@
    "primera": "2026-12-09T02:27:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "grizzlies - spurs": {
    "primera": "2026-12-09T03:57:19+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "météo": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "cáncer": {
    "primera": "2026-12-09T12:23:24+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "haití": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "x": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "vuelo": {
    "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T12:23:24+00:00"
+   "ultima": "2026-12-09T14:16:45+00:00"
   }
  }
 }
