@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:50:54+00:00",
+ "actualizado": "2026-12-09T20:57:22+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -16,9 +16,19 @@
    "busquedas": 2000,
    "desde": "2026-12-09T17:39:11+00:00",
    "noticias": [
-    "Betis - Como, en directo: Champions League, en vivo hoy",
-    "Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\"",
-    "Betis - Como en directo | Última hora de Champions League en vivo hoy"
+    "Betis 0-0 Como: resumen y resultado",
+    "VIDEO: resumen de Betis vs. Como por la Champions League",
+    "0-0. Sopor en La Cartuja para un empate que contenta a Betis y Como"
+   ]
+  },
+  {
+   "tema": "kim basinger",
+   "busquedas": 1000,
+   "desde": "2026-12-09T16:04:57+00:00",
+   "noticias": [
+    "The 1986 role Kim Basinger hated every second of",
+    "Kim Basinger Was The Ultimate '80s Bombshell — Now She's A Glamorous Grandma Of Two At 73",
+    "Inside Kim Basinger's reclusive life in Woodland Hills"
    ]
   }
  ],
@@ -327,7 +337,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -499,15 +509,15 @@
   },
   "kim basinger": {
    "primera": "2026-12-09T16:04:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "festival presidente": {
    "primera": "2026-12-09T16:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "narcotráfico": {
    "primera": "2026-12-09T16:04:57+00:00",
@@ -525,25 +535,43 @@
    "primera": "2026-12-09T17:39:11+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "salario": {
    "primera": "2026-12-09T18:42:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "psv - atlético madrid": {
    "primera": "2026-12-09T19:50:54+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "arsenal - real madrid": {
    "primera": "2026-12-09T19:50:54+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-09T20:57:22+00:00"
+  },
+  "arsenal contra real madrid": {
+   "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-09T19:50:54+00:00"
+   "ultima": "2026-12-09T20:57:22+00:00"
+  },
+  "psv eindhoven – atlético madrid": {
+   "primera": "2026-12-09T20:57:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T20:57:22+00:00"
+  },
+  "anthony davis": {
+   "primera": "2026-12-09T20:57:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T20:57:22+00:00"
   }
  }
 }
