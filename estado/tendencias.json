@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-09T20:57:22+00:00",
+ "actualizado": "2026-12-09T21:59:09+00:00",
  "actuales": [
+  {
+   "tema": "arsenal - real madrid",
+   "busquedas": 10000,
+   "desde": "2026-12-09T19:50:54+00:00",
+   "noticias": [
+    "Arsenal vs Real Madrid: UEFA Champions League stats & head-to-head",
+    "Champions League LIVE: Arsenal vs Real Madrid & Liverpool vs Porto - scores, team news, commentary & updates",
+    "Kylian Mbappe toys with Ezri Konsa, scores off world-class dribble in Arsenal vs Real Madrid"
+   ]
+  },
   {
    "tema": "lotería real",
    "busquedas": 5000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "¡LOTERÍA AL HILO!",
     "A través del Sorteo Mayor, Secretaría de las Mujeres y Lotería Nacional llevan a todo el país mensaje contra las violencias de género",
-    "Resultados de la Lotería Nacional en vivo hoy, martes 8 de diciembre 2026: qué números cayeron en Sorteo Mayor 4039 y otros sorteos electrónicos"
-   ]
-  },
-  {
-   "tema": "real betis - como",
-   "busquedas": 2000,
-   "desde": "2026-12-09T17:39:11+00:00",
-   "noticias": [
-    "Betis 0-0 Como: resumen y resultado",
-    "VIDEO: resumen de Betis vs. Como por la Champions League",
-    "0-0. Sopor en La Cartuja para un empate que contenta a Betis y Como"
-   ]
-  },
-  {
-   "tema": "kim basinger",
-   "busquedas": 1000,
-   "desde": "2026-12-09T16:04:57+00:00",
-   "noticias": [
-    "The 1986 role Kim Basinger hated every second of",
-    "Kim Basinger Was The Ultimate '80s Bombshell — Now She's A Glamorous Grandma Of Two At 73",
-    "Inside Kim Basinger's reclusive life in Woodland Hills"
+    "Resultados de la Lotería Nacional en vivo hoy, martes 8 de diciembre 2026: qué números cayeron en Sorteo Mayor 4039 y otros sorteos electrónicos",
+    "Cae por cuarta ocasión premio mayor de Lotería Nacional en Coatzacoalcos"
    ]
   }
  ],
@@ -45,29 +35,11 @@
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
   },
-  "partido de la liberación dominicana": {
-   "primera": "2026-12-07T15:37:00+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
-  },
   "seguridad nacional": {
    "primera": "2026-12-07T16:39:48+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-07T22:08:26+00:00"
-  },
-  "lockheed martin f-16 fighting falcon": {
-   "primera": "2026-12-07T16:39:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
-  },
-  "dinero": {
-   "primera": "2026-12-07T16:39:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T21:03:32+00:00"
   },
   "la suerte": {
    "primera": "2026-12-07T17:39:38+00:00",
@@ -337,7 +309,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -431,9 +403,9 @@
   },
   "ligue des champions": {
    "primera": "2026-12-08T23:39:33+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T00:37:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "hawks - celtics": {
    "primera": "2026-12-09T00:37:22+00:00",
@@ -541,19 +513,19 @@
    "primera": "2026-12-09T18:42:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "psv - atlético madrid": {
    "primera": "2026-12-09T19:50:54+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "arsenal - real madrid": {
    "primera": "2026-12-09T19:50:54+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "arsenal contra real madrid": {
    "primera": "2026-12-09T20:57:22+00:00",
@@ -565,13 +537,31 @@
    "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
   },
   "anthony davis": {
    "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T20:57:22+00:00"
+   "ultima": "2026-12-09T21:59:09+00:00"
+  },
+  "dortmund - inter": {
+   "primera": "2026-12-09T21:59:09+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-09T21:59:09+00:00"
+  },
+  "liverpool - porto": {
+   "primera": "2026-12-09T21:59:09+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-09T21:59:09+00:00"
+  },
+  "real madrid": {
+   "primera": "2026-12-09T21:59:09+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-09T21:59:09+00:00"
   }
  }
 }
