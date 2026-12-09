@@ -410,5 +410,19 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/05/18_Es_2p01-1200x675.webp",
   "huella": "680d032b23324ece"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-09T02:02:55+00:00",
+  "tema": "Jessica Pereira y Francisco Sanchís son confirmados como los presentadores de la alfombra roja de Premios Soberano",
+  "titulo": "Jessica Pereira y Francisco Sanchís conducirán la alfombra del Soberano 2027",
+  "urls": [
+   "https://www.diariolibre.com/revista/cultura/2026/12/08/premios-soberano-nuevos-presentadores-de-la-alfombra-roja/3743651"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/08/premios-soberano-nuevos-presentadores-de-la-alfombra-roja-6f79055e-focus-min0.02-min0.19-1200-675.jpg",
+  "huella": "dd565cc6a6a4b810"
  }
 ]
