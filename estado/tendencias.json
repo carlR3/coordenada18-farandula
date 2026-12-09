@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T02:27:57+00:00",
+ "actualizado": "2026-12-09T03:57:19+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
@@ -8,7 +8,17 @@
    "noticias": [
     "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
     "Resultados de las principales loterías de este martes 08 de diciembre de 2026",
-    "Resultados de las loterías del domingo 6 de diciembre de 2026"
+    "Resultados de la lotería de hoy martes 08/12/26"
+   ]
+  },
+  {
+   "tema": "hawks - celtics",
+   "busquedas": 1000,
+   "desde": "2026-12-09T00:37:22+00:00",
+   "noticias": [
+    "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
+    "NBA Cup winners and losers: Jayson Tatum, Payton Pritchard shine as Celtics advance to final",
+    "Licensable picture: NBA: Boston Celtics at Atlanta Hawks"
    ]
   }
  ],
@@ -257,7 +267,7 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -455,13 +465,13 @@
    "primera": "2026-12-08T22:37:05+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "classement fc barcelone – manchester city": {
    "primera": "2026-12-08T22:37:05+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "champions": {
    "primera": "2026-12-08T22:37:05+00:00",
@@ -473,7 +483,7 @@
    "primera": "2026-12-08T23:39:33+00:00",
    "busquedas": 100,
    "avisada": true,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "posiciones de fc barcelona contra manchester city": {
    "primera": "2026-12-08T23:39:33+00:00",
@@ -497,25 +507,25 @@
    "primera": "2026-12-09T00:37:22+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "sito miñanco": {
    "primera": "2026-12-09T00:37:22+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "ministerio de educación": {
    "primera": "2026-12-09T01:08:15+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-09T01:08:15+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "barca vs": {
    "primera": "2026-12-09T01:08:15+00:00",
@@ -525,9 +535,15 @@
   },
   "toros del este": {
    "primera": "2026-12-09T02:27:57+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
+   "ultima": "2026-12-09T03:57:19+00:00"
+  },
+  "grizzlies - spurs": {
+   "primera": "2026-12-09T03:57:19+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-09T03:57:19+00:00"
   }
  }
 }
