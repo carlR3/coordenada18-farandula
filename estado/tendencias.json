@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-09T03:57:19+00:00",
+ "actualizado": "2026-12-09T12:23:24+00:00",
  "actuales": [
   {
    "tema": "lotería nacional",
    "busquedas": 5000,
    "desde": "2026-12-08T02:24:35+00:00",
    "noticias": [
-    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-    "Resultados de las principales loterías de este martes 08 de diciembre de 2026",
-    "Resultados de la lotería de hoy martes 08/12/26"
+    "Resultados de la Lotería Nacional, Sorteo Mayor 4039: premio mayor y números ganadores de este martes 8 de diciembre",
+    "Lotería Nacional visibiliza la lucha contra la violencia de género con billetes conmemorativos",
+    "Cae premio de 7 millones de pesos de la Lotería Nacional en Veracruz; en este lugar se vendió el billete ga..."
    ]
   },
   {
@@ -17,8 +17,8 @@
    "desde": "2026-12-09T00:37:22+00:00",
    "noticias": [
     "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
-    "NBA Cup winners and losers: Jayson Tatum, Payton Pritchard shine as Celtics advance to final",
-    "Licensable picture: NBA: Boston Celtics at Atlanta Hawks"
+    "Jayson Tatum sinks it from the logo at the buzzer",
+    "Dyson Daniels' double-double can't save Hawks' NBA Cup run"
    ]
   }
  ],
@@ -34,12 +34,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
-  },
-  "classement atlético madrid – real betis balompié": {
-   "primera": "2026-12-06T22:58:50+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-07T04:53:42+00:00"
   },
   "knicks - wizards": {
    "primera": "2026-12-06T23:38:23+00:00",
@@ -267,7 +261,7 @@
    "primera": "2026-12-08T02:24:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T03:57:19+00:00"
+   "ultima": "2026-12-09T12:23:24+00:00"
   },
   "lidom resultados": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -507,7 +501,7 @@
    "primera": "2026-12-09T00:37:22+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-09T03:57:19+00:00"
+   "ultima": "2026-12-09T12:23:24+00:00"
   },
   "sito miñanco": {
    "primera": "2026-12-09T00:37:22+00:00",
@@ -519,7 +513,7 @@
    "primera": "2026-12-09T01:08:15+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
+   "ultima": "2026-12-09T12:23:24+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-09T01:08:15+00:00",
@@ -535,15 +529,45 @@
   },
   "toros del este": {
    "primera": "2026-12-09T02:27:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
+   "ultima": "2026-12-09T12:23:24+00:00"
   },
   "grizzlies - spurs": {
    "primera": "2026-12-09T03:57:19+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-09T12:23:24+00:00"
+  },
+  "météo": {
+   "primera": "2026-12-09T12:23:24+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T12:23:24+00:00"
+  },
+  "cáncer": {
+   "primera": "2026-12-09T12:23:24+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-09T12:23:24+00:00"
+  },
+  "haití": {
+   "primera": "2026-12-09T12:23:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
+   "ultima": "2026-12-09T12:23:24+00:00"
+  },
+  "x": {
+   "primera": "2026-12-09T12:23:24+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-09T12:23:24+00:00"
+  },
+  "vuelo": {
+   "primera": "2026-12-09T12:23:24+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-09T12:23:24+00:00"
   }
  }
 }
