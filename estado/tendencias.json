@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-10T22:56:23+00:00",
+ "actualizado": "2026-12-10T23:59:36+00:00",
  "actuales": [
   {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
+   "tema": "festival presidente 2026",
+   "busquedas": 1000,
+   "desde": "2026-12-10T18:57:30+00:00",
    "noticias": [
-    "Resultados de las principales loterías de este martes 08 de diciembre de 2026",
-    "Resultados de la lotería de hoy martes 08/12/26",
-    "Resultados de las loterías del domingo 6 de diciembre de 2026"
+    "Gobierno reduce jornada laboral de instituciones del Estado por Festival Presidente",
+    "MAP reduce la jornada laboral este viernes por actividades del Festival Presidente",
+    "Horario de empleados públicos este viernes hasta 2 de la tarde"
    ]
   }
  ],
@@ -30,12 +30,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-10T22:56:23+00:00"
-  },
-  "aston villa - psg": {
-   "primera": "2026-12-08T20:34:57+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T23:39:33+00:00"
   },
   "aston villa – paris-sg": {
    "primera": "2026-12-08T21:30:54+00:00",
@@ -353,19 +347,19 @@
    "primera": "2026-12-10T18:57:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "marsella - celta de vigo": {
    "primera": "2026-12-10T18:57:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "festival presidente 2026": {
    "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "gasolina": {
    "primera": "2026-12-10T18:57:30+00:00",
@@ -383,13 +377,13 @@
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "milan - sunderland afc": {
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "real sociedad - sport clube união torreense": {
    "primera": "2026-12-10T21:43:48+00:00",
@@ -401,7 +395,7 @@
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "loteria real": {
    "primera": "2026-12-10T21:43:48+00:00",
@@ -411,15 +405,27 @@
   },
   "república dominicana": {
    "primera": "2026-12-10T22:56:23+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "powerball": {
    "primera": "2026-12-10T22:56:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T23:59:36+00:00"
+  },
+  "miguel mejía": {
+   "primera": "2026-12-10T23:59:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "ultima": "2026-12-10T23:59:36+00:00"
+  },
+  "posiciones de real sociedad contra torreense": {
+   "primera": "2026-12-10T23:59:36+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-10T23:59:36+00:00"
   }
  }
 }
