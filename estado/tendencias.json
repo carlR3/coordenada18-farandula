@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-09T23:07:10+00:00",
+ "actualizado": "2026-12-10T00:15:01+00:00",
  "actuales": [
-  {
-   "tema": "arsenal - real madrid",
-   "busquedas": 10000,
-   "desde": "2026-12-09T19:50:54+00:00",
-   "noticias": [
-    "Mbappé takes a Champions League record from Messi with hot start for Real Madrid at Arsenal",
-    "Mikel Arteta reaction: What did Arsenal boss say after home loss to Real Madrid?",
-    "CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League"
-   ]
-  },
   {
    "tema": "posiciones de arsenal contra real madrid",
    "busquedas": 5000,
    "desde": "2026-12-09T23:07:10+00:00",
    "noticias": [
     "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
-    "VIDEO: resumen de Arsenal vs. Real Madrid por Champions League",
-    "El Real Madrid se exhibe ante el Arsenal en la Liga de Campeones"
+    "Por primera vez con este formato, Real Madrid clasificó directo a octavos de la Champions League",
+    "Real Madrid vence Arsenal con doblete de Mbappe y Porto fulmina a Liverpool"
    ]
   },
   {
@@ -45,59 +35,17 @@
    "avisada": true,
    "ultima": "2026-12-08T17:35:39+00:00"
   },
-  "la suerte": {
-   "primera": "2026-12-07T17:39:38+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
-  },
   "la primera": {
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T20:34:57+00:00"
   },
-  "haivanjoe ng cortiñas": {
-   "primera": "2026-12-07T17:39:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
-  },
-  "real": {
-   "primera": "2026-12-07T18:38:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
-  },
-  "político": {
-   "primera": "2026-12-07T20:09:27+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
-  },
-  "darío agrazal": {
-   "primera": "2026-12-07T20:09:27+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-07T23:13:39+00:00"
-  },
   "frontera": {
    "primera": "2026-12-07T22:08:26+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T00:58:59+00:00"
-  },
-  "guido gómez": {
-   "primera": "2026-12-07T22:08:26+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
-  },
-  "emmanuel clase": {
-   "primera": "2026-12-07T22:08:26+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "dólar estadounidense": {
    "primera": "2026-12-07T23:13:39+00:00",
@@ -117,23 +65,11 @@
    "avisada": false,
    "ultima": "2026-12-08T02:24:35+00:00"
   },
-  "posiciones de sevilla fc contra málaga cf": {
-   "primera": "2026-12-08T00:06:04+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
-  },
   "delia casanova": {
    "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-08T00:58:59+00:00"
-  },
-  "gadi eisenkot": {
-   "primera": "2026-12-08T00:06:04+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T00:06:04+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-08T00:58:59+00:00",
@@ -361,7 +297,7 @@
    "primera": "2026-12-08T21:30:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-08T23:39:33+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
@@ -523,7 +459,7 @@
    "primera": "2026-12-09T19:50:54+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "arsenal - real madrid": {
    "primera": "2026-12-09T19:50:54+00:00",
@@ -541,25 +477,25 @@
    "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "anthony davis": {
    "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "dortmund - inter": {
    "primera": "2026-12-09T21:59:09+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "liverpool - porto": {
    "primera": "2026-12-09T21:59:09+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "real madrid": {
    "primera": "2026-12-09T21:59:09+00:00",
@@ -569,27 +505,27 @@
   },
   "irán": {
    "primera": "2026-12-09T23:07:10+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "la promesa": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "classement arsenal – real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   },
   "posiciones de arsenal contra real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-09T23:07:10+00:00"
+   "ultima": "2026-12-10T00:15:01+00:00"
   }
  }
 }
