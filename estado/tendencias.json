@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-10T12:26:18+00:00",
+ "actualizado": "2026-12-10T14:24:23+00:00",
  "actuales": [
+  {
+   "tema": "paloma cuevas",
+   "busquedas": 2000,
+   "desde": "2026-12-10T01:24:08+00:00",
+   "noticias": [
+    "¡Es oficial! Luis Miguel lanzará nueva canción tras casi una década alejado de los estudios",
+    "Audio: La nueva vaina de Luis Miguel",
+    "¿Quién es Paloma Cuevas, la mujer que habría inspirado ‘Mi gran amor’, la nueva canción de Luis Miguel?"
+   ]
+  },
   {
    "tema": "resultados loteria",
    "busquedas": 1000,
@@ -9,16 +19,6 @@
     "Resultados de las principales loterías del miércoles 09 de diciembre de 2026",
     "Resultados de la lotería de hoy miércoles 09/12/26",
     "Resultados Leidsa: Números ganadores 08 de diciembre 2026"
-   ]
-  },
-  {
-   "tema": "paloma cuevas",
-   "busquedas": 1000,
-   "desde": "2026-12-10T01:24:08+00:00",
-   "noticias": [
-    "¡Es oficial! Luis Miguel lanzará nueva canción tras casi una década alejado de los estudios",
-    "Audio: La nueva vaina de Luis Miguel",
-    "¿Quién es Paloma Cuevas? La mujer detrás de Mi Gran Amor, la nueva canción de Luis Miguel"
    ]
   }
  ],
@@ -100,12 +100,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-08T17:35:39+00:00"
-  },
-  "stephen curry": {
-   "primera": "2026-12-08T12:58:04+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T12:58:04+00:00"
   },
   "empleado público": {
    "primera": "2026-12-08T15:17:07+00:00",
@@ -439,9 +433,9 @@
   },
   "paloma cuevas": {
    "primera": "2026-12-10T01:24:08+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "rafael correa": {
    "primera": "2026-12-10T01:24:08+00:00",
@@ -453,49 +447,55 @@
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "cartas credenciales": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "francheska peralta": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "avenida ecologica": {
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "alerta meteorológica": {
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "atrincherado": {
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-10T12:26:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   },
   "ley orgánica de educación": {
    "primera": "2026-12-10T12:26:18+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T14:24:23+00:00"
+  },
+  "juicio": {
+   "primera": "2026-12-10T14:24:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T12:26:18+00:00"
+   "ultima": "2026-12-10T14:24:23+00:00"
   }
  }
 }
