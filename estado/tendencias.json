@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-10T18:57:30+00:00",
+ "actualizado": "2026-12-10T20:20:04+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "Resultados de las loterías del 9 de diciembre de 2026 en República Dominicana",
-    "Resultados de la lotería de hoy martes 08/12/26",
-    "Resultados de las principales loterías de este martes 08 de diciembre de 2026"
+    "Lotería Nacional hoy: comprobar resultados del sorteo del jueves 10 de diciembre, en directo",
+    "Sorteos hoy, jueves 10 de diciembre: Lotería Nacional, Bonoloto, La Primitiva, EuroDreams y Cupón Diario",
+    "Vendido en Humilladero el primer premio de la Lotería Nacional"
    ]
   }
  ],
@@ -30,12 +30,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-10T05:17:13+00:00"
-  },
-  "tormenta": {
-   "primera": "2026-12-08T16:32:00+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T19:44:50+00:00"
   },
   "jennifer barreto": {
    "primera": "2026-12-08T17:35:39+00:00",
@@ -59,7 +53,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -389,7 +383,7 @@
    "primera": "2026-12-10T12:26:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "ley orgánica de educación": {
    "primera": "2026-12-10T12:26:18+00:00",
@@ -401,43 +395,49 @@
    "primera": "2026-12-10T14:24:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "epic games": {
    "primera": "2026-12-10T17:44:19+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "h. beer sheva - juventus": {
    "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "marsella - celta de vigo": {
    "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "festival presidente 2026": {
    "primera": "2026-12-10T18:57:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
   },
   "gasolina": {
    "primera": "2026-12-10T18:57:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
+   "ultima": "2026-12-10T20:20:04+00:00"
+  },
+  "resultados de loteria": {
+   "primera": "2026-12-10T20:20:04+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T20:20:04+00:00"
   }
  }
 }
