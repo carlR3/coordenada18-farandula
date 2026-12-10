@@ -2,49 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-11-30T14:43:59+00:00",
-  "tema": "El Ministerio Público y la defensa de Eliezer Salvador se enfrentan en los tribunales y medios tras el caso que involucra la muerte de Melissa Medina y el uso de sustancias",
-  "titulo": "Defensa de Eliezer Salvador alega consentimiento en la muerte de Melissa Medina",
-  "urls": [
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/30/abogado-de-eliezer-salvador-dice-hubo-consentimiento-melissa-medina/3735656",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/30/autopsia-de-melissa-medina-beal-revela-detalles-del-caso/3735580",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/30/autopsia-confirma-muerte-violenta-de-melissa-medina-apresan-a-eliezer/3735346",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/30/que-penas-podria-enfrentar-eliezer-salvador-en-caso-melissa-medina/3735363",
-   "https://www.diariolibre.com/actualidad/nacional/2026/11/29/eliezer-salvador-apresado-en-vehiculo-exonerado-pld/3735321",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/30/eliezer-es-trasladado-al-palacio-de-justicia-por-caso-melissa-medina/3735408",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/29/yeni-berenice-pide-ampliar-investigaciones-contra-eliezer-salvador/3735301",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/29/intoxicacion-por-cocaina-causo-convulsiones-en-melissa-medina-antes-de-clinica/3735218",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/29/mp-acusa-a-eliezer-salvador-por-muerte-de-melissa-medina/3735205",
-   "https://www.diariolibre.com/actualidad/justicia/2026/11/29/intoxicacion-aguda-de-cocaina-causa-muerte-de-melissa-medina-segun-autopsia/3735214",
-   "https://elnuevodiario.com.do/abogado-de-eliezer-salvador-asegura-no-hay-como-demostrar-feminicidio-y-envenenamiento-en-caso-mellisa-medina/",
-   "https://eldia.com.do/abogado-de-eliezer-salvador-confirma-que-el-ministerio-publico-estaria-realizando-allanamientos-en-bienes-del-empresario/",
-   "https://elnacional.com.do/nacionales/judicial/implica-anulacion-quimica-voluntad-acusacion-muerte-melissa-medina_587553.html",
-   "https://elnacional.com.do/nacionales/judicial/trasladan-eliezer-salvador-chey-carcel-palaacio-justicia-ciudad-nueva_587535.html",
-   "https://elnacional.com.do/fama-y-vida/tendencias/caso-melissa-medina-reabre-alerta-tusi-droga-riesgos-oculta_587538.html",
-   "https://elnacional.com.do/opinion/avance-caso-melissa_587534.html"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/08/19/armas-blancas-son-las-mas-utilizadas-para-los-feminicidios-en-rd-579edfc0-focus-0-0-1200-675.jpg",
-  "huella": "5bd2d05371757174"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-11-30T19:33:28+00:00",
-  "tema": "Vin Diesel rinde un emotivo homenaje a Paul Walker a 13 años de su trágica partida",
-  "titulo": "A trece años de su partida, Vin Diesel conmueve con un mensaje para Paul Walker.",
-  "urls": [
-   "https://www.tmz.com/2026/11/30/paul-walker-death-honored-by-vin-diesel/",
-   "https://cdn.com.do/entretenimiento/vin-diesel-recuerda-a-paul-walker-a-13-anos-de-su-muerte/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/11/El-actor-Vin-Diesel-recuerda-a-Paul-Walker-al-cumplirse-13-anos-de-su-fallecimiento-1-1280x720.webp",
-  "huella": "2424369332363636"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-01T02:48:02+00:00",
@@ -424,5 +381,18 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-7.52.05-PM-1-1200x675.webp",
   "huella": "f096dbea47c46a33"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-10T19:56:45+00:00",
+  "tema": "Vakeró hace un llamado a los artistas urbanos a no promover la violencia en las letras de sus canciones",
+  "titulo": "Vakeró le envía un contundente mensaje a los nuevos artistas urbanos",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/vakero-llama-artistas-urbanos-promover-violencia-confundan-narrarla-promoverla_588446.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/10/03/6ac1279795bf3.r_d.1602-845-0.jpeg",
+  "huella": "b0b23263e2e3e3d3"
  }
 ]
