@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-10T00:15:01+00:00",
+ "actualizado": "2026-12-10T01:24:08+00:00",
  "actuales": [
   {
    "tema": "posiciones de arsenal contra real madrid",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-09T23:07:10+00:00",
    "noticias": [
-    "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
-    "Por primera vez con este formato, Real Madrid clasificó directo a octavos de la Champions League",
-    "Real Madrid vence Arsenal con doblete de Mbappe y Porto fulmina a Liverpool"
-   ]
-  },
-  {
-   "tema": "psv - atlético madrid",
-   "busquedas": 1000,
-   "desde": "2026-12-09T19:50:54+00:00",
-   "noticias": [
-    "Licensable picture: PSV Eindhoven v Atletico de Madrid - UEFA Champions League 2026/27 League Phase MD6",
-    "Cerezo calls for PSV win to clear air after 5-6 vs Betis",
-    "Lee Kang-in makes emergency start after teammate's injury, completes '2 tackles' and defensive duties... Atletico draws 1-1 after late goal conceded"
+    "Mbappé guía al Real Madrid que sella su pase a octavos; el Oporto sorprende al Liverpool",
+    "Real Madrid vence Arsenal con doblete de Mbappe y Porto fulmina a Liverpool",
+    "De Perogrullo, pero mejor con once"
    ]
   }
  ],
@@ -41,35 +31,11 @@
    "avisada": true,
    "ultima": "2026-12-08T20:34:57+00:00"
   },
-  "frontera": {
-   "primera": "2026-12-07T22:08:26+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T00:58:59+00:00"
-  },
-  "dólar estadounidense": {
-   "primera": "2026-12-07T23:13:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
-  },
-  "tribunal de justicia": {
-   "primera": "2026-12-07T23:13:39+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
-  },
   "pacers - heat": {
    "primera": "2026-12-08T00:06:04+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-08T02:24:35+00:00"
-  },
-  "delia casanova": {
-   "primera": "2026-12-08T00:06:04+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-08T00:58:59+00:00",
@@ -88,12 +54,6 @@
    "busquedas": 5000,
    "avisada": true,
    "ultima": "2026-12-08T03:33:48+00:00"
-  },
-  "séville – málaga": {
-   "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T00:58:59+00:00"
   },
   "aterrizaje de emergencia": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -297,7 +257,7 @@
    "primera": "2026-12-08T21:30:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
@@ -477,7 +437,7 @@
    "primera": "2026-12-09T20:57:22+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "anthony davis": {
    "primera": "2026-12-09T20:57:22+00:00",
@@ -489,13 +449,13 @@
    "primera": "2026-12-09T21:59:09+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "liverpool - porto": {
    "primera": "2026-12-09T21:59:09+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "real madrid": {
    "primera": "2026-12-09T21:59:09+00:00",
@@ -507,25 +467,37 @@
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "la promesa": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "classement arsenal – real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "posiciones de arsenal contra real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-10T00:15:01+00:00"
+   "ultima": "2026-12-10T01:24:08+00:00"
+  },
+  "paloma cuevas": {
+   "primera": "2026-12-10T01:24:08+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T01:24:08+00:00"
+  },
+  "rafael correa": {
+   "primera": "2026-12-10T01:24:08+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-10T01:24:08+00:00"
   }
  }
 }
