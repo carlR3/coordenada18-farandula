@@ -1,24 +1,18 @@
 {
- "actualizado": "2026-12-10T01:24:08+00:00",
+ "actualizado": "2026-12-10T03:17:23+00:00",
  "actuales": [
   {
    "tema": "posiciones de arsenal contra real madrid",
    "busquedas": 10000,
    "desde": "2026-12-09T23:07:10+00:00",
    "noticias": [
-    "Mbappé guía al Real Madrid que sella su pase a octavos; el Oporto sorprende al Liverpool",
-    "Real Madrid vence Arsenal con doblete de Mbappe y Porto fulmina a Liverpool",
-    "De Perogrullo, pero mejor con once"
+    "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
+    "De Perogrullo, pero mejor con once",
+    "Arsenal, el terror del Real Madrid en Champions"
    ]
   }
  ],
  "vistas": {
-  "uasd": {
-   "primera": "2026-12-06T06:20:23+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T02:24:35+00:00"
-  },
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
    "busquedas": 1000,
@@ -30,12 +24,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T20:34:57+00:00"
-  },
-  "pacers - heat": {
-   "primera": "2026-12-08T00:06:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-08T00:58:59+00:00",
@@ -84,12 +72,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-08T03:33:48+00:00"
-  },
-  "beisbol invernal": {
-   "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T02:24:35+00:00"
   },
   "yaxel lendeborg": {
    "primera": "2026-12-08T03:33:48+00:00",
@@ -449,7 +431,7 @@
    "primera": "2026-12-09T21:59:09+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "liverpool - porto": {
    "primera": "2026-12-09T21:59:09+00:00",
@@ -467,37 +449,55 @@
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "la promesa": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "classement arsenal – real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "posiciones de arsenal contra real madrid": {
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "paloma cuevas": {
    "primera": "2026-12-10T01:24:08+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
   },
   "rafael correa": {
    "primera": "2026-12-10T01:24:08+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T03:17:23+00:00"
+  },
+  "resultados loteria": {
+   "primera": "2026-12-10T03:17:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-10T03:17:23+00:00"
+  },
+  "cartas credenciales": {
+   "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
+   "ultima": "2026-12-10T03:17:23+00:00"
+  },
+  "francheska peralta": {
+   "primera": "2026-12-10T03:17:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T03:17:23+00:00"
   }
  }
 }
