@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-10T03:17:23+00:00",
- "actuales": [
-  {
-   "tema": "posiciones de arsenal contra real madrid",
-   "busquedas": 10000,
-   "desde": "2026-12-09T23:07:10+00:00",
-   "noticias": [
-    "Arsenal 2-4 Real Madrid: resumen, goles y resultado",
-    "De Perogrullo, pero mejor con once",
-    "Arsenal, el terror del Real Madrid en Champions"
-   ]
-  }
- ],
+ "actualizado": "2026-12-10T05:17:13+00:00",
+ "actuales": [],
  "vistas": {
   "nayib bukele": {
    "primera": "2026-12-06T12:32:29+00:00",
@@ -24,24 +13,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-08T20:34:57+00:00"
-  },
-  "lidom hoy": {
-   "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 500,
-   "avisada": true,
-   "ultima": "2026-12-08T04:45:14+00:00"
-  },
-  "pelicans - warriors": {
-   "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-08T04:45:14+00:00"
-  },
-  "pelota invernal": {
-   "primera": "2026-12-08T00:58:59+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-08T03:33:48+00:00"
   },
   "aterrizaje de emergencia": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -67,12 +38,6 @@
    "avisada": true,
    "ultima": "2026-12-08T11:50:30+00:00"
   },
-  "huevo": {
-   "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T03:33:48+00:00"
-  },
   "yaxel lendeborg": {
    "primera": "2026-12-08T03:33:48+00:00",
    "busquedas": 200,
@@ -84,12 +49,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-08T15:17:07+00:00"
-  },
-  "donald trump": {
-   "primera": "2026-12-08T03:33:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T04:45:14+00:00"
   },
   "jalen green": {
    "primera": "2026-12-08T04:45:14+00:00",
@@ -111,9 +70,9 @@
   },
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
-   "busquedas": 500,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-08T12:58:04+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "frontera entre haití y la república dominicana": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -449,7 +408,7 @@
    "primera": "2026-12-09T23:07:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "la promesa": {
    "primera": "2026-12-09T23:07:10+00:00",
@@ -473,31 +432,49 @@
    "primera": "2026-12-10T01:24:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "rafael correa": {
    "primera": "2026-12-10T01:24:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "resultados loteria": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "cartas credenciales": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "francheska peralta": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T03:17:23+00:00"
+   "ultima": "2026-12-10T05:17:13+00:00"
+  },
+  "avenida ecologica": {
+   "primera": "2026-12-10T05:17:13+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T05:17:13+00:00"
+  },
+  "alerta meteorológica": {
+   "primera": "2026-12-10T05:17:13+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-10T05:17:13+00:00"
+  },
+  "atrincherado": {
+   "primera": "2026-12-10T05:17:13+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T05:17:13+00:00"
   }
  }
 }
