@@ -1,24 +1,7 @@
 {
- "actualizado": "2026-12-10T16:06:57+00:00",
- "actuales": [
-  {
-   "tema": "paloma cuevas",
-   "busquedas": 2000,
-   "desde": "2026-12-10T01:24:08+00:00",
-   "noticias": [
-    "¡Es oficial! Luis Miguel lanzará nueva canción tras casi una década alejado de los estudios",
-    "Luis Miguel suena a Luis Miguel: el poder de no perder tu esencia de marca",
-    "¿Quién es Paloma Cuevas? La pareja de Luis Miguel a la que señalan como musa de «Mi gran amor»"
-   ]
-  }
- ],
+ "actualizado": "2026-12-10T17:44:19+00:00",
+ "actuales": [],
  "vistas": {
-  "nayib bukele": {
-   "primera": "2026-12-06T12:32:29+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-08T17:35:39+00:00"
-  },
   "la primera": {
    "primera": "2026-12-07T17:39:38+00:00",
    "busquedas": 1000,
@@ -31,35 +14,11 @@
    "avisada": true,
    "ultima": "2026-12-09T14:16:45+00:00"
   },
-  "yaxel lendeborg": {
-   "primera": "2026-12-08T03:33:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
-  },
-  "jalen green": {
-   "primera": "2026-12-08T04:45:14+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
-  },
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-10T05:17:13+00:00"
-  },
-  "red eléctrica": {
-   "primera": "2026-12-08T12:58:04+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
-  },
-  "delcy rodríguez": {
-   "primera": "2026-12-08T12:58:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-08T17:35:39+00:00"
   },
   "empleado público": {
    "primera": "2026-12-08T15:17:07+00:00",
@@ -84,12 +43,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-08T18:30:31+00:00"
-  },
-  "warriors": {
-   "primera": "2026-12-08T16:32:00+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-08T16:32:00+00:00"
   },
   "jennifer barreto": {
    "primera": "2026-12-08T17:35:39+00:00",
@@ -407,13 +360,13 @@
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "cartas credenciales": {
    "primera": "2026-12-10T03:17:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "francheska peralta": {
    "primera": "2026-12-10T03:17:23+00:00",
@@ -425,37 +378,49 @@
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "alerta meteorológica": {
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "atrincherado": {
    "primera": "2026-12-10T05:17:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-10T12:26:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "ley orgánica de educación": {
    "primera": "2026-12-10T12:26:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
   },
   "juicio": {
    "primera": "2026-12-10T14:24:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-10T16:06:57+00:00"
+   "ultima": "2026-12-10T17:44:19+00:00"
+  },
+  "la real": {
+   "primera": "2026-12-10T17:44:19+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-10T17:44:19+00:00"
+  },
+  "epic games": {
+   "primera": "2026-12-10T17:44:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-10T17:44:19+00:00"
   }
  }
 }
