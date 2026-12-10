@@ -3,20 +3,6 @@
   "ig_carrusel": true,
   "fb_album": true,
   "fb_reel": true,
-  "fecha": "2026-11-30T02:03:05+00:00",
-  "tema": "El príncipe Harry y el rey Carlos III sostienen una reunión secreta en Reino Unido sin Meghan Markle",
-  "titulo": "El rey Carlos III y el príncipe Enrique tuvieron una reunión secreta",
-  "urls": [
-   "https://www.diariolibre.com/revista/cultura/2026/11/29/principe-enrique-y-rey-carlos-iii-mantienen-reunion-secreta/3734922",
-   "https://www.tmz.com/2026/11/29/prince-harry-and-king-charles-met-in-private/"
-  ],
-  "foto": "https://imagez.tmz.com/image/6c/16by9/2026/11/29/6cd6efb968304b5a82e1915373010aaa_xl.jpg",
-  "huella": "21317b7959713871"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
   "fecha": "2026-11-30T14:43:59+00:00",
   "tema": "El Ministerio Público y la defensa de Eliezer Salvador se enfrentan en los tribunales y medios tras el caso que involucra la muerte de Melissa Medina y el uso de sustancias",
   "titulo": "Defensa de Eliezer Salvador alega consentimiento en la muerte de Melissa Medina",
@@ -424,5 +410,19 @@
   ],
   "foto": "https://n.com.do/wp-content/uploads/2026/12/NELFA-Y-SOFIA-1024x705.png",
   "huella": "5b6d3d6dad1c1ada"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-10T02:34:46+00:00",
+  "tema": "Fernando Villalona y bailarines dominicanos llevan el merengue y la cultura criolla al metro de Nueva York y al Rockefeller Center",
+  "titulo": "Fernando Villalona armó tremenda fiesta en el metro de Nueva York",
+  "urls": [
+   "https://eldia.com.do/republica-dominicana-lleva-su-ritmo-y-colorido-al-metro-de-nueva-york/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-7.52.05-PM-1-1200x675.webp",
+  "huella": "f096dbea47c46a33"
  }
 ]
