@@ -3,20 +3,6 @@
   "ig_carrusel": true,
   "fb_album": true,
   "fb_reel": true,
-  "fecha": "2026-12-01T15:35:03+00:00",
-  "tema": "Yailin La Más Viral reacciona y le desea lo mejor al exponente urbano Lil Naay tras su apresamiento por vínculos con narcotráfico",
-  "titulo": "Yailin La Más Viral reacciona al arresto de Lil Naay por narcotráfico",
-  "urls": [
-   "https://eldia.com.do/yailin-la-mas-viral-reacciona-al-apresamiento-de-lil-naay-que-le-salga-bien-todo/",
-   "https://www.diariolibre.com/actualidad/nacional/2026/11/30/arrestan-al-exponente-urbano-lil-naay-en-pedro-brand/3736312"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2025/05/Yailin-La-Mas-Viral.webp",
-  "huella": "dd37968e36e4ecc4"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
   "fecha": "2026-12-01T20:34:05+00:00",
   "tema": "El actor británico Michael Caine fallece a los 93 años, generando múltiples homenajes de Hollywood y el mundo del cine",
   "titulo": "Adiós a una leyenda: Fallece Michael Caine a los 93 años de edad",
@@ -412,5 +398,19 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2024/07/18/26022024--baile-de-bachata---felix-leon--1-focus-0.01-0.43-1200-675.jpg",
   "huella": "23735d5db22b7757"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-11T19:53:04+00:00",
+  "tema": "Justin Timberlake revela detalles inéditos sobre su polémica ruptura con Britney Spears",
+  "titulo": "Justin Timberlake reveló cómo descubrió la supuesta infidelidad de Britney Spears",
+  "urls": [
+   "https://cdn.com.do/entretenimiento/justin-timberlake-habla-de-su-ruptura-con-britney-spears/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Justin-Timberlake-revela-detalles-de-su-ruptura-con-Britney-Spears-1280x720.webp",
+  "huella": "929b133731336361"
  }
 ]
