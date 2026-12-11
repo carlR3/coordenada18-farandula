@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:57:59+00:00",
+ "actualizado": "2026-12-11T23:57:21+00:00",
  "actuales": [
   {
    "tema": "embargo",
@@ -18,7 +18,7 @@
    "noticias": [
     "La primera mujer directora de la Academia de la Historia de España deja el cargo tras doce años",
     "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-    "Carmen Iglesias concluye su dirección en la Real Academia de la Historia tras 12 años"
+    "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años al frente de la institución"
    ]
   },
   {
@@ -56,12 +56,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-10T00:15:01+00:00"
-  },
-  "arsenal - real madrid": {
-   "primera": "2026-12-09T19:50:54+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-09T23:07:10+00:00"
   },
   "psv eindhoven – atlético madrid": {
    "primera": "2026-12-09T20:57:22+00:00",
@@ -415,13 +409,13 @@
    "primera": "2026-12-11T16:57:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -433,49 +427,49 @@
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "incendio": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "injustice 3": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "elche c. f. - sevilla": {
    "primera": "2026-12-11T20:57:21+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "elche – séville": {
    "primera": "2026-12-11T21:57:55+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "leonor de borbón": {
    "primera": "2026-12-11T21:57:55+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "cuba": {
    "primera": "2026-12-11T22:57:59+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T22:57:59+00:00"
+   "ultima": "2026-12-11T23:57:21+00:00"
   }
  }
 }
