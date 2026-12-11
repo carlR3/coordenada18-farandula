@@ -1,34 +1,18 @@
 {
- "actualizado": "2026-12-11T13:54:57+00:00",
+ "actualizado": "2026-12-11T15:22:55+00:00",
  "actuales": [
   {
    "tema": "nba",
    "busquedas": 1000,
    "desde": "2026-12-11T12:13:57+00:00",
    "noticias": [
-    "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
-    "‘Twitter Told Me He’s Horrible, Arrogant,’ ‘Man of The People’ — Fans Back Victor Wembanyama’s NBA Cup Bonus Hopes for Spurs Staff, 2-Way Players",
-    "Daily NBA Player Props – December 11th – NBA Cup Finals"
-   ]
-  },
-  {
-   "tema": "lakers - jazz",
-   "busquedas": 1000,
-   "desde": "2026-12-11T03:11:47+00:00",
-   "noticias": [
-    "NBA: Utah Jazz at Los Angeles Lakers",
-    "Lakers Collapse Without Doncic while Heat Humiliate Cavaliers and Pistons Stun 76ers in Philadelphia",
-    "JJ Redick after Lakers blow 18-point fourth-quarter lead: 'You got to make free throws'"
+    "Predicting the NBA Cup final: Expert picks for Spurs vs. Celtics",
+    "This time, San Antonio contends it's coming for it …",
+    "Best betting promos and sportsbooks for NBA prop bets [December 11, 2026]"
    ]
   }
  ],
  "vistas": {
-  "lotería nacional": {
-   "primera": "2026-12-08T02:24:35+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-09T14:16:45+00:00"
-  },
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 100,
@@ -52,24 +36,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-09T21:59:09+00:00"
-  },
-  "hawks - celtics": {
-   "primera": "2026-12-09T00:37:22+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-09T14:16:45+00:00"
-  },
-  "ministerio de educación": {
-   "primera": "2026-12-09T01:08:15+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-09T14:16:45+00:00"
-  },
-  "toros del este": {
-   "primera": "2026-12-09T02:27:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-09T14:16:45+00:00"
   },
   "grizzlies - spurs": {
    "primera": "2026-12-09T03:57:19+00:00",
@@ -453,31 +419,31 @@
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "estafa": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "clippers - rockets": {
    "primera": "2026-12-11T12:13:57+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "nba": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "nba hoy": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "game awards 2026": {
    "primera": "2026-12-11T12:13:57+00:00",
@@ -487,21 +453,33 @@
   },
   "subsidio": {
    "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "estados unidos": {
    "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "valle salvaje": {
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
+   "ultima": "2026-12-11T15:22:55+00:00"
+  },
+  "águilas cibaeñas": {
+   "primera": "2026-12-11T15:22:55+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T15:22:55+00:00"
+  },
+  "suns - thunder": {
+   "primera": "2026-12-11T15:22:55+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T15:22:55+00:00"
   }
  }
 }
