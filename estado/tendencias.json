@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-11T16:57:35+00:00",
+ "actualizado": "2026-12-11T18:18:06+00:00",
  "actuales": [
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-11T16:57:35+00:00",
+   "noticias": [
+    "Ejecutivo de Asociación Duarte realiza lanzamiento de honor en estadio",
+    "Vicepresidente Ejecutivo de ADAP realiza lanzamiento de la primera bola en juego de los Gigantes del Cibao",
+    "Mercado Libre se suma como patrocinador del Mundial femenino de Brasil 2027"
+   ]
+  },
   {
    "tema": "estados unidos",
    "busquedas": 1000,
    "desde": "2026-12-11T13:54:57+00:00",
    "noticias": [
-    "Página web de desempleo de Nueva Jersey está caída tras ciberataques de IA",
-    "Ciberataques hacen blanco en portales estatales de Estados Unidos",
-    "Servicios del seguro de desempleo de EE. UU. sufren un ciberataque"
-   ]
-  },
-  {
-   "tema": "nba",
-   "busquedas": 1000,
-   "desde": "2026-12-11T12:13:57+00:00",
-   "noticias": [
-    "Predicting the NBA Cup final: Expert picks for Spurs vs. Celtics",
-    "This time, San Antonio contends it's coming for it …",
-    "Best betting promos and sportsbooks for NBA prop bets [December 11, 2026]"
+    "EE. UU. permite solicitar el primer pasaporte en línea desde el celular",
+    "Por disposición federal, Estados Unidos invalida y bloquea la renovación de todos los pasaportes emitidos en 2020 o antes a un menor de 16 años",
+    "Marco Rubio anuncia que estadounidenses podrán solicitar su primer pasaporte completamente en línea"
    ]
   }
  ],
@@ -64,18 +64,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-09T18:42:13+00:00"
-  },
-  "x": {
-   "primera": "2026-12-09T12:23:24+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
-  },
-  "vuelo": {
-   "primera": "2026-12-09T12:23:24+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T17:39:11+00:00"
   },
   "kim basinger": {
    "primera": "2026-12-09T16:04:57+00:00",
@@ -423,19 +411,19 @@
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "estafa": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "clippers - rockets": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "nba": {
    "primera": "2026-12-11T12:13:57+00:00",
@@ -459,25 +447,25 @@
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "estados unidos": {
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "valle salvaje": {
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
   },
   "suns - thunder": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -489,7 +477,19 @@
    "primera": "2026-12-11T16:57:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T16:57:35+00:00"
+   "ultima": "2026-12-11T18:18:06+00:00"
+  },
+  "real": {
+   "primera": "2026-12-11T18:18:06+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-11T18:18:06+00:00"
+  },
+  "punch": {
+   "primera": "2026-12-11T18:18:06+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T18:18:06+00:00"
   }
  }
 }
