@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-10T23:59:36+00:00",
+ "actualizado": "2026-12-11T01:18:29+00:00",
  "actuales": [
   {
-   "tema": "festival presidente 2026",
+   "tema": "república dominicana",
    "busquedas": 1000,
-   "desde": "2026-12-10T18:57:30+00:00",
+   "desde": "2026-12-10T22:56:23+00:00",
    "noticias": [
-    "Gobierno reduce jornada laboral de instituciones del Estado por Festival Presidente",
-    "MAP reduce la jornada laboral este viernes por actividades del Festival Presidente",
-    "Horario de empleados públicos este viernes hasta 2 de la tarde"
+    "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
+    "Miguel Mejía responde a embajadora Leah Campos y reclama respeto a la soberanía dominicana",
+    "Leah Campos valora Abinader, DNI y el Indotel apuesten a tecnologías confiables"
    ]
   }
  ],
@@ -30,18 +30,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-10T22:56:23+00:00"
-  },
-  "aston villa – paris-sg": {
-   "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T01:08:15+00:00"
-  },
-  "abogado": {
-   "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-09T00:37:22+00:00"
   },
   "uefa champions league": {
    "primera": "2026-12-08T21:30:54+00:00",
@@ -66,18 +54,6 @@
    "busquedas": 100,
    "avisada": true,
    "ultima": "2026-12-09T03:57:19+00:00"
-  },
-  "posiciones de fc barcelona contra manchester city": {
-   "primera": "2026-12-08T23:39:33+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-09T00:37:22+00:00"
-  },
-  "barcelona vs. manchester city": {
-   "primera": "2026-12-08T23:39:33+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-09T01:08:15+00:00"
   },
   "ligue des champions": {
    "primera": "2026-12-08T23:39:33+00:00",
@@ -375,27 +351,27 @@
   },
   "samuel basallo": {
    "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "milan - sunderland afc": {
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "real sociedad - sport clube união torreense": {
    "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T22:56:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "europa league": {
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "loteria real": {
    "primera": "2026-12-10T21:43:48+00:00",
@@ -405,15 +381,15 @@
   },
   "república dominicana": {
    "primera": "2026-12-10T22:56:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "powerball": {
    "primera": "2026-12-10T22:56:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
+   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "miguel mejía": {
    "primera": "2026-12-10T23:59:36+00:00",
@@ -426,6 +402,30 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-10T23:59:36+00:00"
+  },
+  "heat - cavaliers": {
+   "primera": "2026-12-11T01:18:29+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T01:18:29+00:00"
+  },
+  "hornets - knicks": {
+   "primera": "2026-12-11T01:18:29+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T01:18:29+00:00"
+  },
+  "76ers - pistons": {
+   "primera": "2026-12-11T01:18:29+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-11T01:18:29+00:00"
+  },
+  "pandilla": {
+   "primera": "2026-12-11T01:18:29+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T01:18:29+00:00"
   }
  }
 }
