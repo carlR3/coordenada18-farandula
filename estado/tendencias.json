@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-11T19:54:36+00:00",
+ "actualizado": "2026-12-11T20:57:21+00:00",
  "actuales": [
   {
    "tema": "la primera",
    "busquedas": 1000,
    "desde": "2026-12-11T16:57:35+00:00",
    "noticias": [
-    "Ejecutivo de Asociación Duarte realiza lanzamiento de honor en estadio",
-    "Vicepresidente Ejecutivo de ADAP realiza lanzamiento de la primera bola en juego de los Gigantes del Cibao",
-    "Mercado Libre se suma como patrocinador del Mundial femenino de Brasil 2027"
+    "La primera mujer directora de la Academia de la Historia de España deja el cargo tras doce años",
+    "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
+    "Carmen Iglesias concluye su dirección en la Real Academia de la Historia tras 12 años"
    ]
   },
   {
@@ -16,19 +16,19 @@
    "busquedas": 1000,
    "desde": "2026-12-11T19:54:36+00:00",
    "noticias": [
-    "Resultados de la Lotería Nacional en vivo hoy, viernes 11 de diciembre 2026: qué números cayeron en Melate y otros electrónicos",
     "Resultados de la lotería, viernes 11 de diciembre 2026",
-    "Resultados de la lotería de hoy miércoles 09/12/26"
+    "Melate, Revancha y Revanchita: números ganadores del sorteo de este miércoles 9 de diciembre",
+    "Lotería Nacional: resultados de Melate, Chispazo y Tris del miércoles 9 de diciembre"
    ]
   },
   {
-   "tema": "estados unidos",
+   "tema": "subsidio",
    "busquedas": 1000,
    "desde": "2026-12-11T13:54:57+00:00",
    "noticias": [
-    "Netflix se impone ante Fox y obtiene los derechos televisivos de la Copa del Mundo en EE.UU. para 2030 y 2034",
-    "Netflix obtiene los derechos para EE. UU. de los próximos dos Mundiales de fútbol",
-    "Netflix se queda con los Mundiales de 2030 y 2034 en EE. UU. por hasta US$4,000 millones: qué cambia"
+    "Precios de los combustibles se mantendrán sin variación",
+    "El costo de la vida en Navidad",
+    "Mario Díaz califica de atinada decisión del Gobierno de mantener congelados los precios de seis combustibles"
    ]
   }
  ],
@@ -425,9 +425,9 @@
   },
   "subsidio": {
    "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "estados unidos": {
    "primera": "2026-12-11T13:54:57+00:00",
@@ -445,7 +445,7 @@
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "suns - thunder": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -457,43 +457,49 @@
    "primera": "2026-12-11T16:57:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "embargo": {
    "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "incendio": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "injustice 3": {
    "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T19:54:36+00:00"
+   "ultima": "2026-12-11T20:57:21+00:00"
+  },
+  "elche c. f. - sevilla": {
+   "primera": "2026-12-11T20:57:21+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T20:57:21+00:00"
   }
  }
 }
