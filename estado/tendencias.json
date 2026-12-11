@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T20:57:21+00:00",
+ "actualizado": "2026-12-11T21:57:55+00:00",
  "actuales": [
   {
    "tema": "la primera",
@@ -8,7 +8,7 @@
    "noticias": [
     "La primera mujer directora de la Academia de la Historia de España deja el cargo tras doce años",
     "Carmen Iglesias abandona la dirección de la Academia de la Historia tras 12 años y dos reelecciones",
-    "Carmen Iglesias concluye su dirección en la Real Academia de la Historia tras 12 años"
+    "Carmen Iglesias abandona la dirección de la Academia de Historia tras 12 años en el puesto"
    ]
   },
   {
@@ -17,18 +17,8 @@
    "desde": "2026-12-11T19:54:36+00:00",
    "noticias": [
     "Resultados de la lotería, viernes 11 de diciembre 2026",
-    "Melate, Revancha y Revanchita: números ganadores del sorteo de este miércoles 9 de diciembre",
-    "Lotería Nacional: resultados de Melate, Chispazo y Tris del miércoles 9 de diciembre"
-   ]
-  },
-  {
-   "tema": "subsidio",
-   "busquedas": 1000,
-   "desde": "2026-12-11T13:54:57+00:00",
-   "noticias": [
-    "Precios de los combustibles se mantendrán sin variación",
-    "El costo de la vida en Navidad",
-    "Mario Díaz califica de atinada decisión del Gobierno de mantener congelados los precios de seis combustibles"
+    "Resultados de la lotería de hoy miércoles 09/12/26",
+    "Resultados Leidsa: Números ganadores 10 de diciembre 2026"
    ]
   }
  ],
@@ -57,24 +47,6 @@
    "avisada": false,
    "ultima": "2026-12-09T21:59:09+00:00"
   },
-  "kim basinger": {
-   "primera": "2026-12-09T16:04:57+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-09T20:57:22+00:00"
-  },
-  "festival presidente": {
-   "primera": "2026-12-09T16:04:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T20:57:22+00:00"
-  },
-  "real betis - como": {
-   "primera": "2026-12-09T17:39:11+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-09T20:57:22+00:00"
-  },
   "salario": {
    "primera": "2026-12-09T18:42:13+00:00",
    "busquedas": 500,
@@ -92,12 +64,6 @@
    "busquedas": 10000,
    "avisada": true,
    "ultima": "2026-12-09T23:07:10+00:00"
-  },
-  "arsenal contra real madrid": {
-   "primera": "2026-12-09T20:57:22+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-09T20:57:22+00:00"
   },
   "psv eindhoven – atlético madrid": {
    "primera": "2026-12-09T20:57:22+00:00",
@@ -457,49 +423,61 @@
    "primera": "2026-12-11T16:57:35+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "embargo": {
    "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "incendio": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "injustice 3": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-11T19:54:36+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "elche c. f. - sevilla": {
    "primera": "2026-12-11T20:57:21+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T20:57:21+00:00"
+   "ultima": "2026-12-11T21:57:55+00:00"
+  },
+  "elche – séville": {
+   "primera": "2026-12-11T21:57:55+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T21:57:55+00:00"
+  },
+  "leonor de borbón": {
+   "primera": "2026-12-11T21:57:55+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T21:57:55+00:00"
   }
  }
 }
