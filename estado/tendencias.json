@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-11T01:18:29+00:00",
- "actuales": [
-  {
-   "tema": "república dominicana",
-   "busquedas": 1000,
-   "desde": "2026-12-10T22:56:23+00:00",
-   "noticias": [
-    "Miguel Mejía responde a embajadora de EE. UU. y defiende la entrada de Viettel al país",
-    "Miguel Mejía responde a embajadora Leah Campos y reclama respeto a la soberanía dominicana",
-    "Leah Campos valora Abinader, DNI y el Indotel apuesten a tecnologías confiables"
-   ]
-  }
- ],
+ "actualizado": "2026-12-11T03:11:47+00:00",
+ "actuales": [],
  "vistas": {
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -84,12 +73,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-09T03:57:19+00:00"
-  },
-  "barca vs": {
-   "primera": "2026-12-09T01:08:15+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-09T02:27:57+00:00"
   },
   "toros del este": {
    "primera": "2026-12-09T02:27:57+00:00",
@@ -405,27 +388,69 @@
   },
   "heat - cavaliers": {
    "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
+   "ultima": "2026-12-11T03:11:47+00:00"
   },
   "hornets - knicks": {
    "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
+   "ultima": "2026-12-11T03:11:47+00:00"
   },
   "76ers - pistons": {
    "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T03:11:47+00:00"
   },
   "pandilla": {
    "primera": "2026-12-11T01:18:29+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-11T01:18:29+00:00"
+  },
+  "lakers - jazz": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "juan soto": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "warriors - nuggets": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "mavericks - trail blazers": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "joven desaparecida franchesca peralta": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "don mclean": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
+  },
+  "twitch": {
+   "primera": "2026-12-11T03:11:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T03:11:47+00:00"
   }
  }
 }
