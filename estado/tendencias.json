@@ -1,6 +1,37 @@
 {
- "actualizado": "2026-12-11T04:55:41+00:00",
- "actuales": [],
+ "actualizado": "2026-12-11T12:13:57+00:00",
+ "actuales": [
+  {
+   "tema": "warriors - nuggets",
+   "busquedas": 2000,
+   "desde": "2026-12-11T03:11:47+00:00",
+   "noticias": [
+    "NBA: Denver Nuggets at Golden State Warriors",
+    "Curry flurry punctuates Warriors victory over Nuggets",
+    "Warriors’ offense just gave Draymond Green trade rumors fresh life"
+   ]
+  },
+  {
+   "tema": "nba",
+   "busquedas": 1000,
+   "desde": "2026-12-11T12:13:57+00:00",
+   "noticias": [
+    "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
+    "‘Twitter Told Me He’s Horrible, Arrogant,’ ‘Man of The People’ — Fans Back Victor Wembanyama’s NBA Cup Bonus Hopes for Spurs Staff, 2-Way Players",
+    "Game Preview: San Antonio Spurs vs. Boston Celtics"
+   ]
+  },
+  {
+   "tema": "lakers - jazz",
+   "busquedas": 1000,
+   "desde": "2026-12-11T03:11:47+00:00",
+   "noticias": [
+    "NBA: Utah Jazz at Los Angeles Lakers",
+    "JJ Redick Blamed For Crucial Mistake Causing Lakers Collapse",
+    "Ace Bailey Scores 14 in Jazz's Win at Lakers on Thu, Dec 10"
+   ]
+  }
+ ],
  "vistas": {
   "lotería nacional": {
    "primera": "2026-12-08T02:24:35+00:00",
@@ -382,27 +413,27 @@
   },
   "lakers - jazz": {
    "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T12:13:57+00:00"
   },
   "juan soto": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
+   "ultima": "2026-12-11T12:13:57+00:00"
   },
   "warriors - nuggets": {
    "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-11T04:55:41+00:00"
+   "ultima": "2026-12-11T12:13:57+00:00"
   },
   "mavericks - trail blazers": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
+   "ultima": "2026-12-11T12:13:57+00:00"
   },
   "joven desaparecida franchesca peralta": {
    "primera": "2026-12-11T03:11:47+00:00",
@@ -427,6 +458,42 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-11T04:55:41+00:00"
+  },
+  "manni l perez": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T12:13:57+00:00"
+  },
+  "estafa": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T12:13:57+00:00"
+  },
+  "clippers - rockets": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T12:13:57+00:00"
+  },
+  "nba": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T12:13:57+00:00"
+  },
+  "nba hoy": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T12:13:57+00:00"
+  },
+  "game awards 2026": {
+   "primera": "2026-12-11T12:13:57+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-11T12:13:57+00:00"
   }
  }
 }
