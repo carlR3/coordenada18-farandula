@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-11T15:22:55+00:00",
+ "actualizado": "2026-12-11T16:57:35+00:00",
  "actuales": [
+  {
+   "tema": "estados unidos",
+   "busquedas": 1000,
+   "desde": "2026-12-11T13:54:57+00:00",
+   "noticias": [
+    "Página web de desempleo de Nueva Jersey está caída tras ciberataques de IA",
+    "Ciberataques hacen blanco en portales estatales de Estados Unidos",
+    "Servicios del seguro de desempleo de EE. UU. sufren un ciberataque"
+   ]
+  },
   {
    "tema": "nba",
    "busquedas": 1000,
@@ -36,12 +46,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-09T21:59:09+00:00"
-  },
-  "grizzlies - spurs": {
-   "primera": "2026-12-09T03:57:19+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-09T16:04:57+00:00"
   },
   "météo": {
    "primera": "2026-12-09T12:23:24+00:00",
@@ -417,33 +421,33 @@
   },
   "manni l perez": {
    "primera": "2026-12-11T12:13:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "estafa": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "clippers - rockets": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "nba": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "nba hoy": {
    "primera": "2026-12-11T12:13:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "game awards 2026": {
    "primera": "2026-12-11T12:13:57+00:00",
@@ -453,33 +457,39 @@
   },
   "subsidio": {
    "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "estados unidos": {
    "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "valle salvaje": {
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
+   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "suns - thunder": {
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-11T15:22:55+00:00"
+  },
+  "la primera": {
+   "primera": "2026-12-11T16:57:35+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T16:57:35+00:00"
   }
  }
 }
