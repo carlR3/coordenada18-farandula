@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T03:11:47+00:00",
+ "actualizado": "2026-12-11T04:55:41+00:00",
  "actuales": [],
  "vistas": {
   "lotería nacional": {
@@ -26,24 +26,6 @@
    "avisada": false,
    "ultima": "2026-12-10T01:24:08+00:00"
   },
-  "trevor bauer": {
-   "primera": "2026-12-08T22:37:05+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
-  },
-  "classement fc barcelone – manchester city": {
-   "primera": "2026-12-08T22:37:05+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
-  },
-  "licey hoy": {
-   "primera": "2026-12-08T23:39:33+00:00",
-   "busquedas": 100,
-   "avisada": true,
-   "ultima": "2026-12-09T03:57:19+00:00"
-  },
   "ligue des champions": {
    "primera": "2026-12-08T23:39:33+00:00",
    "busquedas": 100,
@@ -56,23 +38,11 @@
    "avisada": true,
    "ultima": "2026-12-09T14:16:45+00:00"
   },
-  "sito miñanco": {
-   "primera": "2026-12-09T00:37:22+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
-  },
   "ministerio de educación": {
    "primera": "2026-12-09T01:08:15+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-09T14:16:45+00:00"
-  },
-  "liga de béisbol profesional de la república dominicana": {
-   "primera": "2026-12-09T01:08:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-09T03:57:19+00:00"
   },
   "toros del este": {
    "primera": "2026-12-09T02:27:57+00:00",
@@ -390,13 +360,13 @@
    "primera": "2026-12-11T01:18:29+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "hornets - knicks": {
    "primera": "2026-12-11T01:18:29+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "76ers - pistons": {
    "primera": "2026-12-11T01:18:29+00:00",
@@ -414,43 +384,49 @@
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "juan soto": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "warriors - nuggets": {
    "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "mavericks - trail blazers": {
    "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "joven desaparecida franchesca peralta": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "don mclean": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "twitch": {
    "primera": "2026-12-11T03:11:47+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-11T03:11:47+00:00"
+   "ultima": "2026-12-11T04:55:41+00:00"
+  },
+  "goty 2026": {
+   "primera": "2026-12-11T04:55:41+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-11T04:55:41+00:00"
   }
  }
 }
