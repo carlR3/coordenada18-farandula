@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-12T01:17:43+00:00",
+ "actualizado": "2026-12-12T03:04:19+00:00",
  "actuales": [
   {
-   "tema": "embargo",
+   "tema": "celtics - spurs",
    "busquedas": 2000,
-   "desde": "2026-12-11T19:54:36+00:00",
+   "desde": "2026-12-12T01:17:43+00:00",
    "noticias": [
-    "Embargan cuentas de la ADP por reclamo de RD$800 millones",
-    "ADP denuncia embargo a sus cuentas presuntamente por paralización de docencia",
-    "¿Por qué embargaron las cuentas de la ADP? El gremio rechaza la decisión judicial"
+    "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
+    "Spurs vs. Celtics odds, picks, NBA Cup Final predictions: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+    "Licensable picture: NBA: Emirates Cup-San Antonio Spurs at Boston Celtics"
    ]
   }
  ],
@@ -25,29 +25,11 @@
    "avisada": true,
    "ultima": "2026-12-10T22:56:23+00:00"
   },
-  "uefa champions league": {
-   "primera": "2026-12-08T21:30:54+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
-  },
-  "psv eindhoven – atlético madrid": {
-   "primera": "2026-12-09T20:57:22+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
-  },
   "dortmund - inter": {
    "primera": "2026-12-09T21:59:09+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-10T03:17:23+00:00"
-  },
-  "liverpool - porto": {
-   "primera": "2026-12-09T21:59:09+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T01:24:08+00:00"
   },
   "irán": {
    "primera": "2026-12-09T23:07:10+00:00",
@@ -419,13 +401,13 @@
    "primera": "2026-12-11T20:57:21+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "elche – séville": {
    "primera": "2026-12-11T21:57:55+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "leonor de borbón": {
    "primera": "2026-12-11T21:57:55+00:00",
@@ -437,31 +419,49 @@
    "primera": "2026-12-11T22:57:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "ethel caterham": {
    "primera": "2026-12-12T01:17:43+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "celtics - spurs": {
    "primera": "2026-12-12T01:17:43+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "festival presidente 2026 artistas": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
   },
   "pista de aterrizaje": {
    "primera": "2026-12-12T01:17:43+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-12T03:04:19+00:00"
+  },
+  "baylor scheierman": {
+   "primera": "2026-12-12T03:04:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T03:04:19+00:00"
+  },
+  "lidom hoy": {
+   "primera": "2026-12-12T03:04:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
+   "ultima": "2026-12-12T03:04:19+00:00"
+  },
+  "tyson fury": {
+   "primera": "2026-12-12T03:04:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T03:04:19+00:00"
   }
  }
 }
