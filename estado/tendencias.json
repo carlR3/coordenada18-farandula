@@ -1,45 +1,49 @@
 {
- "actualizado": "2026-12-12T04:43:58+00:00",
+ "actualizado": "2026-12-12T11:56:45+00:00",
  "actuales": [
-  {
-   "tema": "tabla de posiciones",
-   "busquedas": 2000,
-   "desde": "2026-12-08T11:50:30+00:00",
-   "noticias": [
-    "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-    "Juegos LIDOM hoy 11 de diciembre: horarios y posiciones",
-    "Estrellas imponen gran dominio en el torneo"
-   ]
-  },
   {
    "tema": "celtics - spurs",
    "busquedas": 2000,
    "desde": "2026-12-12T01:17:43+00:00",
    "noticias": [
-    "LIVE | Spurs 84, Celtics 94",
-    "Celtics clamp down on Spurs to capture NBA Cup title",
-    "A Filipino clockmaker works on preserving his craft, in photos"
+    "‘Being a white male’ - Baylor Scheierman explains why he gets targeted in every game",
+    "Jayson Tatum Looks Beyond His MVP Award After Celtics Win NBA Cup",
+    "The Boston Celtics Earn the Win"
+   ]
+  },
+  {
+   "tema": "tabla de posiciones",
+   "busquedas": 1000,
+   "desde": "2026-12-08T11:50:30+00:00",
+   "noticias": [
+    "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+    "Águilas, Escogido y Estrellas dominan jornada béisbol de RD",
+    "Juegos LIDOM hoy 11 de diciembre: horarios y posiciones"
+   ]
+  },
+  {
+   "tema": "lidom",
+   "busquedas": 1000,
+   "desde": "2026-12-12T11:56:45+00:00",
+   "noticias": [
+    "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+    "Las Estrellas se alejan y empujan a los Gigantes a la zona movediza",
+    "Mateo destroza a los Gigantes con jonrón y cuatro remolcadas en triunfo de las Estrellas"
    ]
   }
  ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
-   "busquedas": 2000,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-10T22:56:23+00:00"
-  },
-  "irán": {
-   "primera": "2026-12-09T23:07:10+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T05:17:13+00:00"
   },
   "paloma cuevas": {
    "primera": "2026-12-10T01:24:08+00:00",
@@ -405,31 +409,31 @@
    "primera": "2026-12-11T22:57:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "ethel caterham": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "celtics - spurs": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "festival presidente 2026 artistas": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "pista de aterrizaje": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "baylor scheierman": {
    "primera": "2026-12-12T03:04:19+00:00",
@@ -447,7 +451,7 @@
    "primera": "2026-12-12T03:04:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-12T04:43:58+00:00",
@@ -459,7 +463,19 @@
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
+   "ultima": "2026-12-12T11:56:45+00:00"
+  },
+  "lidom": {
+   "primera": "2026-12-12T11:56:45+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T11:56:45+00:00"
+  },
+  "cavan biggio": {
+   "primera": "2026-12-12T11:56:45+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T11:56:45+00:00"
   }
  }
 }
