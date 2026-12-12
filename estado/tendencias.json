@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-12T16:42:31+00:00",
+ "actualizado": "2026-12-12T17:42:03+00:00",
  "actuales": [
   {
-   "tema": "levante - alavés",
-   "busquedas": 1000,
-   "desde": "2026-12-12T14:19:31+00:00",
+   "tema": "estrellas orientales",
+   "busquedas": 2000,
+   "desde": "2026-12-12T16:42:31+00:00",
    "noticias": [
-    "Levante - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy",
-    "El triplete de Toni Martínez salva al Alavés en el minuto 102 y amarga el triplete de Ratkov",
-    "Busquets Ferrer la lía con un escandaloso penalti en el minuto 100 en el loco partido entre Levante y Alavés"
+    "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+    "Las Estrellas se alejan y empujan a los Gigantes a la zona movediza",
+    "Mateo y Lester disparan jonrones y las Estrellas superan a los Gigantes"
    ]
   }
  ],
@@ -75,9 +75,9 @@
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-10T21:43:48+00:00"
+   "ultima": "2026-12-12T17:42:03+00:00"
   },
   "epic games": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -317,7 +317,7 @@
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-11T23:57:21+00:00"
+   "ultima": "2026-12-12T17:42:03+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -483,27 +483,51 @@
   },
   "al-nassr - al-shabab": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T16:42:31+00:00"
+   "ultima": "2026-12-12T17:42:03+00:00"
   },
   "psg - paris fc": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T16:42:31+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T17:42:03+00:00"
   },
   "villarreal - rayo vallecano": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T16:42:31+00:00"
+   "ultima": "2026-12-12T17:42:03+00:00"
   },
   "estrellas orientales": {
    "primera": "2026-12-12T16:42:31+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-12T17:42:03+00:00"
+  },
+  "málaga - barcelona": {
+   "primera": "2026-12-12T17:42:03+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T17:42:03+00:00"
+  },
+  "manchester city - chelsea": {
+   "primera": "2026-12-12T17:42:03+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-12T17:42:03+00:00"
+  },
+  "clima santo domingo": {
+   "primera": "2026-12-12T17:42:03+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T16:42:31+00:00"
+   "ultima": "2026-12-12T17:42:03+00:00"
+  },
+  "liverpool - leeds": {
+   "primera": "2026-12-12T17:42:03+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T17:42:03+00:00"
   }
  }
 }
