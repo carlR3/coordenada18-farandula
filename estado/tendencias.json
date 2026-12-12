@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-12T20:54:07+00:00",
+ "actualizado": "2026-12-12T21:56:57+00:00",
  "actuales": [
   {
-   "tema": "málaga - barcelona",
-   "busquedas": 10000,
-   "desde": "2026-12-12T17:42:03+00:00",
+   "tema": "posiciones de manchester city contra chelsea",
+   "busquedas": 2000,
+   "desde": "2026-12-12T21:56:57+00:00",
    "noticias": [
-    "Claves del triunfo del Barcelona vs Málaga en LaLiga",
-    "Málaga 0-6 Barcelona: resumen, goles y resultado",
-    "El Barça pisotea al Málaga"
+    "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
+    "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+    "Dias and Semenyo start as City make two changes"
    ]
   },
   {
@@ -16,19 +16,19 @@
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana",
-    "Resultados de la lotería de hoy martes 08/12/26",
-    "Resultados de las loterías de este lunes 7 de diciembre de 2026"
+    "Resultados de las loterías del domingo 6 de diciembre de 2026",
+    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
+    "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana"
    ]
   },
   {
-   "tema": "real",
+   "tema": "posiciones de al-nassr contra al-shabab",
    "busquedas": 1000,
-   "desde": "2026-12-11T18:18:06+00:00",
+   "desde": "2026-12-12T19:56:46+00:00",
    "noticias": [
-    "600 balloons carry house across Southern California sky for Pixar-inspired stunt",
-    "Real-Life 'Up' Flying House Soars Over Temecula In World Record Attempt",
-    "House lifted by hundreds of balloons in real-life “Up” house stunt"
+    "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+    "Cristiano Ronaldo Reacts to Missing Out on Goal Opportunity as Teammate Scores in Trending Video",
+    "Video: Ronaldo leads Al-Nassr comeback against Al-Shabab as they storm to the top of the Roshn League"
    ]
   }
  ],
@@ -43,7 +43,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -487,7 +487,7 @@
    "primera": "2026-12-12T18:34:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-12T18:34:50+00:00",
@@ -503,15 +503,15 @@
   },
   "classement málaga cf – fc barcelone": {
    "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "posiciones de al-nassr contra al-shabab": {
    "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "al-nassr fc – al shabab": {
    "primera": "2026-12-12T19:56:46+00:00",
@@ -521,15 +521,39 @@
   },
   "real betis - racing de santander": {
    "primera": "2026-12-12T20:54:07+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "barca": {
    "primera": "2026-12-12T20:54:07+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T20:54:07+00:00"
+   "ultima": "2026-12-12T21:56:57+00:00"
+  },
+  "listín diario": {
+   "primera": "2026-12-12T21:56:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T21:56:57+00:00"
+  },
+  "luis abinader": {
+   "primera": "2026-12-12T21:56:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T21:56:57+00:00"
+  },
+  "esmil rogers": {
+   "primera": "2026-12-12T21:56:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T21:56:57+00:00"
+  },
+  "posiciones de manchester city contra chelsea": {
+   "primera": "2026-12-12T21:56:57+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-12T21:56:57+00:00"
   }
  }
 }
