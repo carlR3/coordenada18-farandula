@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-12T17:42:03+00:00",
+ "actualizado": "2026-12-12T18:34:50+00:00",
  "actuales": [
   {
-   "tema": "estrellas orientales",
+   "tema": "lotería real",
    "busquedas": 2000,
-   "desde": "2026-12-12T16:42:31+00:00",
+   "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
-    "Las Estrellas se alejan y empujan a los Gigantes a la zona movediza",
-    "Mateo y Lester disparan jonrones y las Estrellas superan a los Gigantes"
+    "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana",
+    "Resultados de la lotería de hoy martes 08/12/26",
+    "Resultados de las loterías de este lunes 7 de diciembre de 2026"
+   ]
+  },
+  {
+   "tema": "real",
+   "busquedas": 1000,
+   "desde": "2026-12-11T18:18:06+00:00",
+   "noticias": [
+    "Real-Life 'Up' Flying House Soars Over Temecula In World Record Attempt",
+    "600 balloons carry house across Southern California sky for Pixar-inspired stunt",
+    "House lifted by hundreds of balloons in real-life “Up” house stunt"
    ]
   }
  ],
@@ -23,37 +33,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-10T22:56:23+00:00"
-  },
-  "resultados loteria": {
-   "primera": "2026-12-10T03:17:23+00:00",
-   "busquedas": 500,
-   "avisada": true,
-   "ultima": "2026-12-10T17:44:19+00:00"
-  },
-  "cartas credenciales": {
-   "primera": "2026-12-10T03:17:23+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-10T17:44:19+00:00"
-  },
-  "avenida ecologica": {
-   "primera": "2026-12-10T05:17:13+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T17:44:19+00:00"
-  },
-  "alerta meteorológica": {
-   "primera": "2026-12-10T05:17:13+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-10T17:44:19+00:00"
-  },
-  "atrincherado": {
-   "primera": "2026-12-10T05:17:13+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T17:44:19+00:00"
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-10T12:26:18+00:00",
@@ -75,9 +55,9 @@
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "epic games": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -143,7 +123,7 @@
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-10T21:43:48+00:00"
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "república dominicana": {
    "primera": "2026-12-10T22:56:23+00:00",
@@ -315,9 +295,9 @@
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -483,9 +463,9 @@
   },
   "al-nassr - al-shabab": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "psg - paris fc": {
    "primera": "2026-12-12T16:42:31+00:00",
@@ -507,27 +487,39 @@
   },
   "málaga - barcelona": {
    "primera": "2026-12-12T17:42:03+00:00",
-   "busquedas": 1000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "manchester city - chelsea": {
    "primera": "2026-12-12T17:42:03+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "clima santo domingo": {
    "primera": "2026-12-12T17:42:03+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "liverpool - leeds": {
    "primera": "2026-12-12T17:42:03+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-12T17:42:03+00:00"
+  },
+  "al nassr": {
+   "primera": "2026-12-12T18:34:50+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T18:34:50+00:00"
+  },
+  "lotería la suerte": {
+   "primera": "2026-12-12T18:34:50+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T18:34:50+00:00"
   }
  }
 }
