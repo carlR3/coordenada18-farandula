@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-12T18:34:50+00:00",
+ "actualizado": "2026-12-12T19:56:46+00:00",
  "actuales": [
+  {
+   "tema": "málaga - barcelona",
+   "busquedas": 5000,
+   "desde": "2026-12-12T17:42:03+00:00",
+   "noticias": [
+    "Málaga - Barcelona hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+    "Fermín López firma doblete en La Rosaleda antes del descanso",
+    "Adeyemi consigue su premio al anotar el sexto"
+   ]
+  },
   {
    "tema": "lotería real",
    "busquedas": 2000,
@@ -9,6 +19,26 @@
     "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana",
     "Resultados de la lotería de hoy martes 08/12/26",
     "Resultados de las loterías de este lunes 7 de diciembre de 2026"
+   ]
+  },
+  {
+   "tema": "manchester city - chelsea",
+   "busquedas": 2000,
+   "desde": "2026-12-12T17:42:03+00:00",
+   "noticias": [
+    "Man City 3-3 Chelsea: Palmer and Rogers score and Colwill nets at both ends",
+    "Every word Xabi Alonso said on Maresca, Palmer and Rogers night out and Chelsea transfer plans",
+    "Licensable picture: Manchester City v Chelsea FC - Premier League 2026/27"
+   ]
+  },
+  {
+   "tema": "posiciones de al-nassr contra al-shabab",
+   "busquedas": 1000,
+   "desde": "2026-12-12T19:56:46+00:00",
+   "noticias": [
+    "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+    "Record scorer: goal 989 puts Ronaldo top of the Al-Nassr v Al-Shabab derby charts",
+    "Cristiano Ronaldo Reacts to Missing Out on Goal Opportunity as Teammate Scores in Trending Video"
    ]
   },
   {
@@ -33,19 +63,13 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-10T12:26:18+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-10T20:20:04+00:00"
-  },
-  "ley orgánica de educación": {
-   "primera": "2026-12-10T12:26:18+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T18:57:30+00:00"
   },
   "juicio": {
    "primera": "2026-12-10T14:24:23+00:00",
@@ -123,7 +147,7 @@
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "república dominicana": {
    "primera": "2026-12-10T22:56:23+00:00",
@@ -297,7 +321,7 @@
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "punch": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -489,13 +513,13 @@
    "primera": "2026-12-12T17:42:03+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "manchester city - chelsea": {
    "primera": "2026-12-12T17:42:03+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "clima santo domingo": {
    "primera": "2026-12-12T17:42:03+00:00",
@@ -513,13 +537,37 @@
    "primera": "2026-12-12T18:34:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T18:34:50+00:00"
+   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "lotería la suerte": {
    "primera": "2026-12-12T18:34:50+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-12T18:34:50+00:00"
+  },
+  "posiciones de málaga cf contra fc barcelona": {
+   "primera": "2026-12-12T19:56:46+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T19:56:46+00:00"
+  },
+  "classement málaga cf – fc barcelone": {
+   "primera": "2026-12-12T19:56:46+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-12T19:56:46+00:00"
+  },
+  "posiciones de al-nassr contra al-shabab": {
+   "primera": "2026-12-12T19:56:46+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T19:56:46+00:00"
+  },
+  "al-nassr fc – al shabab": {
+   "primera": "2026-12-12T19:56:46+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-12T19:56:46+00:00"
   }
  }
 }
