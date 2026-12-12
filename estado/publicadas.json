@@ -2,22 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-01T20:34:05+00:00",
-  "tema": "El actor británico Michael Caine fallece a los 93 años, generando múltiples homenajes de Hollywood y el mundo del cine",
-  "titulo": "Adiós a una leyenda: Fallece Michael Caine a los 93 años de edad",
-  "urls": [
-   "https://www.diariolibre.com/revista/cine/2026/12/01/10-peliculas-para-recordar-a-michael-caine/3737043",
-   "https://www.diariolibre.com/revista/cine/2026/12/01/muere-a-los-93-anos-el-actor-britanico-michael-caine/3736944",
-   "https://www.tmz.com/2026/12/01/michael-caine-dead/",
-   "https://eldia.com.do/muere-a-los-93-anos-el-actor-britanico-michael-caine/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/01/muere-a-los-93-anos-el-actor-britanico-michael-caine-19e7614a-focus-0.4-0.14-1200-675.jpg",
-  "huella": "27c7dfa3af1e3f3b"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-02T03:02:08+00:00",
@@ -412,5 +396,20 @@
   ],
   "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Justin-Timberlake-revela-detalles-de-su-ruptura-con-Britney-Spears-1280x720.webp",
   "huella": "929b133731336361"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-12T02:28:25+00:00",
+  "tema": "Fallece a los 83 años Jorge González Evans, legendario tecladista y miembro fundador de Los Ángeles Negros",
+  "titulo": "Fallece a los 83 años Jorge González Evans de Los Ángeles Negros",
+  "urls": [
+   "https://elnuevodiario.com.do/fallece-jorge-gonzalez-evans-miembro-fundador-de-los-angeles-negros-a-los-83-anos/",
+   "https://eldia.com.do/muere-jorge-gonzalez-evans-historico-tecladista-de-los-angeles-negros-a-los-83-anos/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/LOS-ANGELES-NEGROS-1200x675.webp",
+  "huella": "5a189c1d1d1e1a1c"
  }
 ]
