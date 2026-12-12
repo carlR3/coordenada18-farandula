@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-12T14:19:31+00:00",
- "actuales": [],
+ "actualizado": "2026-12-12T15:32:26+00:00",
+ "actuales": [
+  {
+   "tema": "lidom",
+   "busquedas": 2000,
+   "desde": "2026-12-12T11:56:45+00:00",
+   "noticias": [
+    "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
+    "Águilas, Escogido y Estrellas dominan jornada béisbol de RD",
+    "Juegos de hoy en Lidom: partidos, horarios y estadios del viernes 11 de diciembre de 2026"
+   ]
+  }
+ ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -420,43 +431,43 @@
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "lidom": {
    "primera": "2026-12-12T11:56:45+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T12:56:35+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "cavan biggio": {
    "primera": "2026-12-12T11:56:45+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T12:56:35+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "leones del escogido": {
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "prisión preventiva": {
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "acusación": {
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "levante – deportivo alavés": {
    "primera": "2026-12-12T14:19:31+00:00",
@@ -466,21 +477,21 @@
   },
   "levante - alavés": {
    "primera": "2026-12-12T14:19:31+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "daniel ortega nicaragua": {
    "primera": "2026-12-12T14:19:31+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "seguridad social": {
    "primera": "2026-12-12T14:19:31+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T14:19:31+00:00"
+   "ultima": "2026-12-12T15:32:26+00:00"
   }
  }
 }
