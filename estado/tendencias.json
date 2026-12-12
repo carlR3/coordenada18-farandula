@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-12T21:56:57+00:00",
+ "actualizado": "2026-12-12T22:54:48+00:00",
  "actuales": [
+  {
+   "tema": "real betis - racing de santander",
+   "busquedas": 2000,
+   "desde": "2026-12-12T20:54:07+00:00",
+   "noticias": [
+    "¡EN VIVO! El Betis de Pellegrini recibe a Racing de Santander por la fecha 16 de LaLiga",
+    "Pellegrini: “¿Riquelme? Si la gente protesta es que algo no hará bien",
+    "Betis - Racing: El Betis se queda sin fuelle para la remontada (1-1)"
+   ]
+  },
   {
    "tema": "posiciones de manchester city contra chelsea",
    "busquedas": 2000,
    "desde": "2026-12-12T21:56:57+00:00",
    "noticias": [
-    "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
-    "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+    "Drama, chaos and uncertainty - a game to sum up Man City's season",
+    "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
     "Dias and Semenyo start as City make two changes"
-   ]
-  },
-  {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": [
-    "Resultados de las loterías del domingo 6 de diciembre de 2026",
-    "Números ganadores de las loterías de este domingo 06/12/2026: ¿La pegaste?",
-    "Resultados de las loterías del 11 de diciembre de 2026 en República Dominicana"
-   ]
-  },
-  {
-   "tema": "posiciones de al-nassr contra al-shabab",
-   "busquedas": 1000,
-   "desde": "2026-12-12T19:56:46+00:00",
-   "noticias": [
-    "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
-    "Cristiano Ronaldo Reacts to Missing Out on Goal Opportunity as Teammate Scores in Trending Video",
-    "Video: Ronaldo leads Al-Nassr comeback against Al-Shabab as they storm to the top of the Roshn League"
    ]
   }
  ],
@@ -505,7 +495,7 @@
    "primera": "2026-12-12T19:56:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "ultima": "2026-12-12T22:54:48+00:00"
   },
   "posiciones de al-nassr contra al-shabab": {
    "primera": "2026-12-12T19:56:46+00:00",
@@ -521,9 +511,9 @@
   },
   "real betis - racing de santander": {
    "primera": "2026-12-12T20:54:07+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-12T22:54:48+00:00"
   },
   "barca": {
    "primera": "2026-12-12T20:54:07+00:00",
@@ -533,27 +523,51 @@
   },
   "listín diario": {
    "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "ultima": "2026-12-12T22:54:48+00:00"
   },
   "luis abinader": {
    "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "ultima": "2026-12-12T22:54:48+00:00"
   },
   "esmil rogers": {
    "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "ultima": "2026-12-12T22:54:48+00:00"
   },
   "posiciones de manchester city contra chelsea": {
    "primera": "2026-12-12T21:56:57+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-12T21:56:57+00:00"
+   "ultima": "2026-12-12T22:54:48+00:00"
+  },
+  "tasa": {
+   "primera": "2026-12-12T22:54:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T22:54:48+00:00"
+  },
+  "grizzlies - bucks": {
+   "primera": "2026-12-12T22:54:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-12T22:54:48+00:00"
+  },
+  "ufc": {
+   "primera": "2026-12-12T22:54:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T22:54:48+00:00"
+  },
+  "como - bolonia": {
+   "primera": "2026-12-12T22:54:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-12T22:54:48+00:00"
   }
  }
 }
