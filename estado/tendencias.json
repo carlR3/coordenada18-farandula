@@ -1,33 +1,23 @@
 {
- "actualizado": "2026-12-13T03:20:17+00:00",
+ "actualizado": "2026-12-13T05:39:02+00:00",
  "actuales": [
   {
-   "tema": "tabla de posiciones",
+   "tema": "lidom posiciones",
    "busquedas": 1000,
-   "desde": "2026-12-08T11:50:30+00:00",
+   "desde": "2026-12-13T05:39:02+00:00",
    "noticias": [
     "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
     "Las Estrellas se alejan y empujan a los Gigantes a la zona movediza",
     "Lidom hoy: resultados, tabla de posiciones y partidos del sábado 12 de diciembre de 2026"
-   ]
-  },
-  {
-   "tema": "lidom",
-   "busquedas": 1000,
-   "desde": "2026-12-12T11:56:45+00:00",
-   "noticias": [
-    "EN VIVO: Tigres del Licey vs. Leones del Escogido",
-    "Jesús Báez decide con sencillo el triunfo del Escogido 7 por 6 ante el Licey",
-    "Leones dejan en el terreno al Licey con hit decisivo de Jesús Báez"
    ]
   }
  ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
-   "busquedas": 1000,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -46,18 +36,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-12T20:54:07+00:00"
-  },
-  "heat - cavaliers": {
-   "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
-  },
-  "hornets - knicks": {
-   "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "lakers - jazz": {
    "primera": "2026-12-11T03:11:47+00:00",
@@ -82,24 +60,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-11T12:13:57+00:00"
-  },
-  "joven desaparecida franchesca peralta": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
-  },
-  "don mclean": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
-  },
-  "twitch": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-11T04:55:41+00:00"
   },
   "goty 2026": {
    "primera": "2026-12-11T04:55:41+00:00",
@@ -285,13 +245,13 @@
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "lidom": {
    "primera": "2026-12-12T11:56:45+00:00",
@@ -507,7 +467,7 @@
    "primera": "2026-12-13T01:28:32+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-13T01:28:32+00:00",
@@ -547,21 +507,45 @@
   },
   "heat - knicks": {
    "primera": "2026-12-13T03:20:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "coral mall": {
    "primera": "2026-12-13T03:20:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
+   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "warriors - cavaliers": {
    "primera": "2026-12-13T03:20:17+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T03:20:17+00:00"
+  },
+  "katy perry": {
+   "primera": "2026-12-13T05:39:02+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T05:39:02+00:00"
+  },
+  "suns - timberwolves": {
+   "primera": "2026-12-13T05:39:02+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T05:39:02+00:00"
+  },
+  "wason brazoban": {
+   "primera": "2026-12-13T05:39:02+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T05:39:02+00:00"
+  },
+  "lidom posiciones": {
+   "primera": "2026-12-13T05:39:02+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T05:39:02+00:00"
   }
  }
 }
