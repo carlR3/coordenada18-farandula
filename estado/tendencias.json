@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-12T23:53:13+00:00",
+ "actualizado": "2026-12-13T01:28:32+00:00",
  "actuales": [
   {
-   "tema": "primera noche",
+   "tema": "juegos de hoy lidom",
    "busquedas": 2000,
-   "desde": "2026-12-12T23:53:13+00:00",
+   "desde": "2026-12-13T01:28:32+00:00",
    "noticias": [
-    "Más allá de la tarima: el recorrido que propone el Festival Presidente 2026",
-    "Festival Presidente: primer día con un modelo de entretenimiento sostenible, inclusivo y de alto impacto económico",
-    "#ENDTV END en vivo con el público del Festival Presidente de música, desde el Centro Olimpico"
-   ]
-  },
-  {
-   "tema": "real betis - racing de santander",
-   "busquedas": 2000,
-   "desde": "2026-12-12T20:54:07+00:00",
-   "noticias": [
-    "Betis no pudo doblegar la resistencia de Racing de Santander e igualó en LaLiga",
-    "Pellegrini: “¿Riquelme? Si la gente protesta es que algo no hará bien",
-    "Álvaro Fidalgo desaparece en una vieja rivalidad de Liga MX ante Sergio Canales: Resumen Real Betis vs Racing"
+    "Mateo y Lester encabezan triunfo de Estrellas en la LIDOM",
+    "Las Estrellas se alejan y empujan a los Gigantes a la zona movediza",
+    "Mateo y Lester disparan jonrones y las Estrellas superan a los Gigantes"
    ]
   }
  ],
@@ -41,77 +31,11 @@
    "avisada": false,
    "ultima": "2026-12-12T20:54:07+00:00"
   },
-  "h. beer sheva - juventus": {
-   "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
-  },
-  "marsella - celta de vigo": {
-   "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
-  },
-  "festival presidente 2026": {
-   "primera": "2026-12-10T18:57:30+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-10T23:59:36+00:00"
-  },
-  "samuel basallo": {
-   "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
-  "milan - sunderland afc": {
-   "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
-  "real sociedad - sport clube união torreense": {
-   "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
-  "europa league": {
-   "primera": "2026-12-10T21:43:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
   "loteria real": {
    "primera": "2026-12-10T21:43:48+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-12T20:54:07+00:00"
-  },
-  "república dominicana": {
-   "primera": "2026-12-10T22:56:23+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
-  "powerball": {
-   "primera": "2026-12-10T22:56:23+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
-  },
-  "miguel mejía": {
-   "primera": "2026-12-10T23:59:36+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
-  },
-  "posiciones de real sociedad contra torreense": {
-   "primera": "2026-12-10T23:59:36+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-10T23:59:36+00:00"
   },
   "heat - cavaliers": {
    "primera": "2026-12-11T01:18:29+00:00",
@@ -130,12 +54,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-11T03:11:47+00:00"
-  },
-  "pandilla": {
-   "primera": "2026-12-11T01:18:29+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T01:18:29+00:00"
   },
   "lakers - jazz": {
    "primera": "2026-12-11T03:11:47+00:00",
@@ -361,9 +279,9 @@
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-12T04:43:58+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T15:32:26+00:00"
+   "ultima": "2026-12-13T01:28:32+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-12T04:43:58+00:00",
@@ -549,7 +467,7 @@
    "primera": "2026-12-12T22:54:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
+   "ultima": "2026-12-13T01:28:32+00:00"
   },
   "grizzlies - bucks": {
    "primera": "2026-12-12T22:54:48+00:00",
@@ -571,15 +489,57 @@
   },
   "policía": {
    "primera": "2026-12-12T23:53:13+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
+   "ultima": "2026-12-13T01:28:32+00:00"
   },
   "primera noche": {
    "primera": "2026-12-12T23:53:13+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-12T23:53:13+00:00"
+  },
+  "weather tomorrow": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "juegos de hoy lidom": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "cavaliers - warriors": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "76ers - magic": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "lotería loteka": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "river": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T01:28:32+00:00"
+  },
+  "rosario central - river plate": {
+   "primera": "2026-12-13T01:28:32+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T01:28:32+00:00"
   }
  }
 }
