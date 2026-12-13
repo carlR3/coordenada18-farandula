@@ -1,27 +1,6 @@
 {
- "actualizado": "2026-12-13T22:45:25+00:00",
- "actuales": [
-  {
-   "tema": "real madrid - osasuna",
-   "busquedas": 10000,
-   "desde": "2026-12-13T19:56:01+00:00",
-   "noticias": [
-    "El Madrid al fin se gusta en el Bernabéu",
-    "Real Madrid 5-0 Osasuna: resumen, goles y resultado",
-    "Real Madrid contra Osasuna sin Tchouameni y con dos lesionados"
-   ]
-  },
-  {
-   "tema": "posiciones de crystal palace contra manchester united",
-   "busquedas": 1000,
-   "desde": "2026-12-13T22:45:25+00:00",
-   "noticias": [
-    "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
-    "Crystal Palace 2-1 Man Utd: Jean-Philippe Mateta double condemns Mauricio Pochettino's side to defeat as Palace claim vital win",
-    "Analysis - Fighting spirit offers hope"
-   ]
-  }
- ],
+ "actualizado": "2026-12-13T23:48:58+00:00",
+ "actuales": [],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -385,9 +364,9 @@
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T23:48:58+00:00"
   },
   "cavaliers - warriors": {
    "primera": "2026-12-13T01:28:32+00:00",
@@ -631,9 +610,9 @@
   },
   "thunder - raptors": {
    "primera": "2026-12-13T21:44:45+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
+   "ultima": "2026-12-13T23:48:58+00:00"
   },
   "la liga": {
    "primera": "2026-12-13T21:44:45+00:00",
@@ -657,13 +636,49 @@
    "primera": "2026-12-13T22:45:25+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
+   "ultima": "2026-12-13T23:48:58+00:00"
   },
   "raul castro": {
    "primera": "2026-12-13T22:45:25+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "bulls - rockets": {
+   "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "juego del licey hoy": {
+   "primera": "2026-12-13T23:48:58+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "pacers - pistons": {
+   "primera": "2026-12-13T23:48:58+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "rueda de prensa": {
+   "primera": "2026-12-13T23:48:58+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "classement real madrid – osasuna": {
+   "primera": "2026-12-13T23:48:58+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
+  },
+  "alerta meteorológica": {
+   "primera": "2026-12-13T23:48:58+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T23:48:58+00:00"
   }
  }
 }
