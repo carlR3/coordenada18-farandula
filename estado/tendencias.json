@@ -1,44 +1,24 @@
 {
- "actualizado": "2026-12-13T16:41:41+00:00",
+ "actualizado": "2026-12-13T17:40:47+00:00",
  "actuales": [
+  {
+   "tema": "posiciones de arsenal contra afc bournemouth",
+   "busquedas": 2000,
+   "desde": "2026-12-13T17:40:47+00:00",
+   "noticias": [
+    "Arsenal vs Bournemouth: Premier League preview, team news, stats & head-to-head",
+    "Arsenal ratings: Martin Ødegaard stars with 9/10 and brace vs. Bournemouth",
+    "Team news: Saliba returns as Arteta makes five changes"
+   ]
+  },
   {
    "tema": "terremoto",
    "busquedas": 2000,
    "desde": "2026-12-13T15:37:13+00:00",
    "noticias": [
-    "Colapsó edificio evacuado por riesgo tras el terremoto en el centro de Pereira",
-    "Alerta en el centro de Pereira por el colapso parcial de una vivienda",
-    "Usaban como parqueadero un edificio declarado en riesgo tras el terremoto y terminó colapsando en Pereira"
-   ]
-  },
-  {
-   "tema": "atlético madrid - valencia c. f.",
-   "busquedas": 2000,
-   "desde": "2026-12-13T12:59:10+00:00",
-   "noticias": [
-    "Atlético 2-2 Valencia: resumen, goles y resultado",
-    "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
-    "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones"
-   ]
-  },
-  {
-   "tema": "arsenal - bournemouth",
-   "busquedas": 1000,
-   "desde": "2026-12-13T14:24:48+00:00",
-   "noticias": [
-    "Team news: Saliba returns as Arteta makes five changes",
-    "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
-    "Arsenal ratings: Martin Ødegaard stars with 9/10 and brace vs. Bournemouth"
-   ]
-  },
-  {
-   "tema": "atlético madrid – valence",
-   "busquedas": 1000,
-   "desde": "2026-12-13T14:24:48+00:00",
-   "noticias": [
-    "Antoine Griezmann est de retour à Madrid",
-    "Simeone : « Trouver un équilibre entre gagner et éviter les blessures ; moins de paroles, plus d'actes »",
-    "Le sublime coup-franc de Grimaldo ne suffit pas pour l'Atlético"
+    "10 atletas realizan un desafío de ultrarresistencia solidario en Cali",
+    "Atletas corrieron 224 kilómetros para llevar ayudas a familias afectadas por terremoto en Colombia",
+    "Travesía solidaria por las víctimas del terremoto en el Eje Cafetero, el running mostró su capacidad de convocatoria"
    ]
   }
  ],
@@ -84,18 +64,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-11T18:18:06+00:00"
-  },
-  "nba": {
-   "primera": "2026-12-11T12:13:57+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T16:57:35+00:00"
-  },
-  "nba hoy": {
-   "primera": "2026-12-11T12:13:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T16:57:35+00:00"
   },
   "subsidio": {
    "primera": "2026-12-11T13:54:57+00:00",
@@ -597,27 +565,63 @@
   },
   "deportivo - athletic": {
    "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
+   "ultima": "2026-12-13T17:40:47+00:00"
   },
   "sunderland afc - nottingham forest": {
    "primera": "2026-12-13T15:37:13+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
+   "ultima": "2026-12-13T17:40:47+00:00"
   },
   "inter - torino": {
    "primera": "2026-12-13T15:37:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
+   "ultima": "2026-12-13T17:40:47+00:00"
   },
   "terremoto": {
    "primera": "2026-12-13T15:37:13+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T16:41:41+00:00"
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "coventry city - aston villa": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "combustible de aviación": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "posiciones de arsenal contra afc bournemouth": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "hoffenheim - bayern": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "lee majors": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T17:40:47+00:00"
+  },
+  "primera": {
+   "primera": "2026-12-13T17:40:47+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T17:40:47+00:00"
   }
  }
 }
