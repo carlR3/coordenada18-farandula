@@ -1,24 +1,44 @@
 {
- "actualizado": "2026-12-13T15:37:13+00:00",
+ "actualizado": "2026-12-13T16:41:41+00:00",
  "actuales": [
+  {
+   "tema": "terremoto",
+   "busquedas": 2000,
+   "desde": "2026-12-13T15:37:13+00:00",
+   "noticias": [
+    "Colapsó edificio evacuado por riesgo tras el terremoto en el centro de Pereira",
+    "Alerta en el centro de Pereira por el colapso parcial de una vivienda",
+    "Usaban como parqueadero un edificio declarado en riesgo tras el terremoto y terminó colapsando en Pereira"
+   ]
+  },
   {
    "tema": "atlético madrid - valencia c. f.",
    "busquedas": 2000,
    "desde": "2026-12-13T12:59:10+00:00",
    "noticias": [
+    "Atlético 2-2 Valencia: resumen, goles y resultado",
     "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
-    "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones",
-    "1x1 del Atlético: sin defensa, sin imaginación, sin rebeldía"
+    "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones"
    ]
   },
   {
-   "tema": "terremoto",
+   "tema": "arsenal - bournemouth",
    "busquedas": 1000,
-   "desde": "2026-12-13T15:37:13+00:00",
+   "desde": "2026-12-13T14:24:48+00:00",
    "noticias": [
-    "Casi 100 sismos de magnitud 4,5 o más sacudieron el planeta en una semana, entre ellos el que estremeció Caracas",
-    "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, acompaña inicio de la Navidad junto a niños y jóvenes del Sistema de Orquestas este #11Dic desde la Centro Nacional de Acción Social por la Música (CNASPM), en Queb",
-    "Dos viviendas colapsan en la parroquia Coche tras sismo de 4.3"
+    "Team news: Saliba returns as Arteta makes five changes",
+    "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
+    "Arsenal ratings: Martin Ødegaard stars with 9/10 and brace vs. Bournemouth"
+   ]
+  },
+  {
+   "tema": "atlético madrid – valence",
+   "busquedas": 1000,
+   "desde": "2026-12-13T14:24:48+00:00",
+   "noticias": [
+    "Antoine Griezmann est de retour à Madrid",
+    "Simeone : « Trouver un équilibre entre gagner et éviter les blessures ; moins de paroles, plus d'actes »",
+    "Le sublime coup-franc de Grimaldo ne suffit pas pour l'Atlético"
    ]
   }
  ],
@@ -249,7 +269,7 @@
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "levante – deportivo alavés": {
    "primera": "2026-12-12T14:19:31+00:00",
@@ -525,7 +545,7 @@
    "primera": "2026-12-13T12:59:10+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "wilson tamayo": {
    "primera": "2026-12-13T12:59:10+00:00",
@@ -543,25 +563,25 @@
    "primera": "2026-12-13T14:24:48+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "lazio - roma": {
    "primera": "2026-12-13T14:24:48+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "atlético madrid – valence": {
    "primera": "2026-12-13T14:24:48+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "jubilación": {
    "primera": "2026-12-13T14:24:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "anses": {
    "primera": "2026-12-13T14:24:48+00:00",
@@ -577,27 +597,27 @@
   },
   "deportivo - athletic": {
    "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "sunderland afc - nottingham forest": {
    "primera": "2026-12-13T15:37:13+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "inter - torino": {
    "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "terremoto": {
    "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T15:37:13+00:00"
+   "ultima": "2026-12-13T16:41:41+00:00"
   }
  }
 }
