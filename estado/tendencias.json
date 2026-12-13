@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-13T11:57:19+00:00",
+ "actualizado": "2026-12-13T12:59:10+00:00",
  "actuales": [
+  {
+   "tema": "katy perry",
+   "busquedas": 2000,
+   "desde": "2026-12-13T05:39:02+00:00",
+   "noticias": [
+    "El Festival Presidente cierra por todo lo alto: Katy Perry, Don Omar, Dalvin y otras estrellas",
+    "Un colosal Juan Luis Guerra conquista nuevamente a su público en el Festival Presidente",
+    "Fanáticos llegan al segundo día del Festival Presidente, pese a la lluvia"
+   ]
+  },
   {
    "tema": "águilas cibaeñas",
    "busquedas": 1000,
@@ -17,7 +27,7 @@
    "primera": "2026-12-08T11:50:30+00:00",
    "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -42,24 +52,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-11T13:54:57+00:00"
-  },
-  "juan soto": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T12:13:57+00:00"
-  },
-  "warriors - nuggets": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-11T12:13:57+00:00"
-  },
-  "mavericks - trail blazers": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T12:13:57+00:00"
   },
   "goty 2026": {
    "primera": "2026-12-11T04:55:41+00:00",
@@ -97,12 +89,6 @@
    "avisada": false,
    "ultima": "2026-12-11T16:57:35+00:00"
   },
-  "game awards 2026": {
-   "primera": "2026-12-11T12:13:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T12:13:57+00:00"
-  },
   "subsidio": {
    "primera": "2026-12-11T13:54:57+00:00",
    "busquedas": 1000,
@@ -125,7 +111,7 @@
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "suns - thunder": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -327,9 +313,9 @@
   },
   "estrellas orientales": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 2000,
+   "busquedas": 100,
    "avisada": true,
-   "ultima": "2026-12-12T17:42:03+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "málaga - barcelona": {
    "primera": "2026-12-12T17:42:03+00:00",
@@ -525,21 +511,21 @@
   },
   "katy perry": {
    "primera": "2026-12-13T05:39:02+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "suns - timberwolves": {
    "primera": "2026-12-13T05:39:02+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "wason brazoban": {
    "primera": "2026-12-13T05:39:02+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-13T05:39:02+00:00",
@@ -551,7 +537,25 @@
    "primera": "2026-12-13T11:57:19+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
+   "ultima": "2026-12-13T12:59:10+00:00"
+  },
+  "atlético madrid - valencia c. f.": {
+   "primera": "2026-12-13T12:59:10+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T12:59:10+00:00"
+  },
+  "wilson tamayo": {
+   "primera": "2026-12-13T12:59:10+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T12:59:10+00:00"
+  },
+  "yaxel lendeborg": {
+   "primera": "2026-12-13T12:59:10+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T12:59:10+00:00"
   }
  }
 }
