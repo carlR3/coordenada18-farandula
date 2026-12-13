@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-13T21:44:45+00:00",
+ "actualizado": "2026-12-13T22:45:25+00:00",
  "actuales": [
   {
    "tema": "real madrid - osasuna",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-13T19:56:01+00:00",
    "noticias": [
-    "Real Madrid - Osasuna en directo: gol de Vinicius | Última hora de LALIGA EA Sports en vivo hoy",
-    "Real Madrid - Osasuna hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo",
+    "El Madrid al fin se gusta en el Bernabéu",
+    "Real Madrid 5-0 Osasuna: resumen, goles y resultado",
     "Real Madrid contra Osasuna sin Tchouameni y con dos lesionados"
    ]
   },
   {
-   "tema": "real sociedad - getafe",
+   "tema": "posiciones de crystal palace contra manchester united",
    "busquedas": 1000,
-   "desde": "2026-12-13T18:34:37+00:00",
+   "desde": "2026-12-13T22:45:25+00:00",
    "noticias": [
-    "Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
-    "Descargar y llegar para romper un bloque bajo",
-    "La Real se impone en Anoeta y hunde más al Getafe"
+    "Man United relegation fears grow after disastrous loss to bottom club Crystal Palace",
+    "Crystal Palace 2-1 Man Utd: Jean-Philippe Mateta double condemns Mauricio Pochettino's side to defeat as Palace claim vital win",
+    "Analysis - Fighting spirit offers hope"
    ]
   }
  ],
@@ -64,12 +64,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-12T20:54:07+00:00"
-  },
-  "punch": {
-   "primera": "2026-12-11T18:18:06+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-11T21:57:55+00:00"
   },
   "embargo": {
    "primera": "2026-12-11T19:54:36+00:00",
@@ -603,13 +597,13 @@
    "primera": "2026-12-13T19:56:01+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "real madrid - osasuna": {
    "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "crystal palace - manchester united": {
    "primera": "2026-12-13T19:56:01+00:00",
@@ -625,33 +619,51 @@
   },
   "real madrid vs osasuna": {
    "primera": "2026-12-13T20:43:59+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "nets - celtics": {
    "primera": "2026-12-13T20:43:59+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "thunder - raptors": {
    "primera": "2026-12-13T21:44:45+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "la liga": {
    "primera": "2026-12-13T21:44:45+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "napoli - milan": {
    "primera": "2026-12-13T21:44:45+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T22:45:25+00:00"
+  },
+  "posiciones de crystal palace contra manchester united": {
+   "primera": "2026-12-13T22:45:25+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T22:45:25+00:00"
+  },
+  "juego de hoy lidom": {
+   "primera": "2026-12-13T22:45:25+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T22:45:25+00:00"
+  },
+  "raul castro": {
+   "primera": "2026-12-13T22:45:25+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
+   "ultima": "2026-12-13T22:45:25+00:00"
   }
  }
 }
