@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-13T19:56:01+00:00",
+ "actualizado": "2026-12-13T20:43:59+00:00",
  "actuales": [
+  {
+   "tema": "real madrid - osasuna",
+   "busquedas": 2000,
+   "desde": "2026-12-13T19:56:01+00:00",
+   "noticias": [
+    "Real Madrid - Osasuna en directo: gol de Mbappé | Última hora de LALIGA EA Sports en vivo hoy",
+    "Real Madrid contra Osasuna sin Tchouameni y con dos lesionados",
+    "Real Madrid - Osasuna hoy, en directo: última hora del partido de LaLiga EA Sports, en vivo"
+   ]
+  },
   {
    "tema": "lotería real",
    "busquedas": 2000,
@@ -9,6 +19,16 @@
     "Números ganadores de las loterías de este sábado 12/12/2026: ¿Te sacaste esos chelitos?",
     "Resultados de la lotería, viernes 11 de diciembre 2026",
     "Resultados Leidsa: Números ganadores 11 de diciembre 2026"
+   ]
+  },
+  {
+   "tema": "real sociedad - getafe",
+   "busquedas": 1000,
+   "desde": "2026-12-13T18:34:37+00:00",
+   "noticias": [
+    "🚨 Los ONCES del Real Sociedad-Getafe: ¡Ochieng titular; ofensivo el Geta!",
+    "Siete cambios respecto a Europa en la Real y Bordalás continua con el nuevo esquema",
+    "La Real resurge y gana con comodidad y sin encajar a un flojo Getafe"
    ]
   }
  ],
@@ -23,7 +43,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -551,13 +571,13 @@
    "primera": "2026-12-13T17:40:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "combustible de aviación": {
    "primera": "2026-12-13T17:40:47+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "posiciones de arsenal contra afc bournemouth": {
    "primera": "2026-12-13T17:40:47+00:00",
@@ -587,7 +607,7 @@
    "primera": "2026-12-13T18:34:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "la real de hoy": {
    "primera": "2026-12-13T18:34:37+00:00",
@@ -599,25 +619,37 @@
    "primera": "2026-12-13T19:56:01+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "real madrid - osasuna": {
    "primera": "2026-12-13T19:56:01+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "crystal palace - manchester united": {
    "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
   },
   "dirección nacional de control de drogas": {
    "primera": "2026-12-13T19:56:01+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T19:56:01+00:00"
+   "ultima": "2026-12-13T20:43:59+00:00"
+  },
+  "real madrid vs osasuna": {
+   "primera": "2026-12-13T20:43:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T20:43:59+00:00"
+  },
+  "nets - celtics": {
+   "primera": "2026-12-13T20:43:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T20:43:59+00:00"
   }
  }
 }
