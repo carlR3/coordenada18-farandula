@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-13T14:24:48+00:00",
+ "actualizado": "2026-12-13T15:37:13+00:00",
  "actuales": [
   {
-   "tema": "águilas cibaeñas",
-   "busquedas": 1000,
-   "desde": "2026-12-11T15:22:55+00:00",
+   "tema": "atlético madrid - valencia c. f.",
+   "busquedas": 2000,
+   "desde": "2026-12-13T12:59:10+00:00",
    "noticias": [
-    "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
-    "Stewart Berroa batea dramático jonrón que decide el triunfo de las Aguilas sobre los Gigantes",
-    "Las Águilas dejaron en el terreno a los Gigantes y escalan hasta el cuarto lugar y la clasificación"
+    "¡EN VIVO! Atlético de Madrid recibe a Valencia, en busca de seguir firme en LaLiga",
+    "Atlético de Madrid vs Valencia: previa, predicciones y alineaciones",
+    "1x1 del Atlético: sin defensa, sin imaginación, sin rebeldía"
+   ]
+  },
+  {
+   "tema": "terremoto",
+   "busquedas": 1000,
+   "desde": "2026-12-13T15:37:13+00:00",
+   "noticias": [
+    "Casi 100 sismos de magnitud 4,5 o más sacudieron el planeta en una semana, entre ellos el que estremeció Caracas",
+    "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, acompaña inicio de la Navidad junto a niños y jóvenes del Sistema de Orquestas este #11Dic desde la Centro Nacional de Acción Social por la Música (CNASPM), en Queb",
+    "Dos viviendas colapsan en la parroquia Coche tras sismo de 4.3"
    ]
   }
  ],
@@ -90,12 +100,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
-  },
-  "suns - thunder": {
-   "primera": "2026-12-11T15:22:55+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-11T15:22:55+00:00"
   },
   "la primera": {
    "primera": "2026-12-11T16:57:35+00:00",
@@ -245,7 +249,7 @@
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "levante – deportivo alavés": {
    "primera": "2026-12-12T14:19:31+00:00",
@@ -519,9 +523,9 @@
   },
   "atlético madrid - valencia c. f.": {
    "primera": "2026-12-13T12:59:10+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "wilson tamayo": {
    "primera": "2026-12-13T12:59:10+00:00",
@@ -537,27 +541,27 @@
   },
   "arsenal - bournemouth": {
    "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "lazio - roma": {
    "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "atlético madrid – valence": {
    "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "jubilación": {
    "primera": "2026-12-13T14:24:48+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "ultima": "2026-12-13T15:37:13+00:00"
   },
   "anses": {
    "primera": "2026-12-13T14:24:48+00:00",
@@ -570,6 +574,30 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "deportivo - athletic": {
+   "primera": "2026-12-13T15:37:13+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T15:37:13+00:00"
+  },
+  "sunderland afc - nottingham forest": {
+   "primera": "2026-12-13T15:37:13+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T15:37:13+00:00"
+  },
+  "inter - torino": {
+   "primera": "2026-12-13T15:37:13+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T15:37:13+00:00"
+  },
+  "terremoto": {
+   "primera": "2026-12-13T15:37:13+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T15:37:13+00:00"
   }
  }
 }
