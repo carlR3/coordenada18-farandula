@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T18:34:37+00:00",
+ "actualizado": "2026-12-13T19:56:01+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -23,7 +23,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -42,12 +42,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-11T20:57:21+00:00"
-  },
-  "estados unidos": {
-   "primera": "2026-12-11T13:54:57+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T19:54:36+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -557,13 +551,13 @@
    "primera": "2026-12-13T17:40:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "combustible de aviación": {
    "primera": "2026-12-13T17:40:47+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "posiciones de arsenal contra afc bournemouth": {
    "primera": "2026-12-13T17:40:47+00:00",
@@ -575,13 +569,13 @@
    "primera": "2026-12-13T17:40:47+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "lee majors": {
    "primera": "2026-12-13T17:40:47+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "primera": {
    "primera": "2026-12-13T17:40:47+00:00",
@@ -591,15 +585,39 @@
   },
   "real sociedad - getafe": {
    "primera": "2026-12-13T18:34:37+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T19:56:01+00:00"
   },
   "la real de hoy": {
    "primera": "2026-12-13T18:34:37+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T18:34:37+00:00"
+  },
+  "resultado de la lotería nacional": {
+   "primera": "2026-12-13T19:56:01+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T19:56:01+00:00"
+  },
+  "real madrid - osasuna": {
+   "primera": "2026-12-13T19:56:01+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-13T19:56:01+00:00"
+  },
+  "crystal palace - manchester united": {
+   "primera": "2026-12-13T19:56:01+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T19:56:01+00:00"
+  },
+  "dirección nacional de control de drogas": {
+   "primera": "2026-12-13T19:56:01+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-13T19:56:01+00:00"
   }
  }
 }
