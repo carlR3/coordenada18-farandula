@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-13T12:59:10+00:00",
+ "actualizado": "2026-12-13T14:24:48+00:00",
  "actuales": [
-  {
-   "tema": "katy perry",
-   "busquedas": 2000,
-   "desde": "2026-12-13T05:39:02+00:00",
-   "noticias": [
-    "El Festival Presidente cierra por todo lo alto: Katy Perry, Don Omar, Dalvin y otras estrellas",
-    "Un colosal Juan Luis Guerra conquista nuevamente a su público en el Festival Presidente",
-    "Fanáticos llegan al segundo día del Festival Presidente, pese a la lluvia"
-   ]
-  },
   {
    "tema": "águilas cibaeñas",
    "busquedas": 1000,
@@ -18,7 +8,7 @@
    "noticias": [
     "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
     "Stewart Berroa batea dramático jonrón que decide el triunfo de las Aguilas sobre los Gigantes",
-    "Berroa sentencia a los Gigantes con jonrón en el noveno"
+    "Las Águilas dejaron en el terreno a los Gigantes y escalan hasta el cuarto lugar y la clasificación"
    ]
   }
  ],
@@ -46,18 +36,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-12T20:54:07+00:00"
-  },
-  "lakers - jazz": {
-   "primera": "2026-12-11T03:11:47+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T13:54:57+00:00"
-  },
-  "goty 2026": {
-   "primera": "2026-12-11T04:55:41+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T13:54:57+00:00"
   },
   "manni l perez": {
    "primera": "2026-12-11T12:13:57+00:00",
@@ -111,7 +89,7 @@
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-13T12:59:10+00:00"
+   "ultima": "2026-12-13T14:24:48+00:00"
   },
   "suns - thunder": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -267,7 +245,7 @@
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-12T16:42:31+00:00"
+   "ultima": "2026-12-13T14:24:48+00:00"
   },
   "levante – deportivo alavés": {
    "primera": "2026-12-12T14:19:31+00:00",
@@ -313,9 +291,9 @@
   },
   "estrellas orientales": {
    "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-13T12:59:10+00:00"
+   "ultima": "2026-12-13T14:24:48+00:00"
   },
   "málaga - barcelona": {
    "primera": "2026-12-12T17:42:03+00:00",
@@ -541,9 +519,9 @@
   },
   "atlético madrid - valencia c. f.": {
    "primera": "2026-12-13T12:59:10+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-13T14:24:48+00:00"
   },
   "wilson tamayo": {
    "primera": "2026-12-13T12:59:10+00:00",
@@ -556,6 +534,42 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T12:59:10+00:00"
+  },
+  "arsenal - bournemouth": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "lazio - roma": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "atlético madrid – valence": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "jubilación": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "anses": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
+  },
+  "weather": {
+   "primera": "2026-12-13T14:24:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-13T14:24:48+00:00"
   }
  }
 }
