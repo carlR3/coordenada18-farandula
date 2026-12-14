@@ -1,11 +1,25 @@
 {
- "actualizado": "2026-12-14T22:52:59+00:00",
+ "actualizado": "2026-12-14T23:59:07+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": []
+   "noticias": [
+    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+    "Resultados de las principales loterías del miércoles 09 de diciembre de 2026",
+    "Resultados Leidsa: Números ganadores 10 de diciembre 2026"
+   ]
+  },
+  {
+   "tema": "pandilla",
+   "busquedas": 1000,
+   "desde": "2026-12-14T20:29:17+00:00",
+   "noticias": [
+    "Retiran a miles de personas de Carrefour por los combates entre fuerzas de seguridad y pandilleros",
+    "Haití anuncia avances en cuatro frentes contra las pandillas",
+    "Haití: sin agua ni alimentos, bajo fuego cruzado"
+   ]
   },
   {
    "tema": "real de hoy",
@@ -13,18 +27,8 @@
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
     "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
-    "(Previa) El Barça visita a un Zaragoza líder de 1ª RFEF en una noche copera con sabor histórico",
-    "El Barça prepara la eliminatoria a partido único de la Copa del Rey ante el Zaragoza"
-   ]
-  },
-  {
-   "tema": "dólar estadounidense",
-   "busquedas": 1000,
-   "desde": "2026-12-14T17:45:24+00:00",
-   "noticias": [
-    "Dólar en República Dominicana: tasas de compra y venta para este 14 de diciembre",
-    "Tasa del dólar y euro lunes 14 de diciembre de 2026",
-    "¿A cómo está el dólar hoy, domingo 13 de diciembre de 2026? Precio de compra y venta"
+    "El Barça prepara la eliminatoria a partido único de la Copa del Rey ante el Zaragoza",
+    "Alineaciones probables del Zaragoza - Barça de la Copa del Rey"
    ]
   }
  ],
@@ -39,7 +43,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -77,77 +81,17 @@
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
   },
-  "classement málaga cf – fc barcelone": {
-   "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T22:54:48+00:00"
-  },
-  "real betis - racing de santander": {
-   "primera": "2026-12-12T20:54:07+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "listín diario": {
-   "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "luis abinader": {
-   "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "esmil rogers": {
-   "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "posiciones de manchester city contra chelsea": {
-   "primera": "2026-12-12T21:56:57+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-12T22:54:48+00:00"
-  },
   "tasa": {
    "primera": "2026-12-12T22:54:48+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T01:28:32+00:00"
   },
-  "grizzlies - bucks": {
-   "primera": "2026-12-12T22:54:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "ufc": {
-   "primera": "2026-12-12T22:54:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "como - bolonia": {
-   "primera": "2026-12-12T22:54:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-12T23:53:13+00:00"
-  },
   "policía": {
    "primera": "2026-12-12T23:53:13+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-13T01:28:32+00:00"
-  },
-  "primera noche": {
-   "primera": "2026-12-12T23:53:13+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-12T23:53:13+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-13T01:28:32+00:00",
@@ -549,37 +493,37 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "pandilla": {
    "primera": "2026-12-14T20:29:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "huevo": {
    "primera": "2026-12-14T20:29:17+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "luis urueta": {
    "primera": "2026-12-14T21:36:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "espanyol – celta vigo": {
    "primera": "2026-12-14T21:36:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "fraude": {
    "primera": "2026-12-14T21:36:14+00:00",
@@ -589,15 +533,21 @@
   },
   "estafa": {
    "primera": "2026-12-14T22:52:59+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
   },
   "juventus - monza": {
    "primera": "2026-12-14T22:52:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T22:52:59+00:00"
+   "ultima": "2026-12-14T23:59:07+00:00"
+  },
+  "aeropuerto": {
+   "primera": "2026-12-14T23:59:07+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T23:59:07+00:00"
   }
  }
 }
