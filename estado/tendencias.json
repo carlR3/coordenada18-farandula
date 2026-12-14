@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:11:57+00:00",
+ "actualizado": "2026-12-14T05:04:09+00:00",
  "actuales": [
   {
    "tema": "tabla de posiciones lidom",
@@ -7,9 +7,25 @@
    "desde": "2026-12-14T01:21:37+00:00",
    "noticias": [
     "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-    "Estrellas imponen gran dominio en el torneo",
-    "Juegos de hoy en Lidom: partidos, horarios y estadios del viernes 11 de diciembre de 2026"
+    "Juegos de hoy en Lidom: partidos, horarios y estadios del viernes 11 de diciembre de 2026",
+    "Pelota Invernal: Tabla de posiciones"
    ]
+  },
+  {
+   "tema": "spurs - clippers",
+   "busquedas": 1000,
+   "desde": "2026-12-14T01:21:37+00:00",
+   "noticias": [
+    "Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
+    "Mixed night for West's best as NBA Cup kings roll on",
+    "Ja’Kobi Gillespie hits five triples off the bench"
+   ]
+  },
+  {
+   "tema": "rueda de prensa",
+   "busquedas": 1000,
+   "desde": "2026-12-13T23:48:58+00:00",
+   "noticias": []
   }
  ],
  "vistas": {
@@ -79,12 +95,6 @@
    "avisada": false,
    "ultima": "2026-12-12T11:56:45+00:00"
   },
-  "baylor scheierman": {
-   "primera": "2026-12-12T03:04:19+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T04:43:58+00:00"
-  },
   "tyson fury": {
    "primera": "2026-12-12T03:04:19+00:00",
    "busquedas": 200,
@@ -95,7 +105,7 @@
    "primera": "2026-12-12T04:43:58+00:00",
    "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-12T04:43:58+00:00",
@@ -323,7 +333,7 @@
    "primera": "2026-12-13T01:28:32+00:00",
    "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-14T01:21:37+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "cavaliers - warriors": {
    "primera": "2026-12-13T01:28:32+00:00",
@@ -605,7 +615,7 @@
    "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "juego del licey hoy": {
    "primera": "2026-12-13T23:48:58+00:00",
@@ -617,13 +627,13 @@
    "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "rueda de prensa": {
    "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "classement real madrid – osasuna": {
    "primera": "2026-12-13T23:48:58+00:00",
@@ -641,25 +651,25 @@
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "spurs - clippers": {
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "kings - pelicans": {
    "primera": "2026-12-14T03:11:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   },
   "tabla lidom": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -671,7 +681,7 @@
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T03:11:57+00:00"
+   "ultima": "2026-12-14T05:04:09+00:00"
   }
  }
 }
