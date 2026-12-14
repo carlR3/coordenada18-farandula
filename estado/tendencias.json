@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-13T23:48:58+00:00",
- "actuales": [],
+ "actualizado": "2026-12-14T01:21:37+00:00",
+ "actuales": [
+  {
+   "tema": "tabla de posiciones lidom",
+   "busquedas": 1000,
+   "desde": "2026-12-14T01:21:37+00:00",
+   "noticias": [
+    "EN VIVO: Estrellas Orientales vs. Toros del Este",
+    "Leo Bernal conecta grand slam y las Estrellas siguen con un ritmo elevado en la cima del torneo",
+    "Juegos de hoy en LIDOM: horarios y duelos clave de este domingo"
+   ]
+  },
+  {
+   "tema": "aguilas cibaeñas",
+   "busquedas": 1000,
+   "desde": "2026-12-12T04:43:58+00:00",
+   "noticias": [
+    "Berroa deja tendidos a Gigantes con panorámico jonrón en el noveno",
+    "Águilas dejan en el terreno a los Gigantes y empatan en el cuarto lugar",
+    "Berroa sentencia a los Gigantes con jonrón en el noveno"
+   ]
+  }
+ ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -32,41 +53,11 @@
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
   },
-  "la primera": {
-   "primera": "2026-12-11T16:57:35+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T23:57:21+00:00"
-  },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-12T20:54:07+00:00"
-  },
-  "embargo": {
-   "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-12T01:17:43+00:00"
-  },
-  "incendio": {
-   "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
-  },
-  "injustice 3": {
-   "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-11T23:57:21+00:00"
-  },
-  "lotería la primera": {
-   "primera": "2026-12-11T19:54:36+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-11T23:57:21+00:00"
   },
   "elche c. f. - sevilla": {
    "primera": "2026-12-11T20:57:21+00:00",
@@ -79,12 +70,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-12T03:04:19+00:00"
-  },
-  "leonor de borbón": {
-   "primera": "2026-12-11T21:57:55+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T01:17:43+00:00"
   },
   "cuba": {
    "primera": "2026-12-11T22:57:59+00:00",
@@ -136,9 +121,9 @@
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-12T04:43:58+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T05:39:02+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-12T04:43:58+00:00",
@@ -364,9 +349,9 @@
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "cavaliers - warriors": {
    "primera": "2026-12-13T01:28:32+00:00",
@@ -646,39 +631,51 @@
   },
   "bulls - rockets": {
    "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "juego del licey hoy": {
    "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "pacers - pistons": {
    "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "rueda de prensa": {
    "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "classement real madrid – osasuna": {
    "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "alerta meteorológica": {
    "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
+   "ultima": "2026-12-14T01:21:37+00:00"
+  },
+  "tabla de posiciones lidom": {
+   "primera": "2026-12-14T01:21:37+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T01:21:37+00:00"
+  },
+  "spurs - clippers": {
+   "primera": "2026-12-14T01:21:37+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-14T01:21:37+00:00"
   }
  }
 }
