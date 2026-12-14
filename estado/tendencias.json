@@ -1,15 +1,11 @@
 {
- "actualizado": "2026-12-14T21:36:14+00:00",
+ "actualizado": "2026-12-14T22:52:59+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de las principales loterías del miércoles 09 de diciembre de 2026",
-    "Resultados Leidsa: Números ganadores 11 de diciembre 2026"
-   ]
+   "noticias": []
   },
   {
    "tema": "real de hoy",
@@ -30,16 +26,6 @@
     "Tasa del dólar y euro lunes 14 de diciembre de 2026",
     "¿A cómo está el dólar hoy, domingo 13 de diciembre de 2026? Precio de compra y venta"
    ]
-  },
-  {
-   "tema": "wilmer barrientos",
-   "busquedas": 1000,
-   "desde": "2026-12-14T12:27:37+00:00",
-   "noticias": [
-    "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
-    "RD: Consulado venezolano entregará 725 pasaportes a compatriotas",
-    "Consulado de Venezuela en RD anuncia operativo especial de entrega de pasaportes"
-   ]
   }
  ],
  "vistas": {
@@ -53,7 +39,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -91,35 +77,17 @@
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
   },
-  "al nassr": {
-   "primera": "2026-12-12T18:34:50+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
-  },
   "classement málaga cf – fc barcelone": {
    "primera": "2026-12-12T19:56:46+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-12T22:54:48+00:00"
   },
-  "posiciones de al-nassr contra al-shabab": {
-   "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-12T21:56:57+00:00"
-  },
   "real betis - racing de santander": {
    "primera": "2026-12-12T20:54:07+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-12T23:53:13+00:00"
-  },
-  "barca": {
-   "primera": "2026-12-12T20:54:07+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-12T21:56:57+00:00"
   },
   "listín diario": {
    "primera": "2026-12-12T21:56:57+00:00",
@@ -575,49 +543,61 @@
    "primera": "2026-12-14T17:45:24+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "pandilla": {
    "primera": "2026-12-14T20:29:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "huevo": {
    "primera": "2026-12-14T20:29:17+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "luis urueta": {
    "primera": "2026-12-14T21:36:14+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "espanyol – celta vigo": {
    "primera": "2026-12-14T21:36:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
+   "ultima": "2026-12-14T22:52:59+00:00"
   },
   "fraude": {
    "primera": "2026-12-14T21:36:14+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-14T21:36:14+00:00"
+  },
+  "estafa": {
+   "primera": "2026-12-14T22:52:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T22:52:59+00:00"
+  },
+  "juventus - monza": {
+   "primera": "2026-12-14T22:52:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T22:52:59+00:00"
   }
  }
 }
