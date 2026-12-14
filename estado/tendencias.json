@@ -1,24 +1,20 @@
 {
- "actualizado": "2026-12-14T17:45:24+00:00",
+ "actualizado": "2026-12-14T19:09:01+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de la lotería, viernes 11 de diciembre 2026",
-    "Resultados Leidsa: Números ganadores 11 de diciembre 2026"
-   ]
+   "noticias": []
   },
   {
-   "tema": "tabla de posiciones lidom",
-   "busquedas": 2000,
-   "desde": "2026-12-14T01:21:37+00:00",
+   "tema": "wilmer barrientos",
+   "busquedas": 1000,
+   "desde": "2026-12-14T12:27:37+00:00",
    "noticias": [
-    "Siete juegos de espanto y brinco en el resto de la regular en Lidom",
-    "Pelota Invernal | Tabla de posiciones",
-    "Sin margen de error: Las Águilas y los Toros se juegan su último aliento en el tramo final"
+    "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
+    "Consulado de Venezuela en RD anuncia operativo especial de entrega de pasaportes",
+    "Cónsul venezolano en RD prepara plan de retorno gratuito para connacionales"
    ]
   },
   {
@@ -27,7 +23,7 @@
    "desde": "2026-12-14T12:27:37+00:00",
    "noticias": [
     "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "Microsoft, Meta outages disrupt popular apps worldwide. Here’s what went wrong",
+    "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
     "Instagram, Facebook and WhatsApp access problems fixed, says Meta"
    ]
   }
@@ -43,7 +39,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -61,7 +57,7 @@
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -93,12 +89,6 @@
    "avisada": false,
    "ultima": "2026-12-13T16:41:41+00:00"
   },
-  "al-nassr - al-shabab": {
-   "primera": "2026-12-12T16:42:31+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
-  },
   "estrellas orientales": {
    "primera": "2026-12-12T16:42:31+00:00",
    "busquedas": 200,
@@ -117,23 +107,11 @@
    "avisada": true,
    "ultima": "2026-12-12T19:56:46+00:00"
   },
-  "clima santo domingo": {
-   "primera": "2026-12-12T17:42:03+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-12T18:34:50+00:00"
-  },
   "al nassr": {
    "primera": "2026-12-12T18:34:50+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-12T21:56:57+00:00"
-  },
-  "lotería la suerte": {
-   "primera": "2026-12-12T18:34:50+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-12T18:34:50+00:00"
   },
   "posiciones de málaga cf contra fc barcelona": {
    "primera": "2026-12-12T19:56:46+00:00",
@@ -571,13 +549,13 @@
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "tabla lidom": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -593,9 +571,9 @@
   },
   "wilmer barrientos": {
    "primera": "2026-12-14T12:27:37+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "tigres del licey vs aguilas cibaeñas": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -607,25 +585,31 @@
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "instagram": {
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "fast": {
    "primera": "2026-12-14T14:28:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
   },
   "dólar estadounidense": {
    "primera": "2026-12-14T17:45:24+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T17:45:24+00:00"
+   "ultima": "2026-12-14T19:09:01+00:00"
+  },
+  "real de hoy": {
+   "primera": "2026-12-14T19:09:01+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T19:09:01+00:00"
   }
  }
 }
