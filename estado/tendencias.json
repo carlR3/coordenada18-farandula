@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:09:01+00:00",
+ "actualizado": "2026-12-14T20:29:17+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -8,13 +8,23 @@
    "noticias": []
   },
   {
+   "tema": "real de hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-14T19:09:01+00:00",
+   "noticias": [
+    "El hotel de Zaragoza donde se concentrará el FC Barcelona: regresarán en avión tras el partido",
+    "Diego González: “Somos un equipo valiente y por supuesto que creo que podemos darle un susto al Barcelona”",
+    "Marco Sangalli, jugador del Real Zaragoza: \"La plantilla se cree que puede ganar al Barcelona, la Copa guarda sorpresas\""
+   ]
+  },
+  {
    "tema": "wilmer barrientos",
    "busquedas": 1000,
    "desde": "2026-12-14T12:27:37+00:00",
    "noticias": [
     "Wilmer Barrientos: “Venezuela prestará el apoyo de un vuelo para venir a buscar a sus nacionales",
     "Consulado de Venezuela en RD anuncia operativo especial de entrega de pasaportes",
-    "Cónsul venezolano en RD prepara plan de retorno gratuito para connacionales"
+    "Comitiva venezolana viaja a Santo Domingo para reapertura consular"
    ]
   },
   {
@@ -23,8 +33,8 @@
    "desde": "2026-12-14T12:27:37+00:00",
    "noticias": [
     "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages",
-    "Instagram, Facebook and WhatsApp access problems fixed, says Meta"
+    "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+    "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
    ]
   }
  ],
@@ -39,7 +49,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "la real": {
    "primera": "2026-12-10T17:44:19+00:00",
@@ -57,7 +67,7 @@
    "primera": "2026-12-11T15:22:55+00:00",
    "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -101,23 +111,11 @@
    "avisada": true,
    "ultima": "2026-12-12T20:54:07+00:00"
   },
-  "manchester city - chelsea": {
-   "primera": "2026-12-12T17:42:03+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-12T19:56:46+00:00"
-  },
   "al nassr": {
    "primera": "2026-12-12T18:34:50+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-12T21:56:57+00:00"
-  },
-  "posiciones de málaga cf contra fc barcelona": {
-   "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "classement málaga cf – fc barcelone": {
    "primera": "2026-12-12T19:56:46+00:00",
@@ -130,12 +128,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-12T21:56:57+00:00"
-  },
-  "al-nassr fc – al shabab": {
-   "primera": "2026-12-12T19:56:46+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T19:56:46+00:00"
   },
   "real betis - racing de santander": {
    "primera": "2026-12-12T20:54:07+00:00",
@@ -573,7 +565,7 @@
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "tigres del licey vs aguilas cibaeñas": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -585,13 +577,13 @@
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "instagram": {
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "fast": {
    "primera": "2026-12-14T14:28:12+00:00",
@@ -603,13 +595,31 @@
    "primera": "2026-12-14T17:45:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-14T20:29:17+00:00"
+  },
+  "rcd espanyol - celta de vigo": {
+   "primera": "2026-12-14T20:29:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-14T20:29:17+00:00"
+  },
+  "pandilla": {
+   "primera": "2026-12-14T20:29:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-14T20:29:17+00:00"
+  },
+  "huevo": {
+   "primera": "2026-12-14T20:29:17+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T20:29:17+00:00"
   }
  }
 }
