@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-14T05:04:09+00:00",
+ "actualizado": "2026-12-14T12:27:37+00:00",
  "actuales": [
+  {
+   "tema": "instagram",
+   "busquedas": 1000,
+   "desde": "2026-12-14T12:27:37+00:00",
+   "noticias": [
+    "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
+    "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+    "Meta users around world report problems accessing Instagram, Facebook and WhatsApp"
+   ]
+  },
   {
    "tema": "tabla de posiciones lidom",
    "busquedas": 1000,
    "desde": "2026-12-14T01:21:37+00:00",
    "noticias": [
-    "Todo por definir a falta de 10 partidos; Águilas vs Licey en la capital",
-    "Juegos de hoy en Lidom: partidos, horarios y estadios del viernes 11 de diciembre de 2026",
-    "Pelota Invernal: Tabla de posiciones"
+    "EN VIVO: Estrellas Orientales vs. Toros del Este",
+    "Leo Bernal conecta grand slam y las Estrellas siguen con un ritmo elevado en la cima del torneo",
+    "Juegos de hoy en LIDOM: horarios y duelos clave de este domingo"
    ]
   },
   {
@@ -16,24 +26,18 @@
    "busquedas": 1000,
    "desde": "2026-12-14T01:21:37+00:00",
    "noticias": [
-    "Victor Wembanyama scores 46 in Spurs' 24-point comeback vs. Clippers",
-    "Mixed night for West's best as NBA Cup kings roll on",
-    "Ja’Kobi Gillespie hits five triples off the bench"
+    "NBA: Los Angeles Clippers at San Antonio Spurs",
+    "NBA season live updates: Latest news, scores and reaction to another big Victor Wembanyama night",
+    "Victor Wembanyama gets emotional for Spurs amid Harper and Fox injuries"
    ]
-  },
-  {
-   "tema": "rueda de prensa",
-   "busquedas": 1000,
-   "desde": "2026-12-13T23:48:58+00:00",
-   "noticias": []
   }
  ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-13T12:59:10+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -65,12 +69,6 @@
    "avisada": true,
    "ultima": "2026-12-12T20:54:07+00:00"
   },
-  "cuba": {
-   "primera": "2026-12-11T22:57:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T11:56:45+00:00"
-  },
   "ethel caterham": {
    "primera": "2026-12-12T01:17:43+00:00",
    "busquedas": 500,
@@ -82,18 +80,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-12T12:56:35+00:00"
-  },
-  "festival presidente 2026 artistas": {
-   "primera": "2026-12-12T01:17:43+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-12T11:56:45+00:00"
-  },
-  "pista de aterrizaje": {
-   "primera": "2026-12-12T01:17:43+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T11:56:45+00:00"
   },
   "tyson fury": {
    "primera": "2026-12-12T03:04:19+00:00",
@@ -651,25 +637,25 @@
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T05:04:09+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "spurs - clippers": {
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T05:04:09+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "kings - pelicans": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T05:04:09+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T05:04:09+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "tabla lidom": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -681,7 +667,31 @@
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T05:04:09+00:00"
+   "ultima": "2026-12-14T12:27:37+00:00"
+  },
+  "wilmer barrientos": {
+   "primera": "2026-12-14T12:27:37+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T12:27:37+00:00"
+  },
+  "tigres del licey vs aguilas cibaeñas": {
+   "primera": "2026-12-14T12:27:37+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-14T12:27:37+00:00"
+  },
+  "hola": {
+   "primera": "2026-12-14T12:27:37+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-14T12:27:37+00:00"
+  },
+  "instagram": {
+   "primera": "2026-12-14T12:27:37+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-14T12:27:37+00:00"
   }
  }
 }
