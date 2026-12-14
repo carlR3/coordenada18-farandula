@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-14T14:28:12+00:00",
+ "actualizado": "2026-12-14T16:12:11+00:00",
  "actuales": [
   {
    "tema": "instagram",
    "busquedas": 1000,
    "desde": "2026-12-14T12:27:37+00:00",
    "noticias": [
-    "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-    "Instagram, Facebook and WhatsApp access problems fixed, says Meta"
+    "Meta, Microsoft Suffer Outages Across Services",
+    "Meta apps, Microsoft experience overnight outage",
+    "Meta outage disrupts Instagram, Facebook and WhatsApp"
    ]
   },
   {
@@ -22,22 +22,32 @@
    ]
   },
   {
+   "tema": "tabla de posiciones",
+   "busquedas": 1000,
+   "desde": "2026-12-08T11:50:30+00:00",
+   "noticias": [
+    "Siete juegos de espanto y brinco en el resto de la regular en Lidom",
+    "Pelota Invernal | Tabla de posiciones",
+    "Juegos de hoy en Lidom: partidos, horarios y estadios del viernes 11 de diciembre de 2026"
+   ]
+  },
+  {
    "tema": "spurs - clippers",
    "busquedas": 1000,
    "desde": "2026-12-14T01:21:37+00:00",
    "noticias": [
+    "NBA: Los Angeles Clippers at San Antonio Spurs",
     "NBA season live updates: Latest news, scores and reaction to another big Victor Wembanyama night",
-    "Victor Wembanyama gets emotional for Spurs amid Harper and Fox injuries",
-    "Ja'Kobi Gillespie proved that the Spurs' depth is one of their most valuable tools"
+    "Victor Wembanyama scored 46 on the Clippers tonight: …"
    ]
   }
  ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -59,9 +69,9 @@
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
-   "busquedas": 1000,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-13T14:24:48+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "real": {
    "primera": "2026-12-11T18:18:06+00:00",
@@ -86,12 +96,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-13T03:20:17+00:00"
-  },
-  "cavan biggio": {
-   "primera": "2026-12-12T11:56:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-12T15:32:26+00:00"
   },
   "leones del escogido": {
    "primera": "2026-12-12T12:56:35+00:00",
@@ -613,25 +617,25 @@
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "spurs - clippers": {
    "primera": "2026-12-14T01:21:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "kings - pelicans": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "tabla lidom": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -649,7 +653,7 @@
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "tigres del licey vs aguilas cibaeñas": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -661,19 +665,19 @@
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "instagram": {
    "primera": "2026-12-14T12:27:37+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   },
   "fast": {
    "primera": "2026-12-14T14:28:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
+   "ultima": "2026-12-14T16:12:11+00:00"
   }
  }
 }
