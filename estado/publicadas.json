@@ -2,20 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-03T20:27:01+00:00",
-  "tema": "Romeo Santos celebra gala benéfica junto a David Ortiz y la presencia del presidente Abinader",
-  "titulo": "Juntos en Estados Unidos: Abinader, Romeo Santos y Big Papi por una buena causa",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/03/abinader-participara-en-gala-benefica-de-la-fundacion-de-romeo-santos/3739059",
-   "https://elnacional.com.do/fama-y-vida/luis-abinader-romeo-santos-david-ortiz-junta-estados-unidos-buena-causa_587839.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/03/6b1152ce78d46.jpeg",
-  "huella": "6ca4ad2ea8bcb8b9"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-04T02:57:44+00:00",
@@ -384,5 +370,19 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Don-Omar-y-Tempo-1200x675.webp",
   "huella": "3b3263d39b9bd3cb"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-14T02:35:18+00:00",
+  "tema": "Lápiz Conciente aclara su mensaje en el Festival Presidente y expresa rechazo al maltrato policial y al 'poner en 29'",
+  "titulo": "¡Ay mi madre! El Lápiz Conciente aclara su mensaje del Festival Presidente",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/lapiz-aclara-mensaje-festival-presidente-violencia-policia_588731.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/07/04/6a49584bcc901.r_d.436-425-0.jpeg",
+  "huella": "969a9ab696b2b68b"
  }
 ]
