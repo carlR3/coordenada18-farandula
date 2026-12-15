@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-15T04:55:34+00:00",
+ "actualizado": "2026-12-15T12:15:59+00:00",
  "actuales": [
   {
-   "tema": "grizzlies - warriors",
-   "busquedas": 2000,
-   "desde": "2026-12-15T01:22:23+00:00",
-   "noticias": [
-    "Cedric Coward scores 44 as Grizzlies top Stephen Curry, Warriors",
-    "GSW vs. MEM Highlights",
-    "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Memphis Grizzlies"
-   ]
-  },
-  {
-   "tema": "magic - 76ers",
+   "tema": "cedric coward",
    "busquedas": 1000,
-   "desde": "2026-12-15T01:22:23+00:00",
+   "desde": "2026-12-15T03:11:34+00:00",
    "noticias": [
-    "Philadelphia 76ers vs. Orlando Magic Live Score and Stats - December 14, 2026 Gametracker",
-    "'Scary times': Fresh concerns for sliding contender; star monsters Giddey's Bulls - NBA Wrap",
-    "Sixers Bell Ringer: Magic put on a clinic in demolition of Sixers"
+    "Coward anota 44 y Grizzlies superan los 40 de Curry",
+    "Draymond Green se pierde su segundo juego seguido",
+    "Coward logra su mejor actuación en la NBA ante los Golden State Warriors"
    ]
   }
  ],
@@ -47,12 +37,6 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "resultados lidom": {
-   "primera": "2026-12-12T04:43:58+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
-  },
   "acusación": {
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
@@ -65,29 +49,11 @@
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
   },
-  "weather tomorrow": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T05:39:02+00:00"
-  },
   "juegos de hoy lidom": {
    "primera": "2026-12-13T01:28:32+00:00",
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
-  },
-  "heat - knicks": {
-   "primera": "2026-12-13T03:20:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
-  },
-  "coral mall": {
-   "primera": "2026-12-13T03:20:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T11:57:19+00:00"
   },
   "katy perry": {
    "primera": "2026-12-13T05:39:02+00:00",
@@ -106,12 +72,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-13T12:59:10+00:00"
-  },
-  "lidom posiciones": {
-   "primera": "2026-12-13T05:39:02+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T05:39:02+00:00"
   },
   "jazz - nuggets": {
    "primera": "2026-12-13T11:57:19+00:00",
@@ -501,7 +461,7 @@
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "grizzlies - warriors": {
    "primera": "2026-12-15T01:22:23+00:00",
@@ -529,39 +489,57 @@
   },
   "brandon williams": {
    "primera": "2026-12-15T03:11:34+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "nba hoy": {
    "primera": "2026-12-15T03:11:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "cedric coward": {
    "primera": "2026-12-15T03:11:34+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "rockets - knicks": {
    "primera": "2026-12-15T03:11:34+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "lakers - pelicans": {
    "primera": "2026-12-15T04:55:34+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "terremoto china": {
    "primera": "2026-12-15T04:55:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T12:15:59+00:00"
+  },
+  "haití": {
+   "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T04:55:34+00:00"
+   "ultima": "2026-12-15T12:15:59+00:00"
+  },
+  "jazz - timberwolves": {
+   "primera": "2026-12-15T12:15:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T12:15:59+00:00"
+  },
+  "bulls - heat": {
+   "primera": "2026-12-15T12:15:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T12:15:59+00:00"
   }
  }
 }
