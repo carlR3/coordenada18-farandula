@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-15T20:56:50+00:00",
+ "actualizado": "2026-12-15T21:59:18+00:00",
  "actuales": [
+  {
+   "tema": "real zaragoza - barcelona",
+   "busquedas": 5000,
+   "desde": "2026-12-15T19:55:53+00:00",
+   "noticias": [
+    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
+    "Zaragoza - Barcelona, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
+    "Revolución en el once del Barça: por puestos y por jugadores"
+   ]
+  },
+  {
+   "tema": "real saragosse – barcelone",
+   "busquedas": 2000,
+   "desde": "2026-12-15T19:55:53+00:00",
+   "noticias": [
+    "Le car du FC Barcelone attaqué à son arrivée au stade de Saragosse",
+    "Flick connaît le « piège de la Coupe » : que révèle son bilan lors de son entrée en lice dans la compétition ?",
+    "Coupe du Roi : Real Saragosse – Barça en direct"
+   ]
+  },
   {
    "tema": "lotería real",
    "busquedas": 2000,
@@ -16,9 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "\"Crystal Lake\" tendrá una segunda temporada tras el éxito de la primera",
-    "La precuela de este clásico del terror renueva por una segunda temporada tras arrasar en Halloween",
-    "Tras conseguir más 3 millones de visualizaciones en 11 días, la nueva sensación del terror de 2026 renueva por una temporada 2"
+    "Ramón Tallaj lanza la primera bola en el partido entre Tigres y Águilas",
+    "Águilas Cibaeñas rinden un extraordinario homenaje al doctor Ramón Tallaj",
+    "Ramón Tallaj realiza lanzamiento de honor en el Estadio Cibao"
    ]
   }
  ],
@@ -33,7 +53,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -53,12 +73,6 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "real sociedad - getafe": {
-   "primera": "2026-12-13T18:34:37+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T21:44:45+00:00"
-  },
   "resultado de la lotería nacional": {
    "primera": "2026-12-13T19:56:01+00:00",
    "busquedas": 100,
@@ -70,18 +84,6 @@
    "busquedas": 10000,
    "avisada": true,
    "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "crystal palace - manchester united": {
-   "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
-  },
-  "dirección nacional de control de drogas": {
-   "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T21:44:45+00:00"
   },
   "real madrid vs osasuna": {
    "primera": "2026-12-13T20:43:59+00:00",
@@ -399,7 +401,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -429,49 +431,49 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "real": {
    "primera": "2026-12-15T18:27:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "manchester city - bradford": {
    "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "real zaragoza - barcelona": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "real saragosse – barcelone": {
    "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "ronny simon": {
    "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   },
   "barcelona vs": {
    "primera": "2026-12-15T20:56:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T20:56:50+00:00"
+   "ultima": "2026-12-15T21:59:18+00:00"
   }
  }
 }
