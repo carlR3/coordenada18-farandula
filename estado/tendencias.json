@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T18:27:44+00:00",
+ "actualizado": "2026-12-15T19:55:53+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -12,13 +12,23 @@
    ]
   },
   {
+   "tema": "real zaragoza - barcelona",
+   "busquedas": 1000,
+   "desde": "2026-12-15T19:55:53+00:00",
+   "noticias": [
+    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
+    "Zaragoza - Barcelona en directo: ¡rompen las lunas del autobús del Barça! | Última hora de la Copa del Rey en vivo hoy",
+    "Revolución en el once del Barça: por puestos y por jugadores"
+   ]
+  },
+  {
    "tema": "real de hoy",
    "busquedas": 1000,
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
-    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
-    "El sueño de volver a ver al Barça: La pasión de la afición de Zaragoza",
-    "ZARAGOZA COMIDA DIRECTIVAS CON LAPORTA"
+    "Real Madrid-Bayern de Múnich: a por una nueva victoria en la Euroliga",
+    "Real Madrid: Pedro Martínez anuncia la vuelta de Abalde y Jantunen",
+    "El técnico del Real Madrid, ante el calendario: \"Sin quejarnos\""
    ]
   },
   {
@@ -26,19 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "'Crystal Lake', renovada. La fantástica precuela de 'Viernes 13' tendrá temporada 2",
+    "\"Crystal Lake\" tendrá una segunda temporada tras el éxito de la primera",
     "Una de las series de terror más aclamadas del año tendrá segunda temporada",
-    "Crystal Lake tendrá temporada 2: Peacock confía en que Pam Voorhees sostenga todo un pueblo de Viernes 13"
-   ]
-  },
-  {
-   "tema": "leonor de borbón",
-   "busquedas": 1000,
-   "desde": "2026-12-15T14:13:53+00:00",
-   "noticias": [
-    "Leonor más alta que Sofía (y casi tanto como el rey) o cuando Photoshop llegó a Zarzuela: breve historia de los tropiezos de los christmas reales",
-    "María José Gómez Verdú, experta en protocolo: \"Que la Infanta Sofía acompañe a la Princesa Leonor transmite unión y respaldo, pero es importante que tengan oportunidades de aparecer por separado\"",
-    "Zarzuela hace el ridículo con una decisión lamentable sobre Leonor y Sofía tras una explícita imagen"
+    "Tras conseguir más 3 millones de visualizaciones en 11 días, la nueva sensación del terror de 2026 renueva por una temporada 2"
    ]
   }
  ],
@@ -53,7 +53,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -72,18 +72,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
-  },
-  "deportivo - athletic": {
-   "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
-  },
-  "sunderland afc - nottingham forest": {
-   "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
   },
   "coventry city - aston villa": {
    "primera": "2026-12-13T17:40:47+00:00",
@@ -109,23 +97,11 @@
    "avisada": false,
    "ultima": "2026-12-13T19:56:01+00:00"
   },
-  "primera": {
-   "primera": "2026-12-13T17:40:47+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
-  },
   "real sociedad - getafe": {
    "primera": "2026-12-13T18:34:37+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-13T21:44:45+00:00"
-  },
-  "la real de hoy": {
-   "primera": "2026-12-13T18:34:37+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T18:34:37+00:00"
   },
   "resultado de la lotería nacional": {
    "primera": "2026-12-13T19:56:01+00:00",
@@ -311,7 +287,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
@@ -467,7 +443,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -497,19 +473,43 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
   },
   "real": {
    "primera": "2026-12-15T18:27:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T18:27:44+00:00"
+   "ultima": "2026-12-15T19:55:53+00:00"
+  },
+  "manchester city - bradford": {
+   "primera": "2026-12-15T19:55:53+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T19:55:53+00:00"
+  },
+  "real zaragoza - barcelona": {
+   "primera": "2026-12-15T19:55:53+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T19:55:53+00:00"
+  },
+  "real saragosse – barcelone": {
+   "primera": "2026-12-15T19:55:53+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T19:55:53+00:00"
+  },
+  "ronny simon": {
+   "primera": "2026-12-15T19:55:53+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T19:55:53+00:00"
   }
  }
 }
