@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-15T03:11:34+00:00",
- "actuales": [],
+ "actualizado": "2026-12-15T04:55:34+00:00",
+ "actuales": [
+  {
+   "tema": "grizzlies - warriors",
+   "busquedas": 2000,
+   "desde": "2026-12-15T01:22:23+00:00",
+   "noticias": [
+    "Cedric Coward scores 44 as Grizzlies top Stephen Curry, Warriors",
+    "GSW vs. MEM Highlights",
+    "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Memphis Grizzlies"
+   ]
+  },
+  {
+   "tema": "magic - 76ers",
+   "busquedas": 1000,
+   "desde": "2026-12-15T01:22:23+00:00",
+   "noticias": [
+    "Philadelphia 76ers vs. Orlando Magic Live Score and Stats - December 14, 2026 Gametracker",
+    "'Scary times': Fresh concerns for sliding contender; star monsters Giddey's Bulls - NBA Wrap",
+    "Sixers Bell Ringer: Magic put on a clinic in demolition of Sixers"
+   ]
+  }
+ ],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -32,12 +53,6 @@
    "avisada": false,
    "ultima": "2026-12-13T11:57:19+00:00"
   },
-  "lidom": {
-   "primera": "2026-12-12T11:56:45+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T03:20:17+00:00"
-  },
   "acusación": {
    "primera": "2026-12-12T12:56:35+00:00",
    "busquedas": 100,
@@ -62,18 +77,6 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "cavaliers - warriors": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-13T03:20:17+00:00"
-  },
-  "76ers - magic": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T03:20:17+00:00"
-  },
   "heat - knicks": {
    "primera": "2026-12-13T03:20:17+00:00",
    "busquedas": 500,
@@ -85,12 +88,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-13T11:57:19+00:00"
-  },
-  "warriors - cavaliers": {
-   "primera": "2026-12-13T03:20:17+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T03:20:17+00:00"
   },
   "katy perry": {
    "primera": "2026-12-13T05:39:02+00:00",
@@ -486,7 +483,7 @@
    "primera": "2026-12-14T23:59:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "nba score": {
    "primera": "2026-12-15T01:22:23+00:00",
@@ -504,25 +501,25 @@
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "grizzlies - warriors": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "magic - 76ers": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "nicolás maduro": {
    "primera": "2026-12-15T01:22:23+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "terremoto sismo temblor hoy epicentro": {
    "primera": "2026-12-15T01:22:23+00:00",
@@ -534,13 +531,13 @@
    "primera": "2026-12-15T03:11:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "nba hoy": {
    "primera": "2026-12-15T03:11:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
   },
   "cedric coward": {
    "primera": "2026-12-15T03:11:34+00:00",
@@ -550,9 +547,21 @@
   },
   "rockets - knicks": {
    "primera": "2026-12-15T03:11:34+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T04:55:34+00:00"
+  },
+  "lakers - pelicans": {
+   "primera": "2026-12-15T04:55:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T03:11:34+00:00"
+   "ultima": "2026-12-15T04:55:34+00:00"
+  },
+  "terremoto china": {
+   "primera": "2026-12-15T04:55:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T04:55:34+00:00"
   }
  }
 }
