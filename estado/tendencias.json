@@ -1,34 +1,14 @@
 {
- "actualizado": "2026-12-14T23:59:07+00:00",
+ "actualizado": "2026-12-15T01:22:23+00:00",
  "actuales": [
   {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
+   "tema": "tiempo de mañana",
+   "busquedas": 5000,
+   "desde": "2026-12-15T01:22:23+00:00",
    "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de las principales loterías del miércoles 09 de diciembre de 2026",
-    "Resultados Leidsa: Números ganadores 10 de diciembre 2026"
-   ]
-  },
-  {
-   "tema": "pandilla",
-   "busquedas": 1000,
-   "desde": "2026-12-14T20:29:17+00:00",
-   "noticias": [
-    "Retiran a miles de personas de Carrefour por los combates entre fuerzas de seguridad y pandilleros",
-    "Haití anuncia avances en cuatro frentes contra las pandillas",
-    "Haití: sin agua ni alimentos, bajo fuego cruzado"
-   ]
-  },
-  {
-   "tema": "real de hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-14T19:09:01+00:00",
-   "noticias": [
-    "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
-    "El Barça prepara la eliminatoria a partido único de la Copa del Rey ante el Zaragoza",
-    "Alineaciones probables del Zaragoza - Barça de la Copa del Rey"
+    "Meteorología prevé lluvias débiles en el país",
+    "Lunes con lluvias débiles y fuerte oleaje; mantienen restricciones en las costas",
+    "Pronostican chubascos para la tarde de este domingo y temperaturas de hasta 31 °C"
    ]
   }
  ],
@@ -535,19 +515,61 @@
    "primera": "2026-12-14T22:52:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T23:59:07+00:00"
+   "ultima": "2026-12-15T01:22:23+00:00"
   },
   "juventus - monza": {
    "primera": "2026-12-14T22:52:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T23:59:07+00:00"
+   "ultima": "2026-12-15T01:22:23+00:00"
   },
   "aeropuerto": {
    "primera": "2026-12-14T23:59:07+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "nba score": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "tiempo de mañana": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "celtics - wizards": {
+   "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T23:59:07+00:00"
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "grizzlies - warriors": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "magic - 76ers": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "nicolás maduro": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "terremoto sismo temblor hoy epicentro": {
+   "primera": "2026-12-15T01:22:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T01:22:23+00:00"
   }
  }
 }
