@@ -4,36 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-05T14:26:51+00:00",
-  "tema": "Sylvester Stallone será reconocido con el prestigioso premio honorífico Cecil B. DeMille en los Globos de Oro",
-  "titulo": "Sylvester Stallone recibirá el máximo galardón de los Globos de Oro",
-  "urls": [
-   "https://eldia.com.do/sylvester-stallone-sera-homenajeado-por-los-globos-de-oro-con-el-premio-cecil-b-demille/",
-   "https://n.com.do/2026/12/04/sylvester-stallone-recibira-el-premio-cecil-b-demille-en-los-globos-de-oro-2027/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Sylvester-1-1200x675.webp",
-  "huella": "a9a9a9a8b9c4e4b4"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-05T19:21:54+00:00",
-  "tema": "Donald Trump indulta al cantante urbano Anuel AA de su condena por posesión federal de armas",
-  "titulo": "¡Increíble! Donald Trump le otorgó un indulto formal a Anuel AA",
-  "urls": [
-   "https://eldia.com.do/donald-trump-indulta-al-cantante-anuel-aa-por-su-condena-federal-de-posesion-de-armas/",
-   "https://elnacional.com.do/mundo/trump-indulto-anuel-aa-esto-perdon-presidencial_588038.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Anuel-2-1200x675.webp",
-  "huella": "1323a72727212323"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-06T02:00:58+00:00",
   "tema": "Rosalía es homenajeada con el premio 'Masterpiece of the Decade' en la gala Hitmakers de Variety y agradece a Los Ángeles por abrirle las puertas",
   "titulo": "Rosalía recibe histórico premio en Los Ángeles y emociona con sus palabras",
@@ -357,5 +327,20 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2026/12/04/luis-miguel-en-santo-domingo-en-2027-esto-es-lo-que-se-sabe-ee598e93-focus-min0.02-0.67-1200-675.png",
   "huella": "ddd5b07050f0686c"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-15T19:54:32+00:00",
+  "tema": "La película dominicana 'Bajo el mismo sol' es seleccionada para competir en los Premios Goya 2027",
+  "titulo": "¡De Quisqueya para el mundo! Bajo el mismo sol va con todo por el Goya.",
+  "urls": [
+   "https://www.diariolibre.com/revista/cine/2026/12/15/bajo-el-mismo-sol-pelicula-competira-en-los-goya-2027/3750314",
+   "https://n.com.do/2026/12/15/pelicula-dominicana-bajo-el-mismo-sol-aspira-al-goya-iberoamericano/"
+  ],
+  "foto": "https://n.com.do/wp-content/uploads/2026/12/Sol.webp",
+  "huella": "07030f272663631a"
  }
 ]
