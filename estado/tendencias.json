@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-15T01:22:23+00:00",
- "actuales": [
-  {
-   "tema": "tiempo de mañana",
-   "busquedas": 5000,
-   "desde": "2026-12-15T01:22:23+00:00",
-   "noticias": [
-    "Meteorología prevé lluvias débiles en el país",
-    "Lunes con lluvias débiles y fuerte oleaje; mantienen restricciones en las costas",
-    "Pronostican chubascos para la tarde de este domingo y temperaturas de hasta 31 °C"
-   ]
-  }
- ],
+ "actualizado": "2026-12-15T03:11:34+00:00",
+ "actuales": [],
  "vistas": {
   "tabla de posiciones": {
    "primera": "2026-12-08T11:50:30+00:00",
@@ -61,18 +50,6 @@
    "avisada": true,
    "ultima": "2026-12-13T14:24:48+00:00"
   },
-  "tasa": {
-   "primera": "2026-12-12T22:54:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T01:28:32+00:00"
-  },
-  "policía": {
-   "primera": "2026-12-12T23:53:13+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T01:28:32+00:00"
-  },
   "weather tomorrow": {
    "primera": "2026-12-13T01:28:32+00:00",
    "busquedas": 500,
@@ -96,24 +73,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-13T03:20:17+00:00"
-  },
-  "lotería loteka": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T01:28:32+00:00"
-  },
-  "river": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T01:28:32+00:00"
-  },
-  "rosario central - river plate": {
-   "primera": "2026-12-13T01:28:32+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T01:28:32+00:00"
   },
   "heat - knicks": {
    "primera": "2026-12-13T03:20:17+00:00",
@@ -527,13 +486,13 @@
    "primera": "2026-12-14T23:59:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "nba score": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "tiempo de mañana": {
    "primera": "2026-12-15T01:22:23+00:00",
@@ -543,33 +502,57 @@
   },
   "celtics - wizards": {
    "primera": "2026-12-15T01:22:23+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "grizzlies - warriors": {
    "primera": "2026-12-15T01:22:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "magic - 76ers": {
    "primera": "2026-12-15T01:22:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "nicolás maduro": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
+   "ultima": "2026-12-15T03:11:34+00:00"
   },
   "terremoto sismo temblor hoy epicentro": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-15T01:22:23+00:00"
+  },
+  "brandon williams": {
+   "primera": "2026-12-15T03:11:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T03:11:34+00:00"
+  },
+  "nba hoy": {
+   "primera": "2026-12-15T03:11:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T03:11:34+00:00"
+  },
+  "cedric coward": {
+   "primera": "2026-12-15T03:11:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T03:11:34+00:00"
+  },
+  "rockets - knicks": {
+   "primera": "2026-12-15T03:11:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T03:11:34+00:00"
   }
  }
 }
