@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-15T12:15:59+00:00",
+ "actualizado": "2026-12-15T14:13:53+00:00",
  "actuales": [
   {
-   "tema": "cedric coward",
+   "tema": "lakers - pelicans",
    "busquedas": 1000,
-   "desde": "2026-12-15T03:11:34+00:00",
+   "desde": "2026-12-15T04:55:34+00:00",
    "noticias": [
-    "Coward anota 44 y Grizzlies superan los 40 de Curry",
-    "Draymond Green se pierde su segundo juego seguido",
-    "Coward logra su mejor actuación en la NBA ante los Golden State Warriors"
+    "NBA: New Orleans Pelicans at Los Angeles Lakers",
+    "Game Recap: Lakers 111, Pelicans 103 (Dec. 14)",
+    "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day"
    ]
   }
  ],
@@ -55,47 +55,11 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "katy perry": {
-   "primera": "2026-12-13T05:39:02+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-13T12:59:10+00:00"
-  },
-  "suns - timberwolves": {
-   "primera": "2026-12-13T05:39:02+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
-  },
-  "wason brazoban": {
-   "primera": "2026-12-13T05:39:02+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
-  },
-  "jazz - nuggets": {
-   "primera": "2026-12-13T11:57:19+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
-  },
   "atlético madrid - valencia c. f.": {
    "primera": "2026-12-13T12:59:10+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-13T16:41:41+00:00"
-  },
-  "wilson tamayo": {
-   "primera": "2026-12-13T12:59:10+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
-  },
-  "yaxel lendeborg": {
-   "primera": "2026-12-13T12:59:10+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T12:59:10+00:00"
   },
   "arsenal - bournemouth": {
    "primera": "2026-12-13T14:24:48+00:00",
@@ -491,7 +455,7 @@
    "primera": "2026-12-15T03:11:34+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
+   "ultima": "2026-12-15T14:13:53+00:00"
   },
   "nba hoy": {
    "primera": "2026-12-15T03:11:34+00:00",
@@ -515,7 +479,7 @@
    "primera": "2026-12-15T04:55:34+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T12:15:59+00:00"
+   "ultima": "2026-12-15T14:13:53+00:00"
   },
   "terremoto china": {
    "primera": "2026-12-15T04:55:34+00:00",
@@ -527,19 +491,49 @@
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
+   "ultima": "2026-12-15T14:13:53+00:00"
   },
   "jazz - timberwolves": {
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
+   "ultima": "2026-12-15T14:13:53+00:00"
   },
   "bulls - heat": {
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
+   "ultima": "2026-12-15T14:13:53+00:00"
+  },
+  "aeropuerto internacional john f. kennedy": {
+   "primera": "2026-12-15T14:13:53+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T14:13:53+00:00"
+  },
+  "fred vasseur ferrari": {
+   "primera": "2026-12-15T14:13:53+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T14:13:53+00:00"
+  },
+  "leonor de borbón": {
+   "primera": "2026-12-15T14:13:53+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T14:13:53+00:00"
+  },
+  "liga de béisbol profesional de la república dominicana": {
+   "primera": "2026-12-15T14:13:53+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T14:13:53+00:00"
+  },
+  "monorriel de santiago de los caballeros": {
+   "primera": "2026-12-15T14:13:53+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-15T14:13:53+00:00"
   }
  }
 }
