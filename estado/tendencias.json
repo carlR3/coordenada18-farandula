@@ -1,14 +1,34 @@
 {
- "actualizado": "2026-12-15T15:49:50+00:00",
+ "actualizado": "2026-12-15T17:11:28+00:00",
  "actuales": [
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "Una de las series de terror más aclamadas del año tendrá segunda temporada",
+    "Crystal Lake renueva por una temporada 2 con un teaser escalofriante: \"Estos bosques ahora son nuestros\"",
+    "Crystal Lake tendrá temporada 2: Peacock confía en que Pam Voorhees sostenga todo un pueblo de Viernes 13"
+   ]
+  },
+  {
+   "tema": "leonor de borbón",
+   "busquedas": 1000,
+   "desde": "2026-12-15T14:13:53+00:00",
+   "noticias": [
+    "Leonor más alta que Sofía (y casi tanto como el rey) o cuando Photoshop llegó a Zarzuela: breve historia de los tropiezos de los christmas reales",
+    "María José Gómez Verdú, experta en protocolo: \"Que la Infanta Sofía acompañe a la Princesa Leonor transmite unión y respaldo, pero es importante que tengan oportunidades de aparecer por separado\"",
+    "Zarzuela hace el ridículo con una decisión lamentable sobre Leonor y Sofía tras una explícita imagen"
+   ]
+  },
   {
    "tema": "lakers - pelicans",
    "busquedas": 1000,
    "desde": "2026-12-15T04:55:34+00:00",
    "noticias": [
     "NBA: New Orleans Pelicans at Los Angeles Lakers",
-    "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day",
-    "Austin Reaves (31 pts) had a fun back-and-forth with …"
+    "Los Angeles Lakers vs. New Orleans Pelicans - 1st Quarter Highlights",
+    "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day"
    ]
   }
  ],
@@ -37,47 +57,11 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "acusación": {
-   "primera": "2026-12-12T12:56:35+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
-  },
   "juegos de hoy lidom": {
    "primera": "2026-12-13T01:28:32+00:00",
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
-  },
-  "atlético madrid - valencia c. f.": {
-   "primera": "2026-12-13T12:59:10+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-13T16:41:41+00:00"
-  },
-  "arsenal - bournemouth": {
-   "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T16:41:41+00:00"
-  },
-  "lazio - roma": {
-   "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
-  },
-  "atlético madrid – valence": {
-   "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T16:41:41+00:00"
-  },
-  "jubilación": {
-   "primera": "2026-12-13T14:24:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T16:41:41+00:00"
   },
   "deportivo - athletic": {
    "primera": "2026-12-13T15:37:13+00:00",
@@ -461,7 +445,7 @@
    "primera": "2026-12-15T04:55:34+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "terremoto china": {
    "primera": "2026-12-15T04:55:34+00:00",
@@ -473,49 +457,55 @@
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "jazz - timberwolves": {
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "bulls - heat": {
    "primera": "2026-12-15T12:15:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "aeropuerto internacional john f. kennedy": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "leonor de borbón": {
    "primera": "2026-12-15T14:13:53+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
   },
   "monorriel de santiago de los caballeros": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T15:49:50+00:00"
+   "ultima": "2026-12-15T17:11:28+00:00"
+  },
+  "la primera": {
+   "primera": "2026-12-15T17:11:28+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-15T17:11:28+00:00"
   }
  }
 }
