@@ -1,13 +1,33 @@
 {
- "actualizado": "2026-12-15T17:11:28+00:00",
+ "actualizado": "2026-12-15T18:27:44+00:00",
  "actuales": [
+  {
+   "tema": "lotería real",
+   "busquedas": 2000,
+   "desde": "2026-12-08T18:30:31+00:00",
+   "noticias": [
+    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
+    "Resultados de las loterías del 13 de diciembre de 2026 en República Dominicana",
+    "Resultados Leidsa: Números ganadores 14 de diciembre 2026"
+   ]
+  },
+  {
+   "tema": "real de hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-14T19:09:01+00:00",
+   "noticias": [
+    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
+    "El sueño de volver a ver al Barça: La pasión de la afición de Zaragoza",
+    "ZARAGOZA COMIDA DIRECTIVAS CON LAPORTA"
+   ]
+  },
   {
    "tema": "la primera",
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
+    "'Crystal Lake', renovada. La fantástica precuela de 'Viernes 13' tendrá temporada 2",
     "Una de las series de terror más aclamadas del año tendrá segunda temporada",
-    "Crystal Lake renueva por una temporada 2 con un teaser escalofriante: \"Estos bosques ahora son nuestros\"",
     "Crystal Lake tendrá temporada 2: Peacock confía en que Pam Voorhees sostenga todo un pueblo de Viernes 13"
    ]
   },
@@ -19,16 +39,6 @@
     "Leonor más alta que Sofía (y casi tanto como el rey) o cuando Photoshop llegó a Zarzuela: breve historia de los tropiezos de los christmas reales",
     "María José Gómez Verdú, experta en protocolo: \"Que la Infanta Sofía acompañe a la Princesa Leonor transmite unión y respaldo, pero es importante que tengan oportunidades de aparecer por separado\"",
     "Zarzuela hace el ridículo con una decisión lamentable sobre Leonor y Sofía tras una explícita imagen"
-   ]
-  },
-  {
-   "tema": "lakers - pelicans",
-   "busquedas": 1000,
-   "desde": "2026-12-15T04:55:34+00:00",
-   "noticias": [
-    "NBA: New Orleans Pelicans at Los Angeles Lakers",
-    "Los Angeles Lakers vs. New Orleans Pelicans - 1st Quarter Highlights",
-    "Lakers vs. Pelicans Player Grades: Jake LaRavia saves the day"
    ]
   }
  ],
@@ -43,7 +53,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-14T23:59:07+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-11T15:22:55+00:00",
@@ -75,18 +85,6 @@
    "avisada": false,
    "ultima": "2026-12-13T18:34:37+00:00"
   },
-  "inter - torino": {
-   "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T17:40:47+00:00"
-  },
-  "terremoto": {
-   "primera": "2026-12-13T15:37:13+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-13T17:40:47+00:00"
-  },
   "coventry city - aston villa": {
    "primera": "2026-12-13T17:40:47+00:00",
    "busquedas": 200,
@@ -98,12 +96,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-13T20:43:59+00:00"
-  },
-  "posiciones de arsenal contra afc bournemouth": {
-   "primera": "2026-12-13T17:40:47+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-13T17:40:47+00:00"
   },
   "hoffenheim - bayern": {
    "primera": "2026-12-13T17:40:47+00:00",
@@ -319,7 +311,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-14T23:59:07+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
@@ -475,37 +467,49 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "leonor de borbón": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "monorriel de santiago de los caballeros": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T17:11:28+00:00"
+   "ultima": "2026-12-15T18:27:44+00:00"
+  },
+  "zamora - real betis": {
+   "primera": "2026-12-15T18:27:44+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T18:27:44+00:00"
+  },
+  "real": {
+   "primera": "2026-12-15T18:27:44+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T18:27:44+00:00"
   }
  }
 }
