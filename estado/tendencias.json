@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-15T21:59:18+00:00",
+ "actualizado": "2026-12-15T23:09:38+00:00",
  "actuales": [
   {
    "tema": "real zaragoza - barcelona",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
-    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
-    "Zaragoza - Barcelona, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
-    "Revolución en el once del Barça: por puestos y por jugadores"
+    "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
+    "Zaragoza 0-3 Barcelona: resumen, goles y resultado",
+    "El Barça no cambia el guion en Copa"
+   ]
+  },
+  {
+   "tema": "manchester city - bradford",
+   "busquedas": 2000,
+   "desde": "2026-12-15T19:55:53+00:00",
+   "noticias": [
+    "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
+    "Video: Haaland is not alone at City as Cherki embarrasses Maresca with exceptional numbers",
+    "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City"
    ]
   },
   {
@@ -17,28 +27,8 @@
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
     "Le car du FC Barcelone attaqué à son arrivée au stade de Saragosse",
-    "Flick connaît le « piège de la Coupe » : que révèle son bilan lors de son entrée en lice dans la compétition ?",
+    "Ander Herrera compare le Barça et Raphinha, en pleine forme, à l’équipe mythique de Guardiola avant le choc en Coupe du Roi",
     "Coupe du Roi : Real Saragosse – Barça en direct"
-   ]
-  },
-  {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
-   "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de las loterías del 14 de diciembre de 2026 en República Dominicana",
-    "Resultados Leidsa: Números ganadores 13 de diciembre 2026"
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-15T17:11:28+00:00",
-   "noticias": [
-    "Ramón Tallaj lanza la primera bola en el partido entre Tigres y Águilas",
-    "Águilas Cibaeñas rinden un extraordinario homenaje al doctor Ramón Tallaj",
-    "Ramón Tallaj realiza lanzamiento de honor en el Estadio Cibao"
    ]
   }
  ],
@@ -73,53 +63,11 @@
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "resultado de la lotería nacional": {
-   "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "real madrid - osasuna": {
-   "primera": "2026-12-13T19:56:01+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "real madrid vs osasuna": {
-   "primera": "2026-12-13T20:43:59+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "nets - celtics": {
-   "primera": "2026-12-13T20:43:59+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
   "thunder - raptors": {
    "primera": "2026-12-13T21:44:45+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-13T23:48:58+00:00"
-  },
-  "la liga": {
-   "primera": "2026-12-13T21:44:45+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "napoli - milan": {
-   "primera": "2026-12-13T21:44:45+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T22:45:25+00:00"
-  },
-  "posiciones de crystal palace contra manchester united": {
-   "primera": "2026-12-13T22:45:25+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-13T22:45:25+00:00"
   },
   "juego de hoy lidom": {
    "primera": "2026-12-13T22:45:25+00:00",
@@ -437,7 +385,7 @@
    "primera": "2026-12-15T18:27:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "real": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -447,33 +395,57 @@
   },
   "manchester city - bradford": {
    "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "real zaragoza - barcelona": {
    "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "real saragosse – barcelone": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "ronny simon": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "barcelona vs": {
    "primera": "2026-12-15T20:56:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-15T23:09:38+00:00"
+  },
+  "cartagena - sevilla": {
+   "primera": "2026-12-15T23:09:38+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T23:09:38+00:00"
+  },
+  "antequera - villarreal": {
+   "primera": "2026-12-15T23:09:38+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-15T23:09:38+00:00"
+  },
+  "monorriel santiago": {
+   "primera": "2026-12-15T23:09:38+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T23:09:38+00:00"
+  },
+  "vladimir guerrero jr.": {
+   "primera": "2026-12-15T23:09:38+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-15T23:09:38+00:00"
   }
  }
 }
