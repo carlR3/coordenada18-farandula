@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-16T12:23:28+00:00",
+ "actualizado": "2026-12-16T13:27:54+00:00",
  "actuales": [
+  {
+   "tema": "cavaliers - spurs",
+   "busquedas": 2000,
+   "desde": "2026-12-16T00:59:05+00:00",
+   "noticias": [
+    "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
+    "Dribbles: Cavs show some fight, but it’s well past time to start winning",
+    "Mitch Johnson reveals what changed for Wembanyama late"
+   ]
+  },
   {
    "tema": "lotería nacional hoy",
    "busquedas": 1000,
    "desde": "2026-12-16T11:33:26+00:00",
    "noticias": [
     "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de las loterías del 14 de diciembre de 2026 en República Dominicana",
+    "Resultados de la lotería, viernes 11 de diciembre 2026",
     "Resultados Leidsa: Números ganadores 15 de diciembre 2026"
-   ]
-  },
-  {
-   "tema": "cavaliers - spurs",
-   "busquedas": 1000,
-   "desde": "2026-12-16T00:59:05+00:00",
-   "noticias": [
-    "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
-    "Victor Wembanyama scored 30 in the second half tonight. His 3 30-point halves are more than every other Spur combined in the play-by-play er",
-    "Double-doubles for Area 51 tonight 🛸 #nba #spurs #victorwembanyama #stephoncastle"
-   ]
-  },
-  {
-   "tema": "avengers doomsday",
-   "busquedas": 1000,
-   "desde": "2026-12-16T00:20:02+00:00",
-   "noticias": [
-    "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-    "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-    "‘Avengers: Doomsday’ Isn’t a Movie. It’s Supersized MCU Fan Service"
    ]
   }
  ],
@@ -74,12 +64,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-14T19:09:01+00:00"
-  },
-  "entrenador": {
-   "primera": "2026-12-14T03:11:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-14T12:27:37+00:00"
   },
   "wilmer barrientos": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -383,9 +367,9 @@
   },
   "cavaliers - spurs": {
    "primera": "2026-12-16T00:59:05+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "condenado": {
    "primera": "2026-12-16T00:59:05+00:00",
@@ -397,13 +381,13 @@
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "resultado lotería": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "doomsday": {
    "primera": "2026-12-16T01:59:30+00:00",
@@ -415,31 +399,43 @@
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "lotería nacional hoy": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "cámara de cuentas de la república": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "trail blazers - nuggets": {
    "primera": "2026-12-16T11:33:26+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "donald trump": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T12:23:28+00:00"
+   "ultima": "2026-12-16T13:27:54+00:00"
+  },
+  "iphone": {
+   "primera": "2026-12-16T13:27:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T13:27:54+00:00"
+  },
+  "google": {
+   "primera": "2026-12-16T13:27:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T13:27:54+00:00"
   }
  }
 }
