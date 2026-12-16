@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:59:30+00:00",
+ "actualizado": "2026-12-16T02:44:06+00:00",
  "actuales": [
   {
    "tema": "vladimir guerrero jr.",
@@ -7,8 +7,8 @@
    "desde": "2026-12-15T23:09:38+00:00",
    "noticias": [
     "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
-    "El Licey aceita su ofensiva con debut de Guerrero Jr. y retorno de Sergio Alcántara",
-    "Vladimir Guerrero Jr. y Sergio Alcántara encabezan siete integraciones en el roster del Licey"
+    "Vladimir Guerrero Jr. ya juega en la liga paralela y el Licey lo inscribe en roster semanal",
+    "Vladimir Guerrero Jr. vuelve a Lidom con el Licey tras seis temporadas de ausencia"
    ]
   }
  ],
@@ -365,19 +365,19 @@
    "primera": "2026-12-15T20:56:50+00:00",
    "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "cartagena - sevilla": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "antequera - villarreal": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "monorriel santiago": {
    "primera": "2026-12-15T23:09:38+00:00",
@@ -389,7 +389,7 @@
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "avengers doomsday": {
    "primera": "2026-12-16T00:20:02+00:00",
@@ -399,39 +399,39 @@
   },
   "cavaliers - spurs": {
    "primera": "2026-12-16T00:59:05+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "condenado": {
    "primera": "2026-12-16T00:59:05+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "resultado lotería": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "doomsday": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "lotería loteka": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T01:59:30+00:00"
+   "ultima": "2026-12-16T02:44:06+00:00"
   }
  }
 }
