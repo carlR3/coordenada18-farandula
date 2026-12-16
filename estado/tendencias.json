@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-16T19:10:17+00:00",
+ "actualizado": "2026-12-16T19:44:41+00:00",
  "actuales": [
+  {
+   "tema": "loteria real",
+   "busquedas": 2000,
+   "desde": "2026-12-16T19:44:41+00:00",
+   "noticias": [
+    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
+    "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
+    "Resultados de las loterías del 15 de diciembre de 2026 en República Dominicana"
+   ]
+  },
   {
    "tema": "real de hoy",
    "busquedas": 1000,
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
-    "Matarazzo: “Necesitamos la mentalidad adecuada, concentración y energía para ganar al Reus”",
-    "Xavi Jaime: “Los valores de Oyarzabal como jugador y persona son un ejemplo”",
-    "EN VIVO: Reddis vs. Real Sociedad, así puedes disfrutar del partido desde Guatemala"
+    "Convocatoria del Real Madrid contra la Roma",
+    "Pau Quesada se queja del horario de Vitoria: llegaron de madrugada",
+    "Roma - Real Madrid en directo | Última hora de Champions League Femenina en vivo hoy"
    ]
   },
   {
@@ -17,8 +27,8 @@
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
     "Porsche Center Santo Domingo pone en marcha la primera edición del Porsche Drive Experience",
-    "La primera semana de diciembre estuvo caliente en Verón con 165 detenidos y 84 motores retenidos",
-    "Noviembre estuvo bajo la lupa policial en Verón–Punta Cana con 247 detenciones en solo 14 días"
+    "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
+    "Presidente Luis Abinader continúa fortaleciendo atención a primera infancia con inauguración de nuevo Caipi en Barahona, que beneficiará a 250 niños y dará mayor tranquilidad a sus familias"
    ]
   },
   {
@@ -26,9 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-16T18:15:27+00:00",
    "noticias": [
-    "Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Portuguese Abroad goals round-up",
-    "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
-    "Video: Cristiano Ronaldo scores career goal No. 991 for Al Nassr vs Al Feiha"
+    "Cristiano Ronaldo 9 goals away from 1,000 after scoring brace in Al Nassr win",
+    "Cristiano Ronaldo moves closer to 1,000 goals, with double in Al-Nassr away win",
+    "‘A monster of world football’: Mendes predicts 500-year wait for another Cristiano Ronaldo"
    ]
   }
  ],
@@ -49,7 +59,7 @@
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "wilmer barrientos": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -79,7 +89,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
@@ -265,7 +275,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -433,37 +443,43 @@
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "al feiha - al-nassr": {
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "reus fcr - real sociedad": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "posiciones de al feiha contra al-nassr": {
    "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "girona - alavés": {
    "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
   },
   "psg": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-16T19:44:41+00:00"
+  },
+  "loteria real": {
+   "primera": "2026-12-16T19:44:41+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-16T19:44:41+00:00"
   }
  }
 }
