@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-15T23:09:38+00:00",
+ "actualizado": "2026-12-16T00:20:02+00:00",
  "actuales": [
   {
    "tema": "real zaragoza - barcelona",
    "busquedas": 10000,
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
-    "Claves de la victoria del Barcelona vs Zaragoza en la Copa del Rey",
-    "Zaragoza 0-3 Barcelona: resumen, goles y resultado",
-    "El Barça no cambia el guion en Copa"
+    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
+    "El Barça no cambia el guion en Copa",
+    "Zaragoza 0-3 Barcelona: resumen, goles y resultado"
    ]
   },
   {
@@ -26,9 +26,9 @@
    "busquedas": 2000,
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
-    "Le car du FC Barcelone attaqué à son arrivée au stade de Saragosse",
-    "Ander Herrera compare le Barça et Raphinha, en pleine forme, à l’équipe mythique de Guardiola avant le choc en Coupe du Roi",
-    "Coupe du Roi : Real Saragosse – Barça en direct"
+    "Malgré les heurts avant la rencontre, le FC Barcelone élimine Saragosse sans forcer et rallie les huitièmes de finale de la Coupe du Roi",
+    "Le record de Luis Enrique et le paradoxe Piqué : le Barça élimine sa bête noire historique en Coupe du Roi",
+    "Barça face à Zaragoza : entre gestion d’effectif et ambition"
    ]
   }
  ],
@@ -62,24 +62,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
-  },
-  "thunder - raptors": {
-   "primera": "2026-12-13T21:44:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
-  },
-  "juego de hoy lidom": {
-   "primera": "2026-12-13T22:45:25+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
-  },
-  "raul castro": {
-   "primera": "2026-12-13T22:45:25+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-13T23:48:58+00:00"
   },
   "bulls - rockets": {
    "primera": "2026-12-13T23:48:58+00:00",
@@ -385,7 +367,7 @@
    "primera": "2026-12-15T18:27:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "real": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -397,43 +379,43 @@
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "real zaragoza - barcelona": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "real saragosse – barcelone": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "ronny simon": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "barcelona vs": {
    "primera": "2026-12-15T20:56:50+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "cartagena - sevilla": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "antequera - villarreal": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
   },
   "monorriel santiago": {
    "primera": "2026-12-15T23:09:38+00:00",
@@ -443,9 +425,15 @@
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
+   "ultima": "2026-12-16T00:20:02+00:00"
+  },
+  "avengers doomsday": {
+   "primera": "2026-12-16T00:20:02+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T00:20:02+00:00"
   }
  }
 }
