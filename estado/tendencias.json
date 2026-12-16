@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T14:18:16+00:00",
+ "actualizado": "2026-12-16T15:11:55+00:00",
  "actuales": [
   {
    "tema": "cavaliers - spurs",
@@ -7,8 +7,8 @@
    "desde": "2026-12-16T00:59:05+00:00",
    "noticias": [
     "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
-    "Dribbles: Cavs show some fight, but it’s well past time to start winning",
-    "Victor Wembanyama scored 30 in the second half tonight. His 3 30-point halves are more than every other Spur combined in the play-by-play er"
+    "Victor Wembanyama has now won against all 29 NBA teams after beating the Cavs - but who has the best chance of stopping him and the Spurs in the playoffs?",
+    "Player Grades: Cavs vs Spurs - Supporting cast is struggling"
    ]
   },
   {
@@ -17,8 +17,8 @@
    "desde": "2026-12-16T11:33:26+00:00",
    "noticias": [
     "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
-    "Resultados de la lotería, viernes 11 de diciembre 2026",
-    "Resultados de Leidsa del miércoles 9 de diciembre de 2026 en República Dominicana"
+    "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
+    "Resultados de las loterías del 15 de diciembre de 2026 en República Dominicana"
    ]
   }
  ],
@@ -70,12 +70,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-14T21:36:14+00:00"
-  },
-  "tigres del licey vs aguilas cibaeñas": {
-   "primera": "2026-12-14T12:27:37+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-14T14:28:12+00:00"
   },
   "hola": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -369,7 +363,7 @@
    "primera": "2026-12-16T00:59:05+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "condenado": {
    "primera": "2026-12-16T00:59:05+00:00",
@@ -381,13 +375,13 @@
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "resultado lotería": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "doomsday": {
    "primera": "2026-12-16T01:59:30+00:00",
@@ -405,43 +399,43 @@
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "cámara de cuentas de la república": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "trail blazers - nuggets": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "donald trump": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "iphone": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "google": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   },
   "bono": {
    "primera": "2026-12-16T14:18:16+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T14:18:16+00:00"
+   "ultima": "2026-12-16T15:11:55+00:00"
   }
  }
 }
