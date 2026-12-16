@@ -342,5 +342,19 @@
   ],
   "foto": "https://n.com.do/wp-content/uploads/2026/12/Sol.webp",
   "huella": "07030f272663631a"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-16T01:47:04+00:00",
+  "tema": "Bulin 47 cancela su esperado concierto en el United Palace de Nueva York por problemas con su visa de trabajo",
+  "titulo": "Bulin 47 cancela concierto en Nueva York por visa",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/bulin-47-cancela-concierto-en-nueva-york-por-problemas-con-su-visa_588918.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/10/28/6ae212aecb6a9.jpeg",
+  "huella": "1f1713133b0b0d4c"
  }
 ]
