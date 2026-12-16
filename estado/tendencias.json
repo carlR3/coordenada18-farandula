@@ -1,12 +1,22 @@
 {
- "actualizado": "2026-12-16T16:23:27+00:00",
+ "actualizado": "2026-12-16T17:08:21+00:00",
  "actuales": [
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "Mohamed VI nombra por primera vez a una embajadora de Marruecos en Israel",
+    "Las redes sociales estallan contra Hamás por cuestionar la soberanía diplomática de Marruecos",
+    "El poder de los equilibrios"
+   ]
+  },
   {
    "tema": "lotería nacional hoy",
    "busquedas": 1000,
    "desde": "2026-12-16T11:33:26+00:00",
    "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
     "Resultados de la lotería, viernes 11 de diciembre 2026",
     "Resultados de Leidsa del miércoles 9 de diciembre de 2026 en República Dominicana"
    ]
@@ -263,7 +273,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T21:59:18+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -377,49 +387,55 @@
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "cámara de cuentas de la república": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "trail blazers - nuggets": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "donald trump": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "iphone": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "google": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "bono": {
    "primera": "2026-12-16T14:18:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   },
   "psg - mamelodi sundowns": {
    "primera": "2026-12-16T15:48:52+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T17:08:21+00:00"
+  },
+  "al feiha – al-nassr fc": {
+   "primera": "2026-12-16T17:08:21+00:00",
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T16:23:27+00:00"
+   "ultima": "2026-12-16T17:08:21+00:00"
   }
  }
 }
