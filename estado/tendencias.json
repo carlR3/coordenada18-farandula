@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:03:28+00:00",
+ "actualizado": "2026-12-16T21:45:20+00:00",
  "actuales": [],
  "vistas": {
   "lotería real": {
@@ -13,12 +13,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-16T20:16:24+00:00"
-  },
-  "wilmer barrientos": {
-   "primera": "2026-12-14T12:27:37+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-14T21:36:14+00:00"
   },
   "dólar estadounidense": {
    "primera": "2026-12-14T17:45:24+00:00",
@@ -61,12 +55,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-14T23:59:07+00:00"
-  },
-  "fraude": {
-   "primera": "2026-12-14T21:36:14+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-14T21:36:14+00:00"
   },
   "estafa": {
    "primera": "2026-12-14T22:52:59+00:00",
@@ -384,7 +372,7 @@
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "al feiha - al-nassr": {
    "primera": "2026-12-16T18:15:27+00:00",
@@ -396,19 +384,19 @@
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "posiciones de al feiha contra al-nassr": {
    "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "girona - alavés": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "psg": {
    "primera": "2026-12-16T19:10:17+00:00",
@@ -426,31 +414,37 @@
    "primera": "2026-12-16T20:16:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "nueva york": {
    "primera": "2026-12-16T20:16:24+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "arosa sociedad cultural – atlético madrid": {
    "primera": "2026-12-16T21:03:28+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "premio": {
    "primera": "2026-12-16T21:03:28+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   },
   "liverpool - bournemouth": {
    "primera": "2026-12-16T21:03:28+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-16T21:45:20+00:00"
+  },
+  "bayern de múnich - barcelona": {
+   "primera": "2026-12-16T21:45:20+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T21:03:28+00:00"
+   "ultima": "2026-12-16T21:45:20+00:00"
   }
  }
 }
