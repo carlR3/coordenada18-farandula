@@ -1,24 +1,44 @@
 {
- "actualizado": "2026-12-16T17:41:34+00:00",
+ "actualizado": "2026-12-16T18:15:27+00:00",
  "actuales": [
+  {
+   "tema": "psg - mamelodi sundowns",
+   "busquedas": 2000,
+   "desde": "2026-12-16T15:48:52+00:00",
+   "noticias": [
+    "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
+    "Ferran loves a final: Spaniard fires PSG ahead against Sundowns",
+    "Paris back on top of the world!"
+   ]
+  },
+  {
+   "tema": "real de hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-14T19:09:01+00:00",
+   "noticias": [
+    "Pellegrino Matarazzo avanza rotaciones en Copa y el estado de Álvaro Odriozola: \"No puedo concretar una fecha\"",
+    "Xavi Jaime: “Los valores de Oyarzabal como jugador y persona son un ejemplo”",
+    "EN VIVO: Reddis vs. Real Sociedad, así puedes disfrutar del partido desde Guatemala"
+   ]
+  },
   {
    "tema": "la primera",
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "Mohamed VI nombra por primera vez a una embajadora de Marruecos en Israel",
-    "Las redes sociales estallan contra Hamás por cuestionar la soberanía diplomática de Marruecos",
-    "De la Operación Yajín a los Pactos de Abraham, una relación estratégica firme sujeta a los vaivenes palestinos"
+    "Salud Pública impulsa integración digital del sistema sanitario con la Primera Conectatón Nacional 2026",
+    "La primera semana de diciembre estuvo caliente en Verón con 165 detenidos y 84 motores retenidos",
+    "Noviembre estuvo bajo la lupa policial en Verón–Punta Cana con 247 detenciones en solo 14 días"
    ]
   },
   {
-   "tema": "psg - mamelodi sundowns",
+   "tema": "al feiha - al-nassr",
    "busquedas": 1000,
-   "desde": "2026-12-16T15:48:52+00:00",
+   "desde": "2026-12-16T18:15:27+00:00",
    "noticias": [
-    "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
-    "Ferran loves a final: Spaniard fires PSG ahead against Sundowns",
-    "Pre-match live from Al Rayyan at 16:00 CET"
+    "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+    "‘A monster of world football’: Mendes predicts 500-year wait for another Cristiano Ronaldo",
+    "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League"
    ]
   }
  ],
@@ -35,12 +55,6 @@
    "avisada": true,
    "ultima": "2026-12-14T20:29:17+00:00"
   },
-  "tabla de posiciones lidom": {
-   "primera": "2026-12-14T01:21:37+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-14T17:45:24+00:00"
-  },
   "kings - pelicans": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
@@ -51,7 +65,7 @@
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-14T19:09:01+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "wilmer barrientos": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -87,7 +101,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-15T19:55:53+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
@@ -273,7 +287,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -393,7 +407,7 @@
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "trail blazers - nuggets": {
    "primera": "2026-12-16T11:33:26+00:00",
@@ -411,31 +425,43 @@
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "google": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "bono": {
    "primera": "2026-12-16T14:18:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "psg - mamelodi sundowns": {
    "primera": "2026-12-16T15:48:52+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T18:15:27+00:00"
   },
   "al feiha – al-nassr fc": {
    "primera": "2026-12-16T17:08:21+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-16T17:41:34+00:00"
+  },
+  "trevor bauer": {
+   "primera": "2026-12-16T18:15:27+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T18:15:27+00:00"
+  },
+  "al feiha - al-nassr": {
+   "primera": "2026-12-16T18:15:27+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T18:15:27+00:00"
   }
  }
 }
