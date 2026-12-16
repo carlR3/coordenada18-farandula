@@ -1,39 +1,12 @@
 {
- "actualizado": "2026-12-16T20:16:24+00:00",
- "actuales": [
-  {
-   "tema": "real de hoy",
-   "busquedas": 5000,
-   "desde": "2026-12-14T19:09:01+00:00",
-   "noticias": [
-    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
-    "Resultados de la lotería, viernes 11 de diciembre 2026",
-    "Resultados de Leidsa del miércoles 9 de diciembre de 2026 en República Dominicana"
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-15T17:11:28+00:00",
-   "noticias": [
-    "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
-    "Presidente Luis Abinader continúa fortaleciendo atención a primera infancia con inauguración de nuevo Caipi en Barahona, que beneficiará a 250 niños y dará mayor tranquilidad a sus familias",
-    "Abinader inaugura estancia infantil en Barahona con capacidad para atender a 250 niños"
-   ]
-  }
- ],
+ "actualizado": "2026-12-16T21:03:28+00:00",
+ "actuales": [],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-15T21:59:18+00:00"
-  },
-  "águilas cibaeñas": {
-   "primera": "2026-12-11T15:22:55+00:00",
-   "busquedas": 200,
-   "avisada": true,
-   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -46,18 +19,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-14T21:36:14+00:00"
-  },
-  "hola": {
-   "primera": "2026-12-14T12:27:37+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-14T20:29:17+00:00"
-  },
-  "instagram": {
-   "primera": "2026-12-14T12:27:37+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-14T20:29:17+00:00"
   },
   "dólar estadounidense": {
    "primera": "2026-12-14T17:45:24+00:00",
@@ -423,7 +384,7 @@
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "al feiha - al-nassr": {
    "primera": "2026-12-16T18:15:27+00:00",
@@ -435,25 +396,25 @@
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "posiciones de al feiha contra al-nassr": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "girona - alavés": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "psg": {
    "primera": "2026-12-16T19:10:17+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "loteria real": {
    "primera": "2026-12-16T19:44:41+00:00",
@@ -465,13 +426,31 @@
    "primera": "2026-12-16T20:16:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
   },
   "nueva york": {
    "primera": "2026-12-16T20:16:24+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T21:03:28+00:00"
+  },
+  "arosa sociedad cultural – atlético madrid": {
+   "primera": "2026-12-16T21:03:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T21:03:28+00:00"
+  },
+  "premio": {
+   "primera": "2026-12-16T21:03:28+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-16T21:03:28+00:00"
+  },
+  "liverpool - bournemouth": {
+   "primera": "2026-12-16T21:03:28+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T21:03:28+00:00"
   }
  }
 }
