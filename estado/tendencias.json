@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T23:23:05+00:00",
+ "actualizado": "2026-12-16T23:55:44+00:00",
  "actuales": [],
  "vistas": {
   "lotería real": {
@@ -168,7 +168,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -442,15 +442,15 @@
   },
   "carolina mejía": {
    "primera": "2026-12-16T22:23:38+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "rayo majadahonda - osasuna": {
    "primera": "2026-12-16T22:23:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "crystal palace - sunderland afc": {
    "primera": "2026-12-16T22:23:38+00:00",
@@ -466,27 +466,45 @@
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-16T22:56:26+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "napoli - fiorentina": {
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "sant andreu - valencia c. f.": {
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "el salvador": {
    "primera": "2026-12-16T23:23:05+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T23:23:05+00:00"
+   "ultima": "2026-12-16T23:55:44+00:00"
+  },
+  "pacers - warriors": {
+   "primera": "2026-12-16T23:55:44+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T23:55:44+00:00"
+  },
+  "liga de béisbol profesional de la república dominicana, inc. (lidom)": {
+   "primera": "2026-12-16T23:55:44+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T23:55:44+00:00"
+  },
+  "ropa": {
+   "primera": "2026-12-16T23:55:44+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T23:55:44+00:00"
   }
  }
 }
