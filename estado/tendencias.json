@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T00:20:02+00:00",
+ "actualizado": "2026-12-16T00:59:05+00:00",
  "actuales": [
   {
    "tema": "real zaragoza - barcelona",
@@ -16,9 +16,9 @@
    "busquedas": 2000,
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
-    "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
-    "Video: Haaland is not alone at City as Cherki embarrasses Maresca with exceptional numbers",
-    "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City"
+    "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
+    "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City",
+    "After the five-goal rout, Guardiola's legacy hands Maresca a tough test"
    ]
   },
   {
@@ -26,9 +26,29 @@
    "busquedas": 2000,
    "desde": "2026-12-15T19:55:53+00:00",
    "noticias": [
-    "Malgré les heurts avant la rencontre, le FC Barcelone élimine Saragosse sans forcer et rallie les huitièmes de finale de la Coupe du Roi",
+    "Football : jets de pierres et vitres brisées… Les images saisissantes du bus du FC Barcelone pris pour cible à Saragosse",
     "Le record de Luis Enrique et le paradoxe Piqué : le Barça élimine sa bête noire historique en Coupe du Roi",
-    "Barça face à Zaragoza : entre gestion d’effectif et ambition"
+    "Saragosse-FC Barcelone en direct : Gabriel Jesus ouvre le score ! (0-1)"
+   ]
+  },
+  {
+   "tema": "vladimir guerrero jr.",
+   "busquedas": 1000,
+   "desde": "2026-12-15T23:09:38+00:00",
+   "noticias": [
+    "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
+    "El Licey aceita su ofensiva con debut de Guerrero Jr. y retorno de Sergio Alcántara",
+    "Vladimir Guerrero Jr. y Sergio Alcántara encabezan siete integraciones en el roster del Licey"
+   ]
+  },
+  {
+   "tema": "barcelona vs",
+   "busquedas": 1000,
+   "desde": "2026-12-15T20:56:50+00:00",
+   "noticias": [
+    "Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza",
+    "ALL GOALS: Real Zaragoza vs Barcelona | Copa del Rey",
+    "Barcelona squad named for Real Zaragoza"
    ]
   }
  ],
@@ -379,19 +399,19 @@
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "real zaragoza - barcelona": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "real saragosse – barcelone": {
    "primera": "2026-12-15T19:55:53+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "ronny simon": {
    "primera": "2026-12-15T19:55:53+00:00",
@@ -403,19 +423,19 @@
    "primera": "2026-12-15T20:56:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "cartagena - sevilla": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "antequera - villarreal": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "monorriel santiago": {
    "primera": "2026-12-15T23:09:38+00:00",
@@ -425,15 +445,27 @@
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "avengers doomsday": {
    "primera": "2026-12-16T00:20:02+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T00:20:02+00:00"
+   "ultima": "2026-12-16T00:59:05+00:00"
+  },
+  "cavaliers - spurs": {
+   "primera": "2026-12-16T00:59:05+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T00:59:05+00:00"
+  },
+  "condenado": {
+   "primera": "2026-12-16T00:59:05+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T00:59:05+00:00"
   }
  }
 }
