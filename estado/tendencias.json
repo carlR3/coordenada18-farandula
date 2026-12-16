@@ -1,36 +1,6 @@
 {
- "actualizado": "2026-12-16T00:59:05+00:00",
+ "actualizado": "2026-12-16T01:59:30+00:00",
  "actuales": [
-  {
-   "tema": "real zaragoza - barcelona",
-   "busquedas": 10000,
-   "desde": "2026-12-15T19:55:53+00:00",
-   "noticias": [
-    "Lamine Yamal y Pedri lideran las 6 ausencias de Barcelona ante Real Zaragoza",
-    "El Barça no cambia el guion en Copa",
-    "Zaragoza 0-3 Barcelona: resumen, goles y resultado"
-   ]
-  },
-  {
-   "tema": "manchester city - bradford",
-   "busquedas": 2000,
-   "desde": "2026-12-15T19:55:53+00:00",
-   "noticias": [
-    "Manchester City 5-0 Bradford City: Rayan Cherki stars as holders reach Carabao Cup semi-finals",
-    "Licensable picture: Carabao Cup - Quarter Final - Manchester City v Bradford City",
-    "After the five-goal rout, Guardiola's legacy hands Maresca a tough test"
-   ]
-  },
-  {
-   "tema": "real saragosse – barcelone",
-   "busquedas": 2000,
-   "desde": "2026-12-15T19:55:53+00:00",
-   "noticias": [
-    "Football : jets de pierres et vitres brisées… Les images saisissantes du bus du FC Barcelone pris pour cible à Saragosse",
-    "Le record de Luis Enrique et le paradoxe Piqué : le Barça élimine sa bête noire historique en Coupe du Roi",
-    "Saragosse-FC Barcelone en direct : Gabriel Jesus ouvre le score ! (0-1)"
-   ]
-  },
   {
    "tema": "vladimir guerrero jr.",
    "busquedas": 1000,
@@ -39,16 +9,6 @@
     "LIDOM: Geraldo Perdomo y Vladimir Guerrero Jr. próximos a debutar",
     "El Licey aceita su ofensiva con debut de Guerrero Jr. y retorno de Sergio Alcántara",
     "Vladimir Guerrero Jr. y Sergio Alcántara encabezan siete integraciones en el roster del Licey"
-   ]
-  },
-  {
-   "tema": "barcelona vs",
-   "busquedas": 1000,
-   "desde": "2026-12-15T20:56:50+00:00",
-   "noticias": [
-    "Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza",
-    "ALL GOALS: Real Zaragoza vs Barcelona | Copa del Rey",
-    "Barcelona squad named for Real Zaragoza"
    ]
   }
  ],
@@ -89,12 +49,6 @@
    "avisada": false,
    "ultima": "2026-12-14T05:04:09+00:00"
   },
-  "juego del licey hoy": {
-   "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-14T01:21:37+00:00"
-  },
   "pacers - pistons": {
    "primera": "2026-12-13T23:48:58+00:00",
    "busquedas": 200,
@@ -106,18 +60,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-14T05:04:09+00:00"
-  },
-  "classement real madrid – osasuna": {
-   "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-14T01:21:37+00:00"
-  },
-  "alerta meteorológica": {
-   "primera": "2026-12-13T23:48:58+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-14T01:21:37+00:00"
   },
   "tabla de posiciones lidom": {
    "primera": "2026-12-14T01:21:37+00:00",
@@ -421,21 +363,21 @@
   },
   "barcelona vs": {
    "primera": "2026-12-15T20:56:50+00:00",
-   "busquedas": 1000,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
   },
   "cartagena - sevilla": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
   },
   "antequera - villarreal": {
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
   },
   "monorriel santiago": {
    "primera": "2026-12-15T23:09:38+00:00",
@@ -447,7 +389,7 @@
    "primera": "2026-12-15T23:09:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
   },
   "avengers doomsday": {
    "primera": "2026-12-16T00:20:02+00:00",
@@ -457,15 +399,39 @@
   },
   "cavaliers - spurs": {
    "primera": "2026-12-16T00:59:05+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
   },
   "condenado": {
    "primera": "2026-12-16T00:59:05+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T00:59:05+00:00"
+   "ultima": "2026-12-16T01:59:30+00:00"
+  },
+  "lidom hoy": {
+   "primera": "2026-12-16T01:59:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T01:59:30+00:00"
+  },
+  "resultado lotería": {
+   "primera": "2026-12-16T01:59:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T01:59:30+00:00"
+  },
+  "doomsday": {
+   "primera": "2026-12-16T01:59:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T01:59:30+00:00"
+  },
+  "lotería loteka": {
+   "primera": "2026-12-16T01:59:30+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-16T01:59:30+00:00"
   }
  }
 }
