@@ -1,22 +1,12 @@
 {
- "actualizado": "2026-12-16T15:11:55+00:00",
+ "actualizado": "2026-12-16T15:48:52+00:00",
  "actuales": [
-  {
-   "tema": "cavaliers - spurs",
-   "busquedas": 2000,
-   "desde": "2026-12-16T00:59:05+00:00",
-   "noticias": [
-    "San Antonio Spurs vs. Cleveland Cavaliers Live Score and Stats - December 15, 2026 Gametracker",
-    "Victor Wembanyama has now won against all 29 NBA teams after beating the Cavs - but who has the best chance of stopping him and the Spurs in the playoffs?",
-    "Player Grades: Cavs vs Spurs - Supporting cast is struggling"
-   ]
-  },
   {
    "tema": "lotería nacional hoy",
    "busquedas": 1000,
    "desde": "2026-12-16T11:33:26+00:00",
    "noticias": [
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?",
+    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?",
     "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
     "Resultados de las loterías del 15 de diciembre de 2026 en República Dominicana"
    ]
@@ -375,13 +365,13 @@
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "resultado lotería": {
    "primera": "2026-12-16T01:59:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "doomsday": {
    "primera": "2026-12-16T01:59:30+00:00",
@@ -399,43 +389,49 @@
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "cámara de cuentas de la república": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "trail blazers - nuggets": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "donald trump": {
    "primera": "2026-12-16T11:33:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "iphone": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "google": {
    "primera": "2026-12-16T13:27:54+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
   },
   "bono": {
    "primera": "2026-12-16T14:18:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T15:11:55+00:00"
+   "ultima": "2026-12-16T15:48:52+00:00"
+  },
+  "psg - mamelodi sundowns": {
+   "primera": "2026-12-16T15:48:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T15:48:52+00:00"
   }
  }
 }
