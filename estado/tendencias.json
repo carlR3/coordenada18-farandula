@@ -1,22 +1,12 @@
 {
- "actualizado": "2026-12-16T18:15:27+00:00",
+ "actualizado": "2026-12-16T19:10:17+00:00",
  "actuales": [
-  {
-   "tema": "psg - mamelodi sundowns",
-   "busquedas": 2000,
-   "desde": "2026-12-16T15:48:52+00:00",
-   "noticias": [
-    "How to watch FIFA Intercontinental Cup Final 2026 for FREE: live streams for PSG vs Mamelodi Sundowns, team news",
-    "Ferran loves a final: Spaniard fires PSG ahead against Sundowns",
-    "Paris back on top of the world!"
-   ]
-  },
   {
    "tema": "real de hoy",
    "busquedas": 1000,
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
-    "Pellegrino Matarazzo avanza rotaciones en Copa y el estado de Álvaro Odriozola: \"No puedo concretar una fecha\"",
+    "Matarazzo: “Necesitamos la mentalidad adecuada, concentración y energía para ganar al Reus”",
     "Xavi Jaime: “Los valores de Oyarzabal como jugador y persona son un ejemplo”",
     "EN VIVO: Reddis vs. Real Sociedad, así puedes disfrutar del partido desde Guatemala"
    ]
@@ -26,7 +16,7 @@
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "Salud Pública impulsa integración digital del sistema sanitario con la Primera Conectatón Nacional 2026",
+    "Porsche Center Santo Domingo pone en marcha la primera edición del Porsche Drive Experience",
     "La primera semana de diciembre estuvo caliente en Verón con 165 detenidos y 84 motores retenidos",
     "Noviembre estuvo bajo la lupa policial en Verón–Punta Cana con 247 detenciones en solo 14 días"
    ]
@@ -36,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-16T18:15:27+00:00",
    "noticias": [
-    "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
-    "‘A monster of world football’: Mendes predicts 500-year wait for another Cristiano Ronaldo",
-    "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League"
+    "Ronaldo edges closer to 1k; Bernardo, Vitinha on-target: Portuguese Abroad goals round-up",
+    "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
+    "Video: Cristiano Ronaldo scores career goal No. 991 for Al Nassr vs Al Feiha"
    ]
   }
  ],
@@ -55,17 +45,11 @@
    "avisada": true,
    "ultima": "2026-12-14T20:29:17+00:00"
   },
-  "kings - pelicans": {
+  "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-14T19:09:01+00:00"
-  },
-  "daniel ortega": {
-   "primera": "2026-12-14T03:11:57+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-16T18:15:27+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
   },
   "wilmer barrientos": {
    "primera": "2026-12-14T12:27:37+00:00",
@@ -85,12 +69,6 @@
    "avisada": true,
    "ultima": "2026-12-14T20:29:17+00:00"
   },
-  "fast": {
-   "primera": "2026-12-14T14:28:12+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-14T19:09:01+00:00"
-  },
   "dólar estadounidense": {
    "primera": "2026-12-14T17:45:24+00:00",
    "busquedas": 1000,
@@ -101,7 +79,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T18:15:27+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
   },
   "rcd espanyol - celta de vigo": {
    "primera": "2026-12-14T20:29:17+00:00",
@@ -287,7 +265,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T18:15:27+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
   },
   "zamora - real betis": {
    "primera": "2026-12-15T18:27:44+00:00",
@@ -449,19 +427,43 @@
    "primera": "2026-12-16T17:08:21+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-16T17:41:34+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
   },
   "trevor bauer": {
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T18:15:27+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
   },
   "al feiha - al-nassr": {
    "primera": "2026-12-16T18:15:27+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T18:15:27+00:00"
+   "ultima": "2026-12-16T19:10:17+00:00"
+  },
+  "reus fcr - real sociedad": {
+   "primera": "2026-12-16T19:10:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T19:10:17+00:00"
+  },
+  "posiciones de al feiha contra al-nassr": {
+   "primera": "2026-12-16T19:10:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T19:10:17+00:00"
+  },
+  "girona - alavés": {
+   "primera": "2026-12-16T19:10:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-16T19:10:17+00:00"
+  },
+  "psg": {
+   "primera": "2026-12-16T19:10:17+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-16T19:10:17+00:00"
   }
  }
 }
