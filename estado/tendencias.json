@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-17T14:37:05+00:00",
+ "actualizado": "2026-12-17T15:22:33+00:00",
  "actuales": [
   {
    "tema": "tiempo de mañana",
    "busquedas": 20000,
    "desde": "2026-12-15T01:22:23+00:00",
    "noticias": [
-    "Lluvias pasajeras en sectores de Santo Domingo y zona del Cibao con temperaturas agradables",
-    "Jueves con algunos chubascos por débil vaguada y fuerte oleaje",
-    "Meteorología prevé lluvias y tronadas sobre el país"
-   ]
-  },
-  {
-   "tema": "loto leidsa",
-   "busquedas": 2000,
-   "desde": "2026-12-17T11:25:38+00:00",
-   "noticias": [
-    "Resultados Leidsa: Números ganadores 13 de diciembre 2026",
-    "Resultados de Leidsa del miércoles 16 de diciembre de 2026 en República Dominicana",
-    "Números ganadores de las loterías del domingo 14/12/2026: ¿La pegaste?"
+    "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
+    "Lloverá en varias provincias del Cibao desde la madrugada, incluyendo Santiago",
+    "Viento y una débil vaguada provocarán chubascos pasajeros en varias provincias"
    ]
   },
   {
@@ -26,9 +16,19 @@
    "busquedas": 2000,
    "desde": "2026-12-17T03:22:39+00:00",
    "noticias": [
+    "JJ Redick explained his decision not to foul at end of Wolves win",
     "Luka Dončić drills the triple",
-    "Walker Kessler reveals Lakers’ plan to stop LaMelo Ball",
-    "'I don't ever take greatness for granted' – Redick impressed by Doncic"
+    "Walker Kessler amazed by 'absurd' Walker Kessler"
+   ]
+  },
+  {
+   "tema": "lotería leidsa",
+   "busquedas": 2000,
+   "desde": "2026-12-17T15:22:33+00:00",
+   "noticias": [
+    "Resultados Leidsa: Números ganadores 15 de diciembre 2026",
+    "Resultados de Leidsa del miércoles 16 de diciembre de 2026 en República Dominicana",
+    "Números ganadores de las loterías del domingo 13/12/2026: ¿La pegaste?"
    ]
   }
  ],
@@ -55,13 +55,13 @@
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "celtics - wizards": {
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "brandon williams": {
    "primera": "2026-12-15T03:11:34+00:00",
@@ -439,7 +439,7 @@
    "primera": "2026-12-17T00:45:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T13:47:51+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "warriors - pacers": {
    "primera": "2026-12-17T01:46:59+00:00",
@@ -451,19 +451,19 @@
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "pelicans - knicks": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "raptors - spurs": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "clima": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -479,9 +479,9 @@
   },
   "geraldo perdomo": {
    "primera": "2026-12-17T11:25:38+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "loteria de hoy": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -493,13 +493,13 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "rockets - bucks": {
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T14:37:05+00:00"
+   "ultima": "2026-12-17T15:22:33+00:00"
   },
   "tiempo": {
    "primera": "2026-12-17T12:01:31+00:00",
@@ -518,6 +518,12 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-17T14:37:05+00:00"
+  },
+  "lotería leidsa": {
+   "primera": "2026-12-17T15:22:33+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-17T15:22:33+00:00"
   }
  }
 }
