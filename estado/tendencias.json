@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T16:48:38+00:00",
+ "actualizado": "2026-12-17T17:24:14+00:00",
  "actuales": [
   {
    "tema": "luka doncic",
@@ -7,18 +7,8 @@
    "desde": "2026-12-17T16:48:38+00:00",
    "noticias": [
     "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
-    "'I don't ever take greatness for granted' – Redick impressed by Doncic",
-    "Walker Kessler reveals Lakers’ plan to stop LaMelo Ball"
-   ]
-  },
-  {
-   "tema": "lotería leidsa",
-   "busquedas": 2000,
-   "desde": "2026-12-17T15:22:33+00:00",
-   "noticias": [
-    "Resultados Leidsa: Números ganadores 13 de diciembre 2026",
-    "Resultados de Leidsa del miércoles 16 de diciembre de 2026 en República Dominicana",
-    "Resultados de la lotería, viernes 11 de diciembre 2026"
+    "Walker Kessler reveals Lakers’ plan to stop LaMelo Ball",
+    "Shannon Sharpe noticed LA Lakers doing what they haven’t in a ‘very long time’ vs Timberwolves"
    ]
   }
  ],
@@ -53,30 +43,6 @@
    "avisada": false,
    "ultima": "2026-12-17T16:00:35+00:00"
   },
-  "lakers - pelicans": {
-   "primera": "2026-12-15T04:55:34+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-15T17:11:28+00:00"
-  },
-  "haití": {
-   "primera": "2026-12-15T12:15:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
-  },
-  "jazz - timberwolves": {
-   "primera": "2026-12-15T12:15:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
-  },
-  "bulls - heat": {
-   "primera": "2026-12-15T12:15:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-15T17:11:28+00:00"
-  },
   "aeropuerto internacional john f. kennedy": {
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 200,
@@ -99,7 +65,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "monorriel de santiago de los caballeros": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -441,13 +407,13 @@
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "raptors - spurs": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "clima": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -465,7 +431,7 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "loteria de hoy": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -477,13 +443,13 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "rockets - bucks": {
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "tiempo": {
    "primera": "2026-12-17T12:01:31+00:00",
@@ -495,13 +461,13 @@
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T13:47:51+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "vladimir guerrero jr": {
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "lotería leidsa": {
    "primera": "2026-12-17T15:22:33+00:00",
@@ -513,13 +479,13 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T16:48:38+00:00"
+   "ultima": "2026-12-17T17:24:14+00:00"
   }
  }
 }
