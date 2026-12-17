@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-17T19:24:53+00:00",
+ "actualizado": "2026-12-17T19:56:53+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "Lotería Nacional jueves, en directo hoy: comprobar números y premios del sorteo del 17 de diciembre",
-    "El segundo premio de la Lotería Nacional, agraciado con 120.000 euros al número, cae en Palma del Río",
-    "Lotería Nacional de España EN DIRECTO jueves 17 de diciembre: sigue aquí la transmisión"
+    "Lotería Nacional hoy, en directo: comprobar resultados, números, décimo ganador y premios del sorteo del ju...",
+    "Lotería Nacional: comprobar sorteo del jueves 17 de diciembre",
+    "Un segundo premio de la Lotería Nacional deja miles de euros en Palma del Río"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -61,9 +61,9 @@
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
@@ -399,7 +399,7 @@
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "raptors - spurs": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -423,7 +423,7 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "loteria de hoy": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -435,13 +435,13 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "rockets - bucks": {
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "tiempo": {
    "primera": "2026-12-17T12:01:31+00:00",
@@ -459,7 +459,7 @@
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "lotería leidsa": {
    "primera": "2026-12-17T15:22:33+00:00",
@@ -471,19 +471,25 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
+   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "lakers": {
    "primera": "2026-12-17T19:24:53+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-17T19:24:53+00:00"
+  },
+  "real ávila - real madrid": {
+   "primera": "2026-12-17T19:56:53+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-17T19:56:53+00:00"
   }
  }
 }
