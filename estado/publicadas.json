@@ -2,22 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-06T14:24:03+00:00",
-  "tema": "El Licey despide sorpresivamente al dirigente Gilbert Gómez a pesar de su récord ganador y nombra a Wellington Cepeda al mando",
-  "titulo": "El Licey sorprendió a todos y despidió a su mánager Gilbert Gómez",
-  "urls": [
-   "https://www.diariolibre.com/deportes/beisbol/2026/12/06/licey-despide-al-dirigente-gilbert-gomez-y-nombra-a-wellington-cepeda/3741289",
-   "https://eldia.com.do/sin-piedad-el-licey-fulmina-a-gilbert-gomez-pese-a-tener-record-ganador-wellington-cepeda-toma-el-mando/",
-   "https://elnacional.com.do/deportes/licey-refuerza-grandes-ligas-lourdes-gurriel-jr_588060.html"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Gilbert-1024x652.webp",
-  "huella": "cc8c3e333657c74e"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-12-07T14:40:43+00:00",
   "tema": "Se anuncian oficialmente las nominaciones para la entrega 2027 de los Globos de Oro",
@@ -341,5 +325,22 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Robert-Downey-Jr.-recibe-su-estrella-1200x675.webp",
   "huella": "f1f1f191b3f25b67"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-17T01:43:45+00:00",
+  "tema": "La legendaria diva argentina Mirtha Legrand anuncia emocionada su retiro definitivo de la televisión tras recibir condecoración del Rey de España",
+  "titulo": "La legendaria conductora Mirtha Legrand anuncia su retiro definitivo de la televisión",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/16/la-intimidad-de-la-condecoracion-a-mirtha-legrand-en-la-embajada-de-espana-quienes-estuvieron-presentes-el-menu-del-agasajo-y-el-anuncio-de-la-conductora/",
+   "https://www.infobae.com/teleshow/2026/12/16/se-retira-mirtha-legrand-cinco-momentos-inolvidables-de-sus-almuerzos/",
+   "https://www.infobae.com/teleshow/2026/12/16/emocionada-mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando/",
+   "https://www.infobae.com/teleshow/2026/12/16/marcela-tinayre-acompano-a-mirtha-legrand-a-recibir-la-distincion-del-rey-de-espana-viene-de-28-dias-en-terapia-intensiva/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/RSAJW2LLQNC3VG4Z37CA2YHI5Q.png?auth=cc2f1e9cfcfd4a52a18a220cb18aed9e8f541b47e52a52768a69743c97d67390&smart=true&width=1200&height=630&quality=85",
+  "huella": "00189938268bce4e"
  }
 ]
