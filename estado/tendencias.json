@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-17T22:22:30+00:00",
+ "actualizado": "2026-12-17T22:55:15+00:00",
  "actuales": [
   {
    "tema": "real ávila - real madrid",
    "busquedas": 10000,
    "desde": "2026-12-17T19:56:53+00:00",
    "noticias": [
-    "Real Ávila vs Real Madrid: Copa del Rey stats & head-to-head",
-    "Immediate Reaction: Real Avilés 1-3 Real Madrid",
-    "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog"
-   ]
-  },
-  {
-   "tema": "real madrid",
-   "busquedas": 5000,
-   "desde": "2026-12-17T21:06:09+00:00",
-   "noticias": [
-    "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
-    "Real Ávila vs. Real Madrid EN VIVO: RESULTADO del Partido Copa del Rey 2026 HOY",
-    "Mbappé no juega ante el Real Ávila: el motivo de su ausencia en el Real Madrid"
+    "Real Ávila - Real Madrid: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
+    "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey",
+    "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas..."
    ]
   },
   {
@@ -26,9 +16,9 @@
    "busquedas": 2000,
    "desde": "2026-12-08T18:30:31+00:00",
    "noticias": [
-    "Lotería Nacional hoy, en directo: comprobar resultados, números, décimo ganador y premios del sorteo del ju...",
+    "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
     "Lotería Nacional hoy: comprobar resultados del sorteo del jueves 17 de diciembre, en directo",
-    "Lotería Nacional de España del jueves 17 de diciembre: números ganadores y décimos"
+    "El boleto ganador de la Lotería Nacional de España del jueves 17 de diciembre de 2026 y los números con reintegro"
    ]
   },
   {
@@ -40,6 +30,16 @@
     "WHAT A WIN! Lakers INSANE Victory Over Wolves",
     "'I don't ever take greatness for granted' – Redick impressed by Doncic"
    ]
+  },
+  {
+   "tema": "liga de béisbol profesional de la república dominicana",
+   "busquedas": 1000,
+   "desde": "2026-12-15T14:13:53+00:00",
+   "noticias": [
+    "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
+    "Lidom unifica los horarios en el cierre de la serie regular, con la clasificación al rojo vivo",
+    "Licey, Gigantes y Estrellas triunfan en béisbol dominicano"
+   ]
   }
  ],
  "vistas": {
@@ -47,7 +47,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -81,9 +81,9 @@
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
@@ -485,13 +485,13 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "lakers": {
    "primera": "2026-12-17T19:24:53+00:00",
@@ -503,7 +503,7 @@
    "primera": "2026-12-17T19:56:53+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "real ávila vs real madrid": {
    "primera": "2026-12-17T20:28:19+00:00",
@@ -513,9 +513,9 @@
   },
   "granada - athletic": {
    "primera": "2026-12-17T20:28:19+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T22:22:30+00:00"
+   "ultima": "2026-12-17T22:55:15+00:00"
   },
   "real madrid vs": {
    "primera": "2026-12-17T21:06:09+00:00",
@@ -528,6 +528,30 @@
    "busquedas": 5000,
    "avisada": true,
    "ultima": "2026-12-17T22:22:30+00:00"
+  },
+  "nicolás maduro": {
+   "primera": "2026-12-17T22:55:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-17T22:55:15+00:00"
+  },
+  "ley mirabal": {
+   "primera": "2026-12-17T22:55:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-17T22:55:15+00:00"
+  },
+  "ajax - getafe": {
+   "primera": "2026-12-17T22:55:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-17T22:55:15+00:00"
+  },
+  "real ávila cf – real madrid": {
+   "primera": "2026-12-17T22:55:15+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-17T22:55:15+00:00"
   }
  }
 }
