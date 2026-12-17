@@ -2,21 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-07T14:40:43+00:00",
-  "tema": "Se anuncian oficialmente las nominaciones para la entrega 2027 de los Globos de Oro",
-  "titulo": "Anuncian nominados a los Globos de Oro con 'The Odyssey' a la cabeza",
-  "urls": [
-   "https://noticiassin.com/vida-y-estilo/cine/2026/12/07/javier-bardem-y-oscar-isaac-nominados-al-globo-de-oro-2183862/",
-   "https://noticiassin.com/vida-y-estilo/cine/2026/12/07/the-odyssey-lidera-los-globos-de-oro-con-nueve-nominaciones-2183838/",
-   "https://cdn.com.do/entretenimiento/globos-de-oro-2027-lista-completa-de-nominados/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/ORO-1280x720.webp",
-  "huella": "cecdd78fb9bf8f9d"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-07T19:54:46+00:00",
@@ -342,5 +327,19 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/RSAJW2LLQNC3VG4Z37CA2YHI5Q.png?auth=cc2f1e9cfcfd4a52a18a220cb18aed9e8f541b47e52a52768a69743c97d67390&smart=true&width=1200&height=630&quality=85",
   "huella": "00189938268bce4e"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-17T19:11:56+00:00",
+  "tema": "El exponente urbano Daddy Yankee conmueve a sus seguidores en redes sociales al compartir un emotivo video musical en el que protagoniza un tierno baile junto a su madre",
+  "titulo": "¡Ay, mi madre! Daddy Yankee conmueve a todos bailando con ella",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/daddy-yankee-conmueve-video-musical-comparte-baile-madre_589056.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/17/6b23e69011907.jpeg",
+  "huella": "3eddb2b43531b5bd"
  }
 ]
