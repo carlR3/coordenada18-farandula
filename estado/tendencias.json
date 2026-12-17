@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T22:55:15+00:00",
+ "actualizado": "2026-12-17T23:21:22+00:00",
  "actuales": [
   {
    "tema": "real ávila - real madrid",
@@ -7,8 +7,18 @@
    "desde": "2026-12-17T19:56:53+00:00",
    "noticias": [
     "Real Ávila - Real Madrid: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
-    "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey",
-    "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas..."
+    "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo",
+    "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey"
+   ]
+  },
+  {
+   "tema": "real ávila cf – real madrid",
+   "busquedas": 2000,
+   "desde": "2026-12-17T22:55:15+00:00",
+   "noticias": [
+    "Real Ávila vs Real Madrid: Copa del Rey stats & head-to-head",
+    "Real Ávila vs. Real Madrid - Game Highlights",
+    "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog"
    ]
   },
   {
@@ -36,9 +46,9 @@
    "busquedas": 1000,
    "desde": "2026-12-15T14:13:53+00:00",
    "noticias": [
-    "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
-    "Lidom unifica los horarios en el cierre de la serie regular, con la clasificación al rojo vivo",
-    "Licey, Gigantes y Estrellas triunfan en béisbol dominicano"
+    "Ozzie Guillén revela por qué rechazó al Licey y elogia a la LIDOM",
+    "#Deportes | En las Grandes Ligas, Ozzie Guillén acumuló marca de 747-710 como mánager al dirigir a los Medias Blancas de Chicago (2004-2011) y a los Marlins de Miami (2012), convirtiéndose en el primer dirigente latino y nacido en el extranjero en gana",
+    "Oswaldo Guillén rechaza dirigir a los Tigres del Licey por: «Motivos personales»"
    ]
   }
  ],
@@ -47,7 +57,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -83,7 +93,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
@@ -138,12 +148,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-16T04:14:00+00:00"
-  },
-  "monorriel santiago": {
-   "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T23:09:38+00:00"
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-15T23:09:38+00:00",
@@ -485,13 +489,13 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "lakers": {
    "primera": "2026-12-17T19:24:53+00:00",
@@ -503,7 +507,7 @@
    "primera": "2026-12-17T19:56:53+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "real ávila vs real madrid": {
    "primera": "2026-12-17T20:28:19+00:00",
@@ -515,7 +519,7 @@
    "primera": "2026-12-17T20:28:19+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "real madrid vs": {
    "primera": "2026-12-17T21:06:09+00:00",
@@ -533,25 +537,25 @@
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "ley mirabal": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "ajax - getafe": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   },
   "real ávila cf – real madrid": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T22:55:15+00:00"
+   "ultima": "2026-12-17T23:21:22+00:00"
   }
  }
 }
