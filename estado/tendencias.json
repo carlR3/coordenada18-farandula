@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-17T00:45:35+00:00",
+ "actualizado": "2026-12-17T01:46:59+00:00",
  "actuales": [
   {
-   "tema": "tiempo de mañana",
-   "busquedas": 5000,
-   "desde": "2026-12-15T01:22:23+00:00",
+   "tema": "pacers - warriors",
+   "busquedas": 1000,
+   "desde": "2026-12-16T23:55:44+00:00",
    "noticias": [
-    "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
-    "¡Saca el paraguas! Esta tarde lluvias moderadas en 11 provincias",
-    "Indomet pronostica ambiente soleado, lluvias aisladas y oleaje peligroso"
+    "Red-hot Stephen Curry leads Warriors into matchup with Pacers",
+    "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
+    "Stephen Curry to miss Warriors' game in Indiana with elbow injury, but Tyrese Haliburton will play"
    ]
   }
  ],
@@ -30,18 +30,6 @@
    "busquedas": 5000,
    "avisada": true,
    "ultima": "2026-12-16T20:16:24+00:00"
-  },
-  "estafa": {
-   "primera": "2026-12-14T22:52:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
-  },
-  "juventus - monza": {
-   "primera": "2026-12-14T22:52:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
   },
   "aeropuerto": {
    "primera": "2026-12-14T23:59:07+00:00",
@@ -84,12 +72,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-15T04:55:34+00:00"
-  },
-  "terremoto sismo temblor hoy epicentro": {
-   "primera": "2026-12-15T01:22:23+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-15T01:22:23+00:00"
   },
   "brandon williams": {
    "primera": "2026-12-15T03:11:34+00:00",
@@ -149,7 +131,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "fred vasseur ferrari": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -425,7 +407,7 @@
    "primera": "2026-12-16T22:23:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "rayo majadahonda - osasuna": {
    "primera": "2026-12-16T22:23:38+00:00",
@@ -449,19 +431,19 @@
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "napoli - fiorentina": {
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "sant andreu - valencia c. f.": {
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "el salvador": {
    "primera": "2026-12-16T23:23:05+00:00",
@@ -473,25 +455,31 @@
    "primera": "2026-12-16T23:55:44+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "liga de béisbol profesional de la república dominicana, inc. (lidom)": {
    "primera": "2026-12-16T23:55:44+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "ropa": {
    "primera": "2026-12-16T23:55:44+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-17T00:45:35+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T00:45:35+00:00"
+   "ultima": "2026-12-17T01:46:59+00:00"
+  },
+  "warriors - pacers": {
+   "primera": "2026-12-17T01:46:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-17T01:46:59+00:00"
   }
  }
 }
