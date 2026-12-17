@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-17T19:56:53+00:00",
+ "actualizado": "2026-12-17T20:28:19+00:00",
  "actuales": [
   {
-   "tema": "lotería real",
+   "tema": "real ávila vs real madrid",
    "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
+   "desde": "2026-12-17T20:28:19+00:00",
    "noticias": [
-    "Lotería Nacional hoy, en directo: comprobar resultados, números, décimo ganador y premios del sorteo del ju...",
-    "Lotería Nacional: comprobar sorteo del jueves 17 de diciembre",
-    "Un segundo premio de la Lotería Nacional deja miles de euros en Palma del Río"
+    "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+    "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
+    "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo"
+   ]
+  },
+  {
+   "tema": "real ávila - real madrid",
+   "busquedas": 2000,
+   "desde": "2026-12-17T19:56:53+00:00",
+   "noticias": [
+    "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
+    "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog",
+    "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI"
    ]
   },
   {
@@ -63,7 +73,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
@@ -423,7 +433,7 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "loteria de hoy": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -435,13 +445,13 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "rockets - bucks": {
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "tiempo": {
    "primera": "2026-12-17T12:01:31+00:00",
@@ -459,7 +469,7 @@
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "lotería leidsa": {
    "primera": "2026-12-17T15:22:33+00:00",
@@ -471,13 +481,13 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "lakers": {
    "primera": "2026-12-17T19:24:53+00:00",
@@ -487,9 +497,21 @@
   },
   "real ávila - real madrid": {
    "primera": "2026-12-17T19:56:53+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T20:28:19+00:00"
+  },
+  "real ávila vs real madrid": {
+   "primera": "2026-12-17T20:28:19+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-17T20:28:19+00:00"
+  },
+  "granada - athletic": {
+   "primera": "2026-12-17T20:28:19+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-17T20:28:19+00:00"
   }
  }
 }
