@@ -1,24 +1,34 @@
 {
- "actualizado": "2026-12-17T20:28:19+00:00",
+ "actualizado": "2026-12-17T21:06:09+00:00",
  "actuales": [
   {
-   "tema": "real ávila vs real madrid",
-   "busquedas": 2000,
-   "desde": "2026-12-17T20:28:19+00:00",
+   "tema": "real ávila - real madrid",
+   "busquedas": 5000,
+   "desde": "2026-12-17T19:56:53+00:00",
    "noticias": [
-    "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
-    "El plan navideño de Mou: rotaciones en Ávila, parón de 9 días, puertas abiertas...",
-    "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo"
+    "Ávila-Real Madrid: Copa del Rey begins",
+    "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog",
+    "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI"
    ]
   },
   {
-   "tema": "real ávila - real madrid",
+   "tema": "real madrid",
    "busquedas": 2000,
-   "desde": "2026-12-17T19:56:53+00:00",
+   "desde": "2026-12-17T21:06:09+00:00",
    "noticias": [
-    "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
-    "Real Avila vs. Real Madrid Predictions: Los Blancos Face Down Ultimate Copa del Rey Underdog",
-    "Real Madrid’s likely lineup vs Real Ávila: a never-before-seen XI"
+    "Mourinho se lleva a Vini y se deja en casa a su guardia pretoriana: Mbappé, Courtois, Konaté, Cucurella, Valverde, Bellingham...",
+    "Denzel Dumfries anotó su primer gol con la camiseta de Real Madrid",
+    "El Real Ávila, el equipo que se plantearon comprar Arturo Valls y David Broncano: “Era una idea muy romántica y muy chula”"
+   ]
+  },
+  {
+   "tema": "lotería real",
+   "busquedas": 2000,
+   "desde": "2026-12-08T18:30:31+00:00",
+   "noticias": [
+    "Lotería Nacional hoy, en directo: comprobar resultados, números, décimo ganador y premios del sorteo del ju...",
+    "Lotería Nacional jueves, en directo hoy: comprobar números y premios del sorteo del 17 de diciembre",
+    "Lotería Nacional de España EN DIRECTO jueves 17 de diciembre: sigue aquí la transmisión"
    ]
   },
   {
@@ -27,8 +37,8 @@
    "desde": "2026-12-17T16:48:38+00:00",
    "noticias": [
     "Starting 5: Luka Dončić and Austin Reaves headline Wednesday's action",
-    "Shannon Sharpe noticed LA Lakers doing what they haven’t in a ‘very long time’ vs Timberwolves",
-    "JJ Redick explains crucial decision in Lakers win over Timberwolves"
+    "'I don't ever take greatness for granted' – Redick impressed by Doncic",
+    "31 points in a single quarter, Luka Doncic breaks Kobe Bryant’s record"
    ]
   }
  ],
@@ -37,7 +47,7 @@
    "primera": "2026-12-08T18:30:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T19:56:53+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "daniel ortega": {
    "primera": "2026-12-14T03:11:57+00:00",
@@ -73,7 +83,7 @@
    "primera": "2026-12-15T14:13:53+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
@@ -433,7 +443,7 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "loteria de hoy": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -469,7 +479,7 @@
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "lotería leidsa": {
    "primera": "2026-12-17T15:22:33+00:00",
@@ -481,13 +491,13 @@
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "campocorto": {
    "primera": "2026-12-17T16:48:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "lakers": {
    "primera": "2026-12-17T19:24:53+00:00",
@@ -497,9 +507,9 @@
   },
   "real ávila - real madrid": {
    "primera": "2026-12-17T19:56:53+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "real ávila vs real madrid": {
    "primera": "2026-12-17T20:28:19+00:00",
@@ -511,7 +521,19 @@
    "primera": "2026-12-17T20:28:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
+   "ultima": "2026-12-17T21:06:09+00:00"
+  },
+  "real madrid vs": {
+   "primera": "2026-12-17T21:06:09+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-17T21:06:09+00:00"
+  },
+  "real madrid": {
+   "primera": "2026-12-17T21:06:09+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-17T21:06:09+00:00"
   }
  }
 }
