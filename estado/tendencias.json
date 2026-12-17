@@ -1,18 +1,8 @@
 {
- "actualizado": "2026-12-17T12:01:31+00:00",
+ "actualizado": "2026-12-17T12:56:34+00:00",
  "actuales": [
   {
-   "tema": "tiempo",
-   "busquedas": 20000,
-   "desde": "2026-12-17T12:01:31+00:00",
-   "noticias": [
-    "Miércoles con lluvias aisladas en algunas provincias y advertencia por oleaje peligroso",
-    "Lloverá en varias provincias del Cibao desde la madrugada, incluyendo Santiago",
-    "Indomet pronostica ambiente soleado, lluvias aisladas y oleaje peligroso"
-   ]
-  },
-  {
-   "tema": "loteria de hoy",
+   "tema": "loto leidsa",
    "busquedas": 2000,
    "desde": "2026-12-17T11:25:38+00:00",
    "noticias": [
@@ -22,23 +12,13 @@
    ]
   },
   {
-   "tema": "loto leidsa",
-   "busquedas": 1000,
-   "desde": "2026-12-17T11:25:38+00:00",
-   "noticias": [
-    "Joven que ganó RD$40 millones en la lotería quiere abrirse camino en la cosmetología",
-    "De trabajar en un call center a millonaria: joven reclama los RD$40 millones del Loto",
-    "LEIDSA entrega 40 millones de pesos a ganadora del Loto online"
-   ]
-  },
-  {
    "tema": "timberwolves - lakers",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-17T03:22:39+00:00",
    "noticias": [
     "31 points in a single quarter, Luka Doncic breaks Kobe Bryant’s record",
     "Luka Dončić drills the triple",
-    "Walker Kessler Reacts To Luka Doncic And Austin Reaves' 77-Point Show With 'Insane' Verdict After Lakers Win"
+    "Walker Kessler amazed by 'absurd' Walker Kessler"
    ]
   }
  ],
@@ -71,7 +51,7 @@
    "primera": "2026-12-15T01:22:23+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "brandon williams": {
    "primera": "2026-12-15T03:11:34+00:00",
@@ -79,35 +59,11 @@
    "avisada": false,
    "ultima": "2026-12-15T15:49:50+00:00"
   },
-  "nba hoy": {
-   "primera": "2026-12-15T03:11:34+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
-  },
-  "cedric coward": {
-   "primera": "2026-12-15T03:11:34+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-15T12:15:59+00:00"
-  },
-  "rockets - knicks": {
-   "primera": "2026-12-15T03:11:34+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
-  },
   "lakers - pelicans": {
    "primera": "2026-12-15T04:55:34+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-15T17:11:28+00:00"
-  },
-  "terremoto china": {
-   "primera": "2026-12-15T04:55:34+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-15T12:15:59+00:00"
   },
   "haití": {
    "primera": "2026-12-15T12:15:59+00:00",
@@ -473,7 +429,7 @@
    "primera": "2026-12-17T00:45:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-17T04:11:42+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "warriors - pacers": {
    "primera": "2026-12-17T01:46:59+00:00",
@@ -483,21 +439,21 @@
   },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "pelicans - knicks": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "raptors - spurs": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "clima": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -507,9 +463,9 @@
   },
   "loto leidsa": {
    "primera": "2026-12-17T11:25:38+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "geraldo perdomo": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -527,19 +483,31 @@
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "rockets - bucks": {
    "primera": "2026-12-17T11:25:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-17T12:01:31+00:00"
+   "ultima": "2026-12-17T12:56:34+00:00"
   },
   "tiempo": {
    "primera": "2026-12-17T12:01:31+00:00",
    "busquedas": 20000,
    "avisada": true,
    "ultima": "2026-12-17T12:01:31+00:00"
+  },
+  "clima de hoy": {
+   "primera": "2026-12-17T12:56:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-17T12:56:34+00:00"
+  },
+  "vladimir guerrero jr": {
+   "primera": "2026-12-17T12:56:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-17T12:56:34+00:00"
   }
  }
 }
