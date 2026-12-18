@@ -2,34 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-07T19:54:46+00:00",
-  "tema": "Se confirma el regreso de Luis Miguel a República Dominicana en concierto para octubre de 2027",
-  "titulo": "Luis Miguel confirma oficialmente su esperado regreso a República Dominicana",
-  "urls": [
-   "https://cdn.com.do/entretenimiento/luis-miguel-volvera-a-republica-dominicana-en-octubre-de-2027/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/El-cantante-mexicano-Luis-Miguel-1-1280x720.webp",
-  "huella": "1b09cc8c8e9fad8c"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-08T02:03:23+00:00",
-  "tema": "Joy Huerta sufre una aparatosa caída en el escenario durante su primer show solista sin Jesse",
-  "titulo": "Joy Huerta sufre caída en su primer concierto sin Jesse y reacciona",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/07/joy-huerte-sufre-caida-durante-primer-concierto-sin-jesse/3742498"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/07/joy-huerte-sufre-caida-durante-primer-concierto-sin-jesse-d5b59041-focus-0.1-0.38-1200-675.jpg",
-  "huella": "3225159f862b3393"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-12-08T19:32:38+00:00",
   "tema": "Karol G encabeza la lista de los 50 mejores álbumes latinos de 2026 según Rolling Stone",
@@ -341,5 +313,19 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/17/6b23e69011907.jpeg",
   "huella": "3eddb2b43531b5bd"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-18T14:11:50+00:00",
+  "tema": "El reconocido salsero dominicano Johnny García fallece trágicamente en un accidente de tránsito en la autopista Las Américas",
+  "titulo": "Fallece el cantante dominicano Johnny García en un trágico accidente de tránsito",
+  "urls": [
+   "https://n.com.do/2026/12/18/fallece-el-salsero-johnny-garcia-en-un-accidente-en-las-americas/",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/fallece-salsero-johny-garcia-accidente-transito-autopista-americas_589150.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25341bb5b5d.r_d.645-536-0.jpeg",
+  "huella": "2f53525259b8b0b1"
  }
 ]
