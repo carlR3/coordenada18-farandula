@@ -1,44 +1,14 @@
 {
- "actualizado": "2026-12-18T00:42:56+00:00",
+ "actualizado": "2026-12-18T01:41:35+00:00",
  "actuales": [
   {
-   "tema": "real ávila - real madrid",
-   "busquedas": 10000,
-   "desde": "2026-12-17T19:56:53+00:00",
-   "noticias": [
-    "Claves del triunfo de Real Madrid vs Ávila en Copa del Rey",
-    "Real Ávila - Real Madrid: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
-    "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo"
-   ]
-  },
-  {
-   "tema": "real ávila cf – real madrid",
-   "busquedas": 2000,
-   "desde": "2026-12-17T22:55:15+00:00",
-   "noticias": [
-    "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-    "Mourinho: “The team performed well, in the sense of playing a serious match”",
-    "Ávila-Real Madrid: Copa del Rey begins"
-   ]
-  },
-  {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-08T18:30:31+00:00",
+   "tema": "loteria nacional",
+   "busquedas": 5000,
+   "desde": "2026-12-18T01:41:35+00:00",
    "noticias": [
     "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
-    "Lotería Nacional hoy: comprobar resultados del sorteo del jueves 17 de diciembre, en directo",
+    "Lotería Nacional: comprobar los resultados y premios del sorteo de hoy, jueves 17 de diciembre",
     "El primer premio de la Lotería Nacional cae en un pueblo de Cuenca: 30.000 euros al décimo"
-   ]
-  },
-  {
-   "tema": "liga de béisbol profesional de la república dominicana",
-   "busquedas": 1000,
-   "desde": "2026-12-15T14:13:53+00:00",
-   "noticias": [
-    "Licey empata con Leones en 2do; Gigantes del Cibao y Aguilas igualados en 4to",
-    "Lidom unifica los horarios en el cierre de la serie regular, con la clasificación al rojo vivo",
-    "Licey, Gigantes y Estrellas triunfan en béisbol dominicano"
    ]
   }
  ],
@@ -90,24 +60,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-16T20:16:24+00:00"
-  },
-  "manchester city - bradford": {
-   "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-16T00:59:05+00:00"
-  },
-  "real zaragoza - barcelona": {
-   "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-16T00:59:05+00:00"
-  },
-  "real saragosse – barcelone": {
-   "primera": "2026-12-15T19:55:53+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-16T00:59:05+00:00"
   },
   "barcelona vs": {
    "primera": "2026-12-15T20:56:50+00:00",
@@ -353,7 +305,7 @@
    "primera": "2026-12-16T23:23:05+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-16T23:55:44+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "pacers - warriors": {
    "primera": "2026-12-16T23:55:44+00:00",
@@ -497,7 +449,7 @@
    "primera": "2026-12-17T20:28:19+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "real madrid vs": {
    "primera": "2026-12-17T21:06:09+00:00",
@@ -515,19 +467,19 @@
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "ley mirabal": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "ajax - getafe": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "real ávila cf – real madrid": {
    "primera": "2026-12-17T22:55:15+00:00",
@@ -537,15 +489,33 @@
   },
   "76ers - mavericks": {
    "primera": "2026-12-18T00:42:56+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "policía nacional": {
    "primera": "2026-12-18T00:42:56+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-18T01:41:35+00:00"
+  },
+  "seguridad social": {
+   "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T00:42:56+00:00"
+   "ultima": "2026-12-18T01:41:35+00:00"
+  },
+  "loteria nacional": {
+   "primera": "2026-12-18T01:41:35+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-18T01:41:35+00:00"
+  },
+  "pacers - trail blazers": {
+   "primera": "2026-12-18T01:41:35+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-18T01:41:35+00:00"
   }
  }
 }
