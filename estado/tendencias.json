@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:16:46+00:00",
+ "actualizado": "2026-12-18T04:17:03+00:00",
  "actuales": [
   {
    "tema": "loteria",
@@ -12,12 +12,12 @@
   },
   {
    "tema": "76ers - mavericks",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-18T00:42:56+00:00",
    "noticias": [
     "76ers snap losing streak, spoil Cooper Flagg's triple-double",
-    "Mavericks vs 76ers Prediction, Picks & Best Bet for Tonight's NBA Game",
-    "Observations after Sixers earn tight win over Mavs, snap losing streak"
+    "Jaylen Brown returns in Sixers win as Joel Embiid, Tyrese Maxey break slumps",
+    "Joel Embiid and Tyrese Maxey combine for 61 points, Sixers snap four-game losing streak with win vs. Mavericks"
    ]
   }
  ],
@@ -69,30 +69,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-16T20:16:24+00:00"
-  },
-  "barcelona vs": {
-   "primera": "2026-12-15T20:56:50+00:00",
-   "busquedas": 200,
-   "avisada": true,
-   "ultima": "2026-12-16T04:14:00+00:00"
-  },
-  "cartagena - sevilla": {
-   "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-16T04:14:00+00:00"
-  },
-  "antequera - villarreal": {
-   "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T04:14:00+00:00"
-  },
-  "vladimir guerrero jr.": {
-   "primera": "2026-12-15T23:09:38+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-16T04:14:00+00:00"
   },
   "avengers doomsday": {
    "primera": "2026-12-16T00:20:02+00:00",
@@ -308,7 +284,7 @@
    "primera": "2026-12-16T23:23:05+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "pacers - warriors": {
    "primera": "2026-12-16T23:55:44+00:00",
@@ -492,9 +468,9 @@
   },
   "76ers - mavericks": {
    "primera": "2026-12-18T00:42:56+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "policía nacional": {
    "primera": "2026-12-18T00:42:56+00:00",
@@ -506,7 +482,7 @@
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-18T01:41:35+00:00",
@@ -518,37 +494,43 @@
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "el niño": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "resultados loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "boda": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
   },
   "nuggets - hawks": {
    "primera": "2026-12-18T03:16:46+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T03:16:46+00:00"
+   "ultima": "2026-12-18T04:17:03+00:00"
+  },
+  "servicio público": {
+   "primera": "2026-12-18T04:17:03+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-18T04:17:03+00:00"
   }
  }
 }
