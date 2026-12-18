@@ -1,17 +1,6 @@
 {
- "actualizado": "2026-12-18T12:57:18+00:00",
- "actuales": [
-  {
-   "tema": "boda",
-   "busquedas": 1000,
-   "desde": "2026-12-18T02:27:08+00:00",
-   "noticias": [
-    "Se casan Tini Stoessel y Rodrigo De Paul: una historia de amor con escándalos, separación, reencuentro y planes de una familia",
-    "Tres looks y un ritual: filtraron detalles de los preparativos de la boda de Tini Stoessel y Rodrigo De Paul",
-    "¡Los fans actuaron! Antes de la boda, dejaron un polémico pasacalles contra los padres de Tini Stoessel"
-   ]
-  }
- ],
+ "actualizado": "2026-12-18T13:43:27+00:00",
+ "actuales": [],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -78,12 +67,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-16T16:23:27+00:00"
-  },
-  "lotería loteka": {
-   "primera": "2026-12-16T01:59:30+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T13:27:54+00:00"
   },
   "lotería nacional hoy": {
    "primera": "2026-12-16T11:33:26+00:00",
@@ -479,7 +462,7 @@
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "resultados loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
@@ -503,7 +486,7 @@
    "primera": "2026-12-18T03:16:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "servicio público": {
    "primera": "2026-12-18T04:17:03+00:00",
@@ -515,43 +498,49 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "cuba": {
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "michael durrell": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "control de alcoholemia": {
    "primera": "2026-12-18T12:57:18+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "vladimir gutiérrez": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   },
   "oswaldo guillén": {
    "primera": "2026-12-18T12:57:18+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-18T13:43:27+00:00"
+  },
+  "luka dončić": {
+   "primera": "2026-12-18T13:43:27+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T12:57:18+00:00"
+   "ultima": "2026-12-18T13:43:27+00:00"
   }
  }
 }
