@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-18T16:24:58+00:00",
- "actuales": [],
+ "actualizado": "2026-12-18T16:59:19+00:00",
+ "actuales": [
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
+    "Abinader inaugura CAIPI Camboya para 250 niños en Barahona",
+    "Inauguran estancia infantil en Barahona con RD$50.4 millones"
+   ]
+  },
+  {
+   "tema": "ciclismo",
+   "busquedas": 1000,
+   "desde": "2026-12-18T12:02:08+00:00",
+   "noticias": [
+    "Isaac del Toro correrá el Giro de Italia como líder del UAE Team",
+    "Pogacar confirma Roubaix y Tour, pero se guarda sus cartas para no «espantar» a sus rivales",
+    "Pogacar presenta su calendario oficial para 2027: a por el sexto Tour y la París-Roubaix"
+   ]
+  }
+ ],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -48,7 +69,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-16T20:16:24+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-16T01:59:30+00:00",
@@ -474,7 +495,7 @@
    "primera": "2026-12-18T03:16:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "servicio público": {
    "primera": "2026-12-18T04:17:03+00:00",
@@ -492,49 +513,49 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "michael durrell": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "control de alcoholemia": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "vladimir gutiérrez": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "oswaldo guillén": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "luka dončić": {
    "primera": "2026-12-18T13:43:27+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   },
   "accidente en jamaica": {
    "primera": "2026-12-18T14:28:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
+   "ultima": "2026-12-18T16:59:19+00:00"
   }
  }
 }
