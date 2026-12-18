@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T21:15:11+00:00",
+ "actualizado": "2026-12-18T21:48:09+00:00",
  "actuales": [
   {
    "tema": "la primera",
@@ -63,31 +63,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T21:15:11+00:00"
-  },
-  "trevor bauer": {
-   "primera": "2026-12-16T18:15:27+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-16T21:45:20+00:00"
-  },
-  "reus fcr - real sociedad": {
-   "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T21:45:20+00:00"
-  },
-  "posiciones de al feiha contra al-nassr": {
-   "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-16T21:45:20+00:00"
-  },
-  "girona - alavés": {
-   "primera": "2026-12-16T19:10:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-16T21:45:20+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-16T20:16:24+00:00",
@@ -429,13 +405,13 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "michael durrell": {
    "primera": "2026-12-18T12:02:08+00:00",
@@ -447,19 +423,19 @@
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "vladimir gutiérrez": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "oswaldo guillén": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "luka dončić": {
    "primera": "2026-12-18T13:43:27+00:00",
@@ -471,25 +447,25 @@
    "primera": "2026-12-18T14:28:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-18T21:48:09+00:00"
   },
   "lecce - inter": {
    "primera": "2026-12-18T20:42:37+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:15:11+00:00"
+   "ultima": "2026-12-18T21:48:09+00:00"
   }
  }
 }
