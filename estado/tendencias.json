@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-18T21:48:09+00:00",
+ "actualizado": "2026-12-18T22:20:56+00:00",
  "actuales": [
+  {
+   "tema": "bayern - werder bremen",
+   "busquedas": 1000,
+   "desde": "2026-12-18T19:26:18+00:00",
+   "noticias": [
+    "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
+    "Bremens Lynen: \"Qualität war nicht da, Mut war zu wenig\"",
+    "«Was Mensch sein wirklich heißt»: Kompanys bewegtes Jahr"
+   ]
+  },
   {
    "tema": "la primera",
    "busquedas": 1000,
@@ -8,7 +18,7 @@
    "noticias": [
     "Dominicana es la primera mujer en dirigir Colegio de Ingenieros Técnicos de Obras Públicas de Madrid",
     "Universidad INCE distingue como docente honorífica a Maribel Santos, primera decana del Citop Madrid",
-    "Universidad INCE nombra docente honorífica a la ingeniera dominicana Maribel Santos"
+    "Universidad INCE reconoce a Maribel Santos, primera mujer en dirigir el Citop de Madrid"
    ]
   },
   {
@@ -16,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-18T12:02:08+00:00",
    "noticias": [
-    "Isaac del Toro correrá el Giro de Italia como líder del UAE Team",
-    "Sin sorpresas en el calendario de Pogacar: a por su sexto Tour de Francia y su primera Roubaix",
-    "El Tour de Francia y quizá la Vuelta en el programa de Pogacar para 2027"
+    "Pogacar: “Si Seixas va a ser un buen chico, es bienvenido en el UAE”",
+    "\"A veces me hace reír\": Isaac del Toro habla de su rivalidad con Paul Seixas y su posible fichaje por UAE",
+    "\"Firmó, pero después se dio cuenta de que el dinero no era suficiente\": Seixas habría llegado a firmar un preacuerdo con el UAE antes de dar marcha atrás, según Johan Bruyneel"
    ]
   }
  ],
@@ -63,7 +73,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-16T20:16:24+00:00",
@@ -405,13 +415,13 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "michael durrell": {
    "primera": "2026-12-18T12:02:08+00:00",
@@ -423,19 +433,19 @@
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "vladimir gutiérrez": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "oswaldo guillén": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "luka dončić": {
    "primera": "2026-12-18T13:43:27+00:00",
@@ -447,25 +457,25 @@
    "primera": "2026-12-18T14:28:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   },
   "lecce - inter": {
    "primera": "2026-12-18T20:42:37+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T21:48:09+00:00"
+   "ultima": "2026-12-18T22:20:56+00:00"
   }
  }
 }
