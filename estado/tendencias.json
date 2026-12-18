@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T02:27:08+00:00",
+ "actualizado": "2026-12-18T03:16:46+00:00",
  "actuales": [
   {
    "tema": "loteria",
@@ -8,6 +8,16 @@
    "noticias": [
     "Lotería de Navidad de España 2026: a qué hora es el Gordo en RD y cuánto cobra quien vive fuera",
     "Resultados de las principales loterías de este jueves 10 de diciembre de 2026"
+   ]
+  },
+  {
+   "tema": "76ers - mavericks",
+   "busquedas": 1000,
+   "desde": "2026-12-18T00:42:56+00:00",
+   "noticias": [
+    "76ers snap losing streak, spoil Cooper Flagg's triple-double",
+    "Mavericks vs 76ers Prediction, Picks & Best Bet for Tonight's NBA Game",
+    "Observations after Sixers earn tight win over Mavs, snap losing streak"
    ]
   }
  ],
@@ -113,12 +123,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-16T16:23:27+00:00"
-  },
-  "doomsday": {
-   "primera": "2026-12-16T01:59:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-16T02:44:06+00:00"
   },
   "lotería loteka": {
    "primera": "2026-12-16T01:59:30+00:00",
@@ -304,7 +308,7 @@
    "primera": "2026-12-16T23:23:05+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "pacers - warriors": {
    "primera": "2026-12-16T23:55:44+00:00",
@@ -490,19 +494,19 @@
    "primera": "2026-12-18T00:42:56+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "policía nacional": {
    "primera": "2026-12-18T00:42:56+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "seguridad social": {
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-18T01:41:35+00:00",
@@ -514,31 +518,37 @@
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "el niño": {
    "primera": "2026-12-18T02:27:08+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "resultados loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "boda": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
   },
   "loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-18T02:27:08+00:00"
+   "ultima": "2026-12-18T03:16:46+00:00"
+  },
+  "nuggets - hawks": {
+   "primera": "2026-12-18T03:16:46+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-18T03:16:46+00:00"
   }
  }
 }
