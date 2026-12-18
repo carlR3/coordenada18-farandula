@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-18T18:37:51+00:00",
+ "actualizado": "2026-12-18T19:26:18+00:00",
  "actuales": [
   {
    "tema": "la primera",
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "La película Bajo el mismo sol, nominada a los Goya 2027, destaca el cine dominicano",
-    "Autor de \"Disparen a la bandada\" celebra el éxito de la película \"Hangar Rojo\"",
-    "La película mexicana 'Moscas', de Fernando Eimbcke, esta tarde en cinefórum"
+    "Abinader inaugura estancia infantil en Barahona con inversión superior a RD$50 millones",
+    "Abinader inaugura CAIPI, uno en San Francisco de Macorís y otro en Pimentel",
+    "Presidente Luis Abinader continúa fortaleciendo atención a primera infancia con inauguración de nuevo Caipi en Barahona, que beneficiará a 250 niños"
    ]
   },
   {
@@ -18,7 +18,7 @@
    "noticias": [
     "Isaac del Toro correrá el Giro de Italia como líder del UAE Team",
     "Pogacar afirma que intentará participar en La Vuelta y que lo decidirá tras el Mundial",
-    "Isaac del Toro fuera de la Tour de France 2027; será jefe de filas en el Giro de Italia"
+    "El Tour de Francia y quizá la Vuelta en el programa de Pogacar para 2027"
    ]
   }
  ],
@@ -69,13 +69,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T18:37:51+00:00"
-  },
-  "al feiha – al-nassr fc": {
-   "primera": "2026-12-16T17:08:21+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-16T19:10:17+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "trevor bauer": {
    "primera": "2026-12-16T18:15:27+00:00",
@@ -459,37 +453,37 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "michael durrell": {
    "primera": "2026-12-18T12:02:08+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "control de alcoholemia": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "vladimir gutiérrez": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "oswaldo guillén": {
    "primera": "2026-12-18T12:57:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "luka dončić": {
    "primera": "2026-12-18T13:43:27+00:00",
@@ -501,13 +495,19 @@
    "primera": "2026-12-18T14:28:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
+   "ultima": "2026-12-18T19:26:18+00:00"
+  },
+  "bayern - werder bremen": {
+   "primera": "2026-12-18T19:26:18+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-18T19:26:18+00:00"
   }
  }
 }
