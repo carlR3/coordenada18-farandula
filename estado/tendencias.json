@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-19T23:36:02+00:00",
+ "actualizado": "2026-12-19T23:59:48+00:00",
  "actuales": [
   {
    "tema": "barcelona - real sociedad",
    "busquedas": 10000,
    "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
-    "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
     "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
+    "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
     "FC Barcelona - Real Sociedad, en directo hoy: partido de LaLiga EASports, en vivo"
    ]
   },
@@ -16,9 +16,19 @@
    "busquedas": 1000,
    "desde": "2026-12-19T21:37:52+00:00",
    "noticias": [
-    "Raphinha scores in 33 seconds, then a free-kick in the 5th minute",
-    "Thousands rally against Israel’s new government, in photos",
-    "Barcelona vs Real Sociedad LIVE: Confirmed Lineups, Kickoff Time and LaLiga Match Updates"
+    "Raphinha one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
+    "Matarazzo, after Barça: Real Sociedad conceding too many goals",
+    "Thousands rally against Israel’s new government, in photos"
+   ]
+  },
+  {
+   "tema": "trevor bauer",
+   "busquedas": 1000,
+   "desde": "2026-12-19T21:37:52+00:00",
+   "noticias": [
+    "LIDOM: Dugout Drama! Video Shows Heated Argument Between Raimel Tapia and Trevor Bauer Before Ejection",
+    "Trevor Bauer suspended and fined after sticky-stuff ejection in Dominican League",
+    "Cardinals Catcher Leo Bernal's Sixth Dominican League Homer Overshadowed by More Trevor Bauer Antics"
    ]
   }
  ],
@@ -58,18 +68,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
-  },
-  "luka doncic": {
-   "primera": "2026-12-17T16:48:38+00:00",
-   "busquedas": 500,
-   "avisada": true,
-   "ultima": "2026-12-17T23:53:21+00:00"
-  },
-  "campocorto": {
-   "primera": "2026-12-17T16:48:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-17T23:53:21+00:00"
   },
   "real ávila - real madrid": {
    "primera": "2026-12-17T19:56:53+00:00",
@@ -447,19 +445,19 @@
    "primera": "2026-12-19T19:40:28+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "emilio bonifacio": {
    "primera": "2026-12-19T20:07:22+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "roma - juventus": {
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "terremoto japon": {
    "primera": "2026-12-19T20:40:49+00:00",
@@ -471,19 +469,19 @@
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "saint-pierre milizac – paris-sg": {
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "trevor bauer": {
    "primera": "2026-12-19T21:37:52+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "posiciones de fc barcelona contra real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
@@ -495,13 +493,13 @@
    "primera": "2026-12-19T22:37:49+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "nfl": {
    "primera": "2026-12-19T22:37:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "raphinha": {
    "primera": "2026-12-19T23:06:43+00:00",
@@ -511,15 +509,15 @@
   },
   "hornets - trail blazers": {
    "primera": "2026-12-19T23:36:02+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "camión": {
    "primera": "2026-12-19T23:36:02+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T23:36:02+00:00"
+   "ultima": "2026-12-19T23:59:48+00:00"
   }
  }
 }
