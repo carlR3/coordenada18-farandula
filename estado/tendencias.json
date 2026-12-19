@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-19T20:40:49+00:00",
+ "actualizado": "2026-12-19T21:08:20+00:00",
  "actuales": [
   {
    "tema": "barcelona - real sociedad",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
     "Barcelona - Real Sociedad, hoy en directo | Última hora de LALIGA EA Sports en vivo",
     "¿A qué hora es el partido Barcelona vs Real Sociedad y cómo verlo en TV y streaming online?",
     "Flick persigue su mejor racha: 12 victorias seguidas"
+   ]
+  },
+  {
+   "tema": "condenado",
+   "busquedas": 1000,
+   "desde": "2026-12-19T17:51:35+00:00",
+   "noticias": [
+    "Condenan a 35 años de prisión a Luigi Mangione",
+    "Luigi Mangione fue sentenciado a poco más de 35 años. ¿Qué implica esto para su caso estatal?",
+    "Condenan a Luigi Mangione a 35 años de prisión por asesinato de Brian Thompson"
    ]
   }
  ],
@@ -90,12 +100,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-18T01:41:35+00:00"
-  },
-  "real madrid vs": {
-   "primera": "2026-12-17T21:06:09+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-17T21:06:09+00:00"
   },
   "real madrid": {
    "primera": "2026-12-17T21:06:09+00:00",
@@ -423,9 +427,9 @@
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -437,55 +441,55 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "osasuna - villarreal": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "liverpool - tottenham": {
    "primera": "2026-12-19T19:04:41+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "barcelona - real sociedad": {
    "primera": "2026-12-19T19:40:28+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "emilio bonifacio": {
    "primera": "2026-12-19T20:07:22+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "roma - juventus": {
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   },
   "terremoto japon": {
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T20:40:49+00:00"
+   "ultima": "2026-12-19T21:08:20+00:00"
   }
  }
 }
