@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:20:01+00:00",
+ "actualizado": "2026-12-19T19:04:41+00:00",
  "actuales": [
   {
    "tema": "real de hoy",
@@ -7,8 +7,18 @@
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
     "El probable once del Barça ante la Real Sociedad",
-    "Flick persigue su mejor racha: 12 victorias seguidas",
-    "La altura de Dani Olmo y otras claves tácticas del Barça - Real Sociedad"
+    "Lo que se juega el Barça antes de despedir 2026",
+    "Flick persigue su mejor racha: 12 victorias seguidas"
+   ]
+  },
+  {
+   "tema": "rubby pérez",
+   "busquedas": 1000,
+   "desde": "2026-12-19T14:55:51+00:00",
+   "noticias": [
+    "Ana Beatriz debuta en el merengue con un homenaje a su padre, Rubby Pérez",
+    "Ana Beatriz convierte el recuerdo de Rubby Pérez en su primera canción: “Tu Ausencia”",
+    "Ana Beatriz convierte la ausencia de su padre, Rubby Pérez, en su primera canción"
    ]
   }
  ],
@@ -23,7 +33,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -54,12 +64,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-17T19:56:53+00:00"
-  },
-  "raptors - spurs": {
-   "primera": "2026-12-17T03:22:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-17T18:30:46+00:00"
   },
   "geraldo perdomo": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -429,9 +433,9 @@
   },
   "rubby pérez": {
    "primera": "2026-12-19T14:55:51+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "brentford - newcastle": {
    "primera": "2026-12-19T14:55:51+00:00",
@@ -449,19 +453,19 @@
    "primera": "2026-12-19T16:23:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "lotería primera": {
    "primera": "2026-12-19T16:59:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -473,25 +477,31 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "osasuna - villarreal": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T19:04:41+00:00"
+  },
+  "liverpool - tottenham": {
+   "primera": "2026-12-19T19:04:41+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "ultima": "2026-12-19T19:04:41+00:00"
   }
  }
 }
