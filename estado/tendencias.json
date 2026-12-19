@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-19T23:06:43+00:00",
+ "actualizado": "2026-12-19T23:36:02+00:00",
  "actuales": [
   {
    "tema": "barcelona - real sociedad",
    "busquedas": 10000,
    "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
-    "¡EN VIVO! Barcelona recibe a la Real Sociedad buscando estirar su gran momento en LaLiga",
-    "FC Barcelona - Real Sociedad, en directo hoy: partido de LaLiga EASports, en vivo",
-    "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona"
+    "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
+    "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
+    "FC Barcelona - Real Sociedad, en directo hoy: partido de LaLiga EASports, en vivo"
    ]
   },
   {
-   "tema": "raphinha",
+   "tema": "barca",
    "busquedas": 1000,
-   "desde": "2026-12-19T23:06:43+00:00",
+   "desde": "2026-12-19T21:37:52+00:00",
    "noticias": [
-    "Raphinha double powers Barcelona to big lead in Spain, Pulisic scores as AC Milan draws with Como",
-    "Video: A year-end finale fit only for magicians as Barcelona perform a symphony of revenge and history",
-    "Raphinha scores after 34 seconds and adds a quick second goal from a free kick for Barcelona"
+    "Raphinha scores in 33 seconds, then a free-kick in the 5th minute",
+    "Thousands rally against Israel’s new government, in photos",
+    "Barcelona vs Real Sociedad LIVE: Confirmed Lineups, Kickoff Time and LaLiga Match Updates"
    ]
   }
  ],
@@ -447,19 +447,19 @@
    "primera": "2026-12-19T19:40:28+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "emilio bonifacio": {
    "primera": "2026-12-19T20:07:22+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "roma - juventus": {
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "terremoto japon": {
    "primera": "2026-12-19T20:40:49+00:00",
@@ -471,19 +471,19 @@
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T22:07:03+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "saint-pierre milizac – paris-sg": {
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "trevor bauer": {
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "posiciones de fc barcelona contra real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
@@ -493,21 +493,33 @@
   },
   "classement fc barcelone – real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "nfl": {
    "primera": "2026-12-19T22:37:49+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:06:43+00:00"
+   "ultima": "2026-12-19T23:36:02+00:00"
   },
   "raphinha": {
    "primera": "2026-12-19T23:06:43+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-19T23:06:43+00:00"
+  },
+  "hornets - trail blazers": {
+   "primera": "2026-12-19T23:36:02+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T23:36:02+00:00"
+  },
+  "camión": {
+   "primera": "2026-12-19T23:36:02+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T23:36:02+00:00"
   }
  }
 }
