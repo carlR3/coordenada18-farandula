@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-19T17:51:35+00:00",
+ "actualizado": "2026-12-19T18:20:01+00:00",
  "actuales": [
   {
    "tema": "real de hoy",
    "busquedas": 1000,
    "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
-    "El Sanse quiere volver a ganar en el rebautizado Estadio Javier Expósito",
-    "La última misión del Córdoba CF en 2026: ganar ante la Real Sociedad B y mirar al 'play off'",
-    "Ansotegi: \"Vamos a intentar terminar bien el año\""
-   ]
-  },
-  {
-   "tema": "manchester city - hull city",
-   "busquedas": 1000,
-   "desde": "2026-12-19T14:55:51+00:00",
-   "noticias": [
-    "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
-    "Haaland becomes joint-fastest to 150 Premier League goal involvements",
-    "Gianluigi Donnarumma howler stuns Enzo Maresca back into Man City reality"
+    "El probable once del Barça ante la Real Sociedad",
+    "Flick persigue su mejor racha: 12 victorias seguidas",
+    "La altura de Dani Olmo y otras claves tácticas del Barça - Real Sociedad"
    ]
   }
  ],
@@ -33,7 +23,7 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "liga de béisbol profesional de la república dominicana": {
    "primera": "2026-12-15T14:13:53+00:00",
@@ -297,7 +287,7 @@
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
@@ -441,7 +431,7 @@
    "primera": "2026-12-19T14:55:51+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "brentford - newcastle": {
    "primera": "2026-12-19T14:55:51+00:00",
@@ -459,19 +449,19 @@
    "primera": "2026-12-19T16:23:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "lotería primera": {
    "primera": "2026-12-19T16:59:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -483,13 +473,25 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-19T18:20:01+00:00"
+  },
+  "osasuna - villarreal": {
+   "primera": "2026-12-19T18:20:01+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T18:20:01+00:00"
+  },
+  "milan - como": {
+   "primera": "2026-12-19T18:20:01+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T18:20:01+00:00"
   }
  }
 }
