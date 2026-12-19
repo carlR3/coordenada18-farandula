@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:50:04+00:00",
+ "actualizado": "2026-12-19T14:18:16+00:00",
  "actuales": [
   {
    "tema": "posiciones lidom",
@@ -279,7 +279,7 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
@@ -393,13 +393,13 @@
    "primera": "2026-12-19T02:25:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-19T02:25:03+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "lidom": {
    "primera": "2026-12-19T02:25:03+00:00",
@@ -411,19 +411,19 @@
    "primera": "2026-12-19T03:09:19+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-19T03:51:59+00:00",
@@ -435,7 +435,7 @@
    "primera": "2026-12-19T11:19:31+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "grizzlies - rockets": {
    "primera": "2026-12-19T11:19:31+00:00",
@@ -447,13 +447,19 @@
    "primera": "2026-12-19T11:19:31+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
   },
   "marc anthony": {
    "primera": "2026-12-19T12:24:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T13:50:04+00:00"
+   "ultima": "2026-12-19T14:18:16+00:00"
+  },
+  "sevilla - racing de santander": {
+   "primera": "2026-12-19T14:18:16+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T14:18:16+00:00"
   }
  }
 }
