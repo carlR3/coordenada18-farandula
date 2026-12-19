@@ -1,27 +1,6 @@
 {
- "actualizado": "2026-12-19T14:18:16+00:00",
- "actuales": [
-  {
-   "tema": "posiciones lidom",
-   "busquedas": 10000,
-   "desde": "2026-12-19T11:19:31+00:00",
-   "noticias": [
-    "¿Quién tiene la ventaja?",
-    "Un fin de semana decisivo",
-    "Béisbol dominicano entra en la recta final de su serie regular"
-   ]
-  },
-  {
-   "tema": "lidom hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-19T02:25:03+00:00",
-   "noticias": [
-    "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
-    "Miguel Cairo: “Willy Peralta ha sido el caballo del equipo y para mí, el pitcher del año”",
-    "Resultados Lidom hoy: Marcell Ozuna conecta dos jonrones y los Gigantes aplastan 15-6 al Escogido"
-   ]
-  }
- ],
+ "actualizado": "2026-12-19T14:55:51+00:00",
+ "actuales": [],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -88,12 +67,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-17T18:30:46+00:00"
-  },
-  "loto leidsa": {
-   "primera": "2026-12-17T11:25:38+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-17T14:37:05+00:00"
   },
   "geraldo perdomo": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -279,7 +252,7 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
@@ -417,19 +390,19 @@
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "posiciones lidom": {
    "primera": "2026-12-19T11:19:31+00:00",
@@ -447,19 +420,37 @@
    "primera": "2026-12-19T11:19:31+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "marc anthony": {
    "primera": "2026-12-19T12:24:49+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
   },
   "sevilla - racing de santander": {
    "primera": "2026-12-19T14:18:16+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T14:18:16+00:00"
+   "ultima": "2026-12-19T14:55:51+00:00"
+  },
+  "manchester city - hull city": {
+   "primera": "2026-12-19T14:55:51+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T14:55:51+00:00"
+  },
+  "rubby pérez": {
+   "primera": "2026-12-19T14:55:51+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T14:55:51+00:00"
+  },
+  "brentford - newcastle": {
+   "primera": "2026-12-19T14:55:51+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T14:55:51+00:00"
   }
  }
 }
