@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T02:25:03+00:00",
+ "actualizado": "2026-12-19T03:09:19+00:00",
  "actuales": [
   {
    "tema": "loteria nacional",
@@ -12,8 +12,18 @@
    ]
   },
   {
+   "tema": "lidom",
+   "busquedas": 2000,
+   "desde": "2026-12-19T02:25:03+00:00",
+   "noticias": [
+    "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
+    "¿Quién tiene la ventaja?",
+    "Cuatro equipos y 3 boletos en última fase de la serie regular de Lidom"
+   ]
+  },
+  {
    "tema": "raptors - warriors",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-18T23:53:33+00:00",
    "noticias": [
     "Yahoo Perfect 5: Injury pivots Immanuel Quickley, RJ Barrett and Gui Santos lead my Warriors-Raptors lineup",
@@ -65,29 +75,11 @@
    "avisada": true,
    "ultima": "2026-12-19T00:43:34+00:00"
   },
-  "carolina mejía": {
-   "primera": "2026-12-16T22:23:38+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-17T02:39:22+00:00"
-  },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-16T22:56:26+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-17T04:11:42+00:00"
-  },
-  "napoli - fiorentina": {
-   "primera": "2026-12-16T22:56:26+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-17T02:39:22+00:00"
-  },
-  "sant andreu - valencia c. f.": {
-   "primera": "2026-12-16T22:56:26+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-17T02:39:22+00:00"
   },
   "el salvador": {
    "primera": "2026-12-16T23:23:05+00:00",
@@ -113,17 +105,11 @@
    "avisada": false,
    "ultima": "2026-12-17T16:00:35+00:00"
   },
-  "warriors - pacers": {
-   "primera": "2026-12-17T01:46:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-17T02:39:22+00:00"
-  },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "pelicans - knicks": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -291,7 +277,7 @@
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "pacers - trail blazers": {
    "primera": "2026-12-18T01:41:35+00:00",
@@ -309,7 +295,7 @@
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "boda": {
    "primera": "2026-12-18T02:27:08+00:00",
@@ -415,9 +401,9 @@
   },
   "raptors - warriors": {
    "primera": "2026-12-18T23:53:33+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "juego de hoy lidom": {
    "primera": "2026-12-19T00:43:34+00:00",
@@ -447,31 +433,37 @@
    "primera": "2026-12-19T01:41:21+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "wizards - knicks": {
    "primera": "2026-12-19T01:41:21+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "spurs - bulls": {
    "primera": "2026-12-19T02:25:03+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
   },
   "lidom": {
    "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-19T02:25:03+00:00"
+   "ultima": "2026-12-19T03:09:19+00:00"
+  },
+  "celtics - jazz": {
+   "primera": "2026-12-19T03:09:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T03:09:19+00:00"
   }
  }
 }
