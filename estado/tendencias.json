@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:53:33+00:00",
+ "actualizado": "2026-12-19T00:43:34+00:00",
  "actuales": [
   {
    "tema": "bayern - werder bremen",
@@ -19,16 +19,6 @@
     "Dominicana es la primera mujer en dirigir Colegio de Ingenieros Técnicos de Obras Públicas de Madrid",
     "Universidad INCE distingue como docente honorífica a Maribel Santos, primera decana del Citop Madrid",
     "Universidad INCE nombra docente honorífica a la ingeniera dominicana Maribel Santos"
-   ]
-  },
-  {
-   "tema": "ciclismo",
-   "busquedas": 1000,
-   "desde": "2026-12-18T12:02:08+00:00",
-   "noticias": [
-    "Isaac del Toro pone en duda defender Campeonato Nacional",
-    "Sin sorpresas en el calendario de Pogacar: a por su sexto Tour de Francia y su primera Roubaix",
-    "El Tour de Francia y quizá la Vuelta en el programa de Pogacar para 2027"
    ]
   }
  ],
@@ -73,19 +63,13 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "carolina mejía": {
    "primera": "2026-12-16T22:23:38+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-17T02:39:22+00:00"
-  },
-  "rayo majadahonda - osasuna": {
-   "primera": "2026-12-16T22:23:38+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-16T23:55:44+00:00"
   },
   "haivanjoe ng cortiñas": {
    "primera": "2026-12-16T22:56:26+00:00",
@@ -415,31 +399,55 @@
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "lecce - inter": {
    "primera": "2026-12-18T20:42:37+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "posiciones de bayern contra werder bremen": {
    "primera": "2026-12-18T22:57:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "raptors - warriors": {
    "primera": "2026-12-18T23:53:33+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-19T00:43:34+00:00"
+  },
+  "juego de hoy lidom": {
+   "primera": "2026-12-19T00:43:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T00:43:34+00:00"
+  },
+  "poder judicial": {
+   "primera": "2026-12-19T00:43:34+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-18T23:53:33+00:00"
+   "ultima": "2026-12-19T00:43:34+00:00"
+  },
+  "salario": {
+   "primera": "2026-12-19T00:43:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T00:43:34+00:00"
+  },
+  "floyd mayweather jr": {
+   "primera": "2026-12-19T00:43:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T00:43:34+00:00"
   }
  }
 }
