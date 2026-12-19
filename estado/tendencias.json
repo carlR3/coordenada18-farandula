@@ -1,27 +1,6 @@
 {
- "actualizado": "2026-12-19T00:43:34+00:00",
- "actuales": [
-  {
-   "tema": "bayern - werder bremen",
-   "busquedas": 1000,
-   "desde": "2026-12-18T19:26:18+00:00",
-   "noticias": [
-    "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
-    "Die Trainerstimmen zum 14. Spieltag",
-    "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\""
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-15T17:11:28+00:00",
-   "noticias": [
-    "Dominicana es la primera mujer en dirigir Colegio de Ingenieros Técnicos de Obras Públicas de Madrid",
-    "Universidad INCE distingue como docente honorífica a Maribel Santos, primera decana del Citop Madrid",
-    "Universidad INCE nombra docente honorífica a la ingeniera dominicana Maribel Santos"
-   ]
-  }
- ],
+ "actualizado": "2026-12-19T01:41:21+00:00",
+ "actuales": [],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-08T18:30:31+00:00",
@@ -315,7 +294,7 @@
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-18T15:46:30+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "boda": {
    "primera": "2026-12-18T02:27:08+00:00",
@@ -411,43 +390,55 @@
    "primera": "2026-12-18T20:42:37+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "posiciones de bayern contra werder bremen": {
    "primera": "2026-12-18T22:57:08+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "raptors - warriors": {
    "primera": "2026-12-18T23:53:33+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "juego de hoy lidom": {
    "primera": "2026-12-19T00:43:34+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "poder judicial": {
    "primera": "2026-12-19T00:43:34+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "salario": {
    "primera": "2026-12-19T00:43:34+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
   },
   "floyd mayweather jr": {
    "primera": "2026-12-19T00:43:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T01:41:21+00:00"
+  },
+  "semana santa 2027": {
+   "primera": "2026-12-19T01:41:21+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-19T01:41:21+00:00"
+  },
+  "wizards - knicks": {
+   "primera": "2026-12-19T01:41:21+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T01:41:21+00:00"
   }
  }
 }
