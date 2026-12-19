@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-19T19:04:41+00:00",
+ "actualizado": "2026-12-19T19:40:28+00:00",
  "actuales": [
-  {
-   "tema": "real de hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-14T19:09:01+00:00",
-   "noticias": [
-    "El probable once del Barça ante la Real Sociedad",
-    "Lo que se juega el Barça antes de despedir 2026",
-    "Flick persigue su mejor racha: 12 victorias seguidas"
-   ]
-  },
   {
    "tema": "rubby pérez",
    "busquedas": 1000,
@@ -106,12 +96,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-17T23:53:21+00:00"
-  },
-  "lakers": {
-   "primera": "2026-12-17T19:24:53+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-17T19:24:53+00:00"
   },
   "real ávila - real madrid": {
    "primera": "2026-12-17T19:56:53+00:00",
@@ -435,7 +419,7 @@
    "primera": "2026-12-19T14:55:51+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "brentford - newcastle": {
    "primera": "2026-12-19T14:55:51+00:00",
@@ -453,19 +437,19 @@
    "primera": "2026-12-19T16:23:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "lotería primera": {
    "primera": "2026-12-19T16:59:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -477,31 +461,37 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "osasuna - villarreal": {
    "primera": "2026-12-19T18:20:01+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
   },
   "liverpool - tottenham": {
    "primera": "2026-12-19T19:04:41+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-19T19:40:28+00:00"
+  },
+  "barcelona - real sociedad": {
+   "primera": "2026-12-19T19:40:28+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-19T19:40:28+00:00"
   }
  }
 }
