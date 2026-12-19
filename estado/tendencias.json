@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:08:20+00:00",
+ "actualizado": "2026-12-19T21:37:52+00:00",
  "actuales": [
   {
    "tema": "barcelona - real sociedad",
@@ -7,18 +7,18 @@
    "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
     "Barcelona - Real Sociedad, hoy en directo | Última hora de LALIGA EA Sports en vivo",
-    "¿A qué hora es el partido Barcelona vs Real Sociedad y cómo verlo en TV y streaming online?",
-    "Flick persigue su mejor racha: 12 victorias seguidas"
+    "FC Barcelona - Real Sociedad, en directo hoy: partido de LaLiga EASports, en vivo",
+    "¿A qué hora es el partido Barcelona vs Real Sociedad y cómo verlo en TV y streaming online?"
    ]
   },
   {
-   "tema": "condenado",
+   "tema": "barca",
    "busquedas": 1000,
-   "desde": "2026-12-19T17:51:35+00:00",
+   "desde": "2026-12-19T21:37:52+00:00",
    "noticias": [
-    "Condenan a 35 años de prisión a Luigi Mangione",
-    "Luigi Mangione fue sentenciado a poco más de 35 años. ¿Qué implica esto para su caso estatal?",
-    "Condenan a Luigi Mangione a 35 años de prisión por asesinato de Brian Thompson"
+    "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
+    "Barcelona vs. Real Sociedad Predictions: Why Raphinha Goal Is Not Guaranteed",
+    "FC Barcelona announce squad for La Liga match against Real Sociedad"
    ]
   }
  ],
@@ -453,43 +453,61 @@
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "liverpool - tottenham": {
    "primera": "2026-12-19T19:04:41+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "barcelona - real sociedad": {
    "primera": "2026-12-19T19:40:28+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "emilio bonifacio": {
    "primera": "2026-12-19T20:07:22+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "roma - juventus": {
    "primera": "2026-12-19T20:40:49+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
   },
   "terremoto japon": {
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T21:08:20+00:00"
+   "ultima": "2026-12-19T21:37:52+00:00"
+  },
+  "barca": {
+   "primera": "2026-12-19T21:37:52+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T21:37:52+00:00"
+  },
+  "saint-pierre milizac – paris-sg": {
+   "primera": "2026-12-19T21:37:52+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T21:37:52+00:00"
+  },
+  "trevor bauer": {
+   "primera": "2026-12-19T21:37:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T21:37:52+00:00"
   }
  }
 }
