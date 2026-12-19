@@ -1,16 +1,6 @@
 {
- "actualizado": "2026-12-19T12:24:49+00:00",
+ "actualizado": "2026-12-19T13:14:41+00:00",
  "actuales": [
-  {
-   "tema": "posiciones lidom",
-   "busquedas": 5000,
-   "desde": "2026-12-19T11:19:31+00:00",
-   "noticias": [
-    "¿Quién tiene la ventaja?",
-    "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
-    "¡Se enciende la pelota invernal! Restan cinco partidos para definir el Round Robin"
-   ]
-  },
   {
    "tema": "lidom",
    "busquedas": 5000,
@@ -19,6 +9,26 @@
     "Pelota Invernal: Tabla de posiciones",
     "Brilla Bauer y Estrellas consiguen su quinto triunfo al hilo en la LIDOM",
     "Héctor Borg afirma “debemos seguir humildes y trabajando, sin importar que estemos clasificados”"
+   ]
+  },
+  {
+   "tema": "posiciones lidom",
+   "busquedas": 1000,
+   "desde": "2026-12-19T11:19:31+00:00",
+   "noticias": [
+    "¿Quién tiene la ventaja?",
+    "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
+    "¡Se enciende la pelota invernal! Restan cinco partidos para definir el Round Robin"
+   ]
+  },
+  {
+   "tema": "lidom hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-19T02:25:03+00:00",
+   "noticias": [
+    "Gigantes le propinan paliza a Leones detrás de 2 HR de Ozuna",
+    "Miguel Cairo: “Willy Peralta ha sido el caballo del equipo y para mí, el pitcher del año”",
+    "Resultados Lidom hoy: Marcell Ozuna conecta dos jonrones y los Gigantes aplastan 15-6 al Escogido"
    ]
   }
  ],
@@ -75,7 +85,7 @@
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-19T11:19:31+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "pelicans - knicks": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -279,7 +289,7 @@
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "ciclismo": {
    "primera": "2026-12-18T12:02:08+00:00",
@@ -393,31 +403,31 @@
    "primera": "2026-12-19T02:25:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "lidom": {
    "primera": "2026-12-19T02:25:03+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "celtics - jazz": {
    "primera": "2026-12-19T03:09:19+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-19T03:51:59+00:00",
@@ -433,9 +443,9 @@
   },
   "posiciones lidom": {
    "primera": "2026-12-19T11:19:31+00:00",
-   "busquedas": 5000,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "grizzlies - rockets": {
    "primera": "2026-12-19T11:19:31+00:00",
@@ -445,15 +455,15 @@
   },
   "tony batista": {
    "primera": "2026-12-19T11:19:31+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "marc anthony": {
    "primera": "2026-12-19T12:24:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T12:24:49+00:00"
+   "ultima": "2026-12-19T13:14:41+00:00"
   }
  }
 }
