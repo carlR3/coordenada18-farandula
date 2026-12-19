@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-19T19:40:28+00:00",
+ "actualizado": "2026-12-19T20:07:22+00:00",
  "actuales": [
   {
-   "tema": "rubby pérez",
-   "busquedas": 1000,
-   "desde": "2026-12-19T14:55:51+00:00",
+   "tema": "barcelona - real sociedad",
+   "busquedas": 2000,
+   "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
-    "Ana Beatriz debuta en el merengue con un homenaje a su padre, Rubby Pérez",
-    "Ana Beatriz convierte el recuerdo de Rubby Pérez en su primera canción: “Tu Ausencia”",
-    "Ana Beatriz convierte la ausencia de su padre, Rubby Pérez, en su primera canción"
+    "Barcelona - Real Sociedad, en directo | Última hora de LALIGA EA Sports en vivo hoy",
+    "Lo que se juega el Barça antes de despedir 2026",
+    "Flick persigue su mejor racha: 12 victorias seguidas"
    ]
   }
  ],
@@ -48,12 +48,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
-  },
-  "pelicans - knicks": {
-   "primera": "2026-12-17T03:22:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-17T19:56:53+00:00"
   },
   "geraldo perdomo": {
    "primera": "2026-12-17T11:25:38+00:00",
@@ -437,19 +431,19 @@
    "primera": "2026-12-19T16:23:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "lotería primera": {
    "primera": "2026-12-19T16:59:04+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -461,37 +455,43 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "osasuna - villarreal": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "liverpool - tottenham": {
    "primera": "2026-12-19T19:04:41+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "barcelona - real sociedad": {
    "primera": "2026-12-19T19:40:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-19T19:40:28+00:00"
+   "ultima": "2026-12-19T20:07:22+00:00"
+  },
+  "emilio bonifacio": {
+   "primera": "2026-12-19T20:07:22+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T20:07:22+00:00"
   }
  }
 }
