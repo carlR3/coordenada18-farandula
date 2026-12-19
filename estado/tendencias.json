@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-19T03:09:19+00:00",
+ "actualizado": "2026-12-19T03:51:59+00:00",
  "actuales": [
+  {
+   "tema": "lidom",
+   "busquedas": 5000,
+   "desde": "2026-12-19T02:25:03+00:00",
+   "noticias": [
+    "¿Quién tiene la ventaja?",
+    "Cuatro equipos y 3 boletos en última fase de la serie regular de Lidom",
+    "¡Se enciende la pelota invernal! Restan cinco partidos para definir el Round Robin"
+   ]
+  },
   {
    "tema": "loteria nacional",
    "busquedas": 5000,
@@ -9,26 +19,6 @@
     "Comprobar Lotería Nacional hoy, en directo: resultados, números, décimo ganador y premios del sorteo del ju...",
     "Lotería Nacional: comprobar los resultados y premios del sorteo de hoy, jueves 17 de diciembre",
     "El jugoso premio que se ha llevado un acertante de Cuenca en el sorteo de la Lotería Nacional de este jueves"
-   ]
-  },
-  {
-   "tema": "lidom",
-   "busquedas": 2000,
-   "desde": "2026-12-19T02:25:03+00:00",
-   "noticias": [
-    "EN VIVO: Estrellas Orientales vs. Leones del Escogido",
-    "¿Quién tiene la ventaja?",
-    "Cuatro equipos y 3 boletos en última fase de la serie regular de Lidom"
-   ]
-  },
-  {
-   "tema": "raptors - warriors",
-   "busquedas": 2000,
-   "desde": "2026-12-18T23:53:33+00:00",
-   "noticias": [
-    "Yahoo Perfect 5: Injury pivots Immanuel Quickley, RJ Barrett and Gui Santos lead my Warriors-Raptors lineup",
-    "Warriors at Raptors Props: Lendeborg, Podziemski, Bassey",
-    "Toronto Raptors vs. Golden State Warriors - 1st Quarter Highlights"
    ]
   }
  ],
@@ -109,7 +99,7 @@
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "pelicans - knicks": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -277,7 +267,7 @@
    "primera": "2026-12-18T01:41:35+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "pacers - trail blazers": {
    "primera": "2026-12-18T01:41:35+00:00",
@@ -295,7 +285,7 @@
    "primera": "2026-12-18T02:27:08+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "boda": {
    "primera": "2026-12-18T02:27:08+00:00",
@@ -433,7 +423,7 @@
    "primera": "2026-12-19T01:41:21+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "wizards - knicks": {
    "primera": "2026-12-19T01:41:21+00:00",
@@ -443,9 +433,9 @@
   },
   "spurs - bulls": {
    "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "lidom hoy": {
    "primera": "2026-12-19T02:25:03+00:00",
@@ -455,15 +445,33 @@
   },
   "lidom": {
    "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "celtics - jazz": {
    "primera": "2026-12-19T03:09:19+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T03:09:19+00:00"
+   "ultima": "2026-12-19T03:51:59+00:00"
+  },
+  "resultados lidom": {
+   "primera": "2026-12-19T03:51:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T03:51:59+00:00"
+  },
+  "aguilas cibaeñas": {
+   "primera": "2026-12-19T03:51:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T03:51:59+00:00"
+  },
+  "juegos de hoy lidom": {
+   "primera": "2026-12-19T03:51:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-19T03:51:59+00:00"
   }
  }
 }
