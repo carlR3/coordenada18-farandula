@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-19T20:07:22+00:00",
+ "actualizado": "2026-12-19T20:40:49+00:00",
  "actuales": [
   {
    "tema": "barcelona - real sociedad",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "desde": "2026-12-19T19:40:28+00:00",
    "noticias": [
-    "Barcelona - Real Sociedad, en directo | Última hora de LALIGA EA Sports en vivo hoy",
-    "Lo que se juega el Barça antes de despedir 2026",
+    "Barcelona - Real Sociedad, hoy en directo | Última hora de LALIGA EA Sports en vivo",
+    "¿A qué hora es el partido Barcelona vs Real Sociedad y cómo verlo en TV y streaming online?",
     "Flick persigue su mejor racha: 12 victorias seguidas"
    ]
   }
@@ -55,18 +55,6 @@
    "avisada": false,
    "ultima": "2026-12-17T22:22:30+00:00"
   },
-  "facebook": {
-   "primera": "2026-12-17T11:25:38+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
-  },
-  "rockets - bucks": {
-   "primera": "2026-12-17T11:25:38+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-17T20:28:19+00:00"
-  },
   "clima de hoy": {
    "primera": "2026-12-17T12:56:34+00:00",
    "busquedas": 100,
@@ -96,12 +84,6 @@
    "busquedas": 10000,
    "avisada": true,
    "ultima": "2026-12-18T00:42:56+00:00"
-  },
-  "real ávila vs real madrid": {
-   "primera": "2026-12-17T20:28:19+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-17T20:28:19+00:00"
   },
   "granada - athletic": {
    "primera": "2026-12-17T20:28:19+00:00",
@@ -443,7 +425,7 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "real": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -455,43 +437,55 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "magglio ordóñez": {
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "osasuna - villarreal": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "milan - como": {
    "primera": "2026-12-19T18:20:01+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "liverpool - tottenham": {
    "primera": "2026-12-19T19:04:41+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "barcelona - real sociedad": {
    "primera": "2026-12-19T19:40:28+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
   },
   "emilio bonifacio": {
    "primera": "2026-12-19T20:07:22+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
+   "ultima": "2026-12-19T20:40:49+00:00"
+  },
+  "roma - juventus": {
+   "primera": "2026-12-19T20:40:49+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T20:40:49+00:00"
+  },
+  "terremoto japon": {
+   "primera": "2026-12-19T20:40:49+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-19T20:40:49+00:00"
   }
  }
 }
