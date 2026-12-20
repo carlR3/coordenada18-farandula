@@ -286,5 +286,21 @@
   ],
   "foto": "https://n.com.do/wp-content/uploads/2026/12/DSCF9621-scaled.webp",
   "huella": "06d51d1d172d3e5a"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-20T19:10:01+00:00",
+  "tema": "Omar Courtz anuncia su gira 'Por si mañana no estoy' e incluye a República Dominicana en su cartelera",
+  "titulo": "El urbano viene a la República Dominicana con su gira",
+  "urls": [
+   "https://eldia.com.do/omar-courtz-viene-en-abril-a-rd-con-su-gira-por-si-manana-no-estoy/",
+   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/20/omar-courtz-regresa-a-rd-con-su-gira-por-si-manana-no-estoy-2192732/",
+   "https://cdn.com.do/entretenimiento/omar-courtz-llevara-su-gira-por-si-manana-no-estoy-a-rd/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Omar-Courtz-incluye-a-RD-en-su-gira-1200x675.webp",
+  "huella": "835567c38b1d1b0b"
  }
 ]
