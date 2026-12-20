@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-20T16:34:22+00:00",
+ "actualizado": "2026-12-20T17:31:24+00:00",
  "actuales": [
   {
-   "tema": "celta de vigo - atlético madrid",
+   "tema": "real de hoy",
    "busquedas": 1000,
-   "desde": "2026-12-20T15:06:44+00:00",
+   "desde": "2026-12-14T19:09:01+00:00",
    "noticias": [
-    "Celta - Atlético en directo | Última hora de LALIGA EA Sports en vivo hoy",
-    "¡EN VIVO! Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
-    "Cuti Romero y Giuliano Simeone, titulares en la visita de Atlético de Madrid a Celta"
+    "Real Madrid: posible alineación y qué saber vs Deportivo",
+    "Mourinho vuelve al plan A",
+    "Acuña las paró y Chacho la metió"
+   ]
+  },
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
+    "El 711 ofrece apoyo psicológico hasta la medianoche, incluso sin saldo",
+    "Raquel Arbaje llama a cuidar la salud mental durante las festividades navideñas"
    ]
   }
  ],
@@ -17,13 +27,13 @@
    "primera": "2026-12-14T19:09:01+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T19:04:41+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "la primera": {
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T00:43:34+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -42,12 +52,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-19T03:51:59+00:00"
-  },
-  "nuggets - hawks": {
-   "primera": "2026-12-18T03:16:46+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T17:29:34+00:00"
   },
   "listin diario": {
    "primera": "2026-12-18T11:26:14+00:00",
@@ -287,7 +291,7 @@
    "primera": "2026-12-19T17:51:35+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T17:51:35+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "lotería real de hoy": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -509,31 +513,43 @@
    "primera": "2026-12-20T15:43:09+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T16:34:22+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "erik gonzález": {
    "primera": "2026-12-20T15:43:09+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T16:34:22+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "julio iglesias": {
    "primera": "2026-12-20T15:43:09+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T16:34:22+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "al-nassr - al-kholood club": {
    "primera": "2026-12-20T16:34:22+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T16:34:22+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-20T17:31:24+00:00"
   },
   "arsenal - manchester united": {
    "primera": "2026-12-20T16:34:22+00:00",
-   "busquedas": 200,
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-20T17:31:24+00:00"
+  },
+  "numero de loteria": {
+   "primera": "2026-12-20T17:31:24+00:00",
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T16:34:22+00:00"
+   "ultima": "2026-12-20T17:31:24+00:00"
+  },
+  "la suerte": {
+   "primera": "2026-12-20T17:31:24+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-20T17:31:24+00:00"
   }
  }
 }
