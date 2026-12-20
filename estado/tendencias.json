@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-20T21:17:46+00:00",
+ "actualizado": "2026-12-20T22:51:20+00:00",
  "actuales": [
   {
    "tema": "deportivo - real madrid",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "desde": "2026-12-20T19:45:11+00:00",
    "noticias": [
-    "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy",
-    "Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports",
-    "Fútbol: Sigue las noticias de última hora en directo"
+    "Uno a uno del Real Madrid contra el Deportivo: con Bernardo Silva el equipo fluye de otra manera",
+    "Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado",
+    "Con doblete de Mbappé, Real Madrid batalló y se quedó con el triunfo frente al Deportivo en LaLiga"
    ]
   },
   {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-15T17:11:28+00:00",
+   "tema": "resultado lotería nacional de hoy",
+   "busquedas": 5000,
+   "desde": "2026-12-20T18:22:15+00:00",
    "noticias": [
-    "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
-    "El 711 ofrece apoyo psicológico hasta la medianoche, incluso sin saldo",
-    "Raquel Arbaje llama a cuidar la salud mental durante las festividades navideñas"
+    "Resultados de la lotería, sábado de 19 diciembre 2026",
+    "¿Por qué no hay sorteo de Lotería Nacional, hoy, sábado 19 de diciembre, y cuándo es el Sorteo Extraordinario",
+    "Sorteos de hoy, sábado 19 de diciembre: La Primitiva, Bonoloto y Sueldazo de la ONCE en un sábado sin Lotería Nacional"
    ]
   }
  ],
@@ -547,9 +547,9 @@
   },
   "resultado lotería nacional de hoy": {
    "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-20T22:51:20+00:00"
   },
   "número ganadores de hoy": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -583,21 +583,57 @@
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
-   "busquedas": 5000,
+   "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-20T21:17:46+00:00"
+   "ultima": "2026-12-20T22:51:20+00:00"
   },
   "alavés - elche c. f.": {
    "primera": "2026-12-20T19:45:11+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
+   "ultima": "2026-12-20T22:51:20+00:00"
   },
   "escogido": {
    "primera": "2026-12-20T21:17:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "posiciones de deportivo la coruña contra real madrid": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "classement deportivo – real madrid": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "grizzlies - suns": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "raptors - rockets": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "nets - wizards": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T22:51:20+00:00"
+  },
+  "al nassr": {
+   "primera": "2026-12-20T22:51:20+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T22:51:20+00:00"
   }
  }
 }
