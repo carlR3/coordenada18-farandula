@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:22:15+00:00",
+ "actualizado": "2026-12-20T19:11:46+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -17,8 +17,18 @@
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
     "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
-    "El 711 ofrece apoyo psicológico hasta la medianoche, incluso sin saldo",
-    "Raquel Arbaje llama a cuidar la salud mental durante las festividades navideñas"
+    "Raquel Arbaje llama a cuidar la salud mental durante las festividades navideñas",
+    "El 711 ofrece apoyo psicológico hasta la medianoche, incluso sin saldo"
+   ]
+  },
+  {
+   "tema": "al-nassr - al-kholood club",
+   "busquedas": 1000,
+   "desde": "2026-12-20T16:34:22+00:00",
+   "noticias": [
+    "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
+    "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+    "Licensable picture: Al Kholood v Al Nassr - Saudi Super Cup"
    ]
   }
  ],
@@ -33,7 +43,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -95,12 +105,6 @@
    "avisada": false,
    "ultima": "2026-12-18T23:21:09+00:00"
   },
-  "luka dončić": {
-   "primera": "2026-12-18T13:43:27+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-18T18:37:51+00:00"
-  },
   "accidente en jamaica": {
    "primera": "2026-12-18T14:28:30+00:00",
    "busquedas": 200,
@@ -109,9 +113,9 @@
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
-   "busquedas": 10000,
+   "busquedas": 200,
    "avisada": true,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
@@ -531,7 +535,7 @@
    "primera": "2026-12-20T16:34:22+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-20T17:31:24+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "arsenal - manchester united": {
    "primera": "2026-12-20T16:34:22+00:00",
@@ -543,13 +547,13 @@
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "la suerte": {
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "posiciones de celta de vigo contra atlético de madrid": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -567,25 +571,31 @@
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "lotería dominicana": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "embajador": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
   },
   "lotería real": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-20T18:22:15+00:00"
+   "ultima": "2026-12-20T19:11:46+00:00"
+  },
+  "daniel betancourth": {
+   "primera": "2026-12-20T19:11:46+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T19:11:46+00:00"
   }
  }
 }
