@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-20T17:31:24+00:00",
+ "actualizado": "2026-12-20T18:22:15+00:00",
  "actuales": [
   {
-   "tema": "real de hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-14T19:09:01+00:00",
+   "tema": "lotería real",
+   "busquedas": 10000,
+   "desde": "2026-12-20T18:22:15+00:00",
    "noticias": [
-    "Real Madrid: posible alineación y qué saber vs Deportivo",
-    "Mourinho vuelve al plan A",
-    "Acuña las paró y Chacho la metió"
+    "Resultados de la lotería, sábado de 19 diciembre 2026",
+    "¿Por qué no hay sorteo de Lotería Nacional, hoy, sábado 19 de diciembre, y cuándo es el Sorteo Extraordinario",
+    "Sorteos de hoy, sábado 19 de diciembre: La Primitiva, Bonoloto y Sueldazo de la ONCE en un sábado sin Lotería Nacional"
    ]
   },
   {
@@ -33,7 +33,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-20T17:31:24+00:00"
+   "ultima": "2026-12-20T18:22:15+00:00"
   },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -109,9 +109,9 @@
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-19T18:20:01+00:00"
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-20T18:22:15+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
@@ -543,13 +543,49 @@
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T17:31:24+00:00"
+   "ultima": "2026-12-20T18:22:15+00:00"
   },
   "la suerte": {
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T17:31:24+00:00"
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "posiciones de celta de vigo contra atlético de madrid": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "resultado lotería nacional de hoy": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "número ganadores de hoy": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "lotería dominicana": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "embajador": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T18:22:15+00:00"
+  },
+  "lotería real": {
+   "primera": "2026-12-20T18:22:15+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-20T18:22:15+00:00"
   }
  }
 }
