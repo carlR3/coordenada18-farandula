@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T01:31:30+00:00",
+ "actualizado": "2026-12-20T02:17:55+00:00",
  "actuales": [
   {
    "tema": "barca",
@@ -9,16 +9,6 @@
     "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
     "Barça, close to winter champions of LaLiga after 12 straight wins",
     "Hansi Flick: 'Culers can be very proud of their team'"
-   ]
-  },
-  {
-   "tema": "trevor bauer",
-   "busquedas": 1000,
-   "desde": "2026-12-19T21:37:52+00:00",
-   "noticias": [
-    "LIDOM: Dugout Drama! Video Shows Heated Argument Between Raimel Tapia and Trevor Bauer Before Ejection",
-    "Trevor Bauer suspended and fined after sticky-stuff ejection in Dominican League",
-    "Cardinals Catcher Leo Bernal's Sixth Dominican League Homer Overshadowed by More Trevor Bauer Antics"
    ]
   }
  ],
@@ -47,29 +37,11 @@
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
   },
-  "granada - athletic": {
-   "primera": "2026-12-17T20:28:19+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T01:41:35+00:00"
-  },
   "nicolás maduro": {
    "primera": "2026-12-17T22:55:15+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-18T02:27:08+00:00"
-  },
-  "ley mirabal": {
-   "primera": "2026-12-17T22:55:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-18T01:41:35+00:00"
-  },
-  "ajax - getafe": {
-   "primera": "2026-12-17T22:55:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-18T01:41:35+00:00"
   },
   "76ers - mavericks": {
    "primera": "2026-12-18T00:42:56+00:00",
@@ -435,7 +407,7 @@
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "saint-pierre milizac – paris-sg": {
    "primera": "2026-12-19T21:37:52+00:00",
@@ -459,13 +431,13 @@
    "primera": "2026-12-19T22:37:49+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "nfl": {
    "primera": "2026-12-19T22:37:49+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "raphinha": {
    "primera": "2026-12-19T23:06:43+00:00",
@@ -477,31 +449,43 @@
    "primera": "2026-12-19T23:36:02+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "camión": {
    "primera": "2026-12-19T23:36:02+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "luis landriscina": {
    "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "blindaje": {
    "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
   },
   "muere salsero dominicano": {
    "primera": "2026-12-20T01:31:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
+   "ultima": "2026-12-20T02:17:55+00:00"
+  },
+  "nuggets - lakers": {
+   "primera": "2026-12-20T02:17:55+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T02:17:55+00:00"
+  },
+  "mavericks - bulls": {
+   "primera": "2026-12-20T02:17:55+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T02:17:55+00:00"
   }
  }
 }
