@@ -1,27 +1,6 @@
 {
- "actualizado": "2026-12-20T15:06:44+00:00",
- "actuales": [
-  {
-   "tema": "pelota invernal",
-   "busquedas": 2000,
-   "desde": "2026-12-20T03:07:57+00:00",
-   "noticias": [
-    "Cervelli devuelve la fuerza a las Águilas, mientras Urueta enfrenta presión en el Licey",
-    "Cervelli mantiene su confianza en el bullpen de las Águilas",
-    "LIDOM: Francisco Cervelli revela por qué aceptó el reto de rescatar del sótano a Águilas Cibaeñas"
-   ]
-  },
-  {
-   "tema": "tabla de posiciones de lidom",
-   "busquedas": 1000,
-   "desde": "2026-12-20T14:20:25+00:00",
-   "noticias": [
-    "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
-    "Un fin de semana decisivo",
-    "¿Quién tiene la ventaja?"
-   ]
-  }
- ],
+ "actualizado": "2026-12-20T15:43:09+00:00",
+ "actuales": [],
  "vistas": {
   "real de hoy": {
    "primera": "2026-12-14T19:09:01+00:00",
@@ -477,31 +456,31 @@
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "rayo vallecano - málaga": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "ulises rodríguez": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "ecuador": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "tabla de posiciones de lidom": {
    "primera": "2026-12-20T14:20:25+00:00",
@@ -513,13 +492,31 @@
    "primera": "2026-12-20T15:06:44+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "celta de vigo - atlético madrid": {
    "primera": "2026-12-20T15:06:44+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T15:06:44+00:00"
+   "ultima": "2026-12-20T15:43:09+00:00"
+  },
+  "ikea": {
+   "primera": "2026-12-20T15:43:09+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T15:43:09+00:00"
+  },
+  "erik gonzález": {
+   "primera": "2026-12-20T15:43:09+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-20T15:43:09+00:00"
+  },
+  "julio iglesias": {
+   "primera": "2026-12-20T15:43:09+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T15:43:09+00:00"
   }
  }
 }
