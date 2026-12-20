@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T11:54:49+00:00",
+ "actualizado": "2026-12-20T12:25:22+00:00",
  "actuales": [
   {
    "tema": "pelota invernal",
@@ -35,23 +35,11 @@
    "avisada": true,
    "ultima": "2026-12-19T00:43:34+00:00"
   },
-  "el salvador": {
-   "primera": "2026-12-16T23:23:05+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-18T12:02:08+00:00"
-  },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
-  },
-  "seguridad social": {
-   "primera": "2026-12-18T01:41:35+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T12:02:08+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-18T01:41:35+00:00",
@@ -76,12 +64,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-18T12:57:18+00:00"
-  },
-  "loteria": {
-   "primera": "2026-12-18T02:27:08+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-18T12:02:08+00:00"
   },
   "nuggets - hawks": {
    "primera": "2026-12-18T03:16:46+00:00",
@@ -249,7 +231,7 @@
    "primera": "2026-12-19T03:51:59+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "posiciones lidom": {
    "primera": "2026-12-19T11:19:31+00:00",
@@ -441,7 +423,7 @@
    "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T11:18:26+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "blindaje": {
    "primera": "2026-12-20T00:36:06+00:00",
@@ -453,37 +435,37 @@
    "primera": "2026-12-20T01:31:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "nuggets - lakers": {
    "primera": "2026-12-20T02:17:55+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "mavericks - bulls": {
    "primera": "2026-12-20T02:17:55+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "pelota invernal": {
    "primera": "2026-12-20T03:07:57+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "aguilas vs gigantes": {
    "primera": "2026-12-20T03:07:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "bears vs bills": {
    "primera": "2026-12-20T03:07:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "tabla de posiciones": {
    "primera": "2026-12-20T03:51:46+00:00",
@@ -501,13 +483,13 @@
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T11:54:49+00:00"
+   "ultima": "2026-12-20T12:25:22+00:00"
   }
  }
 }
