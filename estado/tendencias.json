@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-20T02:17:55+00:00",
+ "actualizado": "2026-12-20T03:07:57+00:00",
  "actuales": [
   {
-   "tema": "barca",
-   "busquedas": 1000,
-   "desde": "2026-12-19T21:37:52+00:00",
+   "tema": "pelota invernal",
+   "busquedas": 2000,
+   "desde": "2026-12-20T03:07:57+00:00",
    "noticias": [
-    "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
-    "Barça, close to winter champions of LaLiga after 12 straight wins",
-    "Hansi Flick: 'Culers can be very proud of their team'"
+    "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
+    "Un fin de semana decisivo",
+    "¿Quién tiene la ventaja?"
    ]
   }
  ],
@@ -36,12 +36,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
-  },
-  "nicolás maduro": {
-   "primera": "2026-12-17T22:55:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-18T02:27:08+00:00"
   },
   "76ers - mavericks": {
    "primera": "2026-12-18T00:42:56+00:00",
@@ -267,9 +261,9 @@
   },
   "juegos de hoy lidom": {
    "primera": "2026-12-19T03:51:59+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T15:22:28+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "posiciones lidom": {
    "primera": "2026-12-19T11:19:31+00:00",
@@ -447,9 +441,9 @@
   },
   "hornets - trail blazers": {
    "primera": "2026-12-19T23:36:02+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "camión": {
    "primera": "2026-12-19T23:36:02+00:00",
@@ -461,31 +455,49 @@
    "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "blindaje": {
    "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "muere salsero dominicano": {
    "primera": "2026-12-20T01:31:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "nuggets - lakers": {
    "primera": "2026-12-20T02:17:55+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
   },
   "mavericks - bulls": {
    "primera": "2026-12-20T02:17:55+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T03:07:57+00:00"
+  },
+  "pelota invernal": {
+   "primera": "2026-12-20T03:07:57+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-20T03:07:57+00:00"
+  },
+  "aguilas vs gigantes": {
+   "primera": "2026-12-20T03:07:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T02:17:55+00:00"
+   "ultima": "2026-12-20T03:07:57+00:00"
+  },
+  "bears vs bills": {
+   "primera": "2026-12-20T03:07:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T03:07:57+00:00"
   }
  }
 }
