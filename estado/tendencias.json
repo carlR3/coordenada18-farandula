@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T14:20:25+00:00",
+ "actualizado": "2026-12-20T15:06:44+00:00",
  "actuales": [
   {
    "tema": "pelota invernal",
@@ -7,8 +7,18 @@
    "desde": "2026-12-20T03:07:57+00:00",
    "noticias": [
     "Cervelli devuelve la fuerza a las Águilas, mientras Urueta enfrenta presión en el Licey",
-    "«El despido de Gilbert Gómez y una posible clasificación de Águilas Cibaeñas» / El Sexo en La Navidad",
-    "Luis “Pipe” Urueta, con el peor récord de Lidom"
+    "Cervelli mantiene su confianza en el bullpen de las Águilas",
+    "LIDOM: Francisco Cervelli revela por qué aceptó el reto de rescatar del sótano a Águilas Cibaeñas"
+   ]
+  },
+  {
+   "tema": "tabla de posiciones de lidom",
+   "busquedas": 1000,
+   "desde": "2026-12-20T14:20:25+00:00",
+   "noticias": [
+    "Lidom hoy: juegos de este viernes 18 de diciembre, horarios y tabla de posiciones",
+    "Un fin de semana decisivo",
+    "¿Quién tiene la ventaja?"
    ]
   }
  ],
@@ -437,7 +447,7 @@
    "primera": "2026-12-20T03:07:57+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "aguilas vs gigantes": {
    "primera": "2026-12-20T03:07:57+00:00",
@@ -459,45 +469,57 @@
   },
   "lidom posiciones": {
    "primera": "2026-12-20T11:18:26+00:00",
-   "busquedas": 500,
+   "busquedas": 100,
    "avisada": true,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "asamblea nacional del poder popular de cuba": {
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-20T11:54:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "rayo vallecano - málaga": {
    "primera": "2026-12-20T14:20:25+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "ulises rodríguez": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "ecuador": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
   },
   "tabla de posiciones de lidom": {
    "primera": "2026-12-20T14:20:25+00:00",
-   "busquedas": 500,
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-20T15:06:44+00:00"
+  },
+  "sunderland afc - crystal palace": {
+   "primera": "2026-12-20T15:06:44+00:00",
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T14:20:25+00:00"
+   "ultima": "2026-12-20T15:06:44+00:00"
+  },
+  "celta de vigo - atlético madrid": {
+   "primera": "2026-12-20T15:06:44+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T15:06:44+00:00"
   }
  }
 }
