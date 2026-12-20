@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-20T15:43:09+00:00",
- "actuales": [],
+ "actualizado": "2026-12-20T16:34:22+00:00",
+ "actuales": [
+  {
+   "tema": "celta de vigo - atlético madrid",
+   "busquedas": 1000,
+   "desde": "2026-12-20T15:06:44+00:00",
+   "noticias": [
+    "Celta - Atlético en directo | Última hora de LALIGA EA Sports en vivo hoy",
+    "¡EN VIVO! Atlético de Madrid visita a Celta, en busca de cortar la racha en LaLiga",
+    "Cuti Romero y Giuliano Simeone, titulares en la visita de Atlético de Madrid a Celta"
+   ]
+  }
+ ],
  "vistas": {
   "real de hoy": {
    "primera": "2026-12-14T19:09:01+00:00",
@@ -25,12 +36,6 @@
    "busquedas": 5000,
    "avisada": true,
    "ultima": "2026-12-19T03:51:59+00:00"
-  },
-  "el niño": {
-   "primera": "2026-12-18T02:27:08+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-18T16:24:58+00:00"
   },
   "resultados loteria": {
    "primera": "2026-12-18T02:27:08+00:00",
@@ -468,19 +473,19 @@
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "ulises rodríguez": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "ecuador": {
    "primera": "2026-12-20T14:20:25+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "tabla de posiciones de lidom": {
    "primera": "2026-12-20T14:20:25+00:00",
@@ -490,33 +495,45 @@
   },
   "sunderland afc - crystal palace": {
    "primera": "2026-12-20T15:06:44+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "celta de vigo - atlético madrid": {
    "primera": "2026-12-20T15:06:44+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "ikea": {
    "primera": "2026-12-20T15:43:09+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "erik gonzález": {
    "primera": "2026-12-20T15:43:09+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
   },
   "julio iglesias": {
    "primera": "2026-12-20T15:43:09+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
+   "ultima": "2026-12-20T16:34:22+00:00"
+  },
+  "al-nassr - al-kholood club": {
+   "primera": "2026-12-20T16:34:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T16:34:22+00:00"
+  },
+  "arsenal - manchester united": {
+   "primera": "2026-12-20T16:34:22+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T16:34:22+00:00"
   }
  }
 }
