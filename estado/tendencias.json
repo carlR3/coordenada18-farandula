@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-20T22:51:20+00:00",
+ "actualizado": "2026-12-20T23:27:49+00:00",
  "actuales": [
   {
    "tema": "deportivo - real madrid",
    "busquedas": 10000,
    "desde": "2026-12-20T19:45:11+00:00",
    "noticias": [
-    "Uno a uno del Real Madrid contra el Deportivo: con Bernardo Silva el equipo fluye de otra manera",
     "Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado",
-    "Con doblete de Mbappé, Real Madrid batalló y se quedó con el triunfo frente al Deportivo en LaLiga"
-   ]
-  },
-  {
-   "tema": "resultado lotería nacional de hoy",
-   "busquedas": 5000,
-   "desde": "2026-12-20T18:22:15+00:00",
-   "noticias": [
-    "Resultados de la lotería, sábado de 19 diciembre 2026",
-    "¿Por qué no hay sorteo de Lotería Nacional, hoy, sábado 19 de diciembre, y cuándo es el Sorteo Extraordinario",
-    "Sorteos de hoy, sábado 19 de diciembre: La Primitiva, Bonoloto y Sueldazo de la ONCE en un sábado sin Lotería Nacional"
+    "Con doblete de Mbappé, Real Madrid batalló y se quedó con el triunfo frente al Deportivo en LaLiga",
+    "El Real Madrid cierra el año con una goleada ante el Deportivo"
    ]
   }
  ],
@@ -53,12 +43,6 @@
    "avisada": false,
    "ultima": "2026-12-19T03:51:59+00:00"
   },
-  "listin diario": {
-   "primera": "2026-12-18T11:26:14+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-18T22:57:08+00:00"
-  },
   "cuba": {
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 500,
@@ -82,12 +66,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-18T23:53:33+00:00"
-  },
-  "oswaldo guillén": {
-   "primera": "2026-12-18T12:57:18+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-18T23:21:09+00:00"
   },
   "accidente en jamaica": {
    "primera": "2026-12-18T14:28:30+00:00",
@@ -585,19 +563,19 @@
    "primera": "2026-12-20T19:45:11+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "alavés - elche c. f.": {
    "primera": "2026-12-20T19:45:11+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "escogido": {
    "primera": "2026-12-20T21:17:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "posiciones de deportivo la coruña contra real madrid": {
    "primera": "2026-12-20T22:51:20+00:00",
@@ -609,31 +587,43 @@
    "primera": "2026-12-20T22:51:20+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "grizzlies - suns": {
    "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "raptors - rockets": {
    "primera": "2026-12-20T22:51:20+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "nets - wizards": {
    "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "al nassr": {
    "primera": "2026-12-20T22:51:20+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-20T23:27:49+00:00"
+  },
+  "danilo medina": {
+   "primera": "2026-12-20T23:27:49+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T23:27:49+00:00"
+  },
+  "kylian mbappé": {
+   "primera": "2026-12-20T23:27:49+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T23:27:49+00:00"
   }
  }
 }
