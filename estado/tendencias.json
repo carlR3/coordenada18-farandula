@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-19T23:59:48+00:00",
+ "actualizado": "2026-12-20T00:36:06+00:00",
  "actuales": [
-  {
-   "tema": "barcelona - real sociedad",
-   "busquedas": 10000,
-   "desde": "2026-12-19T19:40:28+00:00",
-   "noticias": [
-    "Raphinha marca a los 34 segundos y otro de tiro libre al minuto cinco para Barcelona",
-    "Barcelona 3-0 Real Sociedad: resumen, goles y resultado",
-    "FC Barcelona - Real Sociedad, en directo hoy: partido de LaLiga EASports, en vivo"
-   ]
-  },
   {
    "tema": "barca",
    "busquedas": 1000,
    "desde": "2026-12-19T21:37:52+00:00",
    "noticias": [
-    "Raphinha one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
-    "Matarazzo, after Barça: Real Sociedad conceding too many goals",
-    "Thousands rally against Israel’s new government, in photos"
+    "Raphinha now one behind Neymar in all-time Barcelona scoring chart after amazing free kick",
+    "Barça, close to winter champions of LaLiga after 12 straight wins",
+    "Hansi Flick: 'Culers can be very proud of their team'"
    ]
   },
   {
@@ -457,7 +447,7 @@
    "primera": "2026-12-19T20:40:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "terremoto japon": {
    "primera": "2026-12-19T20:40:49+00:00",
@@ -469,19 +459,19 @@
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "saint-pierre milizac – paris-sg": {
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "trevor bauer": {
    "primera": "2026-12-19T21:37:52+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "posiciones de fc barcelona contra real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
@@ -493,13 +483,13 @@
    "primera": "2026-12-19T22:37:49+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "nfl": {
    "primera": "2026-12-19T22:37:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "raphinha": {
    "primera": "2026-12-19T23:06:43+00:00",
@@ -511,13 +501,25 @@
    "primera": "2026-12-19T23:36:02+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "camión": {
    "primera": "2026-12-19T23:36:02+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-20T00:36:06+00:00"
+  },
+  "luis landriscina": {
+   "primera": "2026-12-20T00:36:06+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
+   "ultima": "2026-12-20T00:36:06+00:00"
+  },
+  "blindaje": {
+   "primera": "2026-12-20T00:36:06+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-20T00:36:06+00:00"
   }
  }
 }
