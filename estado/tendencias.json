@@ -1,11 +1,31 @@
 {
- "actualizado": "2026-12-20T19:45:11+00:00",
+ "actualizado": "2026-12-20T20:19:40+00:00",
  "actuales": [
+  {
+   "tema": "deportivo - real madrid",
+   "busquedas": 2000,
+   "desde": "2026-12-20T19:45:11+00:00",
+   "noticias": [
+    "Deportivo - Real Madrid, en directo | Última hora de LALIGA EA Sports en vivo hoy",
+    "Mourinho vuelve a la delantera de gala; Vinicius es suplente: el once del Real Madrid ante el RC Deportivo",
+    "José Mourinho recupera el plan A del Real Madrid para visitar Riazor en Liga"
+   ]
+  },
   {
    "tema": "la real",
    "busquedas": 2000,
    "desde": "2026-12-18T17:59:06+00:00",
    "noticias": []
+  },
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "Primera dama invita a buscar ayuda a quienes se sientan tristes en Navidad",
+    "Raquel Arbaje llama a cuidar la salud mental durante las festividades navideñas",
+    "El 711 ofrece apoyo psicológico hasta la medianoche, incluso sin saldo"
+   ]
   }
  ],
  "vistas": {
@@ -19,7 +39,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-20T19:11:46+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "timberwolves - lakers": {
    "primera": "2026-12-17T03:22:39+00:00",
@@ -85,7 +105,7 @@
    "primera": "2026-12-18T17:59:06+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "bayern - werder bremen": {
    "primera": "2026-12-18T19:26:18+00:00",
@@ -517,13 +537,13 @@
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "la suerte": {
    "primera": "2026-12-20T17:31:24+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "posiciones de celta de vigo contra atlético de madrid": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -541,19 +561,19 @@
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "lotería dominicana": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "embajador": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "lotería real": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -565,19 +585,19 @@
    "primera": "2026-12-20T19:11:46+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   },
   "alavés - elche c. f.": {
    "primera": "2026-12-20T19:45:11+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-20T19:45:11+00:00"
+   "ultima": "2026-12-20T20:19:40+00:00"
   }
  }
 }
