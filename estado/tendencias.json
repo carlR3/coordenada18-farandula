@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:33:30+00:00",
+ "actualizado": "2026-12-21T20:17:50+00:00",
  "actuales": [
   {
    "tema": "daniel betancourth",
@@ -36,24 +36,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-20T13:19:35+00:00"
-  },
-  "rubby pérez": {
-   "primera": "2026-12-19T14:55:51+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-19T19:40:28+00:00"
-  },
-  "valencia c. f. - rcd espanyol": {
-   "primera": "2026-12-19T16:23:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
-  },
-  "lotería primera": {
-   "primera": "2026-12-19T16:59:04+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-19T20:07:22+00:00"
   },
   "condenado": {
    "primera": "2026-12-19T17:51:35+00:00",
@@ -365,7 +347,7 @@
    "primera": "2026-12-20T19:11:46+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
@@ -509,19 +491,19 @@
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -533,13 +515,13 @@
    "primera": "2026-12-21T14:28:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "deportación": {
    "primera": "2026-12-21T16:11:55+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
   },
   "yaxel lendeborg": {
    "primera": "2026-12-21T18:54:14+00:00",
@@ -551,7 +533,25 @@
    "primera": "2026-12-21T19:33:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-21T20:17:50+00:00"
+  },
+  "francisco cervelli": {
+   "primera": "2026-12-21T20:17:50+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-21T20:17:50+00:00"
+  },
+  "chelsea - aston villa": {
+   "primera": "2026-12-21T20:17:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-21T20:17:50+00:00"
+  },
+  "athletic - real betis": {
+   "primera": "2026-12-21T20:17:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-21T20:17:50+00:00"
   }
  }
 }
