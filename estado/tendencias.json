@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-21T22:28:01+00:00",
+ "actualizado": "2026-12-21T23:04:03+00:00",
  "actuales": [
+  {
+   "tema": "athletic - real betis",
+   "busquedas": 1000,
+   "desde": "2026-12-21T20:17:50+00:00",
+   "noticias": [
+    "Athletic Club 2 - 1 Betis: resumen, resultado y goles",
+    "Video | Nelson Deossa sigue brillando en España: marcó golazo en la victoria del Betis ante Athletic de Bilbao",
+    "La autocrítica de Bartra: \"No podemos permitirnos esto\""
+   ]
+  },
+  {
+   "tema": "chelsea - aston villa",
+   "busquedas": 1000,
+   "desde": "2026-12-21T20:17:50+00:00",
+   "noticias": [
+    "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
+    "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
+    "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor"
+   ]
+  },
   {
    "tema": "daniel betancourth",
    "busquedas": 1000,
@@ -90,12 +110,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-20T01:31:30+00:00"
-  },
-  "posiciones de fc barcelona contra real sociedad": {
-   "primera": "2026-12-19T22:37:49+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-19T22:37:49+00:00"
   },
   "classement fc barcelone – real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
@@ -317,7 +331,7 @@
    "primera": "2026-12-20T19:11:46+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
@@ -461,7 +475,7 @@
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
@@ -473,7 +487,7 @@
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -485,13 +499,13 @@
    "primera": "2026-12-21T14:28:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "deportación": {
    "primera": "2026-12-21T16:11:55+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "yaxel lendeborg": {
    "primera": "2026-12-21T18:54:14+00:00",
@@ -501,27 +515,27 @@
   },
   "miguel diaz canel": {
    "primera": "2026-12-21T19:33:30+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T21:46:22+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "chelsea - aston villa": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "athletic - real betis": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   },
   "ath. bilbao – betis": {
    "primera": "2026-12-21T21:05:11+00:00",
@@ -531,9 +545,9 @@
   },
   "policía": {
    "primera": "2026-12-21T22:28:01+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T22:28:01+00:00"
+   "ultima": "2026-12-21T23:04:03+00:00"
   }
  }
 }
