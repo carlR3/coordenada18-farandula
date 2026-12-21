@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-21T15:15:47+00:00",
+ "actualizado": "2026-12-21T16:11:55+00:00",
  "actuales": [
   {
    "tema": "daniel betancourth",
    "busquedas": 1000,
    "desde": "2026-12-20T19:11:46+00:00",
    "noticias": [
-    "Fallece el cantante ecuatoriano Daniel Betancourth",
-    "Coach de La Voz murió un día después de un show privado; filtran última foto con vida y sus últimas palabras",
+    "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
+    "Pareja de Daniel Betancourth detalla cómo habrían sido los últimos momentos de vida del cantante",
     "Gabriela Andrade despide a Daniel Betancourth con conmovedora carta: “Eres eterno”"
    ]
   },
@@ -16,9 +16,9 @@
    "busquedas": 1000,
    "desde": "2026-12-21T03:18:44+00:00",
    "noticias": [
-    "Fallece la periodista Germania Cuello",
-    "Fallece periodista Germania Cuello tras complicaciones cardíacas en SFM",
-    "CDP expresa pesar por muerte de periodista de SFM"
+    "Periodista Anny Toribio se encuentra en estado delicado tras posible ACV",
+    "Periodista Anny Toribio permanece delicada bajo evaluación médica por posible ACV",
+    "Solicitan donantes de sangre O+ para periodista Anny Toribio"
    ]
   }
  ],
@@ -64,12 +64,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-20T13:19:35+00:00"
-  },
-  "tony batista": {
-   "primera": "2026-12-19T11:19:31+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-19T15:55:48+00:00"
   },
   "marc anthony": {
    "primera": "2026-12-19T12:24:49+00:00",
@@ -429,7 +423,7 @@
    "primera": "2026-12-20T19:11:46+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
@@ -549,43 +543,43 @@
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "periodista": {
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-21T11:36:16+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -595,9 +589,15 @@
   },
   "lance henriksen": {
    "primera": "2026-12-21T14:28:13+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T15:15:47+00:00"
+   "ultima": "2026-12-21T16:11:55+00:00"
+  },
+  "deportación": {
+   "primera": "2026-12-21T16:11:55+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-21T16:11:55+00:00"
   }
  }
 }
