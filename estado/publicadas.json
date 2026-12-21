@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-11T15:03:34+00:00",
-  "tema": "República Dominicana celebra el Día Nacional de la Bachata en homenaje al legado del género y sus grandes exponentes",
-  "titulo": "Hoy celebramos el Día Nacional de la Bachata por todo lo alto",
-  "urls": [
-   "https://www.diariolibre.com/revista/cultura/2026/12/11/este-viernes-11-de-diciembre-se-celebra-el-dia-nacional-de-la-bachata/3746641",
-   "https://cdn.com.do/estilos-de-vida/dia-nacional-de-la-bachata-historia-y-proyeccion-mundial/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2024/07/18/26022024--baile-de-bachata---felix-leon--1-focus-0.01-0.43-1200-675.jpg",
-  "huella": "23735d5db22b7757"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-11T19:53:04+00:00",
   "tema": "Justin Timberlake revela detalles inéditos sobre su polémica ruptura con Britney Spears",
   "titulo": "Justin Timberlake reveló cómo descubrió la supuesta infidelidad de Britney Spears",
@@ -300,5 +285,18 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/21/6b29017fad934.jpeg",
   "huella": "dc5c767279c9e9f9"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-21T19:15:45+00:00",
+  "tema": "Shakira cancela su show de Año Nuevo en Brasil por presuntos incumplimientos de contrato",
+  "titulo": "¡Ay, mi madre! Cancelan el concierto de Año Nuevo de Shakira en Brasil",
+  "urls": [
+   "https://eldia.com.do/shakira-cancela-concierto-de-ano-nuevo-en-brasil-por-incumplimientos-contractuales/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/09/Shakira-y-Amazon-Music-se-uniran-para-residencia-en-Miami-1200x675.webp",
+  "huella": "8c4d2d2d4c0eab69"
  }
 ]
