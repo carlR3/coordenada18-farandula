@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-21T03:18:44+00:00",
+ "actualizado": "2026-12-21T04:26:19+00:00",
  "actuales": [
   {
    "tema": "bucks - warriors",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-21T01:03:38+00:00",
    "noticias": [
     "Bucks host Warriors as both teams try to snap losing streaks",
-    "Luke Kennard (back) upgraded to available Sunday",
-    "Warriors vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (95-87)"
-   ]
-  },
-  {
-   "tema": "empresario",
-   "busquedas": 1000,
-   "desde": "2026-12-21T00:05:04+00:00",
-   "noticias": [
-    "Violencia en Baja California: Localizan sin vida a empresario aduanal",
-    "La delincuencia no tiene freno y no conoce límites: Comité Ciudadano",
-    "Capturan a una mujer y dos hombres por desaparecer y asesinar a empresario de Ensenada"
+    "Highlights: Stephen Curry and Yaxel Lendeborg Combine for 57 Points vs. Bucks | 12/20/26",
+    "BUCKS POSTCAST: Warriors Erase Halftime Deficit As Bucks LOSE 7th Straight Game"
    ]
   }
  ],
@@ -41,18 +31,6 @@
    "avisada": true,
    "ultima": "2026-12-19T13:50:04+00:00"
   },
-  "loteria nacional": {
-   "primera": "2026-12-18T01:41:35+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-19T03:51:59+00:00"
-  },
-  "resultados loteria": {
-   "primera": "2026-12-18T02:27:08+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T03:51:59+00:00"
-  },
   "cuba": {
    "primera": "2026-12-18T11:26:14+00:00",
    "busquedas": 500,
@@ -64,12 +42,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-20T20:19:40+00:00"
-  },
-  "semana santa 2027": {
-   "primera": "2026-12-19T01:41:21+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-19T03:51:59+00:00"
   },
   "spurs - bulls": {
    "primera": "2026-12-19T02:25:03+00:00",
@@ -571,51 +543,63 @@
   },
   "bucks - warriors": {
    "primera": "2026-12-21T01:03:38+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "pelicans - spurs": {
    "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "celtics - pistons": {
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "tormenta": {
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "heat - kings": {
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "miguel tejada": {
    "primera": "2026-12-21T03:18:44+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
   },
   "periodista": {
    "primera": "2026-12-21T03:18:44+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
+   "ultima": "2026-12-21T04:26:19+00:00"
+  },
+  "weather tomorrow": {
+   "primera": "2026-12-21T04:26:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-21T04:26:19+00:00"
+  },
+  "clippers - pacers": {
+   "primera": "2026-12-21T04:26:19+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-21T04:26:19+00:00"
   }
  }
 }
