@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:25:03+00:00",
+ "actualizado": "2026-12-21T13:31:38+00:00",
  "actuales": [
   {
    "tema": "periodista",
@@ -7,8 +7,8 @@
    "desde": "2026-12-21T03:18:44+00:00",
    "noticias": [
     "Sigue en estado delicado la periodista Anny Toribio tras sufrir un ACV",
-    "Piden oraciones por la periodista Anny Toribio tras sufrir un ACV",
-    "Anny Toribio permanece delicada por lesión cerebral y anemia severa"
+    "Anny Toribio permanece delicada por lesión cerebral y anemia severa",
+    "Periodista Anny Toribio permanece delicada bajo evaluación médica por posible ACV"
    ]
   }
  ],
@@ -54,12 +54,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-19T14:18:16+00:00"
-  },
-  "lidom": {
-   "primera": "2026-12-19T02:25:03+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-19T13:14:41+00:00"
   },
   "celtics - jazz": {
    "primera": "2026-12-19T03:09:19+00:00",
@@ -453,9 +447,9 @@
   },
   "daniel betancourth": {
    "primera": "2026-12-20T19:11:46+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
@@ -557,13 +551,13 @@
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "tormenta": {
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T11:36:16+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "heat - kings": {
    "primera": "2026-12-21T02:18:13+00:00",
@@ -575,43 +569,43 @@
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "periodista": {
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
+   "ultima": "2026-12-21T13:31:38+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
