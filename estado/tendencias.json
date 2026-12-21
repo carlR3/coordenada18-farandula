@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-21T00:05:04+00:00",
+ "actualizado": "2026-12-21T01:03:38+00:00",
  "actuales": [
-  {
-   "tema": "deportivo - real madrid",
-   "busquedas": 10000,
-   "desde": "2026-12-20T19:45:11+00:00",
-   "noticias": [
-    "Uno a uno del Real Madrid contra el Deportivo: con Bernardo Silva el equipo fluye de otra manera",
-    "Un poco de Mbappé es mucho",
-    "Con doblete de Mbappé, Real Madrid batalló y se quedó con el triunfo frente al Deportivo en LaLiga"
-   ]
-  },
   {
    "tema": "kylian mbappé",
    "busquedas": 1000,
    "desde": "2026-12-20T23:27:49+00:00",
    "noticias": [
-    "3 burning questions from Real Madrid's 3-0 win over Deportivo La Coruna",
-    "Real Madrid down Depor to hold Barca gap, Atletico win",
-    "Real Madrid Training Session And Press Conference"
+    "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+    "Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid clash?",
+    "Licensable video: Only Huijsen and Asencio miss Real Madrid's final training session before Riazor"
    ]
   }
  ],
@@ -64,12 +54,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-20T20:19:40+00:00"
-  },
-  "bayern - werder bremen": {
-   "primera": "2026-12-18T19:26:18+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-19T00:43:34+00:00"
   },
   "lecce - inter": {
    "primera": "2026-12-18T20:42:37+00:00",
@@ -573,19 +557,19 @@
    "primera": "2026-12-20T22:51:20+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "grizzlies - suns": {
    "primera": "2026-12-20T22:51:20+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "raptors - rockets": {
    "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "nets - wizards": {
    "primera": "2026-12-20T22:51:20+00:00",
@@ -603,25 +587,43 @@
    "primera": "2026-12-20T23:27:49+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "kylian mbappé": {
    "primera": "2026-12-20T23:27:49+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "empresario": {
    "primera": "2026-12-21T00:05:04+00:00",
-   "busquedas": 100,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "cavaliers - jazz": {
    "primera": "2026-12-21T00:05:04+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-21T01:03:38+00:00"
+  },
+  "bucks - warriors": {
+   "primera": "2026-12-21T01:03:38+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-21T01:03:38+00:00"
+  },
+  "vladimir guerrero jr.": {
+   "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
+   "ultima": "2026-12-21T01:03:38+00:00"
+  },
+  "pelicans - spurs": {
+   "primera": "2026-12-21T01:03:38+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-21T01:03:38+00:00"
   }
  }
 }
