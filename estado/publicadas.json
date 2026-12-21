@@ -2,19 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-10T19:56:45+00:00",
-  "tema": "Vakeró hace un llamado a los artistas urbanos a no promover la violencia en las letras de sus canciones",
-  "titulo": "Vakeró le envía un contundente mensaje a los nuevos artistas urbanos",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/farandula/vakero-llama-artistas-urbanos-promover-violencia-confundan-narrarla-promoverla_588446.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/10/03/6ac1279795bf3.r_d.1602-845-0.jpeg",
-  "huella": "b0b23263e2e3e3d3"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-11T02:26:33+00:00",
@@ -302,5 +289,20 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Omar-Courtz-incluye-a-RD-en-su-gira-1200x675.webp",
   "huella": "835567c38b1d1b0b"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-21T02:04:56+00:00",
+  "tema": "Julio Iglesias reaparece públicamente en Punta Cana junto al expresidente Hipólito Mejía tras años alejado de las redes",
+  "titulo": "Julio Iglesias reaparece sonriente junto a Hipólito Mejía comiendo mangos",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/20/julio-iglesias-reaparece-en-redes-sociales-junto-a-hipolito-mejia/3754929",
+   "https://noticiassin.com/mundo/2026/12/21/julio-iglesias-reaparece-en-punta-cana-tras-anos-de-escasa-exposicion-publica-2192889/"
+  ],
+  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/SIN-66-1200x675.webp",
+  "huella": "6e66e64e666e4d95"
  }
 ]
