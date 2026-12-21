@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T14:28:13+00:00",
+ "actualizado": "2026-12-21T15:15:47+00:00",
  "actuales": [
   {
    "tema": "daniel betancourth",
@@ -8,7 +8,7 @@
    "noticias": [
     "Fallece el cantante ecuatoriano Daniel Betancourth",
     "Coach de La Voz murió un día después de un show privado; filtran última foto con vida y sus últimas palabras",
-    "“Al entrar al baño me dijiste adiós”: el desgarrador relato de la novia de Daniel Betancourth sobre sus últimos momentos"
+    "Gabriela Andrade despide a Daniel Betancourth con conmovedora carta: “Eres eterno”"
    ]
   },
   {
@@ -16,9 +16,9 @@
    "busquedas": 1000,
    "desde": "2026-12-21T03:18:44+00:00",
    "noticias": [
-    "Sigue en estado delicado la periodista Anny Toribio tras sufrir un ACV",
-    "Piden oraciones por la periodista Anny Toribio tras sufrir un ACV",
-    "Anny Toribio permanece delicada por lesión cerebral y anemia severa"
+    "Fallece la periodista Germania Cuello",
+    "Fallece periodista Germania Cuello tras complicaciones cardíacas en SFM",
+    "CDP expresa pesar por muerte de periodista de SFM"
    ]
   }
  ],
@@ -429,7 +429,7 @@
    "primera": "2026-12-20T19:11:46+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "deportivo - real madrid": {
    "primera": "2026-12-20T19:45:11+00:00",
@@ -531,7 +531,7 @@
    "primera": "2026-12-21T02:18:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "tormenta": {
    "primera": "2026-12-21T02:18:13+00:00",
@@ -549,43 +549,43 @@
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "periodista": {
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "águilas cibaeñas": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -595,9 +595,9 @@
   },
   "lance henriksen": {
    "primera": "2026-12-21T14:28:13+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T14:28:13+00:00"
+   "ultima": "2026-12-21T15:15:47+00:00"
   }
  }
 }
