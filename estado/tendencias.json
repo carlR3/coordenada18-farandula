@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-22T20:53:45+00:00",
+ "actualizado": "2026-12-22T21:24:39+00:00",
  "actuales": [
+  {
+   "tema": "navidad",
+   "busquedas": 1000,
+   "desde": "2026-12-22T21:24:39+00:00",
+   "noticias": [
+    "Comprobar Lotería de Navidad 2026: números premiados del sorteo, pedrea y última hora en directo",
+    "11076, ‘El Gordo’: primer premio del sorteo de la Lotería de Navidad 2026: ¿dónde ha tocado?",
+    "Comprobar Lotería de Navidad 2026: comprueba si tu número tiene premio"
+   ]
+  },
   {
    "tema": "sentencia",
    "busquedas": 1000,
@@ -16,19 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "La ONU se dispone a tener su primera secretaria general encargada en 65 años, tras no lograr designar a un líder permanente",
-    "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
-    "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU | Noticias ONU"
-   ]
-  },
-  {
-   "tema": "tiempo",
-   "busquedas": 1000,
-   "desde": "2026-12-22T12:10:06+00:00",
-   "noticias": [
-    "¿Lloverá en Nochebuena y Navidad? Esto dice el pronóstico",
-    "Lluvias en Nochebuena y Navidad: estas zonas recibirán aguaceros por una vaguada",
-    "Vaguadas y frentes fríos traerán lluvias y bajas temperaturas en Navidad y Año Nuevo"
+    "Hoy es martes 22 de diciembre del 2026",
+    "Luis Abinader encabeza desfile por el 171 aniversario de la batalla de Santomé en San Juan",
+    "Efemérides Patrias conmemora el 171 aniversario de las Batallas Independentistas de Santomé y Cambronal"
    ]
   }
  ],
@@ -37,43 +37,13 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T20:53:45+00:00"
-  },
-  "numero de loteria": {
-   "primera": "2026-12-20T17:31:24+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
-  },
-  "la suerte": {
-   "primera": "2026-12-20T17:31:24+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "resultado lotería nacional de hoy": {
    "primera": "2026-12-20T18:22:15+00:00",
    "busquedas": 5000,
    "avisada": true,
    "ultima": "2026-12-20T22:51:20+00:00"
-  },
-  "número ganadores de hoy": {
-   "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
-  },
-  "lotería dominicana": {
-   "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
-  },
-  "embajador": {
-   "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T21:17:46+00:00"
   },
   "daniel betancourth": {
    "primera": "2026-12-20T19:11:46+00:00",
@@ -391,7 +361,7 @@
    "primera": "2026-12-22T14:39:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "sorteo extraordinario de navidad": {
    "primera": "2026-12-22T15:28:07+00:00",
@@ -403,31 +373,49 @@
    "primera": "2026-12-22T16:17:58+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "sentencia": {
    "primera": "2026-12-22T17:13:40+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "acd media": {
    "primera": "2026-12-22T20:12:52+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "fraude": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   },
   "inter - lazio": {
    "primera": "2026-12-22T20:53:45+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-22T21:24:39+00:00"
+  },
+  "gigantes del cibao": {
+   "primera": "2026-12-22T21:24:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T21:24:39+00:00"
+  },
+  "navidad": {
+   "primera": "2026-12-22T21:24:39+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T21:24:39+00:00"
+  },
+  "richard portnow": {
+   "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T20:53:45+00:00"
+   "ultima": "2026-12-22T21:24:39+00:00"
   }
  }
 }
