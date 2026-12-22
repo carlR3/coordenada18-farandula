@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T02:45:36+00:00",
+ "actualizado": "2026-12-22T03:43:04+00:00",
  "actuales": [
   {
    "tema": "policía",
@@ -9,26 +9,6 @@
     "Director de la Policía explica por qué no negoció con atrincherados en la Ecológica",
     "Director de PN y Yeni Berenice defienden actuación policial en tiroteo de la avenida Ecológica",
     "Yeni Berenice: Si hay un caso que demuestra que hubo intercambio de disparos es el de la Ecológica"
-   ]
-  },
-  {
-   "tema": "athletic - real betis",
-   "busquedas": 1000,
-   "desde": "2026-12-21T20:17:50+00:00",
-   "noticias": [
-    "Athletic Club 2 - 1 Betis: resumen, resultado y goles",
-    "Nico Williams anota su cuarto gol y Robert Navarro el tercero en el triunfo del Athletic",
-    "Unai Simón: “En la segunda parte hemos tirado de garra y corazón; lo hemos peleado hasta el final”"
-   ]
-  },
-  {
-   "tema": "chelsea - aston villa",
-   "busquedas": 1000,
-   "desde": "2026-12-21T20:17:50+00:00",
-   "noticias": [
-    "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
-    "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
-    "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor"
    ]
   }
  ],
@@ -391,7 +371,7 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "ultima": "2026-12-22T03:43:04+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -475,13 +455,13 @@
    "primera": "2026-12-21T22:28:01+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "ultima": "2026-12-22T03:43:04+00:00"
   },
   "nueva york": {
    "primera": "2026-12-22T00:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "ultima": "2026-12-22T03:43:04+00:00"
   },
   "ministerio de salud": {
    "primera": "2026-12-22T00:13:57+00:00",
@@ -491,21 +471,45 @@
   },
   "hornets - 76ers": {
    "primera": "2026-12-22T00:45:03+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T03:43:04+00:00"
   },
   "cavaliers - knicks": {
    "primera": "2026-12-22T00:45:03+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "ultima": "2026-12-22T03:43:04+00:00"
   },
   "spurs - bucks": {
    "primera": "2026-12-22T01:50:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T02:45:36+00:00"
+   "ultima": "2026-12-22T03:43:04+00:00"
+  },
+  "ley mirabal": {
+   "primera": "2026-12-22T03:43:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T03:43:04+00:00"
+  },
+  "lakers - pacers": {
+   "primera": "2026-12-22T03:43:04+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T03:43:04+00:00"
+  },
+  "aguilas cibaeñas": {
+   "primera": "2026-12-22T03:43:04+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-22T03:43:04+00:00"
+  },
+  "chris hemsworth": {
+   "primera": "2026-12-22T03:43:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T03:43:04+00:00"
   }
  }
 }
