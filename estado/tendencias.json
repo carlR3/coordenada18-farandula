@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:28:07+00:00",
+ "actualizado": "2026-12-22T16:17:58+00:00",
  "actuales": [
   {
    "tema": "clima",
@@ -46,18 +46,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-20T17:31:24+00:00"
-  },
-  "asamblea nacional del poder popular de cuba": {
-   "primera": "2026-12-20T11:54:49+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
-  },
-  "gigantes del cibao": {
-   "primera": "2026-12-20T11:54:49+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T15:43:09+00:00"
   },
   "rayo vallecano - málaga": {
    "primera": "2026-12-20T14:20:25+00:00",
@@ -261,7 +249,7 @@
    "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "pelicans - spurs": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -429,7 +417,7 @@
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-22T03:43:04+00:00",
@@ -447,25 +435,25 @@
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "clippers - nuggets": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "timberwolves - suns": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "heat - bulls": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "tiempo": {
    "primera": "2026-12-22T12:10:06+00:00",
@@ -477,19 +465,25 @@
    "primera": "2026-12-22T13:56:31+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "ley mirabal republica dominicana": {
    "primera": "2026-12-22T14:39:54+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "sorteo extraordinario de navidad": {
    "primera": "2026-12-22T15:28:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T15:28:07+00:00"
+   "ultima": "2026-12-22T16:17:58+00:00"
+  },
+  "manuel rocha": {
+   "primera": "2026-12-22T16:17:58+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T16:17:58+00:00"
   }
  }
 }
