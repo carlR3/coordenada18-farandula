@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:44:43+00:00",
+ "actualizado": "2026-12-22T23:17:00+00:00",
  "actuales": [
   {
    "tema": "navidad",
@@ -8,7 +8,27 @@
    "noticias": [
     "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
     "11076, ‘El Gordo’: primer premio del sorteo de la Lotería de Navidad 2026: ¿dónde ha tocado?",
-    "Comprobar Lotería de Navidad 2026: comprueba si tu número tiene premio"
+    "La Lotería de Navidad vuelve a España con sus premios y supersticiones"
+   ]
+  },
+  {
+   "tema": "fraude",
+   "busquedas": 1000,
+   "desde": "2026-12-22T20:53:45+00:00",
+   "noticias": [
+    "Vicepresidente de EE. UU. señala a una dominicana entre los peores casos de fraude del año",
+    "Dominicana es condenada a 27 meses de prisión en EE. UU. por estafar con más de US$1M al seguro de desempleo",
+    "JD Vance comparte foto de dominicana condenada por fraude millonario"
+   ]
+  },
+  {
+   "tema": "inter - lazio",
+   "busquedas": 1000,
+   "desde": "2026-12-22T20:53:45+00:00",
+   "noticias": [
+    "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
+    "Gattuso: «Una gioia immensa, la dedico a mia sorella che non c'è più. Ma se i ragazzi mollano, li ammazzo»",
+    "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni"
    ]
   },
   {
@@ -16,9 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-22T17:13:40+00:00",
    "noticias": [
-    "TC confirma sentencia que ordena a PGR pagar RD$10.9 millones a Affe Gutiérrez por daños",
-    "TC obliga al Estado pagar 10.9 millones pesos a Affe Gutiérrez",
-    "Tribunal Constitucional deja firme condena al Estado dominicano a indemnizar a Affe Gutiérrez con RD$10.9 millones"
+    "La revisión de la sentencia emitidas un juez de amparo",
+    "¿Pueden las sentencias judiciales ser objeto de un recurso de amparo? El Tribunal Constitucional dicta su primer fallo sobre amparos judiciales",
+    "TC confirma sentencia que ordena a PGR pagar RD$10.9 millones a Affe Gutiérrez por daños"
    ]
   },
   {
@@ -28,7 +48,7 @@
    "noticias": [
     "Abinader inaugura en Bánica la primera plaza comunitaria del país",
     "Abinader inaugura plaza comunitaria en Bánica y encabeza desfile por aniversario de la batalla de Santomé",
-    "Abinader inaugura en Elías Piña la primera Plaza Comunitaria de inclusión social"
+    "Abinader inaugura Plaza Comunitaria en Bánica con servicios de 13 instituciones"
    ]
   }
  ],
@@ -37,13 +57,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T22:44:43+00:00"
-  },
-  "resultado lotería nacional de hoy": {
-   "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-20T22:51:20+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "daniel betancourth": {
    "primera": "2026-12-20T19:11:46+00:00",
@@ -379,55 +393,55 @@
    "primera": "2026-12-22T17:13:40+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "acd media": {
    "primera": "2026-12-22T20:12:52+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "fraude": {
    "primera": "2026-12-22T20:53:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "inter - lazio": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "navidad": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "richard portnow": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "la suerte 6": {
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "prisión preventiva": {
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T22:44:43+00:00"
+   "ultima": "2026-12-22T23:17:00+00:00"
   }
  }
 }
