@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-22T04:33:36+00:00",
+ "actualizado": "2026-12-22T11:29:12+00:00",
  "actuales": [
   {
-   "tema": "policía",
-   "busquedas": 2000,
-   "desde": "2026-12-21T22:28:01+00:00",
+   "tema": "clima",
+   "busquedas": 10000,
+   "desde": "2026-12-22T11:29:12+00:00",
    "noticias": [
-    "Abinader se disculpa con periodistas de RNN y califica agresión de inaceptable",
-    "Suspenden por 30 días a capitán involucrado en detención de equipo de prensa de RNN",
-    "Persio Maldonado cuestiona agresión a periodistas y decisiones judiciales sobre libertad de prensa"
-   ]
-  },
-  {
-   "tema": "hornets - 76ers",
-   "busquedas": 1000,
-   "desde": "2026-12-22T00:45:03+00:00",
-   "noticias": [
-    "Hornets hold off 76ers behind Coby White's late surge",
-    "Grayson Allen has 22 points, five threes in win",
-    "Observations after Sixers get crushed on glass, lose to Hornets"
+    "¡Saquen los paraguas! Prevén lluvias en Puerto Plata y otras seis provincias de la zona norte",
+    "Solsticio de invierno: el día más corto y la noche más larga del año",
+    "Indomet prevé chubascos aislados y oleaje anormal en varias provincias"
    ]
   }
  ],
@@ -52,12 +42,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-20T17:31:24+00:00"
-  },
-  "hornets - trail blazers": {
-   "primera": "2026-12-19T23:36:02+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-20T11:18:26+00:00"
   },
   "luis landriscina": {
    "primera": "2026-12-20T00:36:06+00:00",
@@ -331,9 +315,9 @@
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-21T01:03:38+00:00",
-   "busquedas": 200,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T04:26:19+00:00"
+   "ultima": "2026-12-22T11:29:12+00:00"
   },
   "pelicans - spurs": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -397,9 +381,9 @@
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
-   "busquedas": 500,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T11:29:12+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -495,25 +479,49 @@
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
+   "ultima": "2026-12-22T11:29:12+00:00"
   },
   "lakers - pacers": {
    "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T11:29:12+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 500,
+   "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
+   "ultima": "2026-12-22T11:29:12+00:00"
   },
   "chris hemsworth": {
    "primera": "2026-12-22T03:43:04+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T11:29:12+00:00"
+  },
+  "clima": {
+   "primera": "2026-12-22T11:29:12+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-22T11:29:12+00:00"
+  },
+  "clippers - nuggets": {
+   "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
+   "ultima": "2026-12-22T11:29:12+00:00"
+  },
+  "timberwolves - suns": {
+   "primera": "2026-12-22T11:29:12+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T11:29:12+00:00"
+  },
+  "heat - bulls": {
+   "primera": "2026-12-22T11:29:12+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T11:29:12+00:00"
   }
  }
 }
