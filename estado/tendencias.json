@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-21T23:41:52+00:00",
+ "actualizado": "2026-12-22T00:13:57+00:00",
  "actuales": [
   {
    "tema": "athletic - real betis",
    "busquedas": 1000,
    "desde": "2026-12-21T20:17:50+00:00",
    "noticias": [
-    "El Athletic remonta agarrado a la épica ante un Betis sin ideas",
-    "Junior Firpo: «Es inexplicable lo que nos ha pasado en la segunda parte»",
-    "Video | Nelson Deossa sigue brillando en España: marcó golazo en la victoria del Betis ante Athletic de Bilbao"
+    "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
+    "Heroicidad de un Athletic con magia",
+    "Unai Simón: “En la segunda parte hemos tirado de garra y corazón; lo hemos peleado hasta el final”"
    ]
   },
   {
@@ -16,9 +16,9 @@
    "busquedas": 1000,
    "desde": "2026-12-21T20:17:50+00:00",
    "noticias": [
-    "Chelsea fans’ preferred lineup against Aston Villa: Let’s try it without a striker?",
-    "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
-    "Chelsea and Aston Villa meet at Stamford Bridge + Salah returns to Trabzonspor"
+    "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+    "Gomes sent off for second yellow against Chelsea",
+    "Xabi Alonso reaction — Did VAR get controversial decisions right in Chelsea vs Aston Villa?"
    ]
   },
   {
@@ -27,18 +27,8 @@
    "desde": "2026-12-21T16:11:55+00:00",
    "noticias": [
     "Deportaciones no bastan para frenar inmigración irregular haitiana en RD",
-    "Provincias fronterizas y Gran Santo Domingo con mayor número de detenidos por la DGM",
+    "Migración detiene a 4,561 extranjeros en situación irregular durante operativos de tres días",
     "Deportaciones en RD plantean desafíos legales y humanitarios"
-   ]
-  },
-  {
-   "tema": "daniel betancourth",
-   "busquedas": 1000,
-   "desde": "2026-12-20T19:11:46+00:00",
-   "noticias": [
-    "Muere a los 46 años el cantante ecuatoriano Daniel Betancourth",
-    "Pareja de Daniel Betancourth detalla cómo habrían sido los últimos momentos de vida del cantante",
-    "“Hoy duele y causa tristeza enterarnos de tu partida”: Adamari López lamenta muerte de artista con quien compartió “tantos momentos divertidos”"
    ]
   }
  ],
@@ -72,18 +62,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-20T17:31:24+00:00"
-  },
-  "barcelona - real sociedad": {
-   "primera": "2026-12-19T19:40:28+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-19T23:59:48+00:00"
-  },
-  "emilio bonifacio": {
-   "primera": "2026-12-19T20:07:22+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-19T23:59:48+00:00"
   },
   "roma - juventus": {
    "primera": "2026-12-19T20:40:49+00:00",
@@ -467,7 +445,7 @@
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "diario libre": {
    "primera": "2026-12-21T11:36:16+00:00",
@@ -491,13 +469,13 @@
    "primera": "2026-12-21T14:28:13+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "deportación": {
    "primera": "2026-12-21T16:11:55+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "yaxel lendeborg": {
    "primera": "2026-12-21T18:54:14+00:00",
@@ -509,25 +487,25 @@
    "primera": "2026-12-21T19:33:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "chelsea - aston villa": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "athletic - real betis": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
   },
   "ath. bilbao – betis": {
    "primera": "2026-12-21T21:05:11+00:00",
@@ -539,7 +517,19 @@
    "primera": "2026-12-21T22:28:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T23:41:52+00:00"
+   "ultima": "2026-12-22T00:13:57+00:00"
+  },
+  "nueva york": {
+   "primera": "2026-12-22T00:13:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T00:13:57+00:00"
+  },
+  "ministerio de salud": {
+   "primera": "2026-12-22T00:13:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T00:13:57+00:00"
   }
  }
 }
