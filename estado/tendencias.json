@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-22T22:01:32+00:00",
+ "actualizado": "2026-12-22T22:44:43+00:00",
  "actuales": [
+  {
+   "tema": "navidad",
+   "busquedas": 2000,
+   "desde": "2026-12-22T21:24:39+00:00",
+   "noticias": [
+    "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
+    "11076, ‘El Gordo’: primer premio del sorteo de la Lotería de Navidad 2026: ¿dónde ha tocado?",
+    "Comprobar Lotería de Navidad 2026: comprueba si tu número tiene premio"
+   ]
+  },
   {
    "tema": "sentencia",
    "busquedas": 1000,
@@ -16,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-15T17:11:28+00:00",
    "noticias": [
-    "Hoy es martes 22 de diciembre del 2026",
-    "Luis Abinader encabeza desfile por el 171 aniversario de la batalla de Santomé en San Juan",
-    "Efemérides Patrias conmemora el 171 aniversario de las Batallas Independentistas de Santomé y Cambronal"
+    "Abinader inaugura en Bánica la primera plaza comunitaria del país",
+    "Abinader inaugura plaza comunitaria en Bánica y encabeza desfile por aniversario de la batalla de Santomé",
+    "Abinader inaugura en Elías Piña la primera Plaza Comunitaria de inclusión social"
    ]
   }
  ],
@@ -27,7 +37,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "resultado lotería nacional de hoy": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -369,43 +379,55 @@
    "primera": "2026-12-22T17:13:40+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "acd media": {
    "primera": "2026-12-22T20:12:52+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "fraude": {
    "primera": "2026-12-22T20:53:45+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "inter - lazio": {
    "primera": "2026-12-22T20:53:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "navidad": {
    "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 200,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
   },
   "richard portnow": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
+   "ultima": "2026-12-22T22:44:43+00:00"
+  },
+  "la suerte 6": {
+   "primera": "2026-12-22T22:44:43+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T22:44:43+00:00"
+  },
+  "prisión preventiva": {
+   "primera": "2026-12-22T22:44:43+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T22:44:43+00:00"
   }
  }
 }
