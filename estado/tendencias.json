@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-22T00:45:03+00:00",
+ "actualizado": "2026-12-22T01:50:07+00:00",
  "actuales": [
+  {
+   "tema": "policía",
+   "busquedas": 1000,
+   "desde": "2026-12-21T22:28:01+00:00",
+   "noticias": [
+    "Director de la Policía explica por qué no negoció con atrincherados en la Ecológica",
+    "Director de PN y Yeni Berenice defienden actuación policial en tiroteo de la avenida Ecológica",
+    "Yeni Berenice: Si hay un caso que demuestra que hubo intercambio de disparos es el de la Ecológica"
+   ]
+  },
   {
    "tema": "athletic - real betis",
    "busquedas": 1000,
    "desde": "2026-12-21T20:17:50+00:00",
    "noticias": [
     "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
-    "Heroicidad de un Athletic con magia",
-    "Pellegrini: «Dejamos escapar tres puntos de forma inexplicable»"
+    "Athletic Club 2 - 1 Betis: resumen, resultado y goles",
+    "Junior: «La primera parte pintaba ilusionante y en la segunda no sé lo que ha pasado»"
    ]
   },
   {
@@ -17,18 +27,8 @@
    "desde": "2026-12-21T20:17:50+00:00",
    "noticias": [
     "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-    "Gomes sent off for second yellow against Chelsea",
-    "Xabi Alonso reaction — Did VAR get controversial decisions right in Chelsea vs Aston Villa?"
-   ]
-  },
-  {
-   "tema": "deportación",
-   "busquedas": 1000,
-   "desde": "2026-12-21T16:11:55+00:00",
-   "noticias": [
-    "Deportaciones no bastan para frenar inmigración irregular haitiana en RD",
-    "Migración detiene a 4,561 extranjeros en situación irregular durante operativos de tres días",
-    "Deportaciones en RD plantean desafíos legales y humanitarios"
+    "Alysson heads Aston Villa in front of Chelsea",
+    "Neville vents fury at Chelsea destroyer over crazy challenge"
    ]
   }
  ],
@@ -68,18 +68,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-20T02:17:55+00:00"
-  },
-  "saint-pierre milizac – paris-sg": {
-   "primera": "2026-12-19T21:37:52+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T01:31:30+00:00"
-  },
-  "trevor bauer": {
-   "primera": "2026-12-19T21:37:52+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-20T01:31:30+00:00"
   },
   "classement fc barcelone – real sociedad": {
    "primera": "2026-12-19T22:37:49+00:00",
@@ -425,9 +413,9 @@
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
-   "busquedas": 100,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-21T19:33:30+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -481,25 +469,25 @@
    "primera": "2026-12-21T19:33:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "chelsea - aston villa": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "athletic - real betis": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "ath. bilbao – betis": {
    "primera": "2026-12-21T21:05:11+00:00",
@@ -509,15 +497,15 @@
   },
   "policía": {
    "primera": "2026-12-21T22:28:01+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "nueva york": {
    "primera": "2026-12-22T00:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "ministerio de salud": {
    "primera": "2026-12-22T00:13:57+00:00",
@@ -527,15 +515,21 @@
   },
   "hornets - 76ers": {
    "primera": "2026-12-22T00:45:03+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
   },
   "cavaliers - knicks": {
    "primera": "2026-12-22T00:45:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T00:45:03+00:00"
+   "ultima": "2026-12-22T01:50:07+00:00"
+  },
+  "spurs - bucks": {
+   "primera": "2026-12-22T01:50:07+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T01:50:07+00:00"
   }
  }
 }
