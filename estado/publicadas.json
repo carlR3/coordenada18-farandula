@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-12T02:28:25+00:00",
-  "tema": "Fallece a los 83 años Jorge González Evans, legendario tecladista y miembro fundador de Los Ángeles Negros",
-  "titulo": "Fallece a los 83 años Jorge González Evans de Los Ángeles Negros",
-  "urls": [
-   "https://elnuevodiario.com.do/fallece-jorge-gonzalez-evans-miembro-fundador-de-los-angeles-negros-a-los-83-anos/",
-   "https://eldia.com.do/muere-jorge-gonzalez-evans-historico-tecladista-de-los-angeles-negros-a-los-83-anos/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/LOS-ANGELES-NEGROS-1200x675.webp",
-  "huella": "5a189c1d1d1e1a1c"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-13T02:25:14+00:00",
   "tema": "Dalvin La Melodía convierte el Festival Presidente en una declaración de amor al dedicarle «Mi reina» a su esposa en pleno escenario",
   "titulo": "Dalvin La Melodía paró el festival para coronar a su esposa",
@@ -301,5 +286,18 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/4SLX34EXMFDVTBBDOIB7QCMZJE.png?auth=7b328d2c4f94bce809ae909298e2170984e16dfd570dbfe5d2ab57134945405f&smart=true&width=1200&height=630&quality=85",
   "huella": "31746c6868e3a5a5"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "fb_reel": true,
+  "fecha": "2026-12-22T14:23:46+00:00",
+  "tema": "Anuel AA anuncia que será padre por quinta vez junto a Fabiana Buitrago y celebra su 'gender reveal'",
+  "titulo": "Anuel AA confirma que será padre por quinta vez junto a su pareja",
+  "urls": [
+   "https://cdn.com.do/entretenimiento/insolito/anuel-aa-sera-padre-por-quinta-vez-y-espera-un-nino/"
+  ],
+  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Pareja-elegante-en-almacen-industrial-1280x720.webp",
+  "huella": "b6525a4ddddd9dbd"
  }
 ]
