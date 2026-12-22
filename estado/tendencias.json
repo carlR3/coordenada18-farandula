@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T19:27:29+00:00",
+ "actualizado": "2026-12-22T20:12:52+00:00",
  "actuales": [
   {
    "tema": "clima",
@@ -57,7 +57,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "la real": {
    "primera": "2026-12-18T17:59:06+00:00",
@@ -76,12 +76,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-20T21:17:46+00:00"
-  },
-  "posiciones de celta de vigo contra atlético de madrid": {
-   "primera": "2026-12-20T18:22:15+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-20T19:45:11+00:00"
   },
   "resultado lotería nacional de hoy": {
    "primera": "2026-12-20T18:22:15+00:00",
@@ -201,7 +195,7 @@
    "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "pelicans - spurs": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -387,7 +381,7 @@
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "clippers - nuggets": {
    "primera": "2026-12-22T11:29:12+00:00",
@@ -411,37 +405,43 @@
    "primera": "2026-12-22T12:10:06+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "lucy guo": {
    "primera": "2026-12-22T13:56:31+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "ley mirabal republica dominicana": {
    "primera": "2026-12-22T14:39:54+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "sorteo extraordinario de navidad": {
    "primera": "2026-12-22T15:28:07+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "manuel rocha": {
    "primera": "2026-12-22T16:17:58+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
   },
   "sentencia": {
    "primera": "2026-12-22T17:13:40+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T19:27:29+00:00"
+   "ultima": "2026-12-22T20:12:52+00:00"
+  },
+  "acd media": {
+   "primera": "2026-12-22T20:12:52+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-22T20:12:52+00:00"
   }
  }
 }
