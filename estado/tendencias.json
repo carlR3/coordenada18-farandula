@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-22T11:29:12+00:00",
+ "actualizado": "2026-12-22T12:10:06+00:00",
  "actuales": [
   {
    "tema": "clima",
-   "busquedas": 10000,
+   "busquedas": 20000,
    "desde": "2026-12-22T11:29:12+00:00",
    "noticias": [
     "¡Saquen los paraguas! Prevén lluvias en Puerto Plata y otras seis provincias de la zona norte",
     "Solsticio de invierno: el día más corto y la noche más larga del año",
-    "Indomet prevé chubascos aislados y oleaje anormal en varias provincias"
+    "Ambiente soleado predominará este martes, con chubascos aislados en varias provincias"
+   ]
+  },
+  {
+   "tema": "lakers - pacers",
+   "busquedas": 1000,
+   "desde": "2026-12-22T03:43:04+00:00",
+   "noticias": [
+    "Luka Doncic News: Nets 39 points with five treys",
+    "Los Angeles Lakers vs. Indiana Pacers - 3rd Quarter Highlights",
+    "Lakers player grades: L.A. wins another nail-biter"
    ]
   }
  ],
@@ -317,7 +327,7 @@
    "primera": "2026-12-21T01:03:38+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "pelicans - spurs": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -383,7 +393,7 @@
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "météo": {
    "primera": "2026-12-21T12:25:03+00:00",
@@ -479,19 +489,19 @@
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "lakers - pacers": {
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "chris hemsworth": {
    "primera": "2026-12-22T03:43:04+00:00",
@@ -501,27 +511,33 @@
   },
   "clima": {
    "primera": "2026-12-22T11:29:12+00:00",
-   "busquedas": 10000,
+   "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "clippers - nuggets": {
    "primera": "2026-12-22T11:29:12+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "timberwolves - suns": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "heat - bulls": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T11:29:12+00:00"
+   "ultima": "2026-12-22T12:10:06+00:00"
+  },
+  "tiempo": {
+   "primera": "2026-12-22T12:10:06+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-22T12:10:06+00:00"
   }
  }
 }
