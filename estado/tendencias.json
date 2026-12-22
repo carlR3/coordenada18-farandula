@@ -1,9 +1,19 @@
 {
- "actualizado": "2026-12-22T23:17:00+00:00",
+ "actualizado": "2026-12-22T23:57:28+00:00",
  "actuales": [
   {
+   "tema": "vladimir guerrero",
+   "busquedas": 1000,
+   "desde": "2026-12-22T23:57:28+00:00",
+   "noticias": [
+    "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+    "Vladimir Guerrero Jr. pone a vibrar el Quisqueya en su debut ante Estrellas en triunfo azul 8-2",
+    "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas"
+   ]
+  },
+  {
    "tema": "navidad",
-   "busquedas": 2000,
+   "busquedas": 1000,
    "desde": "2026-12-22T21:24:39+00:00",
    "noticias": [
     "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
@@ -27,8 +37,8 @@
    "desde": "2026-12-22T20:53:45+00:00",
    "noticias": [
     "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
-    "Gattuso: «Una gioia immensa, la dedico a mia sorella che non c'è più. Ma se i ragazzi mollano, li ammazzo»",
-    "Zaccagni fa festa con i tifosi, Gattuso bacia tutti, Lotito show in campo: la gioia della Lazio è senza freni"
+    "Chivu: \"Voltiamo pagina e alziamo il livello\"",
+    "Gattuso: «Una gioia immensa, la dedico a mia sorella che non c'è più. Ma se i ragazzi mollano, li ammazzo»"
    ]
   },
   {
@@ -39,16 +49,6 @@
     "La revisión de la sentencia emitidas un juez de amparo",
     "¿Pueden las sentencias judiciales ser objeto de un recurso de amparo? El Tribunal Constitucional dicta su primer fallo sobre amparos judiciales",
     "TC confirma sentencia que ordena a PGR pagar RD$10.9 millones a Affe Gutiérrez por daños"
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-15T17:11:28+00:00",
-   "noticias": [
-    "Abinader inaugura en Bánica la primera plaza comunitaria del país",
-    "Abinader inaugura plaza comunitaria en Bánica y encabeza desfile por aniversario de la batalla de Santomé",
-    "Abinader inaugura Plaza Comunitaria en Bánica con servicios de 13 instituciones"
    ]
   }
  ],
@@ -70,12 +70,6 @@
    "busquedas": 10000,
    "avisada": true,
    "ultima": "2026-12-21T00:05:04+00:00"
-  },
-  "alavés - elche c. f.": {
-   "primera": "2026-12-20T19:45:11+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "escogido": {
    "primera": "2026-12-20T21:17:46+00:00",
@@ -112,12 +106,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-21T00:05:04+00:00"
-  },
-  "al nassr": {
-   "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-20T23:27:49+00:00"
   },
   "danilo medina": {
    "primera": "2026-12-20T23:27:49+00:00",
@@ -393,55 +381,67 @@
    "primera": "2026-12-22T17:13:40+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "acd media": {
    "primera": "2026-12-22T20:12:52+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "fraude": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "inter - lazio": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "navidad": {
    "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 2000,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "richard portnow": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "la suerte 6": {
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-22T23:57:28+00:00"
   },
   "prisión preventiva": {
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-22T23:17:00+00:00"
+  },
+  "vladimir guerrero": {
+   "primera": "2026-12-22T23:57:28+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-22T23:57:28+00:00"
+  },
+  "arresto domiciliario": {
+   "primera": "2026-12-22T23:57:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T23:57:28+00:00"
   }
  }
 }
