@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T00:13:57+00:00",
+ "actualizado": "2026-12-22T00:45:03+00:00",
  "actuales": [
   {
    "tema": "athletic - real betis",
@@ -8,7 +8,7 @@
    "noticias": [
     "¡EN VIVO! Betis debe vencer a Athletic para seguir en puestos de Champions",
     "Heroicidad de un Athletic con magia",
-    "Unai Simón: “En la segunda parte hemos tirado de garra y corazón; lo hemos peleado hasta el final”"
+    "Pellegrini: «Dejamos escapar tres puntos de forma inexplicable»"
    ]
   },
   {
@@ -62,12 +62,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-20T17:31:24+00:00"
-  },
-  "roma - juventus": {
-   "primera": "2026-12-19T20:40:49+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-20T00:36:06+00:00"
   },
   "barca": {
    "primera": "2026-12-19T21:37:52+00:00",
@@ -475,7 +469,7 @@
    "primera": "2026-12-21T16:11:55+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "yaxel lendeborg": {
    "primera": "2026-12-21T18:54:14+00:00",
@@ -487,25 +481,25 @@
    "primera": "2026-12-21T19:33:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "francisco cervelli": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "chelsea - aston villa": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "athletic - real betis": {
    "primera": "2026-12-21T20:17:50+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "ath. bilbao – betis": {
    "primera": "2026-12-21T21:05:11+00:00",
@@ -517,19 +511,31 @@
    "primera": "2026-12-21T22:28:01+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "nueva york": {
    "primera": "2026-12-22T00:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
   },
   "ministerio de salud": {
    "primera": "2026-12-22T00:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T00:13:57+00:00"
+   "ultima": "2026-12-22T00:45:03+00:00"
+  },
+  "hornets - 76ers": {
+   "primera": "2026-12-22T00:45:03+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T00:45:03+00:00"
+  },
+  "cavaliers - knicks": {
+   "primera": "2026-12-22T00:45:03+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-22T00:45:03+00:00"
   }
  }
 }
