@@ -4,20 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-11T19:53:04+00:00",
-  "tema": "Justin Timberlake revela detalles inéditos sobre su polémica ruptura con Britney Spears",
-  "titulo": "Justin Timberlake reveló cómo descubrió la supuesta infidelidad de Britney Spears",
-  "urls": [
-   "https://cdn.com.do/entretenimiento/justin-timberlake-habla-de-su-ruptura-con-britney-spears/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Justin-Timberlake-revela-detalles-de-su-ruptura-con-Britney-Spears-1280x720.webp",
-  "huella": "929b133731336361"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-12T02:28:25+00:00",
   "tema": "Fallece a los 83 años Jorge González Evans, legendario tecladista y miembro fundador de Los Ángeles Negros",
   "titulo": "Fallece a los 83 años Jorge González Evans de Los Ángeles Negros",
@@ -298,5 +284,22 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/09/Shakira-y-Amazon-Music-se-uniran-para-residencia-en-Miami-1200x675.webp",
   "huella": "8c4d2d2d4c0eab69"
+ },
+ {
+  "ig_carrusel": true,
+  "fb_album": true,
+  "ig_reel": true,
+  "fb_reel": true,
+  "fecha": "2026-12-22T01:46:25+00:00",
+  "tema": "Tini Stoessel y Rodrigo De Paul celebran su mega boda con castillo, famosos y gran despliegue",
+  "titulo": "Salen a la luz detalles de la boda secreta de Tini Stoessel y Rodrigo De Paul",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/22/la-fiesta-de-cuento-de-tini-stoessel-y-rodrigo-de-paul-las-imagenes-aereas-de-un-casamiento-con-castillo-propio/",
+   "https://www.infobae.com/teleshow/2026/12/22/los-artistas-que-se-subieron-al-escenario-en-la-boda-de-tini-stoessel-y-rodrigo-de-paul-de-la-t-y-la-m-a-maria-becerra-y-nicki-nicole/",
+   "https://www.infobae.com/teleshow/2026/12/21/todos-los-secretos-de-la-mega-boda-de-tini-stoessel-y-rodrigo-de-paul-su-emotiva-entrada-sola-la-torre-de-rapunzel-y-el-vals-moderno/",
+   "https://www.infobae.com/teleshow/2026/12/21/vivan-los-novios-las-primeras-imagenes-de-tini-stoessel-y-rodrigo-de-paul-tras-la-boda/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/4SLX34EXMFDVTBBDOIB7QCMZJE.png?auth=7b328d2c4f94bce809ae909298e2170984e16dfd570dbfe5d2ab57134945405f&smart=true&width=1200&height=630&quality=85",
+  "huella": "31746c6868e3a5a5"
  }
 ]
