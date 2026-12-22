@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-22T03:43:04+00:00",
+ "actualizado": "2026-12-22T04:33:36+00:00",
  "actuales": [
   {
    "tema": "policía",
    "busquedas": 2000,
    "desde": "2026-12-21T22:28:01+00:00",
    "noticias": [
-    "Director de la Policía explica por qué no negoció con atrincherados en la Ecológica",
-    "Director de PN y Yeni Berenice defienden actuación policial en tiroteo de la avenida Ecológica",
-    "Yeni Berenice: Si hay un caso que demuestra que hubo intercambio de disparos es el de la Ecológica"
+    "Abinader se disculpa con periodistas de RNN y califica agresión de inaceptable",
+    "Suspenden por 30 días a capitán involucrado en detención de equipo de prensa de RNN",
+    "Persio Maldonado cuestiona agresión a periodistas y decisiones judiciales sobre libertad de prensa"
+   ]
+  },
+  {
+   "tema": "hornets - 76ers",
+   "busquedas": 1000,
+   "desde": "2026-12-22T00:45:03+00:00",
+   "noticias": [
+    "Hornets hold off 76ers behind Coby White's late surge",
+    "Grayson Allen has 22 points, five threes in win",
+    "Observations after Sixers get crushed on glass, lose to Hornets"
    ]
   }
  ],
@@ -96,12 +106,6 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-20T14:20:25+00:00"
-  },
-  "tabla de posiciones": {
-   "primera": "2026-12-20T03:51:46+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-20T03:51:46+00:00"
   },
   "lidom posiciones": {
    "primera": "2026-12-20T11:18:26+00:00",
@@ -371,7 +375,7 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -455,13 +459,13 @@
    "primera": "2026-12-21T22:28:01+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "nueva york": {
    "primera": "2026-12-22T00:13:57+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "ministerio de salud": {
    "primera": "2026-12-22T00:13:57+00:00",
@@ -473,43 +477,43 @@
    "primera": "2026-12-22T00:45:03+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "cavaliers - knicks": {
    "primera": "2026-12-22T00:45:03+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "spurs - bucks": {
    "primera": "2026-12-22T01:50:07+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "ley mirabal": {
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "lakers - pacers": {
    "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "aguilas cibaeñas": {
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "chris hemsworth": {
    "primera": "2026-12-22T03:43:04+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-22T03:43:04+00:00"
+   "ultima": "2026-12-22T04:33:36+00:00"
   }
  }
 }
