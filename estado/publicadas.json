@@ -4,23 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-13T02:25:14+00:00",
-  "tema": "Dalvin La Melodía convierte el Festival Presidente en una declaración de amor al dedicarle «Mi reina» a su esposa en pleno escenario",
-  "titulo": "Dalvin La Melodía paró el festival para coronar a su esposa",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/12/dalvin-la-melodia-dedica-mi-reina-a-su-esposa-en-el-festival/3747877",
-   "https://elnuevodiario.com.do/asi-vistio-la-esposa-de-dalvin-la-melodia-para-el-festival-presidente/",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/dalvin-melodia-convierte-festival-presidente-declaracion-amor-esposa_588678.html",
-   "https://noticiassin.com/vida-y-estilo/musica/2026/12/13/dalvin-la-melodia-reune-miles-pese-a-la-lluvia-en-el-festival-presidente-2188015/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/13/dalvin-la-melodia-dedica-mi-reina-a-su-esposa-en-el-festival-cae31383-focus-0-0-1200-675.jpg",
-  "huella": "59194d4f4f4b4bc8"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-13T14:41:18+00:00",
   "tema": "Katy Perry deslumbra en su esperado debut en República Dominicana y ondea la bandera nacional en el Festival Presidente",
   "titulo": "¡Ay, mi madre! Katy Perry llevó la bandera dominicana hasta la Luna",
@@ -315,5 +298,36 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2026/12/10/aplazan-juicio-caso-jet-set-por-incidentes-y-ausencia-de-querellantes-4b143840-focus-0-0-1200-675.jpg",
   "huella": "1f37371f2d293921"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-23T02:42:13+00:00",
+  "tema": "Rauw Alejandro confirma públicamente su paternidad y comparte emotivo mensaje navideño junto a su hijo",
+  "titulo": "RAUW ALEJANDRO CONFIRMA PATERNIDAD Y PRESENTA A SU BEBÉ EN REDES SOCIALES",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/22/rauw-alejandro-confirma-paternidad-y-celebra-navidad/3756605",
+   "https://eldia.com.do/se-acabo-el-misterio-rauw-alejandro-confirma-que-es-papa/",
+   "https://n.com.do/2026/12/22/rauw-alejandro-dedica-mensaje-navideno-a-su-hijo-comparte-sus-primeras-fotografias-familiares/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-23T02:45:28+00:00",
+  "tema": "Muere a los 96 años Clint Eastwood, ícono legendario del cine de Hollywood",
+  "titulo": "Clint Eastwood fallece a los 96 años y deja un gran legado en Hollywood",
+  "urls": [
+   "https://www.tmz.com/2026/12/22/clint-eastwood-dead/",
+   "https://elnuevodiario.com.do/muere-a-los-96-anos-clint-eastwood-icono-del-cine-estadounidense/",
+   "https://n.com.do/2026/12/22/muere-clint-eastwood-a-los-96-anos-leyenda-del-cine-y-de-hollywood/",
+   "https://noticiassin.com/vida-y-estilo/cine/2026/12/23/muere-clint-eastwood-a-los-96-anos-leyenda-de-hollywood-2194524/"
+  ],
+  "foto": "https://imagez.tmz.com/image/f6/16by9/2026/10/09/f63eb6b926a04e3d83688eb837ea58c4_xl.jpg",
+  "huella": "4f4e4d0d0e0e4c4c"
  }
 ]
