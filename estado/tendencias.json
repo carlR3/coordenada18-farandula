@@ -1,24 +1,34 @@
 {
- "actualizado": "2026-12-23T17:17:31+00:00",
+ "actualizado": "2026-12-23T18:04:28+00:00",
  "actuales": [
   {
-   "tema": "christmas 2026",
+   "tema": "lotería real",
    "busquedas": 2000,
-   "desde": "2026-12-23T11:29:56+00:00",
+   "desde": "2026-12-23T18:04:28+00:00",
    "noticias": [
-    "Tornado hits Jasper County: 1 dead, hundreds of homes damaged",
-    "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel",
-    "Tornado rips through East Texas community as deadly Christmas week storm targets 35+ states with snow, rain"
+    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
+    "Resultados de las principales loterías de este martes 22 de diciembre del 2026",
+    "Resultados de las loterías del 22 de diciembre de 2026"
    ]
   },
   {
-   "tema": "warriors - mavericks",
+   "tema": "al-ahli saudi - al-nassr",
    "busquedas": 2000,
-   "desde": "2026-12-23T03:32:33+00:00",
+   "desde": "2026-12-23T16:28:23+00:00",
    "noticias": [
-    "Steve Kerr analyzes why Warriors are struggling to rebound after loss to Mavs",
-    "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
-    "Steve Kerr’s pregame madness screamed for Warriors to make a trade"
+    "Al Ahli vs Al Nassr – All-time head-to-head record ahead of Saudi Super Cup 2026 final",
+    "Live CR-7: Saudi Super Cup Live : Al Nassr vs Al Ahli Live updates",
+    "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?"
+   ]
+  },
+  {
+   "tema": "liliana rodríguez",
+   "busquedas": 2000,
+   "desde": "2026-12-23T15:40:20+00:00",
+   "noticias": [
+    "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte",
+    "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO",
+    "Liliana Rodríguez y las Morillo despiden a su amiga Janett"
    ]
   },
   {
@@ -26,19 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
-    "Cómo gestionar un premio de Lotería: consejos para no desperdiciar ni un céntimo de El Gordo y hacerlo crecer",
-    "Laureano Gris: “Una vivienda no debería convertirse en el destino de todo el premio de la Lotería de Navidad”",
-    "José María O’Kean, economista, desvela lo primero que haría si le tocara el Gordo de la Lotería de Navidad"
-   ]
-  },
-  {
-   "tema": "liliana rodríguez",
-   "busquedas": 1000,
-   "desde": "2026-12-23T15:40:20+00:00",
-   "noticias": [
-    "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte",
-    "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO",
-    "Liliana Rodríguez y las Morillo despiden a su amiga Janett"
+    "Una administración de lotería investigada en el ‘caso mascarillas’ de Almería reparte 1,2 millones del segundo premio del Gordo",
+    "El Gordo de Navidad da la espalda a Baleares: las islas se quedan con las migajas del sorteo",
+    "Celebraciones y alegría en Berriz: un quinto premio, el 9445, reparte 3,6 millones de euros"
    ]
   }
  ],
@@ -425,31 +425,61 @@
    "primera": "2026-12-23T14:58:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:04:28+00:00"
   },
   "2026": {
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:04:28+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:04:28+00:00"
   },
   "al-ahli saudi - al-nassr": {
    "primera": "2026-12-23T16:28:23+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:04:28+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:04:28+00:00"
+  },
+  "wily peralta": {
+   "primera": "2026-12-23T18:04:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T18:04:28+00:00"
+  },
+  "real": {
+   "primera": "2026-12-23T18:04:28+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-23T18:04:28+00:00"
+  },
+  "lotería real": {
+   "primera": "2026-12-23T18:04:28+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-23T18:04:28+00:00"
+  },
+  "la real": {
+   "primera": "2026-12-23T18:04:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T18:04:28+00:00"
+  },
+  "estafa": {
+   "primera": "2026-12-23T18:04:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T18:04:28+00:00"
   }
  }
 }
