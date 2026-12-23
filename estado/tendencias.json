@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-23T16:28:23+00:00",
+ "actualizado": "2026-12-23T17:17:31+00:00",
  "actuales": [
   {
    "tema": "christmas 2026",
    "busquedas": 2000,
    "desde": "2026-12-23T11:29:56+00:00",
    "noticias": [
-    "Tornado rips through East Texas community as deadly Christmas week storm targets 35+ states with snow, rain",
-    "Blizzard conditions snarl Midwest holiday travel while a Texas tornado leaves 1 person dead",
-    "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel"
+    "Tornado hits Jasper County: 1 dead, hundreds of homes damaged",
+    "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel",
+    "Tornado rips through East Texas community as deadly Christmas week storm targets 35+ states with snow, rain"
    ]
   },
   {
@@ -16,9 +16,19 @@
    "busquedas": 2000,
    "desde": "2026-12-23T03:32:33+00:00",
    "noticias": [
-    "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
+    "Steve Kerr analyzes why Warriors are struggling to rebound after loss to Mavs",
     "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
-    "Warriors vs. Mavericks highlights: Watch top plays in Golden State's loss"
+    "Steve Kerr’s pregame madness screamed for Warriors to make a trade"
+   ]
+  },
+  {
+   "tema": "lotería la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-23T17:17:31+00:00",
+   "noticias": [
+    "Cómo gestionar un premio de Lotería: consejos para no desperdiciar ni un céntimo de El Gordo y hacerlo crecer",
+    "Laureano Gris: “Una vivienda no debería convertirse en el destino de todo el premio de la Lotería de Navidad”",
+    "José María O’Kean, economista, desvela lo primero que haría si le tocara el Gordo de la Lotería de Navidad"
    ]
   },
   {
@@ -26,7 +36,7 @@
    "busquedas": 1000,
    "desde": "2026-12-23T15:40:20+00:00",
    "noticias": [
-    "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada pérdida: “Aún no podemos creerlo, nos dejas el corazón roto”",
+    "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte",
     "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO",
     "Liliana Rodríguez y las Morillo despiden a su amiga Janett"
    ]
@@ -67,7 +77,7 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -373,7 +383,7 @@
    "primera": "2026-12-23T03:32:33+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "josé luis rodríguez": {
    "primera": "2026-12-23T03:32:33+00:00",
@@ -385,7 +395,7 @@
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "leody taveras": {
    "primera": "2026-12-23T11:29:56+00:00",
@@ -401,39 +411,45 @@
   },
   "jeremy peña": {
    "primera": "2026-12-23T14:04:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "salario": {
    "primera": "2026-12-23T14:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "peaje": {
    "primera": "2026-12-23T14:58:25+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "2026": {
    "primera": "2026-12-23T15:40:20+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "al-ahli saudi - al-nassr": {
    "primera": "2026-12-23T16:28:23+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-23T17:17:31+00:00"
+  },
+  "lotería la primera": {
+   "primera": "2026-12-23T17:17:31+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-23T17:17:31+00:00"
   }
  }
 }
