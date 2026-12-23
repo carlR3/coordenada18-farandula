@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:04:46+00:00",
+ "actualizado": "2026-12-23T21:44:30+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -8,7 +8,7 @@
    "noticias": [
     "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
     "Resultados de las principales loterías del miércoles 23 de diciembre del 2026",
-    "Resultados de la Lotería Nacional en vivo hoy, miércoles 23 de diciembre 2026: qué números cayeron en Melate y otros sorteos electrónicos"
+    "Resultados de las loterías del 22 de diciembre de 2026"
    ]
   },
   {
@@ -126,12 +126,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-22T02:45:36+00:00"
-  },
-  "ath. bilbao – betis": {
-   "primera": "2026-12-21T21:05:11+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-21T21:05:11+00:00"
   },
   "policía": {
    "primera": "2026-12-21T22:28:01+00:00",
@@ -413,7 +407,7 @@
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
@@ -425,49 +419,55 @@
    "primera": "2026-12-23T16:28:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
   },
   "al nassr": {
    "primera": "2026-12-23T19:38:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
+   "ultima": "2026-12-23T21:44:30+00:00"
+  },
+  "presupuesto": {
+   "primera": "2026-12-23T21:44:30+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T21:44:30+00:00"
   }
  }
 }
