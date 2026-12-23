@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:57:28+00:00",
+ "actualizado": "2026-12-23T00:45:27+00:00",
  "actuales": [
   {
    "tema": "vladimir guerrero",
@@ -40,16 +40,6 @@
     "Chivu: \"Voltiamo pagina e alziamo il livello\"",
     "Gattuso: «Una gioia immensa, la dedico a mia sorella che non c'è più. Ma se i ragazzi mollano, li ammazzo»"
    ]
-  },
-  {
-   "tema": "sentencia",
-   "busquedas": 1000,
-   "desde": "2026-12-22T17:13:40+00:00",
-   "noticias": [
-    "La revisión de la sentencia emitidas un juez de amparo",
-    "¿Pueden las sentencias judiciales ser objeto de un recurso de amparo? El Tribunal Constitucional dicta su primer fallo sobre amparos judiciales",
-    "TC confirma sentencia que ordena a PGR pagar RD$10.9 millones a Affe Gutiérrez por daños"
-   ]
   }
  ],
  "vistas": {
@@ -64,18 +54,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-21T23:41:52+00:00"
-  },
-  "deportivo - real madrid": {
-   "primera": "2026-12-20T19:45:11+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-21T00:05:04+00:00"
-  },
-  "escogido": {
-   "primera": "2026-12-20T21:17:46+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
   },
   "posiciones de deportivo la coruña contra real madrid": {
    "primera": "2026-12-20T22:51:20+00:00",
@@ -100,12 +78,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-21T01:03:38+00:00"
-  },
-  "nets - wizards": {
-   "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T00:05:04+00:00"
   },
   "danilo medina": {
    "primera": "2026-12-20T23:27:49+00:00",
@@ -393,25 +365,25 @@
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "inter - lazio": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "gigantes del cibao": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "navidad": {
    "primera": "2026-12-22T21:24:39+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "richard portnow": {
    "primera": "2026-12-22T21:24:39+00:00",
@@ -423,7 +395,7 @@
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "prisión preventiva": {
    "primera": "2026-12-22T22:44:43+00:00",
@@ -435,13 +407,31 @@
    "primera": "2026-12-22T23:57:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
   },
   "arresto domiciliario": {
    "primera": "2026-12-22T23:57:28+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-23T00:45:27+00:00"
+  },
+  "wizards - raptors": {
+   "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T23:57:28+00:00"
+   "ultima": "2026-12-23T00:45:27+00:00"
+  },
+  "rauw alejandro": {
+   "primera": "2026-12-23T00:45:27+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T00:45:27+00:00"
+  },
+  "vehículo": {
+   "primera": "2026-12-23T00:45:27+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T00:45:27+00:00"
   }
  }
 }
