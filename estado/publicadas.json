@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-13T19:40:00+00:00",
-  "tema": "Don Omar encendió el cierre del Festival Presidente rindiendo tributo a Daddy Yankee y sorprendiendo al público al subir a Tempo a la tarima",
-  "titulo": "Don Omar estremeció el Festival Presidente con emotivo homenaje a Daddy Yankee",
-  "urls": [
-   "https://eldia.com.do/don-omar-muestra-su-respeto-a-daddy-yankee-y-sorprende-al-subir-a-tempo-al-escenario-del-festival-presidente/",
-   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/13/don-omar-revive-sus-exitos-en-el-festival-presidente-2026-2188177/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Don-Omar-y-Tempo-1200x675.webp",
-  "huella": "3b3263d39b9bd3cb"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-14T02:35:18+00:00",
   "tema": "Lápiz Conciente aclara su mensaje en el Festival Presidente y expresa rechazo al maltrato policial y al 'poner en 29'",
   "titulo": "¡Ay mi madre! El Lápiz Conciente aclara su mensaje del Festival Presidente",
@@ -403,5 +388,18 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-23T20:26:15+00:00",
+  "tema": "Manny Manuel es enviado a juicio por conducir presuntamente en estado de ebriedad",
+  "titulo": "Manny Manuel va a juicio por presuntamente conducir ebrio en Puerto Rico",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/23/manny-manuel-a-juicio-por-conducir-bajo-los-efectos-del-alcohol/3757260"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2025/03/08/e54953be-224c-4367-842e-d38d0c4fd6d6-ba101255-focus-0.22-0.16-896-504.jpg",
+  "huella": "1626271797958387"
  }
 ]
