@@ -336,5 +336,31 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-23T16:42:28+00:00",
+  "tema": "Podcasts y nuevos programas de radio dominicanos revolucionaron el entretenimiento digital durante 2026",
+  "titulo": "La radio dominicana renueva su oferta con nuevos programas durante el 2026",
+  "urls": [
+   "https://n.com.do/2026/12/23/los-programas-que-ampliaron-la-oferta-de-la-radio-dominicana-durante-2026/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-23T16:42:58+00:00",
+  "tema": "50 Cent recibe perdón oficial de la gobernadora de Nueva York por condenas de drogas de hace 30 años",
+  "titulo": "50 Cent recibe indulto de la gobernadora por delitos de drogas",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/23/rapero-50-cent-recibe-perdon-por-dos-delitos-de-drogas-de-1994/3757132"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/23/rapero-50-cent-recibe-perdon-por-dos-delitos-de-drogas-de-1994-391eae3f-focus-min0.03-0.31-896-504.jpg",
+  "huella": "727a727373723030"
  }
 ]
