@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:44:30+00:00",
+ "actualizado": "2026-12-23T22:21:47+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -26,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
-    "El Pez Dorado, la administración de Adra que vendió el segundo premio de la Lotería, bajo lupa por el caso Mascarillas",
-    "La suerte de la Lotería de Navidad llega a Teror con un quinto premio",
-    "Una empresa de material eléctrico de Petrer y las amas de casa de L'Olleria reparten dos millones en quintos premios: \"Y Hacienda no se lleva nada. Todo al bolsillo\""
+    "Cómo gestionar un premio de Lotería: consejos para no desperdiciar ni un céntimo de El Gordo y hacerlo crecer",
+    "Laureano Gris: “Una vivienda no debería convertirse en el destino de todo el premio de la Lotería de Navidad”",
+    "José María O’Kean, economista, desvela lo primero que haría si le tocara el Gordo de la Lotería de Navidad"
    ]
   },
   {
@@ -36,9 +36,9 @@
    "busquedas": 1000,
    "desde": "2026-12-23T15:40:20+00:00",
    "noticias": [
-    "Who was the best CEO of 2026?",
-    "The 26 Coolest Scientific Achievements of 2026",
-    "The Ten Most Significant Science Stories of 2026"
+    "NFL QB rankings, Week 16: Tommy DeVito, Fernando Mendoza rocket past Dak Prescott",
+    "Week 16 QB Power Rankings: Bryce Young climbs into top five, Patrick Mahomes continues slump",
+    "QB Stock Market Week 16: Bryce Young Is A Star. Why Isn't Joe Burrow Shining?"
    ]
   }
  ],
@@ -72,12 +72,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-22T00:13:57+00:00"
-  },
-  "diario libre": {
-   "primera": "2026-12-21T11:36:16+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T21:46:22+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
@@ -407,7 +401,7 @@
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
@@ -419,55 +413,55 @@
    "primera": "2026-12-23T16:28:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "al nassr": {
    "primera": "2026-12-23T19:38:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   },
   "presupuesto": {
    "primera": "2026-12-23T21:44:30+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-23T21:44:30+00:00"
+   "ultima": "2026-12-23T22:21:47+00:00"
   }
  }
 }
