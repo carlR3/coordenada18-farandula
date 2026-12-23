@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-23T02:43:16+00:00",
+ "actualizado": "2026-12-23T03:32:33+00:00",
  "actuales": [
+  {
+   "tema": "clint eastwood",
+   "busquedas": 2000,
+   "desde": "2026-12-23T02:43:16+00:00",
+   "noticias": [
+    "Clint Eastwood dead at 96: Live updates",
+    "Iconic Clint Eastwood characters that defined a legendary career",
+    "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96"
+   ]
+  },
   {
    "tema": "lotería nacional noche",
    "busquedas": 2000,
@@ -12,23 +22,13 @@
    ]
   },
   {
-   "tema": "clint eastwood",
-   "busquedas": 1000,
-   "desde": "2026-12-23T02:43:16+00:00",
-   "noticias": [
-    "Clint Eastwood, legendary actor and director, dead at 96",
-    "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
-    "20 Memorable Clint Eastwood Movies to Stream"
-   ]
-  },
-  {
-   "tema": "arresto domiciliario",
+   "tema": "vladimir guerrero",
    "busquedas": 1000,
    "desde": "2026-12-22T23:57:28+00:00",
    "noticias": [
-    "Imputados en Senasa 2.0 salen de prisión y arresto domiciliario: reciben nuevas medidas",
-    "Juez elimina arresto domiciliario y varía prisión preventiva a imputados del caso SeNaSa 2.0-A",
-    "Revocan la prisión y el arresto domiciliario a 13 médicos imputados en Senasa 2.0"
+    "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
+    "Vladimir Guerrero Jr. pone a vibrar el Quisqueya en su debut ante Estrellas en triunfo azul 8-2",
+    "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas"
    ]
   }
  ],
@@ -44,18 +44,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-21T23:41:52+00:00"
-  },
-  "empresario": {
-   "primera": "2026-12-21T00:05:04+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-21T03:18:44+00:00"
-  },
-  "cavaliers - jazz": {
-   "primera": "2026-12-21T00:05:04+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T03:18:44+00:00"
   },
   "bucks - warriors": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -361,7 +349,7 @@
    "primera": "2026-12-22T23:57:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T01:54:33+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "arresto domiciliario": {
    "primera": "2026-12-22T23:57:28+00:00",
@@ -373,13 +361,13 @@
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "rauw alejandro": {
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "vehículo": {
    "primera": "2026-12-23T00:45:27+00:00",
@@ -389,33 +377,45 @@
   },
   "thunder - pistons": {
    "primera": "2026-12-23T01:54:33+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "lotería nacional noche": {
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "ministerio público": {
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "lotería loteka": {
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
   },
   "clint eastwood": {
    "primera": "2026-12-23T02:43:16+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-23T03:32:33+00:00"
+  },
+  "warriors - mavericks": {
+   "primera": "2026-12-23T03:32:33+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T03:32:33+00:00"
+  },
+  "josé luis rodríguez": {
+   "primera": "2026-12-23T03:32:33+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T03:32:33+00:00"
   }
  }
 }
