@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-23T12:10:11+00:00",
+ "actualizado": "2026-12-23T13:01:51+00:00",
  "actuales": [
   {
    "tema": "clint eastwood",
    "busquedas": 5000,
    "desde": "2026-12-23T02:43:16+00:00",
    "noticias": [
-    "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
-    "Hollywood remembers Clint Eastwood's legendary career after death at 96",
+    "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+    "A list of notable films directed by and starring Clint Eastwood",
     "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
    ]
   },
@@ -18,7 +18,7 @@
    "noticias": [
     "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
     "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
-    "Steve Kerr’s pregame madness screamed for Warriors to make a trade"
+    "Cooper Flagg (29 PTS, 8 REB, & 7 AST) at Golden State Warriors | December 22, 2026"
    ]
   }
  ],
@@ -69,7 +69,7 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -94,12 +94,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-22T12:10:06+00:00"
-  },
-  "météo": {
-   "primera": "2026-12-21T12:25:03+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T12:25:03+00:00"
   },
   "lance henriksen": {
    "primera": "2026-12-21T14:28:13+00:00",
@@ -333,7 +327,7 @@
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "rauw alejandro": {
    "primera": "2026-12-23T00:45:27+00:00",
@@ -351,7 +345,7 @@
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "lotería nacional noche": {
    "primera": "2026-12-23T01:54:33+00:00",
@@ -363,7 +357,7 @@
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "lotería loteka": {
    "primera": "2026-12-23T01:54:33+00:00",
@@ -375,37 +369,37 @@
    "primera": "2026-12-23T02:43:16+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "warriors - mavericks": {
    "primera": "2026-12-23T03:32:33+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "josé luis rodríguez": {
    "primera": "2026-12-23T03:32:33+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "christmas 2026": {
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "leody taveras": {
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   },
   "numeros de hoy": {
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
+   "ultima": "2026-12-23T13:01:51+00:00"
   }
  }
 }
