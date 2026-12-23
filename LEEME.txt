@@ -1,31 +1,49 @@
-COORDENADA 18 FARÁNDULA — bot de carruseles
+COORDENADA 18 FARÁNDULA — bot de noticias de farándula en imagen y reels
+
+Igual que Coordenada 18, pero de farándula y con los colores de Farándula. Ya no hace carruseles.
 
 QUÉ HACE (3 veces al día: 9:17 a. m., 2:23 p. m. y 8:41 p. m., hora de RD)
-1. Lee las secciones de farándula de los medios de RD y de fuera.
-2. Escoge la historia más caliente que salga en al menos 2 medios y que no se haya publicado.
-3. Busca una foto limpia (sin marcas de agua, sin texto encima, sin menores).
-4. Escribe el carrusel (portada, 3 a 5 láminas, cierre con pregunta) con tono picante, sin inventar.
-5. Arma las láminas y un Reel con las mismas láminas y la voz de Ramona.
-6. Publica el carrusel y el Reel en Instagram y en la página de Facebook.
-7. Te manda a Telegram las láminas, el Reel y los enlaces (o el motivo si algo falla).
+1. Lee las secciones de farándula de los medios de RD y de fuera, y lo que la gente busca en Google en RD.
+2. Escoge las historias que más van a dar de qué hablar en RD, confirmadas en al menos 2 medios
+   (las reglas del experto en farándula dominicana están en bot_farandula.py, en OLFATO).
+3. REEL: prueba primero las historias que traen video (el famoso hablando, el momento mismo). Gemini ve
+   y escucha el video, descarta material con derechos de autor (tráileres, películas, series, videoclips,
+   televisión), menores, desnudos y sangre, escoge el pedazo más fuerte y lo monta en la plantilla con
+   su audio original (los videos con música se quedan con su música, sin voz encima).
+   Si ninguna trae un video que sirva: reel con 3 a 5 fotos distintas de la historia (una del famoso),
+   la voz de Ramona y subtítulos. Al final, la tarjeta «SÍGUENOS» de 1.5 segundos.
+4. IMAGEN: otra historia con su mejor foto limpia en la plantilla.
+5. SUPERVISOR: antes de publicar, otra pasada de Gemini revisa el título, el texto y el guion contra los
+   artículos, dato por dato, y contra las reglas legales y de estilo. Corrige lo que haga falta; si la
+   historia no se sostiene con las fuentes, no sale.
+6. Publica el reel y la imagen en Instagram y en la página de Facebook.
+7. Te manda a Telegram el reel, la imagen, el título para copiar, los enlaces y de dónde salió el video.
+Una historia que ya salió en reel no sale después en imagen; al revés sí.
+
+LA PLANTILLA (f18_plantilla.py)
+La de Coordenada 18 con los colores de Farándula: foto o video arriba, banda morada con franja magenta,
+pestaña blanca con la sección (FAMOSOS RD, INTERNACIONAL, POLÉMICA o LUTO), título en blanco con lo más
+fuerte en amarillo y el logo de Farándula arriba a la derecha. Sin crédito de foto.
 
 ARCHIVOS
-- bot_farandula.py: el bot.
-- f18_render.py: el diseño de las láminas.
-- f18_video.py: el Reel.
-- c18_render.py, c18_fonts/, logo_c18.png: letras y logo.
-- requirements.txt: lo que hay que instalar.
-- .github/workflows/farandula.yml: el horario (créalo a mano en GitHub si no se sube).
+- bot_farandula.py: el bot (selección, redacción, supervisor, publicación).
+- f18_plantilla.py: la plantilla (imagen, lo que va encima del video y la tarjeta «SÍGUENOS»).
+- f18_clip.py: el reel con video real y el reel de fotos (viene de los clips de Coordenada 18).
+- f18_video.py: la voz de los reels de fotos.
+- c18_render.py, c18_fonts/, logo_c18.png, logo_circulo.png: letras y logo.
+- tendencias.py: alertas de lo que se busca en Google en RD (cada 15 minutos).
+- .github/workflows/farandula.yml: el horario de las rondas.
 - estado/: historial para no repetir historias (lo llena el bot).
 
 SECRETOS (Settings → Secrets and variables → Actions → New repository secret)
-- GEMINI_API_KEY: la misma clave de Gemini de Coordenada 18.
-- TELEGRAM_TOKEN: el mismo token del bot de Telegram de Coordenada 18.
-- TELEGRAM_CHAT_ID: tu número de chat (está en estado/chat_id.txt del repositorio de Coordenada 18).
-- META_PAGE_TOKEN: el token de la página de Facebook de Coordenada 18 Farándula.
+- GEMINI_API_KEY, TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, META_PAGE_TOKEN: los mismos de antes.
+- YT_COOKIES / IG_COOKIES (opcionales): la sesión de una cuenta secundaria si YouTube o Instagram no
+  dejan bajar videos (como en el bot de Coordenada 18).
 
 CAMBIOS FÁCILES (Settings → Secrets and variables → Actions → pestaña Variables)
-- VOZ = es-DO-EmilioNeural  → los Reels salen con la voz de Emilio en vez de Ramona.
+- SIGUENOS = no → los reels terminan sin la tarjeta «SÍGUENOS».
+- REELS = no o IMAGENES = no → apaga los reels o las imágenes.
+- VOZ = es-DO-EmilioNeural → los reels de fotos salen con la voz de Emilio en vez de Ramona.
 - Para cambiar las horas, edita las líneas "cron" de .github/workflows/farandula.yml.
 
 PROBAR A MANO

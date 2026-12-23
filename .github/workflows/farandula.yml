@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       cantidad:
-        description: "Cuántos carruseles preparar en esta ronda"
+        description: "Historias de reserva (cada ronda hace 1 reel y 1 imagen)"
         default: "1"
 
 permissions:
@@ -25,12 +25,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      # ref: la rama al día → la ronda arranca con el estado más nuevo
+      # (sin esto toma el de cuando se programó y al final GitHub puede rechazar el guardado)
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+
+      # Node: yt-dlp lo usa para bajar los videos de YouTube
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
 
       - name: Instalar
         run: |
@@ -49,7 +58,7 @@ jobs:
           ffmpeg -version | head -1
           pip install -r requirements.txt
 
-      - name: Preparar y publicar el carrusel
+      - name: Preparar y publicar el reel y la imagen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -59,6 +68,11 @@ jobs:
           META_IG_ID: ${{ vars.META_IG_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOZ: ${{ vars.VOZ }}
+          REELS: ${{ vars.REELS }}
+          IMAGENES: ${{ vars.IMAGENES }}
+          SIGUENOS: ${{ vars.SIGUENOS }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+          IG_COOKIES: ${{ secrets.IG_COOKIES }}
           CANTIDAD: ${{ inputs.cantidad || '1' }}
         run: python bot_farandula.py
 
@@ -69,4 +83,5 @@ jobs:
           git config user.name "farandula-bot"
           git config user.email "farandula-bot@users.noreply.github.com"
           git add estado/
-          git diff --cached --quiet || (git commit -m "Historial de la ronda" && git push)
+          # si las alertas de tendencias guardaron algo mientras corría la ronda, primero se trae eso y se vuelve a guardar
+          git diff --cached --quiet || (git commit -m "Historial de la ronda" && (git push || (git pull -q --rebase && git push)))
