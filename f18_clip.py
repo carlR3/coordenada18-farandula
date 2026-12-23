@@ -1,5 +1,5 @@
 """Reel con VIDEO REAL de la historia, en la plantilla de Coordenada 18 Farándula (la de Coordenada 18
-con los colores de Farándula): 4:5, el video arriba y, encima, la banda morada con franja magenta, la
+con los colores de Farándula): 4:5, el video arriba y, encima, la banda negra con franja dorada, la
 pestaña de la sección, el título en blanco con amarillo y el logo de Farándula.
 
 Viene del módulo de clips de Coordenada 18 (c18_clip.py), que ya probó cómo conseguir el video solo:
@@ -552,7 +552,7 @@ def _ass_tiempo(t):
 
 
 def subtitulos_ass(palabras, claves, banda_y, ruta):
-    """Subtítulos de la voz, de 3 en 3 palabras, encima de la banda (las claves en magenta)."""
+    """Subtítulos de la voz, de 3 en 3 palabras, encima de la banda (las claves en el color de resaltado)."""
     grupos, act = [], []
     for p in palabras:
         letras = len(" ".join(x["t"] for x in act + [p]))
@@ -575,7 +575,8 @@ def subtitulos_ass(palabras, claves, banda_y, ruta):
             w = re.sub(r"[.,;:]+$", "", p["t"]).upper().replace("{", "").replace("}", "")
             n = "".join(_palabras(p["t"]))
             if n in claves_n or re.search(r"\d", n):
-                w = r"{\c&H30C4F5&}" + w + r"{\c&HFFFFFF&}"  # amarillo (BGR)
+                rr, gg, bb = P.PAL["resaltado"]
+                w = "{\\c&H%02X%02X%02X&}" % (bb, gg, rr) + w + r"{\c&HFFFFFF&}"  # color de resaltado (BGR)
             texto.append(w)
         lineas.append(f"Dialogue: 0,{_ass_tiempo(ini)},{_ass_tiempo(max(fin, ini + 0.3))},Sub,,0,0,0,,{' '.join(texto)}")
     cabeza = (

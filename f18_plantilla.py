@@ -3,8 +3,8 @@
 
 Es la misma plantilla de Coordenada 18 (foto arriba, banda abajo con la franja de color, pestaña de la
 sección, título en blanco con lo más fuerte en amarillo y el logo arriba a la derecha), pero con los
-colores que ya identifican a Coordenada 18 Farándula: morado de noche en la banda, franja y pestaña en
-magenta, y el logo de Farándula (círculo del 18, «COORDENADA 18» y la cinta magenta «FARÁNDULA»).
+colores de Coordenada 18 Farándula (la paleta se escoge con la variable PALETA; ver PALETAS) y el logo de
+Farándula (círculo del 18, «COORDENADA 18» y la cinta «FARÁNDULA»).
 
 - render_imagen(): la noticia en imagen (foto + plantilla).
 - capa_video(): lo que va encima del video del reel (todo lo demás transparente).
@@ -22,11 +22,34 @@ from PIL import Image, ImageDraw, ImageFilter
 import c18_render as R
 
 W, H = 1080, 1350
-MAGENTA = (232, 28, 120)
-MORADO_L = (40, 10, 66)     # izquierda de la banda
-MORADO_R = (74, 18, 108)    # derecha de la banda
-NOCHE = (14, 12, 38)
 AMARILLO = R.AMARILLO
+# Paletas de colores (la variable PALETA escoge una). banda_l/banda_r: degradado de la banda;
+# acento: franja, filo de la banda y cinta del logo; tab_fondo/tab_texto: la pestaña de la sección;
+# resaltado: lo más fuerte del título (lo que va entre <a> y </a>); fondo: detrás de la foto y del cierre.
+PALETAS = {
+    "morado": {"banda_l": (40, 10, 66), "banda_r": (74, 18, 108), "acento": (232, 28, 120),
+               "tab_fondo": (255, 255, 255), "tab_texto": (232, 28, 120), "resaltado": AMARILLO,
+               "cinta_texto": (255, 255, 255), "fondo": (14, 12, 38)},
+    "negro_fucsia": {"banda_l": (10, 10, 12), "banda_r": (40, 38, 46), "acento": (236, 30, 121),
+                     "tab_fondo": (255, 255, 255), "tab_texto": (236, 30, 121), "resaltado": (255, 72, 152),
+                     "cinta_texto": (255, 255, 255), "fondo": (10, 10, 12)},
+    "negro_dorado": {"banda_l": (8, 8, 8), "banda_r": (38, 33, 26), "acento": (212, 168, 58),
+                     "tab_fondo": (212, 168, 58), "tab_texto": (12, 12, 12), "resaltado": (240, 198, 84),
+                     "cinta_texto": (12, 12, 12), "fondo": (8, 8, 8)},
+    "negro_fucsia_dorado": {"banda_l": (10, 10, 12), "banda_r": (40, 38, 46), "acento": (236, 30, 121),
+                            "tab_fondo": (255, 255, 255), "tab_texto": (236, 30, 121), "resaltado": (240, 198, 84),
+                            "cinta_texto": (255, 255, 255), "fondo": (10, 10, 12)},
+    "grafito_coral": {"banda_l": (22, 22, 28), "banda_r": (50, 48, 58), "acento": (255, 94, 77),
+                      "tab_fondo": (255, 255, 255), "tab_texto": (232, 70, 54), "resaltado": (255, 138, 104),
+                      "cinta_texto": (255, 255, 255), "fondo": (22, 22, 28)},
+}
+PAL = dict(PALETAS.get(os.getenv("PALETA", "").strip().lower(), PALETAS["negro_dorado"]))  # escogida por Carlos
+
+
+def usar_paleta(nombre):
+    """Cambia la paleta en uso (para las muestras)."""
+    PAL.clear()
+    PAL.update(PALETAS[nombre])
 BLANCO = R.BLANCO
 AQUI = os.path.dirname(os.path.abspath(__file__))
 LOGO_CIRCULO = os.path.join(AQUI, "logo_circulo.png")
@@ -55,7 +78,7 @@ def _con_borde(img, grosor=7):
     return out
 
 
-def _txt_contorno(d, x, y, t, f, color, trk, grosor=3, contorno=NOCHE):
+def _txt_contorno(d, x, y, t, f, color, trk, grosor=3, contorno=(14, 12, 20)):
     """Texto con contorno oscuro (se lee sobre fotos claras y oscuras), letra por letra con espaciado."""
     for c in t:
         d.text((x, y), c, font=f, fill=color, stroke_width=grosor, stroke_fill=contorno)
@@ -64,7 +87,7 @@ def _txt_contorno(d, x, y, t, f, color, trk, grosor=3, contorno=NOCHE):
 
 
 def logo_farandula(lado=170):
-    """Logo apilado: el círculo del 18 y, debajo, «COORDENADA 18» y la cinta magenta «FARÁNDULA»."""
+    """Logo apilado: el círculo del 18 y, debajo, «COORDENADA 18» y la cinta «FARÁNDULA» en el color de acento."""
     R.asegurar_fuentes()
     circ = _con_borde(_circulo().resize((lado, int(lado * _circulo().height / _circulo().width)), Image.LANCZOS))
     f1 = R.fuente("Montserrat.ttf", max(14, int(lado * 0.135)), 900)
@@ -84,8 +107,8 @@ def logo_farandula(lado=170):
     _txt_contorno(d, (ancho - w1) / 2, y, t1, f1, BLANCO, trk1, max(2, round(lado / 60)))
     y += alto1 + 10
     x0 = (ancho - w2) / 2 - pad_x
-    d.rounded_rectangle([x0, y, x0 + w2 + 2 * pad_x, y + alto_cinta], radius=alto_cinta // 3, fill=MAGENTA)
-    R.dibujar_txt(d, x0 + pad_x, y + (alto_cinta - f2.getbbox("H")[3]) / 2 - 1, t2, f2, BLANCO, trk2)
+    d.rounded_rectangle([x0, y, x0 + w2 + 2 * pad_x, y + alto_cinta], radius=alto_cinta // 3, fill=PAL["acento"])
+    R.dibujar_txt(d, x0 + pad_x, y + (alto_cinta - f2.getbbox("H")[3]) / 2 - 1, t2, f2, PAL["cinta_texto"], trk2)
     return img
 
 
@@ -119,16 +142,16 @@ SECCIONES = ("FAMOSOS RD", "INTERNACIONAL", "POLÉMICA", "LUTO")
 
 
 def _dibujar_banda(lienzo, m, categoria):
-    """Banda morada con franja magenta, pestaña blanca con la sección en magenta y el título."""
+    """Banda con la franja de acento, pestaña con la sección y el título (colores de la paleta)."""
     banda_y, banda_alto = m["banda_y"], m["banda_alto"]
     banda = Image.new("RGBA", (W, banda_alto))
     db = ImageDraw.Draw(banda)
     for x in range(W):
         t = x / W
         db.line([(x, 0), (x, banda_alto)],
-                fill=tuple(int(MORADO_L[i] * (1 - t) + MORADO_R[i] * t) for i in range(3)) + (255,))
-    db.rectangle([0, 0, 34, banda_alto], fill=MAGENTA + (255,))
-    db.rectangle([34, 0, W, 3], fill=MAGENTA + (255,))  # filo magenta arriba de la banda
+                fill=tuple(int(PAL["banda_l"][i] * (1 - t) + PAL["banda_r"][i] * t) for i in range(3)) + (255,))
+    db.rectangle([0, 0, 34, banda_alto], fill=PAL["acento"] + (255,))
+    db.rectangle([34, 0, W, 3], fill=PAL["acento"] + (255,))  # filo arriba de la banda
     lienzo.alpha_composite(banda, (0, banda_y))
     d = ImageDraw.Draw(lienzo)
 
@@ -137,8 +160,8 @@ def _dibujar_banda(lienzo, m, categoria):
     wc = R.ancho_txt(fc, cat, 2.2)
     tx0, ty0, th, sk = 66, banda_y - 20, 40, 14
     tx1 = tx0 + wc + 70
-    d.polygon([(tx0 + sk, ty0), (tx1 + sk, ty0), (tx1, ty0 + th), (tx0, ty0 + th)], fill=BLANCO)
-    R.dibujar_txt(d, tx0 + 35 + sk / 2, ty0 + 6, cat, fc, MAGENTA, 2.2)
+    d.polygon([(tx0 + sk, ty0), (tx1 + sk, ty0), (tx1, ty0 + th), (tx0, ty0 + th)], fill=PAL["tab_fondo"])
+    R.dibujar_txt(d, tx0 + 35 + sk / 2, ty0 + 6, cat, fc, PAL["tab_texto"], 2.2)
 
     f, trk = m["f"], m["trk"]
     y = banda_y + 44
@@ -147,7 +170,7 @@ def _dibujar_banda(lienzo, m, categoria):
         for j, (w, c, pg) in enumerate(linea):
             if j > 0:
                 x += trk if pg else f.getlength(" ") + 2 * trk
-            x = R.dibujar_txt(d, x, y, w, f, c, trk) - trk
+            x = R.dibujar_txt(d, x, y, w, f, PAL["resaltado"] if c == AMARILLO else c, trk) - trk
         y += m["alto_linea"]
     return lienzo
 
@@ -159,7 +182,7 @@ def render_imagen(foto, titulo, categoria, salida, foco=0.35):
     m = medidas(titulo)
     img = foto if isinstance(foto, Image.Image) else Image.open(foto)
     base = R.cubrir(img.convert("RGB"), W, m["banda_y"] + 20, foco)
-    lienzo = Image.new("RGB", (W, H), NOCHE)
+    lienzo = Image.new("RGB", (W, H), PAL["fondo"])
     lienzo.paste(base, (0, 0))
     lienzo = lienzo.convert("RGBA")
     # sombra suave arriba para que el logo se lea en fotos claras
@@ -201,20 +224,20 @@ def capa_video(titulo, categoria, salida):
 # ----------------------------------------------------------------------------- cierre
 
 def tarjeta_siguenos(ruta_png, w=W, h=H, texto="para más farándula"):
-    """Cierre del reel: fondo morado de Farándula, el logo y «SÍGUENOS»."""
+    """Cierre del reel: fondo de la paleta, el logo y «SÍGUENOS»."""
     R.asegurar_fuentes()
     img = Image.new("RGBA", (w, h))
     d = ImageDraw.Draw(img)
     for y in range(h):
         t = y / h
-        d.line([(0, y), (w, y)], fill=tuple(int(NOCHE[i] * (1 - t) + MORADO_R[i] * t) for i in range(3)) + (255,))
+        d.line([(0, y), (w, y)], fill=tuple(int(PAL["fondo"][i] * (1 - t) + PAL["banda_r"][i] * t) for i in range(3)) + (255,))
     lg = logo_farandula(min(230, int(w * 0.22)))  # el círculo original mide unos 200 px: más grande se ve borroso
     lg = lg.resize((int(lg.width * 1.25), int(lg.height * 1.25)), Image.LANCZOS)
     y0 = int(h * 0.24)
     img = pegar_con_sombra(img, lg, ((w - lg.width) // 2, y0))
     d = ImageDraw.Draw(img)
     y = y0 + lg.height + 60
-    for t, tam, peso, color in (("SÍGUENOS", 118, 900, AMARILLO), (texto, 52, 700, BLANCO)):
+    for t, tam, peso, color in (("SÍGUENOS", 118, 900, PAL["resaltado"]), (texto, 52, 700, BLANCO)):
         f = R.fuente("Montserrat.ttf", tam, peso)
         ancho = d.textlength(t, font=f)
         d.text(((w - ancho) / 2, y), t, font=f, fill=color, stroke_width=3 if tam > 100 else 0,

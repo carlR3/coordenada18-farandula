@@ -21,9 +21,11 @@ QUÉ HACE (3 veces al día: 9:17 a. m., 2:23 p. m. y 8:41 p. m., hora de RD)
 Una historia que ya salió en reel no sale después en imagen; al revés sí.
 
 LA PLANTILLA (f18_plantilla.py)
-La de Coordenada 18 con los colores de Farándula: foto o video arriba, banda morada con franja magenta,
-pestaña blanca con la sección (FAMOSOS RD, INTERNACIONAL, POLÉMICA o LUTO), título en blanco con lo más
-fuerte en amarillo y el logo de Farándula arriba a la derecha. Sin crédito de foto.
+La de Coordenada 18 con los colores de Farándula: foto o video arriba, banda negra con franja dorada,
+pestaña dorada con la sección (FAMOSOS RD, INTERNACIONAL, POLÉMICA o LUTO), título en blanco con lo más
+fuerte en dorado y el logo de Farándula arriba a la derecha. Sin crédito de foto.
+La paleta negro y dorado es la de siempre; la variable PALETA puede escoger otra de las que están en
+f18_plantilla.py (PALETAS).
 
 ARCHIVOS
 - bot_farandula.py: el bot (selección, redacción, supervisor, publicación).
