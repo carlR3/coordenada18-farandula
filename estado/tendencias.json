@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-23T04:33:16+00:00",
+ "actualizado": "2026-12-23T11:29:56+00:00",
  "actuales": [
   {
    "tema": "clint eastwood",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "desde": "2026-12-23T02:43:16+00:00",
    "noticias": [
     "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in",
-    "Arnold Schwarzenegger, Viola Davis and others pay tribute to Clint Eastwood after his death at 96",
-    "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96"
+    "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
+    "The Ultimate American Cowboy"
    ]
   },
   {
-   "tema": "lotería loteka",
+   "tema": "warriors - mavericks",
    "busquedas": 2000,
-   "desde": "2026-12-23T01:54:33+00:00",
+   "desde": "2026-12-23T03:32:33+00:00",
    "noticias": [
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
-    "Resultados de las principales loterías de este martes 22 de diciembre del 2026",
-    "Resultados de las principales loterías del lunes 21 de diciembre del 2026"
+    "Mavericks vs. Warriors (Dec 22, 2026) Live Score",
+    "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
+    "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco"
    ]
   },
   {
@@ -27,18 +27,8 @@
    "desde": "2026-12-23T01:54:33+00:00",
    "noticias": [
     "Lotería Nacional hoy domingo 20 de diciembre: Gana Más dio 80-64-84",
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
+    "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
     "Resultados de las principales loterías de este martes 22 de diciembre del 2026"
-   ]
-  },
-  {
-   "tema": "vladimir guerrero",
-   "busquedas": 1000,
-   "desde": "2026-12-22T23:57:28+00:00",
-   "noticias": [
-    "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
-    "Vladimir Guerrero Jr. pone a vibrar el Quisqueya en su debut ante Estrellas en triunfo azul 8-2",
-    "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas"
    ]
   }
  ],
@@ -353,7 +343,7 @@
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "rauw alejandro": {
    "primera": "2026-12-23T00:45:27+00:00",
@@ -371,19 +361,19 @@
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "lotería nacional noche": {
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "ministerio público": {
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "lotería loteka": {
    "primera": "2026-12-23T01:54:33+00:00",
@@ -393,21 +383,39 @@
   },
   "clint eastwood": {
    "primera": "2026-12-23T02:43:16+00:00",
-   "busquedas": 2000,
+   "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "warriors - mavericks": {
    "primera": "2026-12-23T03:32:33+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
   },
   "josé luis rodríguez": {
    "primera": "2026-12-23T03:32:33+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T04:33:16+00:00"
+   "ultima": "2026-12-23T11:29:56+00:00"
+  },
+  "christmas 2026": {
+   "primera": "2026-12-23T11:29:56+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-23T11:29:56+00:00"
+  },
+  "leody taveras": {
+   "primera": "2026-12-23T11:29:56+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T11:29:56+00:00"
+  },
+  "numeros de hoy": {
+   "primera": "2026-12-23T11:29:56+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-23T11:29:56+00:00"
   }
  }
 }
