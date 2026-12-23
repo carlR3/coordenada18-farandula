@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-23T13:01:51+00:00",
+ "actualizado": "2026-12-23T14:04:57+00:00",
  "actuales": [
   {
    "tema": "clint eastwood",
    "busquedas": 5000,
    "desde": "2026-12-23T02:43:16+00:00",
    "noticias": [
-    "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
-    "A list of notable films directed by and starring Clint Eastwood",
-    "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
+    "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
+    "Clint Eastwood: 'My grandparents' cool neighbour'",
+    "Clint Eastwood latest: Tributes pour in to ‘effortless’ director and actor after death at 96"
    ]
   },
   {
@@ -19,6 +19,16 @@
     "Mavs make season-best 18 treys, sink Stephen Curry-less Warriors",
     "Licensable picture: NBA: Dallas Mavericks vs Golden State Warriors in San Francisco",
     "Cooper Flagg (29 PTS, 8 REB, & 7 AST) at Golden State Warriors | December 22, 2026"
+   ]
+  },
+  {
+   "tema": "christmas 2026",
+   "busquedas": 1000,
+   "desde": "2026-12-23T11:29:56+00:00",
+   "noticias": [
+    "1 dead in Texas tornado, blizzard warnings in the Midwest as cross-country storm ramps up",
+    "Tornado rips through East Texas community as deadly Christmas week storm targets 35+ states with snow, rain",
+    "Storms in Texas leave at least 1 dead as severe weather arrives before busy holiday travel"
    ]
   }
  ],
@@ -47,12 +57,6 @@
    "avisada": false,
    "ultima": "2026-12-21T15:15:47+00:00"
   },
-  "tormenta": {
-   "primera": "2026-12-21T02:18:13+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T13:31:38+00:00"
-  },
   "miguel tejada": {
    "primera": "2026-12-21T03:18:44+00:00",
    "busquedas": 500,
@@ -69,7 +73,7 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "clippers - pacers": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -345,7 +349,7 @@
    "primera": "2026-12-23T01:54:33+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "lotería nacional noche": {
    "primera": "2026-12-23T01:54:33+00:00",
@@ -369,37 +373,49 @@
    "primera": "2026-12-23T02:43:16+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "warriors - mavericks": {
    "primera": "2026-12-23T03:32:33+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "josé luis rodríguez": {
    "primera": "2026-12-23T03:32:33+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "christmas 2026": {
    "primera": "2026-12-23T11:29:56+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "leody taveras": {
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
   },
   "numeros de hoy": {
    "primera": "2026-12-23T11:29:56+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
+   "ultima": "2026-12-23T14:04:57+00:00"
+  },
+  "jeremy peña": {
+   "primera": "2026-12-23T14:04:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T14:04:57+00:00"
+  },
+  "salario": {
+   "primera": "2026-12-23T14:04:57+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-23T14:04:57+00:00"
   }
  }
 }
