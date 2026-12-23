@@ -4,22 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-13T14:41:18+00:00",
-  "tema": "Katy Perry deslumbra en su esperado debut en República Dominicana y ondea la bandera nacional en el Festival Presidente",
-  "titulo": "¡Ay, mi madre! Katy Perry llevó la bandera dominicana hasta la Luna",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/13/festival-presidente-katy-perry-deslumbra-en-su-debut-en-rd/3748024",
-   "https://www.diariolibre.com/revista/musica/2026/12/13/el-festival-presidente-cierra-por-lo-alto-con-katy-perry-y-don-omar/3747967",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/katy-perry-ondea-bandera-dominicana-noche-musica-fantasia_588690.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1e8b13d9389.r_d.471-869-12931.jpeg",
-  "huella": "6b6626bf9b5f1f3f"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-13T19:40:00+00:00",
   "tema": "Don Omar encendió el cierre del Festival Presidente rindiendo tributo a Daddy Yankee y sorprendiendo al público al subir a Tempo a la tarima",
   "titulo": "Don Omar estremeció el Festival Presidente con emotivo homenaje a Daddy Yankee",
@@ -329,5 +313,28 @@
   ],
   "foto": "https://imagez.tmz.com/image/f6/16by9/2026/10/09/f63eb6b926a04e3d83688eb837ea58c4_xl.jpg",
   "huella": "4f4e4d0d0e0e4c4c"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-23T15:45:19+00:00",
+  "tema": "Muere a los 96 años la legendaria estrella de Hollywood Clint Eastwood",
+  "titulo": "CLINT EASTWOOD FALLECE A LOS 96 AÑOS DEJANDO UN LEGADO IMBORRABLE EN EL CINE",
+  "urls": [
+   "https://www.diariolibre.com/revista/cine/2026/12/23/las-mejores-peliculas-de-clint-eastwood-y-su-legado/3757063",
+   "https://www.diariolibre.com/revista/cine/2026/12/23/hollywood-despide-a-clint-eastwood-tras-su-muerte/3757024",
+   "https://www.diariolibre.com/revista/cine/2026/12/23/clint-eastwood-rechazo-rodar-sorcerer-en-republica-dominicana/3757010",
+   "https://www.diariolibre.com/revista/cine/2026/12/23/hollywood-despide-a-clint-eastwood-los-homenajes-de-sus-colegas/3757005",
+   "https://www.diariolibre.com/revista/cine/2026/12/23/clint-eastwood-el-vaquero-del-nuevo-oeste/3756869",
+   "https://www.diariolibre.com/revista/cine/2026/12/22/muere-clint-eastwood-leyenda-del-cine/3756757",
+   "https://www.infobae.com/teleshow/2026/12/23/clint-eastwood-y-sus-vinculos-con-la-argentina-lalo-schifrin-e-ignacio-serricchio-los-elegidos-de-sus-grandes-obras/",
+   "https://www.tmz.com/2026/12/23/clint-eastwood-daughter-alison-remembers-late-dad/",
+   "https://www.tmz.com/2026/12/22/clint-eastwood-dead/",
+   "https://eldia.com.do/de-el-bueno-el-malo-y-el-feo-a-gran-torino-diez-peliculas-que-marcaron-la-carrera-de-clint-eastwood/",
+   "https://elnacional.com.do/fama-y-vida/muere-clint-eastwood-leyenda-cine-96-anos_589524.html"
+  ],
+  "foto": null,
+  "huella": null
  }
 ]
