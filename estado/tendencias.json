@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-23T18:04:28+00:00",
+ "actualizado": "2026-12-23T18:55:52+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-23T18:04:28+00:00",
    "noticias": [
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
+    "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
     "Resultados de las principales loterías de este martes 22 de diciembre del 2026",
     "Resultados de las loterías del 22 de diciembre de 2026"
    ]
@@ -16,19 +16,9 @@
    "busquedas": 2000,
    "desde": "2026-12-23T16:28:23+00:00",
    "noticias": [
-    "Al Ahli vs Al Nassr – All-time head-to-head record ahead of Saudi Super Cup 2026 final",
-    "Live CR-7: Saudi Super Cup Live : Al Nassr vs Al Ahli Live updates",
+    "Al Ahli 1-3 Al Nassr - Five key talking points from Saudi Super Cup Final",
+    "cr7: Saudi Super Cup (Dec 23, 2026) Live : Al Ahli vs Al Nassr Live updates",
     "Will Ivan Toney play tonight in Al Ahli vs Al Nassr Saudi Super Cup 2026 final?"
-   ]
-  },
-  {
-   "tema": "liliana rodríguez",
-   "busquedas": 2000,
-   "desde": "2026-12-23T15:40:20+00:00",
-   "noticias": [
-    "Liliana Rodríguez y Lilibeth Morillo, rotas de dolor ante inesperada muerte",
-    "Esposa e hijas de José Luis Rodríguez 'el Puma' de luto: Anuncian devastadora muerte de su \"hermana\" | VIDEO",
-    "Liliana Rodríguez y las Morillo despiden a su amiga Janett"
    ]
   },
   {
@@ -37,8 +27,8 @@
    "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
     "Una administración de lotería investigada en el ‘caso mascarillas’ de Almería reparte 1,2 millones del segundo premio del Gordo",
-    "El Gordo de Navidad da la espalda a Baleares: las islas se quedan con las migajas del sorteo",
-    "Celebraciones y alegría en Berriz: un quinto premio, el 9445, reparte 3,6 millones de euros"
+    "Celebraciones y alegría en Berriz: un quinto premio, el 9445, reparte 3,6 millones de euros",
+    "La suerte de la Lotería de Navidad llega a Teror con un quinto premio"
    ]
   }
  ],
@@ -60,18 +50,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-22T20:12:52+00:00"
-  },
-  "miguel tejada": {
-   "primera": "2026-12-21T03:18:44+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-21T18:54:14+00:00"
-  },
-  "periodista": {
-   "primera": "2026-12-21T03:18:44+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-21T18:06:13+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
@@ -413,7 +391,7 @@
    "primera": "2026-12-23T14:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T17:17:31+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "salario": {
    "primera": "2026-12-23T14:04:57+00:00",
@@ -423,15 +401,15 @@
   },
   "peaje": {
    "primera": "2026-12-23T14:58:25+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "2026": {
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
@@ -443,43 +421,43 @@
    "primera": "2026-12-23T16:28:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T18:04:28+00:00"
+   "ultima": "2026-12-23T18:55:52+00:00"
   }
  }
 }
