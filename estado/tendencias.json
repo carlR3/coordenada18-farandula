@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:00:44+00:00",
+ "actualizado": "2026-12-23T23:43:32+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -17,8 +17,18 @@
    "desde": "2026-12-23T16:28:23+00:00",
    "noticias": [
     "Soccer: Cristiano Ronaldo Chases the Only Saudi Title Missing from His Trophy Cabinet with Al Nassr",
-    "Half a century of failure: Al-Nassr carry heavy historical burden against Al-Ahli",
-    "Saudi Arabian Super Cup: Ronaldo and Mané level on goals scored"
+    "Once a Madridista, always a legend! - Real Madrid pay special tribute to Cristiano Ronaldo after Saudi Super Cup triumph with Al-Nassr",
+    "Al Nassr beat Al Ahli to win the Saudi Super Cup (Video)"
+   ]
+  },
+  {
+   "tema": "wily peralta",
+   "busquedas": 1000,
+   "desde": "2026-12-23T18:04:28+00:00",
+   "noticias": [
+    "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
+    "Los cuatro clasificados buscan reforzarse para el Round Robin",
+    "Anuncian lista de peloteros para el draft de reingreso; Simón el candidato a ser primera selección"
    ]
   },
   {
@@ -38,12 +48,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-22T23:17:00+00:00"
-  },
-  "daniel betancourth": {
-   "primera": "2026-12-20T19:11:46+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-21T23:41:52+00:00"
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -397,37 +401,37 @@
    "primera": "2026-12-23T16:28:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -439,19 +443,25 @@
    "primera": "2026-12-23T19:38:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "presupuesto": {
    "primera": "2026-12-23T21:44:30+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
   },
   "la suerte de la 6": {
    "primera": "2026-12-23T23:00:44+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T23:00:44+00:00"
+   "ultima": "2026-12-23T23:43:32+00:00"
+  },
+  "tormenta": {
+   "primera": "2026-12-23T23:43:32+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T23:43:32+00:00"
   }
  }
 }
