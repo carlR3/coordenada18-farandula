@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-23T20:17:16+00:00",
+ "actualizado": "2026-12-23T21:04:46+00:00",
  "actuales": [
   {
    "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-23T18:04:28+00:00",
    "noticias": [
+    "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
     "Resultados de las principales loterías del miércoles 23 de diciembre del 2026",
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?",
     "Resultados de la Lotería Nacional en vivo hoy, miércoles 23 de diciembre 2026: qué números cayeron en Melate y otros sorteos electrónicos"
    ]
   },
@@ -17,8 +17,8 @@
    "desde": "2026-12-23T16:28:23+00:00",
    "noticias": [
     "Soccer: Cristiano Ronaldo Chases the Only Saudi Title Missing from His Trophy Cabinet with Al Nassr",
-    "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
-    "Al-Ahli Wins Last Final in Penalty Shootout: The Heartbreak That Left Cristiano Ronaldo Trophyless"
+    "Half a century of failure: Al-Nassr carry heavy historical burden against Al-Ahli",
+    "Saudi Arabian Super Cup: Ronaldo and Mané level on goals scored"
    ]
   },
   {
@@ -26,9 +26,19 @@
    "busquedas": 1000,
    "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
-    "Una administración de lotería investigada en el ‘caso mascarillas’ de Almería reparte 1,2 millones del segundo premio del Gordo",
-    "Celebraciones y alegría en Berriz: un quinto premio, el 9445, reparte 3,6 millones de euros",
-    "La suerte de la Lotería de Navidad llega a Teror con un quinto premio"
+    "El Pez Dorado, la administración de Adra que vendió el segundo premio de la Lotería, bajo lupa por el caso Mascarillas",
+    "La suerte de la Lotería de Navidad llega a Teror con un quinto premio",
+    "Una empresa de material eléctrico de Petrer y las amas de casa de L'Olleria reparten dos millones en quintos premios: \"Y Hacienda no se lleva nada. Todo al bolsillo\""
+   ]
+  },
+  {
+   "tema": "2026",
+   "busquedas": 1000,
+   "desde": "2026-12-23T15:40:20+00:00",
+   "noticias": [
+    "Who was the best CEO of 2026?",
+    "The 26 Coolest Scientific Achievements of 2026",
+    "The Ten Most Significant Science Stories of 2026"
    ]
   }
  ],
@@ -397,13 +407,13 @@
    "primera": "2026-12-23T14:58:25+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "2026": {
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "liliana rodríguez": {
    "primera": "2026-12-23T15:40:20+00:00",
@@ -415,49 +425,49 @@
    "primera": "2026-12-23T16:28:23+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   },
   "al nassr": {
    "primera": "2026-12-23T19:38:13+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T20:17:16+00:00"
+   "ultima": "2026-12-23T21:04:46+00:00"
   }
  }
 }
