@@ -1,6 +1,16 @@
 {
- "actualizado": "2026-12-23T00:45:27+00:00",
+ "actualizado": "2026-12-23T01:54:33+00:00",
  "actuales": [
+  {
+   "tema": "lotería nacional noche",
+   "busquedas": 2000,
+   "desde": "2026-12-23T01:54:33+00:00",
+   "noticias": [
+    "Lotería Nacional hoy domingo 20 de diciembre: Gana Más dio 80-64-84",
+    "Resultados de la lotería, sábado de 19 diciembre 2026",
+    "El motivo por el que este sábado no hay sorteo de la Lotería Nacional"
+   ]
+  },
   {
    "tema": "vladimir guerrero",
    "busquedas": 1000,
@@ -9,36 +19,6 @@
     "Licey arma ataque de siete carreras y gana en el debut de Guerrero Jr.",
     "Vladimir Guerrero Jr. pone a vibrar el Quisqueya en su debut ante Estrellas en triunfo azul 8-2",
     "Ronny Mauricio despierta y conduce Tigres a derrotar a las Estrellas"
-   ]
-  },
-  {
-   "tema": "navidad",
-   "busquedas": 1000,
-   "desde": "2026-12-22T21:24:39+00:00",
-   "noticias": [
-    "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
-    "11076, ‘El Gordo’: primer premio del sorteo de la Lotería de Navidad 2026: ¿dónde ha tocado?",
-    "La Lotería de Navidad vuelve a España con sus premios y supersticiones"
-   ]
-  },
-  {
-   "tema": "fraude",
-   "busquedas": 1000,
-   "desde": "2026-12-22T20:53:45+00:00",
-   "noticias": [
-    "Vicepresidente de EE. UU. señala a una dominicana entre los peores casos de fraude del año",
-    "Dominicana es condenada a 27 meses de prisión en EE. UU. por estafar con más de US$1M al seguro de desempleo",
-    "JD Vance comparte foto de dominicana condenada por fraude millonario"
-   ]
-  },
-  {
-   "tema": "inter - lazio",
-   "busquedas": 1000,
-   "desde": "2026-12-22T20:53:45+00:00",
-   "noticias": [
-    "La Supercoppa è della Lazio! Super Isaksen abbatte l'Inter, notte fonda per Chivu",
-    "Chivu: \"Voltiamo pagina e alziamo il livello\"",
-    "Gattuso: «Una gioia immensa, la dedico a mia sorella che non c'è più. Ma se i ragazzi mollano, li ammazzo»"
    ]
   }
  ],
@@ -61,35 +41,11 @@
    "avisada": true,
    "ultima": "2026-12-21T02:18:13+00:00"
   },
-  "classement deportivo – real madrid": {
-   "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-21T01:03:38+00:00"
-  },
-  "grizzlies - suns": {
-   "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-21T01:03:38+00:00"
-  },
-  "raptors - rockets": {
-   "primera": "2026-12-20T22:51:20+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-21T01:03:38+00:00"
-  },
   "danilo medina": {
    "primera": "2026-12-20T23:27:49+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-21T02:18:13+00:00"
-  },
-  "kylian mbappé": {
-   "primera": "2026-12-20T23:27:49+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-21T01:03:38+00:00"
   },
   "empresario": {
    "primera": "2026-12-21T00:05:04+00:00",
@@ -395,7 +351,7 @@
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
   },
   "prisión preventiva": {
    "primera": "2026-12-22T22:44:43+00:00",
@@ -407,31 +363,55 @@
    "primera": "2026-12-22T23:57:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
   },
   "arresto domiciliario": {
    "primera": "2026-12-22T23:57:28+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
   },
   "wizards - raptors": {
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
   },
   "rauw alejandro": {
    "primera": "2026-12-23T00:45:27+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
   },
   "vehículo": {
    "primera": "2026-12-23T00:45:27+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-23T01:54:33+00:00"
+  },
+  "thunder - pistons": {
+   "primera": "2026-12-23T01:54:33+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T01:54:33+00:00"
+  },
+  "lotería nacional noche": {
+   "primera": "2026-12-23T01:54:33+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-23T01:54:33+00:00"
+  },
+  "ministerio público": {
+   "primera": "2026-12-23T01:54:33+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-23T01:54:33+00:00"
+  },
+  "lotería loteka": {
+   "primera": "2026-12-23T01:54:33+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-23T01:54:33+00:00"
   }
  }
 }
