@@ -10,10 +10,11 @@ Cada ronda:
      abajo, en OLFATO), confirmadas en al menos 2 medios y sin repetir.
   2. REEL: prueba primero las historias que traen video (el famoso hablando, el momento mismo). f18_clip.py
      baja el video, Gemini lo ve y lo escucha, descarta material con dueño, menores, desnudos o sangre,
-     escoge el pedazo más fuerte y lo monta en la plantilla con su audio original. Si ninguna trae video que
-     sirva, hace el reel con varias fotos distintas de la historia, la voz y subtítulos.
-  3. IMAGEN: otra historia (o una que ya salió en imagen no vuelve a salir en imagen) con su mejor foto
-     limpia en la plantilla.
+     escoge el pedazo más fuerte y lo monta en la plantilla con su audio original. Si los artículos no traen
+     video, lo busca en TikTok, Facebook, la cuenta del famoso y YouTube (como Coordenada 18). Si ninguno sirve,
+     hace el reel con varias fotos distintas de la historia, la voz de Ramona y subtítulos.
+  3. IMAGEN: una ronda sí y otra no (o cuando no se pudo hacer reel), otra historia con su mejor foto
+     limpia en la plantilla. Así la mayoría de lo que se publica son reels.
   4. Antes de publicar, el SUPERVISOR (otra pasada de Gemini) revisa el título, el texto y el guion contra
      los artículos, dato por dato, y contra las reglas legales y de estilo; corrige lo que haga falta y, si
      algo no se puede sostener con las fuentes, la historia no sale.
@@ -30,6 +31,7 @@ Variables de entorno:
   GEMINI_MODEL      (opcional; modelo de Gemini a usar primero)
   VOZ               (opcional; voz de los reels de fotos; por defecto es-DO-RamonaNeural)
   REELS / IMAGENES  (opcionales; "no" apaga los reels o las imágenes)
+  IMAGEN_CADA       (opcional; 2 = imagen una ronda sí y otra no; 1 = en todas)
   SIGUENOS          (opcional; "no" quita la tarjeta final «SÍGUENOS» de los reels)
   YT_COOKIES / IG_COOKIES (opcionales; sesión de una cuenta secundaria si YouTube o Instagram no dejan bajar)
 """
@@ -114,6 +116,9 @@ LIMITE_SEGUNDOS = 13 * 60  # después de esto no empieza otra cosa (GitHub corta
 TIEMPO_REEL = 7 * 60       # tiempo máximo buscando video para el reel de la ronda
 REEL_INTENTOS = 3          # historias con video que se prueban por ronda
 REEL_FOTOS_MIN = 3         # fotos distintas mínimas para el reel de fotos
+# La mayoría de las publicaciones son reels: cada ronda hace un reel, y la imagen sale una ronda sí y otra no
+# (en las horas pares) o cuando la ronda no pudo hacer reel. IMAGEN_CADA=1 hace imagen en todas las rondas.
+IMAGEN_CADA = max(1, int(os.getenv("IMAGEN_CADA", "") or 2))
 MARCA = "Coordenada 18 Farándula"
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
@@ -1296,7 +1301,8 @@ def hacer_reel(r, candidatas, usadas):
             continue
         (con_video if videos_de(arts) else sin_video).append(h)
     # las que traen video primero; después, las más virales sin video, buscando el video en TikTok y Facebook
-    orden = [(h, False) for h in con_video] + [(h, True) for h in sin_video[:2] if h.get("habla")]
+    # (como Coordenada 18: si los artículos no traen video, se busca en TikTok, Facebook, la cuenta del famoso y YouTube)
+    orden = [(h, False) for h in con_video] + [(h, True) for h in sin_video[:3]]
     log(f"\nReel: {len(con_video)} historia(s) traen video en los artículos")
     intentos = 0
     for h, _ in orden:
@@ -1461,8 +1467,11 @@ def ronda(cantidad=1, sin_enviar=False):
         else:
             log("\nEsta ronda no hubo reel.")
 
-    # 2. Imagen (otra historia)
-    if not apagado("IMAGENES"):
+    # 2. Imagen (otra historia): una ronda sí y otra no, o siempre que no hubo reel
+    toca_imagen = not hechas or ahora_rd().hour % IMAGEN_CADA == 0
+    if not toca_imagen:
+        log("\nEsta ronda no lleva imagen (la mayoría de las publicaciones son reels).")
+    if toca_imagen and not apagado("IMAGENES"):
         img = hacer_imagen(r, candidatas, usadas, {t for _, t in hechas})
         if img:
             h, nota, ruta, foto = img

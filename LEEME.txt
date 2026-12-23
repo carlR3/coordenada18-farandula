@@ -2,7 +2,7 @@ COORDENADA 18 FARÁNDULA — bot de noticias de farándula en imagen y reels
 
 Igual que Coordenada 18, pero de farándula y con los colores de Farándula. Ya no hace carruseles.
 
-QUÉ HACE (3 veces al día: 9:17 a. m., 2:23 p. m. y 8:41 p. m., hora de RD)
+QUÉ HACE (cada hora de 9:47 a. m. a 10:47 p. m., hora de RD: 14 rondas al día, como Coordenada 18)
 1. Lee las secciones de farándula de los medios de RD y de fuera, y lo que la gente busca en Google en RD.
 2. Escoge las historias que más van a dar de qué hablar en RD, confirmadas en al menos 2 medios
    (las reglas del experto en farándula dominicana están en bot_farandula.py, en OLFATO).
@@ -10,9 +10,11 @@ QUÉ HACE (3 veces al día: 9:17 a. m., 2:23 p. m. y 8:41 p. m., hora de RD)
    y escucha el video, descarta material con derechos de autor (tráileres, películas, series, videoclips,
    televisión), menores, desnudos y sangre, escoge el pedazo más fuerte y lo monta en la plantilla con
    su audio original (los videos con música se quedan con su música, sin voz encima).
+   Si los artículos no traen video, lo busca en TikTok, Facebook, la cuenta del famoso y YouTube.
    Si ninguna trae un video que sirva: reel con 3 a 5 fotos distintas de la historia (una del famoso),
    la voz de Ramona y subtítulos. Al final, la tarjeta «SÍGUENOS» de 1.5 segundos.
-4. IMAGEN: otra historia con su mejor foto limpia en la plantilla.
+4. IMAGEN: una ronda sí y otra no (o cuando no se pudo hacer reel), otra historia con su mejor foto
+   limpia en la plantilla. Así la mayoría de lo que sale son reels (unos 14 reels y 7 imágenes al día).
 5. SUPERVISOR: antes de publicar, otra pasada de Gemini revisa el título, el texto y el guion contra los
    artículos, dato por dato, y contra las reglas legales y de estilo. Corrige lo que haga falta; si la
    historia no se sostiene con las fuentes, no sale.
@@ -45,6 +47,7 @@ SECRETOS (Settings → Secrets and variables → Actions → New repository secr
 CAMBIOS FÁCILES (Settings → Secrets and variables → Actions → pestaña Variables)
 - SIGUENOS = no → los reels terminan sin la tarjeta «SÍGUENOS».
 - REELS = no o IMAGENES = no → apaga los reels o las imágenes.
+- IMAGEN_CADA = 1 → imagen en todas las rondas (2, lo normal, es una sí y otra no).
 - VOZ = es-DO-EmilioNeural → los reels de fotos salen con la voz de Emilio en vez de Ramona.
 - Para cambiar las horas, edita las líneas "cron" de .github/workflows/farandula.yml.
 

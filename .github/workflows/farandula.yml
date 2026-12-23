@@ -2,15 +2,15 @@ name: Ronda de farándula
 
 on:
   schedule:
-    # 3 rondas al día, hora de RD: 9:17 a. m., 2:23 p. m. y 8:41 p. m. (13:17, 18:23 y 00:41 UTC).
+    # Cada hora de 9:47 a. m. a 10:47 p. m., hora de RD (13:47 a 02:47 UTC): 14 rondas al día, como Coordenada 18
+    # (minuto 47 para no coincidir con las rondas de Coordenada 18, que usan la misma clave de Gemini).
     # GitHub a veces atrasa las rondas programadas unos minutos.
-    - cron: "17 13 * * *"
-    - cron: "23 18 * * *"
-    - cron: "41 0 * * *"
+    - cron: "47 13-23 * * *"
+    - cron: "47 0-2 * * *"
   workflow_dispatch:
     inputs:
       cantidad:
-        description: "Historias de reserva (cada ronda hace 1 reel y 1 imagen)"
+        description: "Historias de reserva (cada ronda hace 1 reel y, una sí y otra no, 1 imagen)"
         default: "1"
 
 permissions:
@@ -69,6 +69,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOZ: ${{ vars.VOZ }}
           REELS: ${{ vars.REELS }}
+          IMAGEN_CADA: ${{ vars.IMAGEN_CADA }}
           IMAGENES: ${{ vars.IMAGENES }}
           SIGUENOS: ${{ vars.SIGUENOS }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
