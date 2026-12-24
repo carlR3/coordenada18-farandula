@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-24T18:53:22+00:00",
+ "actualizado": "2026-12-24T19:34:24+00:00",
  "actuales": [
   {
    "tema": "lotería real",
-   "busquedas": 5000,
+   "busquedas": 2000,
    "desde": "2026-12-23T18:04:28+00:00",
-   "noticias": [
-    "Vendidos en Málaga el primer y el segundo premio del sorteo de la Lotería Nacional de este 17 de diciembre",
-    "Sorteos de lotería hoy, jueves 24 de diciembre: Lotería Nacional, Bonoloto, Primitiva, EuroDreams y Cupón Diario",
-    "La Lotería Nacional hace doblete en Aguilar de Campoo (Palencia)"
-   ]
-  },
-  {
-   "tema": "lotería la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
     "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026",
     "La Primera hoy miércoles 23 de diciembre: Primera Día dio 86-98-03 y el Quinielón 96",
     "Resultados de las principales loterías del miércoles 23 de diciembre del 2026"
+   ]
+  },
+  {
+   "tema": "weather",
+   "busquedas": 1000,
+   "desde": "2026-12-24T13:29:17+00:00",
+   "noticias": [
+    "Deadly Christmas storm drenches East Coast with hundreds of flight cancellations, 250K without power across US",
+    "Northeast braces for flooding and strong winds from powerful storm as travel disruptions mount",
+    "Meteorologist discusses severe weather battering parts of the country"
    ]
   }
  ],
@@ -46,12 +46,6 @@
    "busquedas": 20000,
    "avisada": true,
    "ultima": "2026-12-22T20:12:52+00:00"
-  },
-  "clippers - nuggets": {
-   "primera": "2026-12-22T11:29:12+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-22T19:27:29+00:00"
   },
   "tiempo": {
    "primera": "2026-12-22T12:10:06+00:00",
@@ -283,15 +277,15 @@
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 5000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -399,7 +393,7 @@
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T18:01:40+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "feliz navidad": {
    "primera": "2026-12-24T13:29:17+00:00",
@@ -411,25 +405,25 @@
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "2027": {
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "leonel fernández": {
    "primera": "2026-12-24T15:13:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "nayib bukele": {
    "primera": "2026-12-24T15:56:40+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "la primera de la 12": {
    "primera": "2026-12-24T17:22:50+00:00",
@@ -445,21 +439,21 @@
   },
   "ensalada rusa": {
    "primera": "2026-12-24T17:22:50+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "primera de hoy": {
    "primera": "2026-12-24T18:01:40+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   },
   "josé luis rodríguez el puma": {
    "primera": "2026-12-24T18:01:40+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T18:53:22+00:00"
+   "ultima": "2026-12-24T19:34:24+00:00"
   }
  }
 }
