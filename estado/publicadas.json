@@ -4,23 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-14T19:50:40+00:00",
-  "tema": "Gilberto Santa Rosa iniciará en Altos de Chavón su gira mundial para celebrar 50 años de carrera artística",
-  "titulo": "Gilberto Santa Rosa eligió a República Dominicana para iniciar su gira mundial",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/14/gilberto-santa-rosa-presenta-world-tour-2027-en-altos-de-chavon/3749103",
-   "https://eldia.com.do/gilberto-santa-rosa-prepara-gira-mundial-para-celebrar-sus-50-anos-de-carrera/",
-   "https://n.com.do/2026/12/14/gilberto-santa-rosa-iniciara-en-republica-dominicana-gira-por-sus-50-anos-de-carrera/",
-   "https://n.com.do/2026/12/14/gilberto-santa-rosa-celebrara-cinco-anos-en-la-salsa-con-un-concierto-en-altos-de-chavon/"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/14/gilberto-santa-rosa-presenta-world-tour-2027-en-republica-dominicana-b43fd574-focus-0.14-0.31-1200-675.jpg",
-  "huella": "1365549909a30743"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-15T02:21:32+00:00",
   "tema": "Luis Miguel abre segunda etapa de venta de boletas para su concierto en Santo Domingo",
   "titulo": "¡Agárrate el bolsillo! Salen los precios para ver a Luis Miguel en RD",
@@ -453,6 +436,19 @@
   "urls": [
    "https://www.diariolibre.com/revista/musica/2026/12/24/rosalia-dona-zapatillas-de-ballet-de-gira-lux-a-subasta-benefica/3758057",
    "https://elnuevodiario.com.do/rosalia-dona-sus-zapatillas-de-ballet-de-la-gira-lux-a-una-subasta-benefica-navidena/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-24T20:30:09+00:00",
+  "tema": "Isaura Taveras presenta la edición anual de 'Top 13' para premiar a las figuras más destacadas del espectáculo dominicano",
+  "titulo": "ISAURA TAVERAS ANUNCIA LA EDICIÓN CATORCE DE SU TRADICIONAL ESPECIAL TOP 13",
+  "urls": [
+   "https://eldia.com.do/top-13-celebra-a-las-figuras-que-marcaron-el-entretenimiento-dominicano/"
   ],
   "foto": null,
   "huella": null
