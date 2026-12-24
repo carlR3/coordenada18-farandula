@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-24T14:20:10+00:00",
+ "actualizado": "2026-12-24T15:13:16+00:00",
  "actuales": [
   {
    "tema": "clippers - warriors",
    "busquedas": 2000,
    "desde": "2026-12-24T03:35:00+00:00",
    "noticias": [
+    "Warriors vs. Clippers player grades: Steph Curry and Brandin Podziemski star, everyone else struggles",
     "NBA: Golden State Warriors at Los Angeles Clippers",
-    "Steph Curry, Draymond Green WILL play for Warriors against Clippers",
-    "Aaron Gordon scores 19, dishes five assists in win"
+    "Aaron Gordon chips in 19 points Wednesday"
    ]
   },
   {
@@ -16,9 +16,9 @@
    "busquedas": 1000,
    "desde": "2026-12-24T13:29:17+00:00",
    "noticias": [
-    "Forecast: Warm and stormy start to Christmas Eve",
-    "Florida weather live updates: Storms moving south; freezing temps coming",
-    "Marginal risks for severe storms, possible brief tornado for Christmas Eve"
+    "Cold Front Brings Heavy Rain and Freezing Conditions to Florida",
+    "Scattered showers and stray storms possible Christmas Eve",
+    "Rough weather ahead of Santa’s Grand arrival"
    ]
   },
   {
@@ -26,9 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-24T03:35:00+00:00",
    "noticias": [
-    "Lakers' Luka Doncic injures right quad against Nuggets",
-    "Collin Sexton reacts to Luka Doncic’s injury after Lakers loss",
-    "Lakers’ Defensive Concerns Resurface in Loss as Doncic Injured"
+    "Jamal Murray scores 39 as Nuggets sink 22 3s to rout Lakers",
+    "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”",
+    "Jamal Murray takes over for 39 points vs. Lakers"
    ]
   }
  ],
@@ -62,12 +62,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-22T15:28:07+00:00"
-  },
-  "chris hemsworth": {
-   "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-22T14:39:54+00:00"
   },
   "clima": {
    "primera": "2026-12-22T11:29:12+00:00",
@@ -409,55 +403,61 @@
    "primera": "2026-12-24T02:45:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "clippers - warriors": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "lakers - nuggets": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "x": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "google": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "weather": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "feliz navidad": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-24T14:20:10+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   },
   "2027": {
    "primera": "2026-12-24T14:20:10+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-24T15:13:16+00:00"
+  },
+  "leonel fernández": {
+   "primera": "2026-12-24T15:13:16+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
+   "ultima": "2026-12-24T15:13:16+00:00"
   }
  }
 }
