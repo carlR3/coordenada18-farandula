@@ -4,20 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-14T02:35:18+00:00",
-  "tema": "Lápiz Conciente aclara su mensaje en el Festival Presidente y expresa rechazo al maltrato policial y al 'poner en 29'",
-  "titulo": "¡Ay mi madre! El Lápiz Conciente aclara su mensaje del Festival Presidente",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/farandula/lapiz-aclara-mensaje-festival-presidente-violencia-policia_588731.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/07/04/6a49584bcc901.r_d.436-425-0.jpeg",
-  "huella": "969a9ab696b2b68b"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-14T19:50:40+00:00",
   "tema": "Gilberto Santa Rosa iniciará en Altos de Chavón su gira mundial para celebrar 50 años de carrera artística",
   "titulo": "Gilberto Santa Rosa eligió a República Dominicana para iniciar su gira mundial",
@@ -401,5 +387,18 @@
   ],
   "foto": "https://resources.diariolibre.com/images/2025/03/08/e54953be-224c-4367-842e-d38d0c4fd6d6-ba101255-focus-0.22-0.16-896-504.jpg",
   "huella": "1626271797958387"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-24T15:33:25+00:00",
+  "tema": "Fallece a los 49 años el actor Horacio Beamonte tras su lucha contra el cáncer",
+  "titulo": "Horacio Beamonte muere a los 49 años tras batallar contra la leucemia",
+  "urls": [
+   "https://elnuevodiario.com.do/muere-horacio-beamonte-a-los-49-anos-tras-luchar-contra-el-cancer-este-fue-su-ultimo-mensaje-en-redes/"
+  ],
+  "foto": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-10.29.47.png",
+  "huella": "8d8d8d8d1b292c66"
  }
 ]
