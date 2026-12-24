@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T16:37:18+00:00",
+ "actualizado": "2026-12-24T17:22:50+00:00",
  "actuales": [
   {
    "tema": "lotería la primera",
@@ -37,7 +37,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -277,7 +277,7 @@
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -409,7 +409,7 @@
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "feliz navidad": {
    "primera": "2026-12-24T13:29:17+00:00",
@@ -419,27 +419,45 @@
   },
   "wellington cepeda": {
    "primera": "2026-12-24T14:20:10+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "2027": {
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "leonel fernández": {
    "primera": "2026-12-24T15:13:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
   },
   "nayib bukele": {
    "primera": "2026-12-24T15:56:40+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-24T17:22:50+00:00"
+  },
+  "la primera de la 12": {
+   "primera": "2026-12-24T17:22:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-24T17:22:50+00:00"
+  },
+  "primera": {
+   "primera": "2026-12-24T17:22:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-24T17:22:50+00:00"
+  },
+  "ensalada rusa": {
+   "primera": "2026-12-24T17:22:50+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-24T17:22:50+00:00"
   }
  }
 }
