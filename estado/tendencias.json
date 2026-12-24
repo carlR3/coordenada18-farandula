@@ -1,14 +1,34 @@
 {
- "actualizado": "2026-12-24T03:35:00+00:00",
+ "actualizado": "2026-12-24T04:34:44+00:00",
  "actuales": [
   {
    "tema": "loteria nacional",
    "busquedas": 5000,
    "desde": "2026-12-24T01:48:18+00:00",
    "noticias": [
-    "¿Quiénes ganaron los premios del sorteo de Navidad de la Lotería Nacional a beneficio de la UASD?",
-    "¿Quiénes son los ganadores del Sorteo Extraordinario de Navidad 2026?",
-    "Lotería Nacional entrega premio de RD$50 millones y un apartamento en su Sorteo Extraordinario de Navidad 2026"
+    "Estos fueron los números ganadores de las loterías del martes 22 de diciembre",
+    "Resultados de las principales loterías del miércoles 23 de diciembre del 2026",
+    "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026"
+   ]
+  },
+  {
+   "tema": "lluvia",
+   "busquedas": 5000,
+   "desde": "2026-12-24T00:43:48+00:00",
+   "noticias": [
+    "Pronostican condiciones de buen tiempo sobre el territorio nacional",
+    "Lluvias en algunas zonas y sol en otras: así estará el clima en esta víspera de Nochebuena",
+    "¿Lloverá en Nochebuena y Navidad? Esto dice el pronóstico"
+   ]
+  },
+  {
+   "tema": "weather tomorrow",
+   "busquedas": 1000,
+   "desde": "2026-12-21T04:26:19+00:00",
+   "noticias": [
+    "Wind-whipped snow showers overnight ahead of bitter cold Christmas Eve",
+    "New Forecast Map Shows 8 States Facing 14 Inches of Snow Before Christmas",
+    "US Weather Tomorrow, December 24, 2026: Heavy Rain, Snow and Strong Winds Threaten Christmas Eve Travel"
    ]
   }
  ],
@@ -29,37 +49,13 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-22T12:10:06+00:00"
-  },
-  "policía": {
-   "primera": "2026-12-21T22:28:01+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-22T04:33:36+00:00"
-  },
-  "nueva york": {
-   "primera": "2026-12-22T00:13:57+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
-  },
-  "hornets - 76ers": {
-   "primera": "2026-12-22T00:45:03+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-22T04:33:36+00:00"
-  },
-  "cavaliers - knicks": {
-   "primera": "2026-12-22T00:45:03+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T04:33:36+00:00"
   },
   "spurs - bucks": {
    "primera": "2026-12-22T01:50:07+00:00",
@@ -393,57 +389,57 @@
   },
   "lluvia": {
    "primera": "2026-12-24T00:43:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "celtics - trail blazers": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "nets - spurs": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "tigres del licey": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "76ers - rockets": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "knicks - jazz": {
    "primera": "2026-12-24T02:45:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "clippers - warriors": {
    "primera": "2026-12-24T03:35:00+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   },
   "lakers - nuggets": {
    "primera": "2026-12-24T03:35:00+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T03:35:00+00:00"
+   "ultima": "2026-12-24T04:34:44+00:00"
   }
  }
 }
