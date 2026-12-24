@@ -442,5 +442,19 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-24T19:32:34+00:00",
+  "tema": "Rosalía dona zapatillas de ballet de su gira Lux para subasta benéfica navideña",
+  "titulo": "Rosalía dona zapatillas de ballet de su gira para subasta benéfica",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/24/rosalia-dona-zapatillas-de-ballet-de-gira-lux-a-subasta-benefica/3758057",
+   "https://elnuevodiario.com.do/rosalia-dona-sus-zapatillas-de-ballet-de-la-gira-lux-a-una-subasta-benefica-navidena/"
+  ],
+  "foto": null,
+  "huella": null
  }
 ]
