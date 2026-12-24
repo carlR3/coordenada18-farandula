@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T11:33:59+00:00",
+ "actualizado": "2026-12-24T12:22:51+00:00",
  "actuales": [
   {
    "tema": "loteria nacional",
@@ -50,12 +50,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-24T04:34:44+00:00"
-  },
-  "weather": {
-   "primera": "2026-12-21T11:36:16+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-22T12:10:06+00:00"
   },
   "spurs - bucks": {
    "primera": "2026-12-22T01:50:07+00:00",
@@ -397,61 +391,61 @@
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "nets - spurs": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "tigres del licey": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "76ers - rockets": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "knicks - jazz": {
    "primera": "2026-12-24T02:45:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "clippers - warriors": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "lakers - nuggets": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "x": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   },
   "google": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T11:33:59+00:00"
+   "ultima": "2026-12-24T12:22:51+00:00"
   }
  }
 }
