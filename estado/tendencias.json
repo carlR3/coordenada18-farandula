@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-24T01:48:18+00:00",
+ "actualizado": "2026-12-24T02:45:03+00:00",
  "actuales": [
   {
    "tema": "loteria nacional",
    "busquedas": 5000,
    "desde": "2026-12-24T01:48:18+00:00",
    "noticias": [
-    "Sorteo Gordo de Navidad de la Lotería Nacional mexicana: cuándo es y cómo participar para ganar 204 millones de pesos",
-    "Lotería Nacional reporta buena demanda de los yucatecos",
-    "Un “cachito” de esperanza: abarrotan tabasqueños puestos de lotería por el Gordo de Navidad"
+    "¿Quiénes ganaron los premios del sorteo de Navidad de la Lotería Nacional a beneficio de la UASD?",
+    "¿Quiénes son los ganadores del Sorteo Extraordinario de Navidad 2026?",
+    "Lotería Nacional entrega premio de RD$50 millones y un apartamento en su Sorteo Extraordinario de Navidad 2026"
    ]
   },
   {
    "tema": "estrellas orientales",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-24T00:15:26+00:00",
    "noticias": [
     "Lo que debes saber sobre el Draft de Reingreso de LIDOM",
-    "Los cuatro clasificados buscan reforzarse para el Round Robin",
-    "Anuncian lista de peloteros para el draft de reingreso; Simón el candidato a ser primera selección"
+    "Águilas Cibaeñas eligen a Wily Peralta, cuatro relevistas y Pablo Reyes en el Draft de Reingreso 2026-2027",
+    "Los cuatro clasificados buscan reforzarse para el Round Robin"
    ]
   }
  ],
@@ -37,9 +37,9 @@
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "weather": {
    "primera": "2026-12-21T11:36:16+00:00",
@@ -411,43 +411,43 @@
    "primera": "2026-12-23T23:00:44+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "tormenta": {
    "primera": "2026-12-23T23:43:32+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "estrellas orientales": {
    "primera": "2026-12-24T00:15:26+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "lluvia": {
    "primera": "2026-12-24T00:43:48+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T00:43:48+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "celtics - trail blazers": {
    "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "nets - spurs": {
    "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
   },
   "tigres del licey": {
    "primera": "2026-12-24T01:48:18+00:00",
@@ -459,7 +459,13 @@
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
+   "ultima": "2026-12-24T02:45:03+00:00"
+  },
+  "knicks - jazz": {
+   "primera": "2026-12-24T02:45:03+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-24T02:45:03+00:00"
   }
  }
 }
