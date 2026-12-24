@@ -452,5 +452,19 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-24T21:29:52+00:00",
+  "tema": "Ángel de Brito anuncia sorpresivamente su salida de LAM tras no alcanzar un acuerdo económico",
+  "titulo": "Ángel de Brito sorprende al anunciar su salida de LAM tras diez años",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/24/el-mensaje-de-angel-de-brito-para-sus-seguidores-luego-de-su-sorpresiva-salida-de-lam/",
+   "https://www.infobae.com/teleshow/2026/12/24/angel-de-brito-sorprendio-anunciando-su-despedida-de-lam-despues-de-diez-anos-hoy-termino/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/BUCO3KNDXBBZVCNQG3WY4PXUPQ.jpg?auth=1597ea77bb72e8f0d55661afd0cb3553ef187721bdc0d8187018a0a7501c5ca5&smart=true&width=1200&height=630&quality=85",
+  "huella": "2e4e5e0e9e4ecccf"
  }
 ]
