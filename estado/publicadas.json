@@ -400,5 +400,20 @@
   ],
   "foto": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-10.29.47.png",
   "huella": "8d8d8d8d1b292c66"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-24T16:39:26+00:00",
+  "tema": "Míriam Cruz y Mozart La Para encabezan la gran fiesta navideña 'Navidad para ti' en el Malecón",
+  "titulo": "Míriam Cruz y Mozart La Para encendieron el Malecón en Navidad para Ti",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/24/navidad-para-ti-en-el-malecon-con-miriam-cruz-y-mozart-la-para/3758003",
+   "https://elnuevodiario.com.do/miriam-cruz-y-mozart-la-para-animan-navidad-para-ti-en-el-malecon-deportivo-de-santo-domingo/",
+   "https://eldia.com.do/navidad-para-ti-convierte-el-malecon-en-una-gran-fiesta/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Miriam-Cruz-1200x675.webp",
+  "huella": "0b176f115b1b190f"
  }
 ]
