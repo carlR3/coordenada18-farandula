@@ -1,24 +1,24 @@
 {
- "actualizado": "2026-12-24T12:22:51+00:00",
+ "actualizado": "2026-12-24T13:29:17+00:00",
  "actuales": [
-  {
-   "tema": "loteria nacional",
-   "busquedas": 5000,
-   "desde": "2026-12-24T01:48:18+00:00",
-   "noticias": [
-    "Lotería Nacional: sorteo del jueves 24 de diciembre",
-    "La Primitiva hoy, jueves 24 de diciembre de 2026: comprobar el resultado de un bote de 23 millones",
-    "La Primitiva hoy: resultados y comprobar números premiados en el sorteo del lunes, 21 de diciembre, en directo"
-   ]
-  },
   {
    "tema": "clippers - warriors",
    "busquedas": 2000,
    "desde": "2026-12-24T03:35:00+00:00",
    "noticias": [
-    "NBA: Golden State Warriors at Los Angeles Clippers",
-    "Steph Curry, Draymond Green WILL play for Warriors against Clippers",
+    "Brandon Ingram Posts 11 Points as Clippers Defeat Warriors on Wednesday",
+    "Stephen Curry News: Drops 32 points with 10 boards in loss",
     "Aaron Gordon scores 19, dishes five assists in win"
+   ]
+  },
+  {
+   "tema": "weather",
+   "busquedas": 1000,
+   "desde": "2026-12-24T13:29:17+00:00",
+   "noticias": [
+    "Forecast: Warm and stormy start to Christmas Eve",
+    "Storms, heavy rain and a blast of cold air expected across Northeast Florida, Southeast Georgia",
+    "Rough weather ahead of Santa’s Grand arrival"
    ]
   },
   {
@@ -27,7 +27,7 @@
    "desde": "2026-12-24T03:35:00+00:00",
    "noticias": [
     "Jamal Murray scores 39 as Nuggets sink 22 3s to rout Lakers",
-    "Rui Hachimura tallies 12 points, six rebounds",
+    "Jamal Murray takes over for 39 points vs. Lakers",
     "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”"
    ]
   }
@@ -50,12 +50,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-24T04:34:44+00:00"
-  },
-  "spurs - bucks": {
-   "primera": "2026-12-22T01:50:07+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T13:00:11+00:00"
   },
   "ley mirabal": {
    "primera": "2026-12-22T03:43:04+00:00",
@@ -391,13 +385,13 @@
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "nets - spurs": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "loteria nacional": {
    "primera": "2026-12-24T01:48:18+00:00",
@@ -409,7 +403,7 @@
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "76ers - rockets": {
    "primera": "2026-12-24T01:48:18+00:00",
@@ -421,31 +415,43 @@
    "primera": "2026-12-24T02:45:03+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "clippers - warriors": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "lakers - nuggets": {
    "primera": "2026-12-24T03:35:00+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "x": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
   },
   "google": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
+   "ultima": "2026-12-24T13:29:17+00:00"
+  },
+  "weather": {
+   "primera": "2026-12-24T13:29:17+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-24T13:29:17+00:00"
+  },
+  "feliz navidad": {
+   "primera": "2026-12-24T13:29:17+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-24T13:29:17+00:00"
   }
  }
 }
