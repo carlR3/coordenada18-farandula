@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-24T15:56:40+00:00",
+ "actualizado": "2026-12-24T16:37:18+00:00",
  "actuales": [
   {
-   "tema": "clippers - warriors",
+   "tema": "lotería la primera",
    "busquedas": 2000,
-   "desde": "2026-12-24T03:35:00+00:00",
+   "desde": "2026-12-23T17:17:31+00:00",
    "noticias": [
-    "Brandon Ingram Posts 11 Points as Clippers Defeat Warriors on Wednesday",
-    "LAC 114, GSW 109: Stephen Curry Postgame Media Availability",
-    "Ty Lue Praises Aaron Gordon For His Leadership in Win vs Warriors"
+    "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026",
+    "La Primera hoy miércoles 23 de diciembre: Primera Día dio 86-98-03 y el Quinielón 96",
+    "Resultados de las principales loterías del miércoles 23 de diciembre del 2026"
+   ]
+  },
+  {
+   "tema": "la primera",
+   "busquedas": 1000,
+   "desde": "2026-12-15T17:11:28+00:00",
+   "noticias": [
+    "San Francisco de Asís inventó el pesebre en una cueva italiana en la Navidad de 1223",
+    "San Francisco de Asís y la Navidad (I)",
+    "Un Dios que cabe en un pesebre: la Navidad que san Francisco enseñó a mirar"
    ]
   },
   {
@@ -16,19 +26,9 @@
    "busquedas": 1000,
    "desde": "2026-12-24T13:29:17+00:00",
    "noticias": [
-    "Scattered showers and stray storms possible Christmas Eve",
-    "FORECAST: Very warm and gusty with a cold front headed our way",
-    "Live updates: Today's South Florida news"
-   ]
-  },
-  {
-   "tema": "lakers - nuggets",
-   "busquedas": 1000,
-   "desde": "2026-12-24T03:35:00+00:00",
-   "noticias": [
-    "Jamal Murray scores 39 as Nuggets sink 22 3s to rout Lakers",
-    "Rui Hachimura tallies 12 points, six rebounds",
-    "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”"
+    "First Alert Weather Day: Blustery & cold with travel concerns",
+    "Colder temperatures and strong winds across the state",
+    "City of Madison posts snowplowing update ahead of winter storm"
    ]
   }
  ],
@@ -37,7 +37,7 @@
    "primera": "2026-12-15T17:11:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-22T23:17:00+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "vladimir guerrero jr.": {
    "primera": "2026-12-21T01:03:38+00:00",
@@ -51,12 +51,6 @@
    "avisada": true,
    "ultima": "2026-12-24T04:34:44+00:00"
   },
-  "lakers - pacers": {
-   "primera": "2026-12-22T03:43:04+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-22T16:17:58+00:00"
-  },
   "clima": {
    "primera": "2026-12-22T11:29:12+00:00",
    "busquedas": 20000,
@@ -68,18 +62,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-22T19:27:29+00:00"
-  },
-  "timberwolves - suns": {
-   "primera": "2026-12-22T11:29:12+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-22T16:17:58+00:00"
-  },
-  "heat - bulls": {
-   "primera": "2026-12-22T11:29:12+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-22T16:17:58+00:00"
   },
   "tiempo": {
    "primera": "2026-12-22T12:10:06+00:00",
@@ -293,9 +275,9 @@
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-24T00:43:48+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "wily peralta": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -415,49 +397,49 @@
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "google": {
    "primera": "2026-12-24T11:33:59+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "weather": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "feliz navidad": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "2027": {
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "leonel fernández": {
    "primera": "2026-12-24T15:13:16+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   },
   "nayib bukele": {
    "primera": "2026-12-24T15:56:40+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-24T15:56:40+00:00"
+   "ultima": "2026-12-24T16:37:18+00:00"
   }
  }
 }
