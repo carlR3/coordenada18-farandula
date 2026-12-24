@@ -415,5 +415,18 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Miriam-Cruz-1200x675.webp",
   "huella": "0b176f115b1b190f"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-24T17:36:46+00:00",
+  "tema": "El reconocido pintor colombiano David Manzur fallece a los 94 años, enlutando al arte latinoamericano.",
+  "titulo": "David Manzur fallece a los 97 años, el gran maestro del arte colombiano",
+  "urls": [
+   "https://www.diariolibre.com/revista/cultura/2026/12/24/fallece-david-manzur-maestro-de-la-pintura-colombiana/3757971"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/24/ame2353-colombia-arte-bbda79b0.jpg",
+  "huella": "1b197d9999b8eacc"
  }
 ]
