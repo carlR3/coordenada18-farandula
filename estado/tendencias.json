@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:43:39+00:00",
+ "actualizado": "2026-12-24T22:20:33+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -24,18 +24,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-24T04:34:44+00:00"
-  },
-  "sorteo extraordinario de navidad": {
-   "primera": "2026-12-22T15:28:07+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
-  },
-  "manuel rocha": {
-   "primera": "2026-12-22T16:17:58+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T22:01:32+00:00"
   },
   "sentencia": {
    "primera": "2026-12-22T17:13:40+00:00",
@@ -239,13 +227,13 @@
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -365,7 +353,7 @@
    "primera": "2026-12-24T14:20:10+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "2027": {
    "primera": "2026-12-24T14:20:10+00:00",
@@ -377,13 +365,13 @@
    "primera": "2026-12-24T15:13:16+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "nayib bukele": {
    "primera": "2026-12-24T15:56:40+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "la primera de la 12": {
    "primera": "2026-12-24T17:22:50+00:00",
@@ -401,25 +389,31 @@
    "primera": "2026-12-24T17:22:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "primera de hoy": {
    "primera": "2026-12-24T18:01:40+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "josé luis rodríguez el puma": {
    "primera": "2026-12-24T18:01:40+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "lotería nueva york": {
    "primera": "2026-12-24T20:18:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
+   "ultima": "2026-12-24T22:20:33+00:00"
+  },
+  "draft de reingreso lidom 2026": {
+   "primera": "2026-12-24T22:20:33+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-24T22:20:33+00:00"
   }
  }
 }
