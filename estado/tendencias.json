@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-25T02:40:39+00:00",
+ "actualizado": "2026-12-25T07:04:23+00:00",
  "actuales": [
   {
    "tema": "tiempo de mañana",
-   "busquedas": 10000,
+   "busquedas": 20000,
    "desde": "2026-12-25T02:40:39+00:00",
    "noticias": [
     "Nochebuena llega con lluvias en ocho provincias del norte y este",
     "Pronostican condiciones de buen tiempo sobre el territorio nacional",
     "Vaguada generaría aguaceros esta Nochebuena y Navidad"
+   ]
+  },
+  {
+   "tema": "weather tomorrow",
+   "busquedas": 1000,
+   "desde": "2026-12-21T04:26:19+00:00",
+   "noticias": [
+    "Cold Christmas morning, mild afternoon for Omaha area",
+    "Snow winds down, but winds persist into Christmas",
+    "Santa is coming to town and bringing the colder air from the North Pole with him"
    ]
   }
  ],
@@ -21,27 +31,9 @@
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
-   "busquedas": 500,
-   "avisada": true,
-   "ultima": "2026-12-25T02:40:39+00:00"
-  },
-  "la suerte 6": {
-   "primera": "2026-12-22T22:44:43+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
-  },
-  "vladimir guerrero": {
-   "primera": "2026-12-22T23:57:28+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-23T04:33:16+00:00"
-  },
-  "arresto domiciliario": {
-   "primera": "2026-12-22T23:57:28+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T02:43:16+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "wizards - raptors": {
    "primera": "2026-12-23T00:45:27+00:00",
@@ -54,12 +46,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-23T12:10:11+00:00"
-  },
-  "vehículo": {
-   "primera": "2026-12-23T00:45:27+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-23T02:43:16+00:00"
   },
   "thunder - pistons": {
    "primera": "2026-12-23T01:54:33+00:00",
@@ -78,12 +64,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-23T13:01:51+00:00"
-  },
-  "lotería loteka": {
-   "primera": "2026-12-23T01:54:33+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-23T04:33:16+00:00"
   },
   "clint eastwood": {
    "primera": "2026-12-23T02:43:16+00:00",
@@ -371,13 +351,13 @@
    "primera": "2026-12-25T00:43:57+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "accidente": {
    "primera": "2026-12-25T00:43:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "marileidy paulino": {
    "primera": "2026-12-25T00:43:57+00:00",
@@ -407,31 +387,43 @@
    "primera": "2026-12-25T02:40:39+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "triple corona": {
    "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "tiempo de mañana": {
    "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 10000,
+   "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "météo demain": {
    "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "cocaína": {
    "primera": "2026-12-25T02:40:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
+   "ultima": "2026-12-25T07:04:23+00:00"
+  },
+  "roblox": {
+   "primera": "2026-12-25T07:04:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T07:04:23+00:00"
+  },
+  "horacio beamonte": {
+   "primera": "2026-12-25T07:04:23+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T07:04:23+00:00"
   }
  }
 }
