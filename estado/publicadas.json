@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-15T19:54:32+00:00",
-  "tema": "La película dominicana 'Bajo el mismo sol' es seleccionada para competir en los Premios Goya 2027",
-  "titulo": "¡De Quisqueya para el mundo! Bajo el mismo sol va con todo por el Goya.",
-  "urls": [
-   "https://www.diariolibre.com/revista/cine/2026/12/15/bajo-el-mismo-sol-pelicula-competira-en-los-goya-2027/3750314",
-   "https://n.com.do/2026/12/15/pelicula-dominicana-bajo-el-mismo-sol-aspira-al-goya-iberoamericano/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/Sol.webp",
-  "huella": "07030f272663631a"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-16T01:47:04+00:00",
   "tema": "Bulin 47 cancela su esperado concierto en el United Palace de Nueva York por problemas con su visa de trabajo",
   "titulo": "Bulin 47 cancela concierto en Nueva York por visa",
@@ -475,6 +460,19 @@
   "urls": [
    "https://www.tmz.com/2026/12/25/jake-paul-knocked-out-by-cedric-doumbe-boxing-match/",
    "https://elnuevodiario.com.do/cedric-doumbe-noquea-al-youtuber-y-boxeador-jake-paul-en-cartelera-en-dubai/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-25T23:47:00+00:00",
+  "tema": "Juan Luis Guerra, Ramón Orlando y David Guetta encabezaron los conciertos más multitudinarios del 2026 en RD",
+  "titulo": "Juan Luis Guerra y Ramón Orlando marcaron los conciertos del 2026 en el país",
+  "urls": [
+   "https://eldia.com.do/estos-fueron-los-conciertos-mas-importantes-que-marcaron-los-escenarios-de-rd-en-2026/"
   ],
   "foto": null,
   "huella": null
