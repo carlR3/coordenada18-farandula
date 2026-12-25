@@ -1,34 +1,14 @@
 {
- "actualizado": "2026-12-25T17:27:39+00:00",
+ "actualizado": "2026-12-25T22:02:54+00:00",
  "actuales": [
   {
    "tema": "vaguada",
-   "busquedas": 20000,
+   "busquedas": 1000,
    "desde": "2026-12-25T17:27:39+00:00",
    "noticias": [
     "Vaguada provocará lluvias en varias provincias durante Navidad, según Indomet",
     "Navidad con lluvias: Indomet prevé precipitaciones en varias provincias y oleaje peligroso en la costa atlántica",
-    "Vaguada provocará lluvias y ráfagas de viento en varias provincias"
-   ]
-  },
-  {
-   "tema": "terremoto",
-   "busquedas": 5000,
-   "desde": "2026-12-25T17:27:39+00:00",
-   "noticias": [
-    "Fuerte terremoto magnitud 5.3 - South Indian Ocean, Friday 25 Dec 2026 a las 17:07 (GMT +0)",
-    "Nuevo fuerte sismo 'sacudió' al mundo hoy 22 de diciembre de 2026: esto se reportó",
-    "Significativo sismo de magnitud 5.3 sacude la zona de Tuapejat (Mentawai Islands Regency, Sumatra Occidental)"
-   ]
-  },
-  {
-   "tema": "manny manuel",
-   "busquedas": 2000,
-   "desde": "2026-12-25T17:27:39+00:00",
-   "noticias": [
-    "Manny Manuel habla tras determinación judicial",
-    "“Fue un desliz”: Manny Manuel a juicio por presuntamente conducir en estado de ebriedad",
-    "Hallan causa para arresto contra Manny Manuel por conducir ebrio"
+    "Clima hoy, 25 de diciembre: lluvias en el norte y este, y mar peligroso en el Atlántico"
    ]
   }
  ],
@@ -45,29 +25,11 @@
    "avisada": true,
    "ultima": "2026-12-25T07:04:23+00:00"
   },
-  "jeremy peña": {
-   "primera": "2026-12-23T14:04:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T18:55:52+00:00"
-  },
-  "peaje": {
-   "primera": "2026-12-23T14:58:25+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T21:04:46+00:00"
-  },
   "2026": {
    "primera": "2026-12-23T15:40:20+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-23T22:21:47+00:00"
-  },
-  "liliana rodríguez": {
-   "primera": "2026-12-23T15:40:20+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-23T18:04:28+00:00"
   },
   "al-ahli saudi - al-nassr": {
    "primera": "2026-12-23T16:28:23+00:00",
@@ -365,21 +327,21 @@
   },
   "knicks - spurs": {
    "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-25T22:02:54+00:00"
   },
   "sam altman": {
    "primera": "2026-12-25T17:27:39+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
+   "ultima": "2026-12-25T22:02:54+00:00"
   },
   "vaguada": {
    "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 20000,
+   "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-25T17:27:39+00:00"
+   "ultima": "2026-12-25T22:02:54+00:00"
   },
   "ole": {
    "primera": "2026-12-25T17:27:39+00:00",
@@ -422,6 +384,48 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "lakers - 76ers": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "celtics - heat": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "packers vs bears": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "nfl": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "surf adaptado": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "nba hoy": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "green card": {
+   "primera": "2026-12-25T22:02:54+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T22:02:54+00:00"
   }
  }
 }
