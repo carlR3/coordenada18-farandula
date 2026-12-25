@@ -1,24 +1,34 @@
 {
- "actualizado": "2026-12-25T07:04:23+00:00",
+ "actualizado": "2026-12-25T17:27:39+00:00",
  "actuales": [
   {
-   "tema": "tiempo de mañana",
+   "tema": "vaguada",
    "busquedas": 20000,
-   "desde": "2026-12-25T02:40:39+00:00",
+   "desde": "2026-12-25T17:27:39+00:00",
    "noticias": [
-    "Nochebuena llega con lluvias en ocho provincias del norte y este",
-    "Pronostican condiciones de buen tiempo sobre el territorio nacional",
-    "Vaguada generaría aguaceros esta Nochebuena y Navidad"
+    "Vaguada provocará lluvias en varias provincias durante Navidad, según Indomet",
+    "Navidad con lluvias: Indomet prevé precipitaciones en varias provincias y oleaje peligroso en la costa atlántica",
+    "Vaguada provocará lluvias y ráfagas de viento en varias provincias"
    ]
   },
   {
-   "tema": "weather tomorrow",
-   "busquedas": 1000,
-   "desde": "2026-12-21T04:26:19+00:00",
+   "tema": "terremoto",
+   "busquedas": 5000,
+   "desde": "2026-12-25T17:27:39+00:00",
    "noticias": [
-    "Cold Christmas morning, mild afternoon for Omaha area",
-    "Snow winds down, but winds persist into Christmas",
-    "Santa is coming to town and bringing the colder air from the North Pole with him"
+    "Fuerte terremoto magnitud 5.3 - South Indian Ocean, Friday 25 Dec 2026 a las 17:07 (GMT +0)",
+    "Nuevo fuerte sismo 'sacudió' al mundo hoy 22 de diciembre de 2026: esto se reportó",
+    "Significativo sismo de magnitud 5.3 sacude la zona de Tuapejat (Mentawai Islands Regency, Sumatra Occidental)"
+   ]
+  },
+  {
+   "tema": "manny manuel",
+   "busquedas": 2000,
+   "desde": "2026-12-25T17:27:39+00:00",
+   "noticias": [
+    "Manny Manuel habla tras determinación judicial",
+    "“Fue un desliz”: Manny Manuel a juicio por presuntamente conducir en estado de ebriedad",
+    "Hallan causa para arresto contra Manny Manuel por conducir ebrio"
    ]
   }
  ],
@@ -35,83 +45,11 @@
    "avisada": true,
    "ultima": "2026-12-25T07:04:23+00:00"
   },
-  "wizards - raptors": {
-   "primera": "2026-12-23T00:45:27+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
-  },
-  "rauw alejandro": {
-   "primera": "2026-12-23T00:45:27+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T12:10:11+00:00"
-  },
-  "thunder - pistons": {
-   "primera": "2026-12-23T01:54:33+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T14:58:25+00:00"
-  },
-  "lotería nacional noche": {
-   "primera": "2026-12-23T01:54:33+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T11:29:56+00:00"
-  },
-  "ministerio público": {
-   "primera": "2026-12-23T01:54:33+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T13:01:51+00:00"
-  },
-  "clint eastwood": {
-   "primera": "2026-12-23T02:43:16+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-23T15:40:20+00:00"
-  },
-  "warriors - mavericks": {
-   "primera": "2026-12-23T03:32:33+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-23T17:17:31+00:00"
-  },
-  "josé luis rodríguez": {
-   "primera": "2026-12-23T03:32:33+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T14:58:25+00:00"
-  },
-  "christmas 2026": {
-   "primera": "2026-12-23T11:29:56+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-23T17:17:31+00:00"
-  },
-  "leody taveras": {
-   "primera": "2026-12-23T11:29:56+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T16:28:23+00:00"
-  },
-  "numeros de hoy": {
-   "primera": "2026-12-23T11:29:56+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T14:04:57+00:00"
-  },
   "jeremy peña": {
    "primera": "2026-12-23T14:04:57+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-23T18:55:52+00:00"
-  },
-  "salario": {
-   "primera": "2026-12-23T14:04:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-23T17:17:31+00:00"
   },
   "peaje": {
    "primera": "2026-12-23T14:58:25+00:00",
@@ -424,6 +362,66 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-25T07:04:23+00:00"
+  },
+  "knicks - spurs": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "sam altman": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "vaguada": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 20000,
+   "avisada": true,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "ole": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "bravo": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "manny manuel": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "karl-anthony towns": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "terremoto": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "donald trump": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
+  },
+  "noelvi marte": {
+   "primera": "2026-12-25T17:27:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T17:27:39+00:00"
   }
  }
 }
