@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:20:33+00:00",
+ "actualizado": "2026-12-25T00:43:57+00:00",
  "actuales": [
   {
    "tema": "lotería real",
@@ -25,18 +25,6 @@
    "avisada": true,
    "ultima": "2026-12-24T04:34:44+00:00"
   },
-  "sentencia": {
-   "primera": "2026-12-22T17:13:40+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-22T23:57:28+00:00"
-  },
-  "acd media": {
-   "primera": "2026-12-22T20:12:52+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-22T23:57:28+00:00"
-  },
   "fraude": {
    "primera": "2026-12-22T20:53:45+00:00",
    "busquedas": 1000,
@@ -61,23 +49,11 @@
    "avisada": true,
    "ultima": "2026-12-23T00:45:27+00:00"
   },
-  "richard portnow": {
-   "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-22T23:57:28+00:00"
-  },
   "la suerte 6": {
    "primera": "2026-12-22T22:44:43+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-23T02:43:16+00:00"
-  },
-  "prisión preventiva": {
-   "primera": "2026-12-22T22:44:43+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-22T23:17:00+00:00"
   },
   "vladimir guerrero": {
    "primera": "2026-12-22T23:57:28+00:00",
@@ -227,13 +203,13 @@
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-24T22:20:33+00:00"
+   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "la real": {
    "primera": "2026-12-23T18:04:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
+   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "estafa": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -401,19 +377,55 @@
    "primera": "2026-12-24T18:01:40+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
+   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "lotería nueva york": {
    "primera": "2026-12-24T20:18:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
+   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "draft de reingreso lidom 2026": {
    "primera": "2026-12-24T22:20:33+00:00",
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-24T22:20:33+00:00"
+  },
+  "santa tracker": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "accidente": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "marileidy paulino": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "merry christmas": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "divorcio": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "reforma": {
+   "primera": "2026-12-25T00:43:57+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T00:43:57+00:00"
   }
  }
 }
