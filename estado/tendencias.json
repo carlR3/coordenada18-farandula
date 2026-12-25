@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-25T00:43:57+00:00",
+ "actualizado": "2026-12-25T02:40:39+00:00",
  "actuales": [
   {
-   "tema": "lotería real",
-   "busquedas": 5000,
-   "desde": "2026-12-23T18:04:28+00:00",
+   "tema": "tiempo de mañana",
+   "busquedas": 10000,
+   "desde": "2026-12-25T02:40:39+00:00",
    "noticias": [
-    "Resultados de las loterías dominicanas de hoy, miércoles 23 de diciembre de 2026",
-    "La Primera hoy miércoles 23 de diciembre: Primera Día dio 86-98-03 y el Quinielón 96",
-    "Resultados de las principales loterías del miércoles 23 de diciembre del 2026"
+    "Nochebuena llega con lluvias en ocho provincias del norte y este",
+    "Pronostican condiciones de buen tiempo sobre el territorio nacional",
+    "Vaguada generaría aguaceros esta Nochebuena y Navidad"
    ]
   }
  ],
@@ -21,33 +21,9 @@
   },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
-   "busquedas": 1000,
+   "busquedas": 500,
    "avisada": true,
-   "ultima": "2026-12-24T04:34:44+00:00"
-  },
-  "fraude": {
-   "primera": "2026-12-22T20:53:45+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T00:45:27+00:00"
-  },
-  "inter - lazio": {
-   "primera": "2026-12-22T20:53:45+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T00:45:27+00:00"
-  },
-  "gigantes del cibao": {
-   "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-23T00:45:27+00:00"
-  },
-  "navidad": {
-   "primera": "2026-12-22T21:24:39+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T00:45:27+00:00"
+   "ultima": "2026-12-25T02:40:39+00:00"
   },
   "la suerte 6": {
    "primera": "2026-12-22T22:44:43+00:00",
@@ -393,27 +369,27 @@
   },
   "santa tracker": {
    "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
+   "ultima": "2026-12-25T02:40:39+00:00"
   },
   "accidente": {
    "primera": "2026-12-25T00:43:57+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
+   "ultima": "2026-12-25T02:40:39+00:00"
   },
   "marileidy paulino": {
    "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
+   "ultima": "2026-12-25T02:40:39+00:00"
   },
   "merry christmas": {
    "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
+   "ultima": "2026-12-25T02:40:39+00:00"
   },
   "divorcio": {
    "primera": "2026-12-25T00:43:57+00:00",
@@ -426,6 +402,36 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-25T00:43:57+00:00"
+  },
+  "jake paul": {
+   "primera": "2026-12-25T02:40:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T02:40:39+00:00"
+  },
+  "triple corona": {
+   "primera": "2026-12-25T02:40:39+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-25T02:40:39+00:00"
+  },
+  "tiempo de mañana": {
+   "primera": "2026-12-25T02:40:39+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-25T02:40:39+00:00"
+  },
+  "météo demain": {
+   "primera": "2026-12-25T02:40:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T02:40:39+00:00"
+  },
+  "cocaína": {
+   "primera": "2026-12-25T02:40:39+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-25T02:40:39+00:00"
   }
  }
 }
