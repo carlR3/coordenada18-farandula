@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-15T02:21:32+00:00",
-  "tema": "Luis Miguel abre segunda etapa de venta de boletas para su concierto en Santo Domingo",
-  "titulo": "¡Agárrate el bolsillo! Salen los precios para ver a Luis Miguel en RD",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/14/luis-miguel-abre-segunda-etapa-de-venta-de-boletas-en-rd/3749374",
-   "https://www.diariolibre.com/revista/musica/2026/12/14/concierto-luis-miguel-2027-precios-y-detalles-de-la-preventa/3749325"
-  ],
-  "foto": "https://resources.diariolibre.com/images/2026/12/04/luis-miguel-en-santo-domingo-en-2027-esto-es-lo-que-se-sabe-ee598e93-focus-min0.02-0.67-1200-675.png",
-  "huella": "ddd5b07050f0686c"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-15T19:54:32+00:00",
   "tema": "La película dominicana 'Bajo el mismo sol' es seleccionada para competir en los Premios Goya 2027",
   "titulo": "¡De Quisqueya para el mundo! Bajo el mismo sol va con todo por el Goya.",
@@ -466,5 +451,18 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/BUCO3KNDXBBZVCNQG3WY4PXUPQ.jpg?auth=1597ea77bb72e8f0d55661afd0cb3553ef187721bdc0d8187018a0a7501c5ca5&smart=true&width=1200&height=630&quality=85",
   "huella": "2e4e5e0e9e4ecccf"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-25T02:55:19+00:00",
+  "tema": "Lily Collins se despide oficialmente de 'Emily in Paris' tras el estreno del esperado final de la exitosa serie",
+  "titulo": "Lily Collins se despide definitivamente de Emily in Paris tras seis exitosas temporadas",
+  "urls": [
+   "https://www.diariolibre.com/revista/farandula/2026/12/24/lily-collins-se-despide-de-emily-in-paris-tras-final-de-la-serie/3758273"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/24/lily-collins-se-despide-de-emily-in-paris-tras-final-de-la-serie-47806ec8-focus-0-0-1200-675.jpg",
+  "huella": "e1e6e6a4ec98f4f4"
  }
 ]
