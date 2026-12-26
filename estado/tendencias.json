@@ -1,14 +1,24 @@
 {
- "actualizado": "2026-12-25T22:02:54+00:00",
+ "actualizado": "2026-12-26T02:17:59+00:00",
  "actuales": [
   {
-   "tema": "vaguada",
-   "busquedas": 1000,
-   "desde": "2026-12-25T17:27:39+00:00",
+   "tema": "tiempo de mañana",
+   "busquedas": 20000,
+   "desde": "2026-12-25T02:40:39+00:00",
    "noticias": [
-    "Vaguada provocará lluvias en varias provincias durante Navidad, según Indomet",
-    "Navidad con lluvias: Indomet prevé precipitaciones en varias provincias y oleaje peligroso en la costa atlántica",
-    "Clima hoy, 25 de diciembre: lluvias en el norte y este, y mar peligroso en el Atlántico"
+    "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
+    "Navidad con paraguas: Indomet advierte sobre las condiciones del tiempo",
+    "Nochebuena estará marcada por lluvias en la tarde y temperaturas agradables"
+   ]
+  },
+  {
+   "tema": "weather tomorrow",
+   "busquedas": 1000,
+   "desde": "2026-12-21T04:26:19+00:00",
+   "noticias": [
+    "Ludhiana braces for stormy weekend as IMD issues orange alert for rain, hail | Hindustan Times",
+    "Punjab braces for 72 hours of unsettled weather; western disturbance intensifies",
+    "Christmas showers hit Chandigarh Tricity: Rain, thunderstorms and hailstorms to lash over weekend"
    ]
   }
  ],
@@ -23,37 +33,13 @@
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "2026": {
-   "primera": "2026-12-23T15:40:20+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T22:21:47+00:00"
-  },
-  "al-ahli saudi - al-nassr": {
-   "primera": "2026-12-23T16:28:23+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-24T00:43:48+00:00"
+   "ultima": "2026-12-26T02:17:59+00:00"
   },
   "lotería la primera": {
    "primera": "2026-12-23T17:17:31+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-24T18:53:22+00:00"
-  },
-  "wily peralta": {
-   "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-23T23:43:32+00:00"
-  },
-  "real": {
-   "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T00:15:26+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -66,24 +52,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-25T00:43:57+00:00"
-  },
-  "estafa": {
-   "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T00:43:48+00:00"
-  },
-  "al nassr": {
-   "primera": "2026-12-23T19:38:13+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T00:43:48+00:00"
-  },
-  "presupuesto": {
-   "primera": "2026-12-23T21:44:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T01:48:18+00:00"
   },
   "la suerte de la 6": {
    "primera": "2026-12-23T23:00:44+00:00",
@@ -131,7 +99,7 @@
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-24T13:29:17+00:00"
+   "ultima": "2026-12-26T02:17:59+00:00"
   },
   "76ers - rockets": {
    "primera": "2026-12-24T01:48:18+00:00",
@@ -299,13 +267,13 @@
    "primera": "2026-12-25T02:40:39+00:00",
    "busquedas": 20000,
    "avisada": true,
-   "ultima": "2026-12-25T07:04:23+00:00"
+   "ultima": "2026-12-26T02:17:59+00:00"
   },
   "météo demain": {
    "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-26T02:17:59+00:00"
   },
   "cocaína": {
    "primera": "2026-12-25T02:40:39+00:00",
@@ -426,6 +394,42 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-25T22:02:54+00:00"
+  },
+  "timberwolves - thunder": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
+  },
+  "météo pour demain": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
+  },
+  "yadier molina": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
+  },
+  "quentin grimes": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
+  },
+  "harry potter": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
+  },
+  "tribunal constitucional de españa": {
+   "primera": "2026-12-26T02:17:59+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T02:17:59+00:00"
   }
  }
 }
