@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-26T20:29:04+00:00",
+ "actualizado": "2026-12-26T23:53:43+00:00",
  "actuales": [
+  {
+   "tema": "diésel",
+   "busquedas": 1000,
+   "desde": "2026-12-26T23:53:43+00:00",
+   "noticias": [
+    "República Dominicana decomisa embarcación que trasladaba combustible a Cuba",
+    "Decomisan 70,200 galones de diésel con destino a Cuba",
+    "R.Dominicana reporta decomiso diésel que sería llevado a Cuba"
+   ]
+  },
+  {
+   "tema": "fefita la grande",
+   "busquedas": 1000,
+   "desde": "2026-12-26T23:53:43+00:00",
+   "noticias": [
+    "¡No lo dejaron entrar! Justin La Voz termina cantando desde la calle en Tenares",
+    "Gold Club explica que Jostin La Voz cantó fuera de discoteca por minoría de edad",
+    "Abogado considera como \"absurda\" medida que impidió a Justin La Voz cantar dentro de una discoteca"
+   ]
+  },
   {
    "tema": "la primera",
    "busquedas": 1000,
@@ -43,47 +63,11 @@
    "avisada": true,
    "ultima": "2026-12-26T16:43:45+00:00"
   },
-  "wellington cepeda": {
-   "primera": "2026-12-24T14:20:10+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
-  },
-  "2027": {
-   "primera": "2026-12-24T14:20:10+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T21:43:39+00:00"
-  },
-  "leonel fernández": {
-   "primera": "2026-12-24T15:13:16+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
-  },
-  "nayib bukele": {
-   "primera": "2026-12-24T15:56:40+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
-  },
   "la primera de la 12": {
    "primera": "2026-12-24T17:22:50+00:00",
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "ensalada rusa": {
-   "primera": "2026-12-24T17:22:50+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
-  },
-  "primera de hoy": {
-   "primera": "2026-12-24T18:01:40+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "josé luis rodríguez el puma": {
    "primera": "2026-12-24T18:01:40+00:00",
@@ -96,12 +80,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-25T00:43:57+00:00"
-  },
-  "draft de reingreso lidom 2026": {
-   "primera": "2026-12-24T22:20:33+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-24T22:20:33+00:00"
   },
   "santa tracker": {
    "primera": "2026-12-25T00:43:57+00:00",
@@ -381,39 +359,63 @@
   },
   "newcastle - manchester city": {
    "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "wizards - trail blazers": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "actor miguel angel robles hercules": {
    "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "hull city - liverpool": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "viento": {
    "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "la primera": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-26T20:29:04+00:00"
+   "ultima": "2026-12-26T23:53:43+00:00"
+  },
+  "jazz - pacers": {
+   "primera": "2026-12-26T23:53:43+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T23:53:43+00:00"
+  },
+  "hawks - hornets": {
+   "primera": "2026-12-26T23:53:43+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T23:53:43+00:00"
+  },
+  "diésel": {
+   "primera": "2026-12-26T23:53:43+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-26T23:53:43+00:00"
+  },
+  "fefita la grande": {
+   "primera": "2026-12-26T23:53:43+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-26T23:53:43+00:00"
   }
  }
 }
