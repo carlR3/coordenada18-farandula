@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-16T14:16:28+00:00",
-  "tema": "Robert Downey Jr. recibe su estrella en el Paseo de la Fama de Hollywood acompañado por el elenco de 'Avengers'",
-  "titulo": "¡De lujo! Robert Downey Jr destapó su estrella en el Paseo de la Fama",
-  "urls": [
-   "https://www.diariolibre.com/revista/cine/2026/12/15/paseo-de-la-fama-honra-a-robert-downey-jr-con-estrella/3750524",
-   "https://eldia.com.do/robert-downey-jr-recibe-una-estrella-en-hollywood-rodeado-de-los-avengers/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Robert-Downey-Jr.-recibe-su-estrella-1200x675.webp",
-  "huella": "f1f1f191b3f25b67"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-17T01:43:45+00:00",
   "tema": "La legendaria diva argentina Mirtha Legrand anuncia emocionada su retiro definitivo de la televisión tras recibir condecoración del Rey de España",
   "titulo": "La legendaria conductora Mirtha Legrand anuncia su retiro definitivo de la televisión",
@@ -491,5 +476,18 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Mariah-Carey-es-la-reina-de-la-Navidad-en-Estados-Unidos-1200x675.webp",
   "huella": "250d07694d4959d3"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-26T18:41:30+00:00",
+  "tema": "David Ortiz y Yeribel Martínez anuncian su boda con una elegante sesión de fotos al estilo real",
+  "titulo": "DAVID ORTIZ Y YERIBEL MARTÍNEZ ANUNCIAN SU BODA CON FOTOGRAFÍAS AL ESTILO REAL",
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/david-ortiz-yeribel-martinez-anuncian-boda-fotos-preboda_589698.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/25/6b2ee1dc01eba.jpeg",
+  "huella": "a7938cc42f465a4e"
  }
 ]
