@@ -1,24 +1,14 @@
 {
- "actualizado": "2026-12-26T04:55:38+00:00",
+ "actualizado": "2026-12-26T16:43:45+00:00",
  "actuales": [
   {
-   "tema": "tiempo de mañana",
-   "busquedas": 20000,
-   "desde": "2026-12-25T02:40:39+00:00",
+   "tema": "weather",
+   "busquedas": 1000,
+   "desde": "2026-12-24T13:29:17+00:00",
    "noticias": [
-    "Vaguada provocará lluvias y ráfagas de viento en varias provincias",
-    "Navidad con paraguas: Indomet advierte sobre las condiciones del tiempo",
-    "Nochebuena estará marcada por lluvias en la tarde y temperaturas agradables"
-   ]
-  },
-  {
-   "tema": "weather tomorrow",
-   "busquedas": 2000,
-   "desde": "2026-12-21T04:26:19+00:00",
-   "noticias": [
-    "India news: Dense fog descends over New Delhi",
-    "City sees 6th day of ‘very poor’ air; rain likely to provide relief | Hindustan Times Noida - newspaper",
-    "Delhi AQI Today: AQI Dips to 317, But Danger Still Lurks Across Capital"
+    "Cloudy Saturday kicks off mild finish to 2026",
+    "Denver weather: Quiet weather to end 2026",
+    "Sunny Saturday, soggy Sunday for the final weekend of 2026"
    ]
   }
  ],
@@ -53,77 +43,17 @@
    "avisada": false,
    "ultima": "2026-12-25T00:43:57+00:00"
   },
-  "celtics - trail blazers": {
-   "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T14:20:10+00:00"
-  },
-  "nets - spurs": {
-   "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T13:29:17+00:00"
-  },
-  "loteria nacional": {
-   "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-24T12:22:51+00:00"
-  },
   "tigres del licey": {
    "primera": "2026-12-24T01:48:18+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-26T02:17:59+00:00"
   },
-  "76ers - rockets": {
-   "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T12:22:51+00:00"
-  },
-  "knicks - jazz": {
-   "primera": "2026-12-24T02:45:03+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T15:13:16+00:00"
-  },
-  "clippers - warriors": {
-   "primera": "2026-12-24T03:35:00+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-24T15:56:40+00:00"
-  },
-  "lakers - nuggets": {
-   "primera": "2026-12-24T03:35:00+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-24T15:56:40+00:00"
-  },
-  "x": {
-   "primera": "2026-12-24T11:33:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
-  },
-  "google": {
-   "primera": "2026-12-24T11:33:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
-  },
   "weather": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-24T19:34:24+00:00"
-  },
-  "feliz navidad": {
-   "primera": "2026-12-24T13:29:17+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-24T16:37:18+00:00"
+   "ultima": "2026-12-26T16:43:45+00:00"
   },
   "wellington cepeda": {
    "primera": "2026-12-24T14:20:10+00:00",
@@ -153,7 +83,7 @@
    "primera": "2026-12-24T17:22:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-24T17:22:50+00:00"
+   "ultima": "2026-12-26T16:43:45+00:00"
   },
   "primera": {
    "primera": "2026-12-24T17:22:50+00:00",
@@ -418,6 +348,54 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-26T04:55:38+00:00"
+  },
+  "everton - sunderland afc": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "accidente en moca": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "deporte": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "aston villa - leeds": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "pensión": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "estafa": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "iphone": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "clima": {
+   "primera": "2026-12-26T16:43:45+00:00",
+   "busquedas": 20000,
+   "avisada": true,
+   "ultima": "2026-12-26T16:43:45+00:00"
   }
  }
 }
