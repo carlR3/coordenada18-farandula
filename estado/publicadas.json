@@ -4,20 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-16T01:47:04+00:00",
-  "tema": "Bulin 47 cancela su esperado concierto en el United Palace de Nueva York por problemas con su visa de trabajo",
-  "titulo": "Bulin 47 cancela concierto en Nueva York por visa",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/farandula/bulin-47-cancela-concierto-en-nueva-york-por-problemas-con-su-visa_588918.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/10/28/6ae212aecb6a9.jpeg",
-  "huella": "1f1713133b0b0d4c"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-16T14:16:28+00:00",
   "tema": "Robert Downey Jr. recibe su estrella en el Paseo de la Fama de Hollywood acompañado por el elenco de 'Avengers'",
   "titulo": "¡De lujo! Robert Downey Jr destapó su estrella en el Paseo de la Fama",
@@ -476,5 +462,34 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-26T06:51:11+00:00",
+  "tema": "LeBron James y su hijo Bronny hacen historia al enfrentarse mutuamente en un emotivo partido navideño de la NBA",
+  "titulo": "LeBron James hace historia al enfrentarse a su hijo Bronny en la NBA",
+  "urls": [
+   "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/lebron-james-y-su-hijo-bronny-james-en-la-nba/3758751",
+   "https://eldia.com.do/tiempo-en-familia-en-navidad-lebron-y-bronny-james-se-marcan-mutuamente-en-otro-hito-de-la-nba/",
+   "https://elnacional.com.do/deportes/lebron-regresa-angeles-enfrentar-hijo-bronny-navidad_589687.html",
+   "https://noticiassin.com/deportes/baloncesto/2026/12/25/el-regreso-de-lebron-a-los-angeles-se-tine-de-espiritu-navideno-2195802/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-26T06:53:41+00:00",
+  "tema": "Mariah Carey factura más de US$2.5 millones cada año solo por los derechos de su emblemático clásico navideño",
+  "titulo": "Mariah Carey recibe millones cada año gracias a su famoso éxito navideño",
+  "urls": [
+   "https://eldia.com.do/cada-ano-mariah-carey-recibe-us2-5-millones-por-los-derechos-de-all-i-want-for-christmas-is-you/"
+  ],
+  "foto": "https://eldia.com.do/wp-content/uploads/2026/12/Mariah-Carey-es-la-reina-de-la-Navidad-en-Estados-Unidos-1200x675.webp",
+  "huella": "250d07694d4959d3"
  }
 ]
