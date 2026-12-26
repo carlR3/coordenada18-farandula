@@ -489,5 +489,21 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/25/6b2ee1dc01eba.jpeg",
   "huella": "a7938cc42f465a4e"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-26T22:39:46+00:00",
+  "tema": "Jimena Barón recibe trasplante de riñón donado por su niñera y agradece públicamente",
+  "titulo": "Jimena Barón recibió un trasplante de riñón donado por su niñera",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/26/el-apoyo-de-los-famosos-a-jimena-baron-luego-de-someterse-a-un-trasplante-de-rinon/",
+   "https://www.infobae.com/teleshow/2026/12/26/mari-la-ninera-de-jimena-baron-que-le-dono-un-rinon-hablo-sobre-la-actriz-el-amor-que-te-tengo-es-como-a-una-hija/",
+   "https://www.infobae.com/teleshow/2026/12/26/jimena-baron-recibio-un-trasplante-de-rinon-y-agradecio-a-su-donante-me-salvo-la-vida/",
+   "https://www.infobae.com/teleshow/2026/12/26/quien-es-mari-la-mujer-que-cuido-a-jimena-baron-desde-los-5-anos-y-le-dono-un-rinon-para-salvarle-la-vida/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/J7VMR6YZCREL7KD4X7V5FIUIZM.jpg?auth=53ac768a58cfb65dd95a8c8fdca5f1fc1f7c5e8ff545ccb6c8c6606a68d9fd11&smart=true&width=1200&height=630&quality=85",
+  "huella": "f1b1b1f0f0b99c9e"
  }
 ]
