@@ -1,35 +1,23 @@
 {
- "actualizado": "2026-12-26T16:43:45+00:00",
+ "actualizado": "2026-12-26T20:29:04+00:00",
  "actuales": [
   {
-   "tema": "weather",
+   "tema": "la primera",
    "busquedas": 1000,
-   "desde": "2026-12-24T13:29:17+00:00",
+   "desde": "2026-12-26T20:29:04+00:00",
    "noticias": [
-    "Cloudy Saturday kicks off mild finish to 2026",
-    "Denver weather: Quiet weather to end 2026",
-    "Sunny Saturday, soggy Sunday for the final weekend of 2026"
+    "Oficina de la Primera Dama gestionó más de mil ayudas durante 2026",
+    "Raquel Arbaje presenta cifras de asistencia social y revela millones destinados a familias",
+    "Oficina de la Primera Dama brindó asistencia a 1,466 personas y familias en 2026"
    ]
   }
  ],
  "vistas": {
-  "la primera": {
-   "primera": "2026-12-15T17:11:28+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-24T17:22:50+00:00"
-  },
   "weather tomorrow": {
    "primera": "2026-12-21T04:26:19+00:00",
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "lotería la primera": {
-   "primera": "2026-12-23T17:17:31+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-24T18:53:22+00:00"
   },
   "lotería real": {
    "primera": "2026-12-23T18:04:28+00:00",
@@ -83,13 +71,7 @@
    "primera": "2026-12-24T17:22:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "primera": {
-   "primera": "2026-12-24T17:22:50+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-24T17:22:50+00:00"
+   "ultima": "2026-12-26T20:29:04+00:00"
   },
   "ensalada rusa": {
    "primera": "2026-12-24T17:22:50+00:00",
@@ -351,21 +333,21 @@
   },
   "everton - sunderland afc": {
    "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
+   "ultima": "2026-12-26T20:29:04+00:00"
   },
   "accidente en moca": {
    "primera": "2026-12-26T16:43:45+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
+   "ultima": "2026-12-26T20:29:04+00:00"
   },
   "deporte": {
    "primera": "2026-12-26T16:43:45+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
+   "ultima": "2026-12-26T20:29:04+00:00"
   },
   "aston villa - leeds": {
    "primera": "2026-12-26T16:43:45+00:00",
@@ -396,6 +378,42 @@
    "busquedas": 20000,
    "avisada": true,
    "ultima": "2026-12-26T16:43:45+00:00"
+  },
+  "newcastle - manchester city": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T20:29:04+00:00"
+  },
+  "wizards - trail blazers": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T20:29:04+00:00"
+  },
+  "actor miguel angel robles hercules": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T20:29:04+00:00"
+  },
+  "hull city - liverpool": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-26T20:29:04+00:00"
+  },
+  "viento": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-26T20:29:04+00:00"
+  },
+  "la primera": {
+   "primera": "2026-12-26T20:29:04+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-26T20:29:04+00:00"
   }
  }
 }
