@@ -4,23 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-17T01:43:45+00:00",
-  "tema": "La legendaria diva argentina Mirtha Legrand anuncia emocionada su retiro definitivo de la televisión tras recibir condecoración del Rey de España",
-  "titulo": "La legendaria conductora Mirtha Legrand anuncia su retiro definitivo de la televisión",
-  "urls": [
-   "https://www.infobae.com/teleshow/2026/12/16/la-intimidad-de-la-condecoracion-a-mirtha-legrand-en-la-embajada-de-espana-quienes-estuvieron-presentes-el-menu-del-agasajo-y-el-anuncio-de-la-conductora/",
-   "https://www.infobae.com/teleshow/2026/12/16/se-retira-mirtha-legrand-cinco-momentos-inolvidables-de-sus-almuerzos/",
-   "https://www.infobae.com/teleshow/2026/12/16/emocionada-mirtha-legrand-anuncio-su-retiro-de-la-television-no-voy-a-seguir-trabajando/",
-   "https://www.infobae.com/teleshow/2026/12/16/marcela-tinayre-acompano-a-mirtha-legrand-a-recibir-la-distincion-del-rey-de-espana-viene-de-28-dias-en-terapia-intensiva/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/RSAJW2LLQNC3VG4Z37CA2YHI5Q.png?auth=cc2f1e9cfcfd4a52a18a220cb18aed9e8f541b47e52a52768a69743c97d67390&smart=true&width=1200&height=630&quality=85",
-  "huella": "00189938268bce4e"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-17T19:11:56+00:00",
   "tema": "El exponente urbano Daddy Yankee conmueve a sus seguidores en redes sociales al compartir un emotivo video musical en el que protagoniza un tierno baile junto a su madre",
   "titulo": "¡Ay, mi madre! Daddy Yankee conmueve a todos bailando con ella",
@@ -505,5 +488,18 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/J7VMR6YZCREL7KD4X7V5FIUIZM.jpg?auth=53ac768a58cfb65dd95a8c8fdca5f1fc1f7c5e8ff545ccb6c8c6606a68d9fd11&smart=true&width=1200&height=630&quality=85",
   "huella": "f1b1b1f0f0b99c9e"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-27T02:08:59+00:00",
+  "tema": "La actriz Hilary Swank da a luz a su tercer hijo a los 52 años",
+  "titulo": "Hilary Swank da a luz a su tercer hijo a los 52 años",
+  "urls": [
+   "https://www.diariolibre.com/revista/farandula/2026/12/26/actriz-hilary-swank-da-a-luz-a-su-tercer-hijo-a-los-52-anos/3758938"
+  ],
+  "foto": "https://resources.diariolibre.com/images/2026/12/26/actriz-hilary-swank-da-a-luz-a-su-tercer-hijo-a-los-52-anos-6b47c188-focus-0-0.2-1200-675.jpg",
+  "huella": "61e9690b1757b767"
  }
 ]
