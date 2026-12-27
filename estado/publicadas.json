@@ -2,20 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-17T19:11:56+00:00",
-  "tema": "El exponente urbano Daddy Yankee conmueve a sus seguidores en redes sociales al compartir un emotivo video musical en el que protagoniza un tierno baile junto a su madre",
-  "titulo": "¡Ay, mi madre! Daddy Yankee conmueve a todos bailando con ella",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/farandula/daddy-yankee-conmueve-video-musical-comparte-baile-madre_589056.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/17/6b23e69011907.jpeg",
-  "huella": "3eddb2b43531b5bd"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-12-18T14:11:50+00:00",
   "tema": "El reconocido salsero dominicano Johnny García fallece trágicamente en un accidente de tránsito en la autopista Las Américas",
@@ -543,5 +529,22 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/IWTUXXPIBJGUTAOKNCEVNU5XEE.jpeg?auth=2e4f932cf3931feb99a5119f3915bc89ce32ff1c0642fd2bfa6f3f7b10486e18&smart=true&width=1200&height=630&quality=85",
   "huella": "69de9e8625555674"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-27T22:53:13+00:00",
+  "tema": "Fallece en un trágico accidente de tránsito el prospecto dominicano de los Marlins de Miami, Pedro Montero",
+  "titulo": "Pedro Montero, prospecto de los Marlins, fallece en un accidente",
+  "urls": [
+   "https://www.tmz.com/2026/12/27/pedro-montero-dead/",
+   "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/fallece-en-accidente-de-transito-joven-lanzador-dominicano/3759514",
+   "https://n.com.do/2026/12/27/fallece-prospecto-dominicano-de-los-marlins-de-miami-en-accidente-de-transito/",
+   "https://elnacional.com.do/deportes/equipo-de-los-marlins-de-miami-se-pronuncia-sobre-muerte-de-su-prospecto-lanzador-pedro-montero_589795.html",
+   "https://elnacional.com.do/deportes/fallece-prospecto-dominicano-marlins-miami-accidente_589781.html"
+  ],
+  "foto": "https://imagez.tmz.com/image/93/16by9/2026/12/27/9304a22d0a424c898b5f3a3edcf796b1_xl.jpg",
+  "huella": "1b9b8e1516169693"
  }
 ]
