@@ -515,5 +515,33 @@
   ],
   "foto": "https://eldia.com.do/wp-content/uploads/2026/12/69aa37b6-2bdb-4e82-9b1b-50dd7dbaa192-1200x675.webp",
   "huella": "9ccdd5b5b79b1919"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-27T18:49:39+00:00",
+  "tema": "El Faro a Colón reúne a 19 destacados artistas en el gran Festival del Merengue gratuito",
+  "titulo": "Miriam Cruz lidera festival gratuito de merengue esta noche en el Faro a Colón",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/27/festival-merengue-gratuito-en-faro-a-colon/3759386",
+   "https://eldia.com.do/merengueros-el-festival-va-esta-noche-en-el-faro-a-colon-con-grandes-atracciones-del-genero/",
+   "https://cdn.com.do/entretenimiento/faro-a-colon-acoge-festival-gratuito-de-merengue-con-19-artistas/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-27T18:51:29+00:00",
+  "tema": "Recuento de espectáculos: Las bodas más deslumbrantes de los famosos que marcaron el 2026",
+  "titulo": "TINI STOESSEL Y LALI ESPÓSITO ENCABEZAN LAS BODAS MÁS SONADAS DEL 2026",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/27/las-17-bodas-de-famosos-que-marcaron-el-2026-glamour-sorpresas-y-muchas-emociones/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/IWTUXXPIBJGUTAOKNCEVNU5XEE.jpeg?auth=2e4f932cf3931feb99a5119f3915bc89ce32ff1c0642fd2bfa6f3f7b10486e18&smart=true&width=1200&height=630&quality=85",
+  "huella": "69de9e8625555674"
  }
 ]
