@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-27T04:43:40+00:00",
+ "actualizado": "2026-12-27T17:12:11+00:00",
  "actuales": [
   {
-   "tema": "diésel",
-   "busquedas": 2000,
-   "desde": "2026-12-26T23:53:43+00:00",
-   "noticias": [
-    "República Dominicana decomisa embarcación que trasladaba combustible a Cuba",
-    "Decomisan 70,200 galones de diésel con destino a Cuba",
-    "R.Dominicana reporta decomiso diésel que sería llevado a Cuba"
-   ]
-  },
-  {
-   "tema": "fefita la grande",
-   "busquedas": 2000,
-   "desde": "2026-12-26T23:53:43+00:00",
-   "noticias": [
-    "Fefita La Grande considera “una humillación” que merenguero menor de edad haya cantado fuera de discoteca",
-    "¡No lo dejaron entrar! Justin La Voz termina cantando desde la calle en Tenares",
-    "Le impiden presentarse en establecimiento a Jostin La Voz por ser menor de edad"
-   ]
-  },
-  {
-   "tema": "newcastle - manchester city",
-   "busquedas": 2000,
+   "tema": "la primera",
+   "busquedas": 1000,
    "desde": "2026-12-26T20:29:04+00:00",
    "noticias": [
-    "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
-    "Premier League live streams from anywhere",
-    "Who Won Newcastle vs Man City? Man City Beat Newcastle 2-1 as Haaland and Doku Score"
+    "Tránsito vehicular creció un 13.3 % durante la Navidad de 2026",
+    "COE: 19 fallecidos y 267 casos de intoxicación alcohólica durante feriado de Navidad",
+    "Más de 4.6 millones de desplazamientos se registran en las carreteras del país durante la Navidad"
+   ]
+  },
+  {
+   "tema": "al-nassr - al wasl",
+   "busquedas": 1000,
+   "desde": "2026-12-27T17:12:11+00:00",
+   "noticias": [
+    "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+    "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
+    "Al-Nassr – Al-Wasl SC – live · stream · lineups | AFC Champions League Elite | All Football"
    ]
   }
  ],
@@ -57,30 +47,6 @@
    "avisada": false,
    "ultima": "2026-12-26T20:29:04+00:00"
   },
-  "santa tracker": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "accidente": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "jake paul": {
-   "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "triple corona": {
-   "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
   "tiempo de mañana": {
    "primera": "2026-12-25T02:40:39+00:00",
    "busquedas": 20000,
@@ -92,24 +58,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "cocaína": {
-   "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "roblox": {
-   "primera": "2026-12-25T07:04:23+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "horacio beamonte": {
-   "primera": "2026-12-25T07:04:23+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T07:04:23+00:00"
   },
   "knicks - spurs": {
    "primera": "2026-12-25T17:27:39+00:00",
@@ -343,7 +291,7 @@
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T17:12:11+00:00"
   },
   "jazz - pacers": {
    "primera": "2026-12-26T23:53:43+00:00",
@@ -392,6 +340,60 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-27T04:43:40+00:00"
+  },
+  "leonel fernández": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "manchester united - nottingham forest": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "al-nassr - al wasl": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "marco rubio": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "héctor borg": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "lluvia": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "ramón santiago": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "bronny james": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "estadio cibao": {
+   "primera": "2026-12-27T17:12:11+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-27T17:12:11+00:00"
   }
  }
 }
