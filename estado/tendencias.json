@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-26T23:53:43+00:00",
+ "actualizado": "2026-12-27T04:43:40+00:00",
  "actuales": [
   {
    "tema": "diésel",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-26T23:53:43+00:00",
    "noticias": [
     "República Dominicana decomisa embarcación que trasladaba combustible a Cuba",
@@ -13,22 +13,22 @@
   },
   {
    "tema": "fefita la grande",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "desde": "2026-12-26T23:53:43+00:00",
    "noticias": [
+    "Fefita La Grande considera “una humillación” que merenguero menor de edad haya cantado fuera de discoteca",
     "¡No lo dejaron entrar! Justin La Voz termina cantando desde la calle en Tenares",
-    "Gold Club explica que Jostin La Voz cantó fuera de discoteca por minoría de edad",
-    "Abogado considera como \"absurda\" medida que impidió a Justin La Voz cantar dentro de una discoteca"
+    "Le impiden presentarse en establecimiento a Jostin La Voz por ser menor de edad"
    ]
   },
   {
-   "tema": "la primera",
-   "busquedas": 1000,
+   "tema": "newcastle - manchester city",
+   "busquedas": 2000,
    "desde": "2026-12-26T20:29:04+00:00",
    "noticias": [
-    "Oficina de la Primera Dama gestionó más de mil ayudas durante 2026",
-    "Raquel Arbaje presenta cifras de asistencia social y revela millones destinados a familias",
-    "Oficina de la Primera Dama brindó asistencia a 1,466 personas y familias en 2026"
+    "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+    "Premier League live streams from anywhere",
+    "Who Won Newcastle vs Man City? Man City Beat Newcastle 2-1 as Haaland and Doku Score"
    ]
   }
  ],
@@ -38,18 +38,6 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "lotería real": {
-   "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-25T00:43:57+00:00"
-  },
-  "la real": {
-   "primera": "2026-12-23T18:04:28+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "tigres del licey": {
    "primera": "2026-12-24T01:48:18+00:00",
@@ -69,18 +57,6 @@
    "avisada": false,
    "ultima": "2026-12-26T20:29:04+00:00"
   },
-  "josé luis rodríguez el puma": {
-   "primera": "2026-12-24T18:01:40+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
-  },
-  "lotería nueva york": {
-   "primera": "2026-12-24T20:18:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
-  },
   "santa tracker": {
    "primera": "2026-12-25T00:43:57+00:00",
    "busquedas": 500,
@@ -92,30 +68,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-25T07:04:23+00:00"
-  },
-  "marileidy paulino": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
-  },
-  "merry christmas": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T02:40:39+00:00"
-  },
-  "divorcio": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
-  },
-  "reforma": {
-   "primera": "2026-12-25T00:43:57+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T00:43:57+00:00"
   },
   "jake paul": {
    "primera": "2026-12-25T02:40:39+00:00",
@@ -361,13 +313,13 @@
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "wizards - trail blazers": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "actor miguel angel robles hercules": {
    "primera": "2026-12-26T20:29:04+00:00",
@@ -397,25 +349,49 @@
    "primera": "2026-12-26T23:53:43+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "hawks - hornets": {
    "primera": "2026-12-26T23:53:43+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "diésel": {
    "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "fefita la grande": {
    "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-26T23:53:43+00:00"
+   "ultima": "2026-12-27T04:43:40+00:00"
+  },
+  "mavericks - suns": {
+   "primera": "2026-12-27T04:43:40+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T04:43:40+00:00"
+  },
+  "bulls - pistons": {
+   "primera": "2026-12-27T04:43:40+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T04:43:40+00:00"
+  },
+  "magic - raptors": {
+   "primera": "2026-12-27T04:43:40+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-27T04:43:40+00:00"
+  },
+  "nets - pelicans": {
+   "primera": "2026-12-27T04:43:40+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T04:43:40+00:00"
   }
  }
 }
