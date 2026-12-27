@@ -1,6 +1,26 @@
 {
- "actualizado": "2026-12-27T17:12:11+00:00",
+ "actualizado": "2026-12-27T21:26:30+00:00",
  "actuales": [
+  {
+   "tema": "manchester united - nottingham forest",
+   "busquedas": 2000,
+   "desde": "2026-12-27T17:12:11+00:00",
+   "noticias": [
+    "Marcus Rashford scores for Man United for the first time in more than 2 years",
+    "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+    "Why Cunha is absent for the Forest game"
+   ]
+  },
+  {
+   "tema": "al-nassr - al wasl",
+   "busquedas": 2000,
+   "desde": "2026-12-27T17:12:11+00:00",
+   "noticias": [
+    "Cristiano Ronaldo hands Al-Nassr a blow before Asian clash with Al-Wasl",
+    "How & Where to Watch Al Nassr vs. Al Wasl? Start Time, Live Streaming Online & TV Channels",
+    "Postecoglou leaves Cristiano Ronaldo out as Al Nassr name just two foreigners for Al Wasl"
+   ]
+  },
   {
    "tema": "la primera",
    "busquedas": 1000,
@@ -9,16 +29,6 @@
     "Tránsito vehicular creció un 13.3 % durante la Navidad de 2026",
     "COE: 19 fallecidos y 267 casos de intoxicación alcohólica durante feriado de Navidad",
     "Más de 4.6 millones de desplazamientos se registran en las carreteras del país durante la Navidad"
-   ]
-  },
-  {
-   "tema": "al-nassr - al wasl",
-   "busquedas": 1000,
-   "desde": "2026-12-27T17:12:11+00:00",
-   "noticias": [
-    "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-    "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
-    "Al-Nassr – Al-Wasl SC – live · stream · lineups | AFC Champions League Elite | All Football"
    ]
   }
  ],
@@ -76,48 +86,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "ole": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "bravo": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "manny manuel": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "karl-anthony towns": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "terremoto": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "donald trump": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
-  },
-  "noelvi marte": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T17:27:39+00:00"
   },
   "lakers - 76ers": {
    "primera": "2026-12-25T22:02:54+00:00",
@@ -291,7 +259,7 @@
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "jazz - pacers": {
    "primera": "2026-12-26T23:53:43+00:00",
@@ -345,31 +313,31 @@
    "primera": "2026-12-27T17:12:11+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "manchester united - nottingham forest": {
    "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "al-nassr - al wasl": {
    "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "marco rubio": {
    "primera": "2026-12-27T17:12:11+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "héctor borg": {
    "primera": "2026-12-27T17:12:11+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
+   "ultima": "2026-12-27T21:26:30+00:00"
   },
   "lluvia": {
    "primera": "2026-12-27T17:12:11+00:00",
@@ -394,6 +362,30 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-27T17:12:11+00:00"
+  },
+  "lanzador": {
+   "primera": "2026-12-27T21:26:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T21:26:30+00:00"
+  },
+  "rockets - thunder": {
+   "primera": "2026-12-27T21:26:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T21:26:30+00:00"
+  },
+  "crystal palace - arsenal": {
+   "primera": "2026-12-27T21:26:30+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-27T21:26:30+00:00"
+  },
+  "posiciones de coventry city contra chelsea": {
+   "primera": "2026-12-27T21:26:30+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-27T21:26:30+00:00"
   }
  }
 }
