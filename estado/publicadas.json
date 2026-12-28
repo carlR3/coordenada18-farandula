@@ -559,5 +559,20 @@
   ],
   "foto": "https://www.infobae.com/resizer/v2/SLSPLQXCWNASJMD5MUWTG27NXE.png?auth=a47d1d510edb1e9d91b83c264a6d56eb6af72fd5c133348b788c4f9b66463df6&smart=true&width=1200&height=630&quality=85",
   "huella": "5058181a1d266666"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-28T07:34:48+00:00",
+  "tema": "Ministro de Trabajo y ambiente artístico aclaran las restricciones para las presentaciones del joven cantante Jostin La Voz",
+  "titulo": "Fefita La Grande y el ministro de Trabajo reaccionan tras Jostin La Voz cantar desde la calle en discoteca",
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/27/que-dijo-el-ministro-del-trabajo-sobre-caso-de-jostin-la-voz/3759537",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/ministro-trabajo-aclara-permitido-jostin-voz_589778.html",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/actuacion-justin-voz-tenares-reaviva-debate-menores-centros-nocturnos_589755.html"
+  ],
+  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/26/6b306d2caaacc.r_d.260-228-17241.jpeg",
+  "huella": "8d2430919dad3939"
  }
 ]
