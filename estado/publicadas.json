@@ -1,22 +1,6 @@
 [
  {
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-18T19:14:29+00:00",
-  "tema": "Tini Stoessel y Rodrigo De Paul celebran su boda este fin de semana con gran expectativa sobre los famosos invitados",
-  "titulo": "¡Ay mi madre! Los padres de Tini Stoessel no irán a su casamiento",
-  "urls": [
-   "https://www.infobae.com/teleshow/2026/12/18/moria-casan-revelo-una-charla-privada-que-tuvo-con-la-madre-de-tini-stoessel-a-horas-del-casamiento-de-su-hija/",
-   "https://www.infobae.com/teleshow/2026/12/18/la-reaccion-de-elba-marcovecchio-al-embarazo-de-mauro-icardi-y-la-china-suarez-si-se-casan-quiero-ir-a-esa-fiesta/",
-   "https://www.infobae.com/teleshow/2026/12/18/la-historia-de-ludovic-de-saint-sernin-el-disenador-elegido-por-tini-stoessel-para-su-boda-donde-nacio-su-vinculo-con-la-cantante/",
-   "https://www.infobae.com/teleshow/2026/12/18/el-cambio-de-look-de-rodrigo-de-paul-a-dos-dias-de-su-casamiento-con-tini-stoessel/"
-  ],
-  "foto": "https://www.infobae.com/resizer/v2/23NUC3IZJVAP7CKYRYKG5MTRRI.png?auth=4f77f545acfd670df547f6b3e4f65395fc92ce9cd2f28f223e3632887abc37a9&smart=true&width=1200&height=630&quality=85",
-  "huella": "8c4c46c6d6db6130"
- },
- {
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-12-20T14:10:41+00:00",
   "tema": "Vicente García conquista al público con sus dos magistrales conciertos sinfónicos en el Teatro Nacional",
@@ -667,6 +651,52 @@
   "huellas": [
    "326072f9d4ec8c9e",
    "927261d4cc8c9e3e"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T19:54:12+00:00",
+  "tema": "Creador de contenido Lenyi Radio denuncia la pérdida de su mochila con cámaras y entrevistas inéditas en Cristo Rey",
+  "titulo": "Lenyi Radio pide ayuda urgente tras perder mochila con equipos de trabajo",
+  "de_rd": true,
+  "viral": 7.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/redes-sociales/20261228/december-28-2026-10-21-am_935271.html",
+   "https://deultimominuto.com/entretenimiento/lenyi-radio-pide-ayuda/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T19:55:45+00:00",
+  "tema": "Vakeró, José Martínez Brito y Fefita La Grande reaccionan al caso del menor Jostin La Voz tras cantar fuera de discoteca por restricciones de edad",
+  "titulo": "Vakeró apoya prohibición de entrada a discotecas para Jostin La Voz",
+  "de_rd": true,
+  "viral": 10.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261227/vakero-califica-positivo-justin-voz-pudiera-cantar-discoteca-menor_935157.html",
+   "https://listindiario.com/entretenimiento/musica/20261227/ministro-trabajo-reitera-jostin-voz-presentarse-bares-discotecas_935166.html",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/ministro-trabajo-aclara-permitido-jostin-voz_589778.html",
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/actuacion-justin-voz-tenares-reaviva-debate-menores-centros-nocturnos_589755.html",
+   "https://robertocavada.com/martinez-brito-ofrece-respaldo-legal-a-jostin-la-voz-para-impulsar-su-carrera-artistica/",
+   "https://www.luverdemusic.net/2026/12/justin-la-voz-discotecas-trabajo.html",
+   "https://mad.tv/republicadominicana/noticias/jose-martinez-brito-se-pone-la-capa-por-jostin-la-voz/",
+   "https://mad.tv/republicadominicana/noticias/canto-desde-la-calle-gold-club-explica-por-que-dejaron-a-justin-la-voz-fuera/",
+   "https://elnacional.com.do/fama-y-vida/farandula/jose-martinez-brito-ofrece-respaldo-juridico-jostin-voz-llama-equilibrar-talento-proteccion-adolescente_589810.html",
+   "https://cdn.com.do/entretenimiento/vakero-respalda-restriccion-a-jostin-la-voz-por-ser-menor-de-edad/",
+   "https://rccnoticias.com.do/ministro-aclara-por-que-jostin-la-voz-no-puede-cantar-en-608856/",
+   "https://dominicanodigital.com/ministro-de-trabajo-aclara-que-jostin-la-voz-puede-actuar-pero-no-en-discotecas-ni-bares/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "1d6763dbcbcb486d",
+   "55567d6dc5c5a5a5"
   ]
  }
 ]
