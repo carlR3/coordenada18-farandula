@@ -647,7 +647,7 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
     if voz:  # la voz y un pulso suave de fondo; nada del audio original
         filtro += (f";[2:a]apad,atrim=0:{dur:.2f}[vz];[3:a]volume=0.10,atrim=0:{dur:.2f},"
                    f"afade=t=out:st={max(0.0, dur - 0.6):.2f}:d=0.6[pl];[vz][pl]amix=inputs=2:duration=first:"
-                   "normalize=0,aresample=44100[a]")
+                   "normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")  # al volumen de Instagram
     elif info["audio"]:  # entrada y salida suaves para que el corte no suene a golpe
         filtro += (f";[0:a:0]afade=t=in:d=0.15,afade=t=out:st={max(0.0, dur - 0.4):.2f}:d=0.4,"
                    "aresample=44100[a]")
@@ -811,10 +811,37 @@ def _foto_para_mover(img, fx, fy, ancho, alto, cerca=False):
     return grande.crop((x, y, x + w, y + h))
 
 
+def repartir_fotos(quienes, palabras, n_seg, seg):
+    """Qué foto va en cada cambio: la de la persona que la voz está nombrando; si no nombra a nadie, la del famoso
+    principal, y las demás para no repetir tanto. quienes: el nombre de quien sale en cada foto ("" si no se sabe).
+    Devuelve [(número de foto, de_cerca)]."""
+    nombres = list(dict.fromkeys(q for q in quienes if q))
+    claves = {n: {w for w in _palabras(n) if len(w) >= 4} for n in nombres}
+    menciones = [(p["ini"], n) for p in palabras for n in nombres if "".join(_palabras(p["t"])) in claves[n]]
+    nombrados = {n for _, n in menciones} | {"", quienes[0]}
+    # a quien la voz nunca nombra solo se le pone si sin esas fotos no se llega a 3 distintas
+    ajeno = 5 if sum(q in nombrados for q in quienes) >= 3 else 3
+    usos, out, antes = [0] * len(quienes), [], None
+    for i in range(n_seg):
+        t = i * seg
+        dichas = [(ti, n) for ti, n in menciones if ti <= t + 0.5]
+        actual = dichas[-1][1] if dichas and t - dichas[-1][0] < 2 * seg else quienes[0]
+
+        def costo(j):
+            q = quienes[j]
+            lejos = 0 if q == actual else 1 if q in ("", quienes[0]) else 3 if q in nombrados else ajeno
+            return usos[j] + lejos, usos[j], j
+        j = 0 if i == 0 else min((k for k in range(len(quienes)) if k != antes or len(quienes) == 1), key=costo)
+        out.append((j, usos[j] % 2 == 1))
+        usos[j] += 1
+        antes = j
+    return out
+
+
 def reel_de_fotos(fotos, nota, salida, carpeta, alerta=False):
     """Reel con las fotos de la historia en movimiento (un cambio cada 1.8 segundos; cuando una foto se
     repite sale de cerca), la voz con el guion y subtítulos, en la plantilla de Farándula.
-    fotos: [(imagen PIL, foco_x, foco_y)]. Devuelve (ruta, duración)."""
+    fotos: [(imagen PIL, foco_x, foco_y, quién sale)]; la primera abre el reel. Devuelve (ruta, duración)."""
     os.makedirs(carpeta, exist_ok=True)
     audio, palabras, dur_voz = preparar_voz(nota["guion"], carpeta)
     banda_y = medidas_banda(nota["titulo"], alerta)["banda_y"]
@@ -823,9 +850,9 @@ def reel_de_fotos(fotos, nota, salida, carpeta, alerta=False):
     n_seg = max(1, round(total / 1.8))
     seg = total / n_seg
     partes = []
-    for i in range(n_seg):
-        img, fx, fy = fotos[i % len(fotos)]
-        cerca = (i // len(fotos)) % 2 == 1
+    orden = repartir_fotos([f[3] if len(f) > 3 else "" for f in fotos], palabras, n_seg, seg)
+    for i, (cual, cerca) in enumerate(orden):
+        img, fx, fy = fotos[cual][:3]
         ruta_img = os.path.join(carpeta, f"mov{i}.jpg")
         _foto_para_mover(img, fx, fy, W, area_h, cerca).save(ruta_img, quality=92)
         cuadros = int(round(seg * 30))

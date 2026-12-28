@@ -33,4 +33,5 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GH_TOKEN: ${{ github.token }}
+          REELS_POR_IMAGEN: "0"   # en la prueba siempre se hace también la imagen, para verla
         run: bash pruebas/correr.sh

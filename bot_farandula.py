@@ -144,6 +144,7 @@ REEL_FOTOS_MIN = 3         # fotos distintas mínimas para el reel de fotos
 REELS_POR_RONDA = max(1, int(os.getenv("REELS_POR_RONDA", "") or 2))
 REELS_MAX_DIA = int(os.getenv("REELS_MAX_DIA", "") or 24)  # Facebook deja 30 reels por API cada 24 horas
 REELS_POR_IMAGEN = float(os.getenv("REELS_POR_IMAGEN", "") or 2)
+VIRAL_MIN = 5              # de 1 a 10: por debajo de esto la historia no sale
 MARCA = "Coordenada 18 Farándula"
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
@@ -558,13 +559,29 @@ _COMUNES = {"casa", "alofoke", "reality", "tras", "para", "sobre", "como", "desd
             "nuevo", "famoso", "famosa", "redes", "sociales", "anos", "video"}
 
 
+# distintas maneras de decir lo mismo: para que «muere» y «fallece» no parezcan dos historias
+_IGUALES = {r: k for k, rs in {
+    "muere": ("muere", "murio", "muert", "falle", "lutoo", "despi"),
+    "bebe": ("bebe", "padre", "madre", "pater", "mater", "embar", "hijo", "hija"),
+    "ruptura": ("ruptu", "separ", "divor", "dejan", "termi"),
+    "boda": ("boda", "casan", "casar", "casam", "compr", "altar", "prebo"),
+}.items() for r in rs}
+
+
 def _huella_tema(*textos):
-    return {w[:7] for t in textos for w in _tokens(t)} - {w[:7] for w in _COMUNES}
+    comunes = {w[:7] for w in _COMUNES}
+    return {_IGUALES.get(w[:5], w[:7]) for t in textos for w in _tokens(t) if w[:7] not in comunes}
 
 
 def mismo_hecho(a, b):
     """¿Los dos textos cuentan lo mismo? (comparten la mayoría de sus palabras de peso)"""
     return bool(a and b) and len(a & b) >= 3 and len(a & b) / min(len(a), len(b)) >= 0.55
+
+
+def mismo_lio(a, b):
+    """¿Las dos historias son del mismo mundo? (comparten un famoso o son del mismo reality)"""
+    fa, fb = ({sin_tildes(f).lower() for f in h["figuras"]} for h in (a, b))
+    return bool(fa & fb) or all("alofoke" in sin_tildes(h["tema"]).lower() for h in (a, b))
 
 
 def ultimas_24h(historial, reels=None):
@@ -640,6 +657,10 @@ def seleccionar(items, historial, cantidad):
         if len(medios) < 2 and not (de_rd and not n.get("acusa_a_alguien")
                                     and any(g["medio"].lower() in RECONOCIDOS for g in directos)):
             contar("solo salió en 1 medio")
+            log(f"    descartada (1 solo medio: {directos[0]['medio']}): {str(n.get('tema'))[:110]}")
+            continue
+        if viral < VIRAL_MIN:
+            contar("era muy floja")
             continue
         if not de_rd and (viral < 8 or not cupo_fuera):  # lo de fuera es la excepción
             contar("era internacional (se prefiere lo de RD)")
@@ -785,7 +806,8 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
     guia = "\n".join(f'{i}: sale del artículo «{f.get("titulo", "")[:140]}»' for i, f in enumerate(fotos))
     prompt = (
         f'Te paso {len(fotos)} fotos (van en orden: 0, 1, 2…) para una noticia de farándula con el titular: "{titular}".\n'
-        f"Famosos de la historia: {', '.join(figuras) or '(ver el titular)'}.\n" + guia + "\n"
+        f"Famosos de la historia: {', '.join(f'{i} = {n}' for i, n in enumerate(figuras)) or '(ver el titular)'}.\n"
+        + guia + "\n"
         + (f"OJO: {menor} es menor de edad: si sale en una foto, menor_identificable es true aunque parezca adulto.\n"
            if menor else "")
         + "Analiza cada una y responde solo con JSON:\n"
@@ -803,8 +825,11 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
         '"contenido_grafico": true/false (sangre, heridas o cadáveres),\n'
         '"muestra_al_protagonista": true/false (¿sale uno de los famosos de la historia? false si solo salen '
         'público, fanáticos u otras personas),\n'
-        '"fuerza": número de 1 a 10 (cuánto detiene el dedo: una cara de cerca con emoción vale más que un grupo '
-        'lejano o una foto de estudio),\n'
+        '"quien": número del famoso de la lista que sale solo o en primer plano (-1 si no es ninguno o si es un '
+        'grupo parejo),\n'
+        '"fuerza": número de 1 a 10 (cuánto detiene el dedo en el primer segundo: 9 o 10 = una cara de cerca con una '
+        'emoción fuerte, como sorpresa, llanto, rabia o risa; 6 = una persona de cerca posando; 3 = un grupo, un '
+        'cuerpo entero o una escena de lejos),\n'
         '"cara": [ymin, xmin, ymax, xmax] (recuadro de la CARA del famoso principal; si no sale una persona, '
         'del sujeto principal. Enteros de 0 a 1000 sobre el tamaño de la foto)}]}'
     )
@@ -826,8 +851,10 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
             fuerza = float(x.get("fuerza") or 5)
         except (TypeError, ValueError):
             fuerza = 5.0
+        q = x.get("quien")
         out[i] = {"apta": not problemas, "fx": fx, "fy": fy, "motivo": ",".join(problemas), "fuerza": fuerza,
-                  "protagonista": bool(x.get("muestra_al_protagonista", True))}
+                  "protagonista": bool(x.get("muestra_al_protagonista", True)),
+                  "quien": figuras[q] if isinstance(q, int) and 0 <= q < len(figuras) else ""}
     return out
 
 
@@ -894,9 +921,15 @@ def fotos_de_la_figura(nombre, maximo=8):
     return fotos
 
 
+def ordenar_fotos(fotos, figuras):
+    """Que empiece con la foto más fuerte del famoso principal; después, las demás."""
+    principal = figuras[0] if figuras else ""
+    return sorted(fotos, key=lambda f: (not f["protagonista"], f["quien"] not in (principal, ""), -f["fuerza"]))
+
+
 def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=8, figuras=(), menor=""):
     """Fotos limpias y distintas de la historia, la primera con el famoso si se puede.
-    Devuelve una lista de {img, fx, fy, url, huella, medio, protagonista, fuerza} (puede venir vacía)."""
+    Devuelve una lista de {img, fx, fy, url, huella, medio, protagonista, fuerza, quien} (puede venir vacía)."""
     unicas, vistas = [], set()
     for c in candidatas:
         if c.get("url") and c["url"] not in vistas and c["url"] not in usadas["urls"]:
@@ -924,14 +957,12 @@ def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=8, figuras=(
     out, malas = [], {}
     for f, j in zip(tanda, juicios):
         if j and j["apta"]:
-            out.append({**f, **{k: j[k] for k in ("fx", "fy", "protagonista", "fuerza")}})
+            out.append({**f, **{k: j[k] for k in ("fx", "fy", "protagonista", "fuerza", "quien")}})
         elif j:
             malas[j["motivo"]] = malas.get(j["motivo"], 0) + 1
     if malas:
         log("    fotos descartadas: " + "; ".join(f"{n} por {m}" for m, n in malas.items()))
-    # que empiece con la foto más fuerte del famoso
-    out.sort(key=lambda f: (not f["protagonista"], -f["fuerza"]))
-    return out[:maximo]
+    return ordenar_fotos(out, figuras)[:maximo]
 
 
 # ----------------------------------------------------------------------------- redacción
@@ -960,6 +991,7 @@ Lo que se sabe de esta cuenta: Instagram le enseña cada reel a unas 110 persona
 Título (va en la banda de la plantilla, en mayúsculas):
 - De 7 a 13 palabras. Empieza con el nombre artístico del famoso principal, como la gente lo conoce en RD.
 - Dice quién y cuál es el lío, pero NO cuenta el desenlace ni la respuesta: eso se sabe viendo el reel.
+- Lo más concreto gana: "rompió el micrófono y pateó las paredes" vale más que "sufre fuerte colapso".
 - Verbos de pleito y de emoción, en dominicano que cualquiera entiende: "le responde", "le entra", "se desahoga",
   "se arrepiente", "se la deja caer", "rompe el silencio", "suelta", "le reclama", "lo dejó", "la botaron", "no se
   quedó callado"… solo si las fuentes lo sostienen. Nada de verbos de nota de prensa ("anuncia", "encabeza",
@@ -988,11 +1020,13 @@ famoso y el tema. No incluyas #Coordenada18Farandula; ese se agrega solo.
 
 Guion ("guion"): lo que dice la voz si el reel se hace con fotos (cuando no hay video). De 34 a 46 palabras, para que
 dure unos 15 segundos y la gente llegue al final:
-1. Gancho (máximo 10 palabras): el nombre y el choque, o la frase más fuerte que dijo. Nada de "según reportes", saludos
-   ni fechas.
+1. Gancho (máximo 10 palabras): el nombre y el choque, o la frase textual más fuerte que dijo. Nada de "según
+   reportes", saludos ni fechas, ni de relleno ("sorprendió a todos", "encendió las redes", "se armó el gran lío",
+   "dio de qué hablar"): di el hecho.
 2. Qué pasó y por qué, en 2 frases cortas, con el antecedente que haga falta para entenderlo.
-3. El remate: el dato que no está en el título (qué respondió, cuánto fue, cómo quedó la cosa).
-4. La pregunta, en pocas palabras.
+3. El remate: el dato que no está en el título y que más se comenta (qué respondió, qué frase soltó, cuánto fue).
+4. La pregunta, en pocas palabras y sobre el lío, de escoger bando ("¿Tiene razón o exagera?"). Nunca "¿Qué te parece?"
+   ni "¿Qué opinas?".
 Frases cortas, con energía, como quien le cuenta un chisme a un amigo. Sin emojis ni símbolos; las cifras como se dicen
 en voz alta.
 "claves": de 1 a 3 palabras sueltas del guion para resaltar en los subtítulos (nombres o palabras fuertes).
@@ -1070,11 +1104,15 @@ def _titulo(t):
 
 
 def _recortar_guion(t, maximo=54):
-    """Si el guion salió largo se quitan frases del medio (el gancho y la pregunta se quedan)."""
+    """Si el guion salió largo se quitan frases completas del medio, las menos posibles (el gancho y la pregunta
+    se quedan)."""
     frases = [f for f in re.split(r"(?<=[.!?])\s+", t) if f]
-    while len(" ".join(frases).split()) > maximo and len(frases) > 3:
-        frases.pop(-2)
-    return " ".join(frases)
+    while len(t.split()) > maximo and len(frases) > 3:
+        largo = {i: len(frases[i].split()) for i in range(1, len(frases) - 1)}
+        alcanza = [i for i in largo if len(t.split()) - largo[i] <= maximo]
+        frases.pop(min(alcanza, key=largo.get) if alcanza else max(largo, key=largo.get))
+        t = " ".join(frases)
+    return t
 
 
 def normalizar(d, historia):
@@ -1084,10 +1122,11 @@ def normalizar(d, historia):
         raise ErrorGemini("salió sin un título que sirva")
     categoria = seccion(d.get("categoria") or historia["categoria"])
     pregunta = "" if categoria == "LUTO" else (_limpio(d.get("pregunta"), 120) or "¿Y tú qué opinas?")
-    etiquetas = [ETIQUETA]
+    etiquetas = [ETIQUETA] + (["#FarandulaDominicana"] if historia.get("de_rd") else [])
     for h in d.get("hashtags", []) if isinstance(d.get("hashtags"), list) else []:
         h = "#" + re.sub(r"[^0-9A-Za-z]", "", sin_tildes(str(h)))
-        if len(h) > 2 and h.lower() not in {e.lower() for e in etiquetas}:
+        if len(h) > 2 and h.lower() not in {e.lower() for e in etiquetas} and not (
+                historia.get("de_rd") and h.lower() == "#farandulainternacional"):
             etiquetas.append(h)
     etiquetas = etiquetas[:5]  # Instagram permite 5
     pie = re.sub(r"#\w+", "", str(d.get("pie", ""))).strip()
@@ -1620,8 +1659,7 @@ def fotos_para_reel(r, h, usadas):
               "huellas": usadas["huellas"] | {f["huella"] for f in fotos}}
         fotos += buscar_fotos(fotos_de_la_figura(figura), titular, ya, maximo=5 - len(fotos), figuras=h["figuras"],
                               menor=h["menor"])
-    fotos.sort(key=lambda f: (not f["protagonista"], -f["fuerza"]))
-    return fotos[:5]
+    return ordenar_fotos(fotos, h["figuras"])[:5]
 
 
 def hacer_reel(r, candidatas, usadas, excluir=()):
@@ -1660,7 +1698,7 @@ def hacer_reel(r, candidatas, usadas, excluir=()):
             contar("no hubo video ni suficientes fotos distintas para el reel")
             continue
         try:
-            ruta, dur = f18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"]) for f in fotos], nota,
+            ruta, dur = f18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"], f["quien"]) for f in fotos], nota,
                                                os.path.join(SALIDA, f"reel{r.intentos}.mp4"),
                                                os.path.join(SALIDA, f"fotos_reel{r.intentos}"))
         except Exception as e:  # noqa: BLE001
@@ -1781,6 +1819,8 @@ def ronda(cantidad=1, sin_enviar=False):
         if not reel:
             break
         h, nota, ruta, dur, clip = reel
+        # para que el próximo reel de la ronda sea de otra cosa, lo del mismo lío pasa al final
+        candidatas.sort(key=lambda x: mismo_lio(x, h))
         if not apagado("SIGUENOS"):
             ruta, extra = f18_clip.agregar_siguenos(ruta)
             dur += extra
