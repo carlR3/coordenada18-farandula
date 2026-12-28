@@ -1,30 +1,38 @@
 {
- "actualizado": "2026-12-28T01:27:28+00:00",
+ "actualizado": "2026-12-28T05:08:37+00:00",
  "actuales": [
   {
-   "tema": "accidente",
-   "busquedas": 1000,
+   "tema": "béisbol",
+   "busquedas": 5000,
    "desde": "2026-12-28T01:27:28+00:00",
    "noticias": [
-    "Fallece prospecto de los Marlins Pedro Montero en accidente de motocicleta",
-    "Fallece en El Cercado joven lanzador dominicano fichado por los Marlins de Miami",
-    "Fallece Pedro Montero, lanzador de los Miami Marlins"
+    "LIDOM: ¿Cómo llegan los cuatro equipos al Round Robin?",
+    "EN VIVO: Águilas Cibaeñas vs. Estrellas Orientales",
+    "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final"
+   ]
+  },
+  {
+   "tema": "warriors - timberwolves",
+   "busquedas": 2000,
+   "desde": "2026-12-28T01:27:28+00:00",
+   "noticias": [
+    "Curry to undergo MRI after hyperextending knee",
+    "Stephen Curry posts 23 points, five triples in victory",
+    "Yaxel Lendeborg leads wild Warriors rally past Timberwolves after Steph Curry injury scare"
+   ]
+  },
+  {
+   "tema": "lakers - grizzlies",
+   "busquedas": 1000,
+   "desde": "2026-12-28T05:08:37+00:00",
+   "noticias": [
+    "Austin Reaves battles illness, drops 40 as Lakers beat Grizzlies",
+    "Austin Reaves (illness) questionable Sunday",
+    "Grizzlies vs Lakers Prediction, Pick, NBA Odds for Sunday, December 27"
    ]
   }
  ],
  "vistas": {
-  "weather tomorrow": {
-   "primera": "2026-12-21T04:26:19+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "tigres del licey": {
-   "primera": "2026-12-24T01:48:18+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-26T02:17:59+00:00"
-  },
   "weather": {
    "primera": "2026-12-24T13:29:17+00:00",
    "busquedas": 1000,
@@ -36,66 +44,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "tiempo de mañana": {
-   "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 20000,
-   "avisada": true,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "météo demain": {
-   "primera": "2026-12-25T02:40:39+00:00",
-   "busquedas": 500,
-   "avisada": true,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "timberwolves - thunder": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "météo pour demain": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "yadier molina": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "quentin grimes": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "harry potter": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "tribunal constitucional de españa": {
-   "primera": "2026-12-26T02:17:59+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T02:17:59+00:00"
-  },
-  "warriors - nuggets": {
-   "primera": "2026-12-26T04:55:38+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "lakers vs 76ers": {
-   "primera": "2026-12-26T04:55:38+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T04:55:38+00:00"
   },
   "everton - sunderland afc": {
    "primera": "2026-12-26T16:43:45+00:00",
@@ -309,45 +257,45 @@
   },
   "warriors - timberwolves": {
    "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "ministro": {
    "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 100,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "spurs - hawks": {
    "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "luis urueta": {
    "primera": "2026-12-28T01:27:28+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "cavaliers - wizards": {
    "primera": "2026-12-28T01:27:28+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "knicks - nets": {
    "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "béisbol": {
    "primera": "2026-12-28T01:27:28+00:00",
    "busquedas": 5000,
    "avisada": true,
-   "ultima": "2026-12-28T01:27:28+00:00"
+   "ultima": "2026-12-28T05:08:37+00:00"
   },
   "accidente": {
    "primera": "2026-12-28T01:27:28+00:00",
@@ -366,6 +314,24 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "clippers - 76ers": {
+   "primera": "2026-12-28T05:08:37+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-28T05:08:37+00:00"
+  },
+  "lakers - grizzlies": {
+   "primera": "2026-12-28T05:08:37+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-28T05:08:37+00:00"
+  },
+  "karl-anthony towns": {
+   "primera": "2026-12-28T05:08:37+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T05:08:37+00:00"
   }
  }
 }
