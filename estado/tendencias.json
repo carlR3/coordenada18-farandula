@@ -1,34 +1,14 @@
 {
- "actualizado": "2026-12-27T21:26:30+00:00",
+ "actualizado": "2026-12-28T01:27:28+00:00",
  "actuales": [
   {
-   "tema": "manchester united - nottingham forest",
-   "busquedas": 2000,
-   "desde": "2026-12-27T17:12:11+00:00",
-   "noticias": [
-    "Marcus Rashford scores for Man United for the first time in more than 2 years",
-    "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-    "Why Cunha is absent for the Forest game"
-   ]
-  },
-  {
-   "tema": "al-nassr - al wasl",
-   "busquedas": 2000,
-   "desde": "2026-12-27T17:12:11+00:00",
-   "noticias": [
-    "Cristiano Ronaldo hands Al-Nassr a blow before Asian clash with Al-Wasl",
-    "How & Where to Watch Al Nassr vs. Al Wasl? Start Time, Live Streaming Online & TV Channels",
-    "Postecoglou leaves Cristiano Ronaldo out as Al Nassr name just two foreigners for Al Wasl"
-   ]
-  },
-  {
-   "tema": "la primera",
+   "tema": "accidente",
    "busquedas": 1000,
-   "desde": "2026-12-26T20:29:04+00:00",
+   "desde": "2026-12-28T01:27:28+00:00",
    "noticias": [
-    "Tránsito vehicular creció un 13.3 % durante la Navidad de 2026",
-    "COE: 19 fallecidos y 267 casos de intoxicación alcohólica durante feriado de Navidad",
-    "Más de 4.6 millones de desplazamientos se registran en las carreteras del país durante la Navidad"
+    "Fallece prospecto de los Marlins Pedro Montero en accidente de motocicleta",
+    "Fallece en El Cercado joven lanzador dominicano fichado por los Marlins de Miami",
+    "Fallece Pedro Montero, lanzador de los Miami Marlins"
    ]
   }
  ],
@@ -68,66 +48,6 @@
    "busquedas": 500,
    "avisada": true,
    "ultima": "2026-12-26T04:55:38+00:00"
-  },
-  "knicks - spurs": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "sam altman": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "vaguada": {
-   "primera": "2026-12-25T17:27:39+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "lakers - 76ers": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "celtics - heat": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "packers vs bears": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "nfl": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "surf adaptado": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "nba hoy": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
-  },
-  "green card": {
-   "primera": "2026-12-25T22:02:54+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-25T22:02:54+00:00"
   },
   "timberwolves - thunder": {
    "primera": "2026-12-26T02:17:59+00:00",
@@ -386,6 +306,66 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-27T21:26:30+00:00"
+  },
+  "warriors - timberwolves": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "ministro": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "spurs - hawks": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "luis urueta": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "cavaliers - wizards": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "knicks - nets": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "béisbol": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 5000,
+   "avisada": true,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "accidente": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "palace vs arsenal": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
+  },
+  "estados unidos": {
+   "primera": "2026-12-28T01:27:28+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-28T01:27:28+00:00"
   }
  }
 }
