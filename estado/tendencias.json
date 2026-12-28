@@ -1,98 +1,48 @@
 {
- "actualizado": "2026-12-28T05:08:37+00:00",
+ "actualizado": "2026-12-28T21:16:36+00:00",
  "actuales": [
   {
-   "tema": "béisbol",
-   "busquedas": 5000,
-   "desde": "2026-12-28T01:27:28+00:00",
+   "tema": "cuba",
+   "busquedas": 10000,
+   "desde": "2026-12-28T21:16:36+00:00",
    "noticias": [
-    "LIDOM: ¿Cómo llegan los cuatro equipos al Round Robin?",
-    "EN VIVO: Águilas Cibaeñas vs. Estrellas Orientales",
-    "Round Robin: las fortalezas y debilidades de los cuatro aspirantes a la final"
+    "Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes",
+    "Trump’s One Moment of Inadvertent Candor",
+    "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
    ]
   },
   {
-   "tema": "warriors - timberwolves",
+   "tema": "dia de los inocentes",
    "busquedas": 2000,
-   "desde": "2026-12-28T01:27:28+00:00",
+   "desde": "2026-12-28T21:16:36+00:00",
    "noticias": [
-    "Curry to undergo MRI after hyperextending knee",
-    "Stephen Curry posts 23 points, five triples in victory",
-    "Yaxel Lendeborg leads wild Warriors rally past Timberwolves after Steph Curry injury scare"
+    "Drama y broma",
+    "¿Por qué se hacen bromas el 28 de diciembre? La historia detrás del Día de los Santos Inocentes",
+    "Hoy es el Día de los Inocentes, una celebración que nació de una matanza de niños"
    ]
   },
   {
-   "tema": "lakers - grizzlies",
+   "tema": "manuel cuesta morúa",
    "busquedas": 1000,
-   "desde": "2026-12-28T05:08:37+00:00",
+   "desde": "2026-12-28T21:16:36+00:00",
    "noticias": [
-    "Austin Reaves battles illness, drops 40 as Lakers beat Grizzlies",
-    "Austin Reaves (illness) questionable Sunday",
-    "Grizzlies vs Lakers Prediction, Pick, NBA Odds for Sunday, December 27"
+    "Cuba detiene a Manuel Cuesta Morúa horas después de ofensiva estadounidense",
+    "La dictadura cubana detuvo al opositor Manuel Cuesta Morúa después del operativo de EEUU en La Habana",
+    "CUBA: Oposición denuncia despliegue y arresto 4 activistas"
+   ]
+  },
+  {
+   "tema": "perú",
+   "busquedas": 1000,
+   "desde": "2026-12-28T21:16:36+00:00",
+   "noticias": [
+    "Peru declares nationwide electricity emergency until May 2027 over El Niño risks",
+    "Weather squeezes Peru on two fronts: power demand climbs, southern gas stalls",
+    "Peru Electricity Emergency Starts January 1 as El Niño Heat Threatens to Strain the Power Grid"
    ]
   }
  ],
  "vistas": {
-  "weather": {
-   "primera": "2026-12-24T13:29:17+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "la primera de la 12": {
-   "primera": "2026-12-24T17:22:50+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "everton - sunderland afc": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "accidente en moca": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "deporte": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-26T20:29:04+00:00"
-  },
-  "aston villa - leeds": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "pensión": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "estafa": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "iphone": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
-  "clima": {
-   "primera": "2026-12-26T16:43:45+00:00",
-   "busquedas": 20000,
-   "avisada": true,
-   "ultima": "2026-12-26T16:43:45+00:00"
-  },
   "newcastle - manchester city": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 2000,
@@ -332,6 +282,66 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-28T05:08:37+00:00"
+  },
+  "nueva york": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "elsa pataky": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "manuel cuesta morúa": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "perú": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "barco": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "dia de los inocentes": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "cuba": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "sonia de noruega": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "rafael castro": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "yaxel lendeborg": {
+   "primera": "2026-12-28T21:16:36+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-28T21:16:36+00:00"
   }
  }
 }
