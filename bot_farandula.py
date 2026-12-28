@@ -233,6 +233,21 @@ def _modelos(rapido):
     return ([preferido] if preferido else []) + [m for m in lista if m != preferido]
 
 
+_DESCANSO = {}  # modelo -> hasta cuándo no se le pregunta
+
+
+def _descansar(modelo, r=None):
+    """Sin esto cada llamada volvía a tocar los modelos agotados o trabados, y una ronda perdió así más de 10 minutos
+    (28/12/2026). Sin cupo del día: no se usa más en la ronda; no contestó: 5 min; saturado o cupo por minuto: 45 s."""
+    if r is None:
+        seg = 300
+    elif r.status_code == 429 and "PerDay" in r.text:
+        seg = 3 * 3600
+    else:
+        seg = 45
+    _DESCANSO[modelo] = time.time() + seg
+
+
 def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False, media=None):
     """Llama a Gemini y devuelve el JSON. Si un modelo está saturado, pasa al siguiente."""
     clave = os.environ["GEMINI_API_KEY"]
@@ -253,16 +268,18 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
         if espera:
             log(f"  Gemini: todos los modelos ocupados; se vuelve a probar en {espera} s")
             time.sleep(espera)
-        for modelo in _modelos(rapido):
-            if modelo in descartados:
-                continue
+        orden = _modelos(rapido) + _modelos(not rapido)  # si los suyos están ocupados, los otros
+        orden = [m for m in dict.fromkeys(orden) if m not in descartados]
+        libres = [m for m in orden if _DESCANSO.get(m, 0) < time.time()]
+        for modelo in libres or sorted(orden, key=lambda m: _DESCANSO.get(m, 0))[:2]:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
             try:
-                r = requests.post(url, json=cuerpo, timeout=(10, 180 if media else 90),
+                r = requests.post(url, json=cuerpo, timeout=(10, 75 if media else 45),
                                   headers={"x-goog-api-key": clave, "Content-Type": "application/json"})
             except requests.RequestException as e:
                 ultimo = f"{modelo}: {e}"
                 log("  Gemini:", ultimo[:200])
+                _descansar(modelo)
                 continue
             if r.status_code == 200:
                 datos = r.json()
@@ -279,6 +296,8 @@ def gemini(prompt, sistema=None, imagen_jpg=None, temperatura=0.4, rapido=False,
             log("  Gemini:", " ".join(ultimo.split())[:200])
             if r.status_code not in (429, 500, 502, 503, 504):
                 descartados.add(modelo)
+            else:
+                _descansar(modelo, r)
     raise ErrorGemini(ultimo)
 
 
@@ -882,7 +901,7 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
             problemas.append("no_esta_claro_quien_es")
         elif personas > 1:  # en un grupo no se señala a nadie, y el principal tiene que ser de esa noticia
             quien = ""
-            if not en_titulo:
+            if not en_titulo or not x.get("muestra_al_protagonista", True):
                 problemas.append("no_esta_claro_quien_es")
         out[i] = {"apta": not problemas, "fx": fx, "fy": fy, "motivo": ",".join(problemas), "fuerza": fuerza,
                   "protagonista": bool(figuras) and quien == figuras[0], "quien": quien}
@@ -1699,6 +1718,8 @@ def fotos_para_reel(r, h, usadas, guion=""):
     otras = [f for f in fotos if f["quien"] and f["quien"] != figuras[0]
              and any(w in dicho for w in _tokens(f["quien"]))] if figuras else []
     grupos = [f for f in fotos if not f["quien"]]
+    if not propias:  # sin foto de él solo, abre una de grupo en la que sale
+        return (grupos[:1] + otras[:2] + grupos[1:])[:5]
     return (propias + otras[:2] + grupos)[:5]
 
 
@@ -1733,7 +1754,7 @@ def hacer_reel(r, candidatas, usadas, excluir=()):
             return h, nota, ruta, dur, clip
         # 2) fotos de la historia, voz y subtítulos
         fotos = fotos_para_reel(r, h, usadas, nota["guion"])
-        if len(fotos) < REEL_FOTOS_MIN or not fotos[0]["protagonista"]:
+        if len(fotos) < REEL_FOTOS_MIN or not (fotos[0]["protagonista"] or not fotos[0]["quien"]):
             log(f"    solo {len(fotos)} foto(s) buena(s) o ninguna del famoso: no se hace reel de fotos")
             contar("no hubo video ni suficientes fotos distintas para el reel")
             continue
