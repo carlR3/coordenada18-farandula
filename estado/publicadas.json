@@ -1,19 +1,5 @@
 [
  {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-18T14:11:50+00:00",
-  "tema": "El reconocido salsero dominicano Johnny García fallece trágicamente en un accidente de tránsito en la autopista Las Américas",
-  "titulo": "Fallece el cantante dominicano Johnny García en un trágico accidente de tránsito",
-  "urls": [
-   "https://n.com.do/2026/12/18/fallece-el-salsero-johnny-garcia-en-un-accidente-en-las-americas/",
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/fallece-salsero-johny-garcia-accidente-transito-autopista-americas_589150.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25341bb5b5d.r_d.645-536-0.jpeg",
-  "huella": "2f53525259b8b0b1"
- },
- {
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
@@ -574,5 +560,25 @@
   ],
   "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/files/fp/uploads/2026/12/26/6b306d2caaacc.r_d.260-228-17241.jpeg",
   "huella": "8d2430919dad3939"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T16:01:05+00:00",
+  "tema": "Donaty reconoce que su actitud ha molestado a sus fanáticos y les pide disculpas públicas",
+  "titulo": "Donaty pide perdón a sus fanáticos tras recibir fuertes críticas por su actitud",
+  "de_rd": true,
+  "viral": 8.0,
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/farandula/donaty-reconoce-actitud-molestado-fanaticos-les-pide-disculpas_589848.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "636b6b7bd7c6a797",
+   "173333393134747c",
+   "2f4f5999196968ec"
+  ]
  }
 ]
