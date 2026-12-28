@@ -546,5 +546,18 @@
   ],
   "foto": "https://imagez.tmz.com/image/93/16by9/2026/12/27/9304a22d0a424c898b5f3a3edcf796b1_xl.jpg",
   "huella": "1b9b8e1516169693"
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-28T02:32:15+00:00",
+  "tema": "La reconocida abogada de los famosos Ana Rosenfeld es sometida a una operación de urgencia en Punta del Este tras sufrir una caída",
+  "titulo": "Ana Rosenfeld fue operada tras sufrir una caída en Punta del Este",
+  "urls": [
+   "https://www.infobae.com/teleshow/2026/12/27/ya-me-operaron-ana-rosenfeld-sufrio-una-caida-en-punta-del-este/"
+  ],
+  "foto": "https://www.infobae.com/resizer/v2/SLSPLQXCWNASJMD5MUWTG27NXE.png?auth=a47d1d510edb1e9d91b83c264a6d56eb6af72fd5c133348b788c4f9b66463df6&smart=true&width=1200&height=630&quality=85",
+  "huella": "5058181a1d266666"
  }
 ]
