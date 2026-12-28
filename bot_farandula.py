@@ -69,56 +69,81 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 RD = dt.timezone(dt.timedelta(hours=-4))  # República Dominicana, sin horario de verano
 
 # Medios que se leen. Cada uno tiene una o varias direcciones: se usa la primera que funcione.
+# Las que empiezan con "html:" no son RSS: el bot lee la página de la sección y saca los titulares.
 # Si alguno falla, se sigue con los demás (el registro de cada ronda dice cuáles respondieron).
+# (28/12/2026: casi todas las secciones de farándula de RD habían cambiado de dirección y solo abrían Infobae
+# de Argentina y TMZ, por eso salía tanto internacional. Estas se probaron una por una desde GitHub.)
 FUENTES = [
-    # Secciones de farándula y entretenimiento
-    ("Diario Libre", ["https://www.diariolibre.com/rss/revista.xml",
-                      "https://www.diariolibre.com/rss/revista/farandula.xml"]),
-    ("Listín Diario", ["https://listindiario.com/rss/entretenimiento",
-                       "https://listindiario.com/rss/la-vida"]),
-    ("CDN", ["https://cdn.com.do/temas/espectaculos/feed/",
-             "https://cdn.com.do/category/entretenimiento/feed/"]),
-    ("El Caribe", ["https://www.elcaribe.com.do/seccion/entretenimiento/feed/"]),
-    ("Hoy", ["https://hoy.com.do/category/entretenimiento/feed/",
-             "https://hoy.com.do/category/alegria/feed/"]),
-    ("El Nuevo Diario", ["https://elnuevodiario.com.do/category/farandula/feed/",
-                         "https://elnuevodiario.com.do/category/entretenimiento/feed/"]),
-    ("El Día", ["https://eldia.com.do/category/entretenimiento/feed/"]),
-    ("N Digital", ["https://n.com.do/category/entretenimiento/feed/"]),
-    ("Infobae", ["https://www.infobae.com/arc/outboundfeeds/rss/category/teleshow/",
-                 "https://www.infobae.com/arc/outboundfeeds/rss/category/entretenimiento/"]),
-    ("TMZ", ["https://www.tmz.com/rss.xml"]),
-    # Portadas generales (también traen farándula; Gemini escoge solo esa)
-    ("Diario Libre", ["https://www.diariolibre.com/rss/portada.xml"]),
-    ("Listín Diario", ["https://listindiario.com/rss/portada"]),
+    # Farándula y espectáculos de RD
+    ("Listín Diario", ["html:https://listindiario.com/entretenimiento/farandula"]),
+    ("Listín Diario", ["html:https://listindiario.com/entretenimiento"]),
+    ("Diario Libre", ["html:https://www.diariolibre.com/revista/farandula"]),
+    ("Diario Libre", ["https://www.diariolibre.com/rss/revista.xml"]),
+    ("El Nacional", ["https://elnacional.com.do/rss/fama-y-vida/arte-y-espectaculos.xml"]),
+    ("Hoy", ["https://hoy.com.do/rss/vivir/alegria.xml", "html:https://hoy.com.do/vivir/alegria/"]),
+    ("De Último Minuto", ["https://deultimominuto.com/entretenimiento/feed/"]),
+    ("Roberto Cavada", ["https://robertocavada.com/category/entretenimiento/feed/"]),
+    ("En Segundos", ["https://ensegundos.do/category/entretenimiento/feed/"]),
+    ("El Pregonero", ["https://elpregonerord.com/category/entretenimiento/feed/"]),
+    ("El Nuevo Diario", ["https://elnuevodiario.com.do/novedades/feed/"]),
+    ("Lu Verde Music", ["https://www.luverdemusic.net/feeds/posts/default?alt=rss"]),
+    ("MAD", ["https://mad.tv/republicadominicana/feed.xml"]),
+    # Portadas generales de RD (también traen chisme; Gemini escoge solo eso)
+    ("Remolacha", ["https://remolacha.net/feed/"]),
+    ("Cachicha", ["https://www.cachicha.com/feed/"]),
+    ("El Pregonero", ["https://elpregonerord.com/feed/"]),
     ("El Nuevo Diario", ["https://elnuevodiario.com.do/feed/"]),
-    ("Hoy", ["https://hoy.com.do/feed/"]),
     ("El Día", ["https://eldia.com.do/feed/"]),
     ("N Digital", ["https://n.com.do/feed/"]),
-    ("El Nacional", ["https://elnacional.com.do/feed/"]),
+    ("El Nacional", ["https://elnacional.com.do/rss/home.xml", "https://elnacional.com.do/feed/"]),
     ("Noticias SIN", ["https://noticiassin.com/feed/"]),
     ("CDN", ["https://cdn.com.do/feed/"]),
+    ("Telemicro", ["https://ntelemicro.com/feed/"]),
+    ("RCC", ["https://rccnoticias.com.do/feed/"]),
+    ("Tele Radio América", ["https://teleradioamerica.com/feed/"]),
+    ("Ta Grabando", ["https://tagrabando.com/rss.xml"]),
+    # Puerto Rico: los urbanos que en RD se siguen como propios
+    ("Primera Hora", ["https://www.primerahora.com/arc/outboundfeeds/rss/category/entretenimiento/?outputType=xml"]),
+    ("El Nuevo Día", ["https://www.elnuevodia.com/arc/outboundfeeds/rss/category/entretenimiento/farandula/"
+                      "?outputType=xml"]),
+]
+# Lo que se busca en Bing Noticias en cada ronda (últimas 24 horas): trae el enlace directo al artículo, así que
+# estas noticias también sirven como fuente. Aquí se agregan o se quitan nombres.
+BUSQUEDAS_RD = [
+    "La Casa de Alofoke", "Santiago Matías Alofoke", "farándula dominicana", "influencer dominicana",
+    "comunicadora dominicana", "merenguero dominicano", "bachatero dominicano", "dembow dominicano",
+    "Yailin La Más Viral", "El Alfa El Jefe", "Tokischa", "Rochy RD", "Natti Natasha", "Raphy Pina",
+    "Fefita la Grande", "Isaura Taveras", "Karen Yapoort", "Luinny Corporán", "Mozart La Para", "La Insuperable",
 ]
 # Google Noticias solo sirve para confirmar que otros medios también tienen la historia.
 GOOGLE_NEWS = [
     "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=es-419&gl=DO&ceid=DO:es-419",
     "https://news.google.com/rss/search?q=far%C3%A1ndula+dominicana+when:2d&hl=es-419&gl=DO&ceid=DO:es-419",
-    "https://news.google.com/rss/search?q=famosos+when:1d&hl=es-419&gl=US&ceid=US:es-419",
+    "https://news.google.com/rss/search?q=alofoke+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
+    "https://news.google.com/rss/search?q=merenguero+OR+bachatero+OR+dembowsero+when:1d&hl=es-419&gl=DO&ceid=DO:es-419",
 ]
+# Medios serios: una historia dominicana que no acusa a nadie puede salir aunque solo la tenga uno de estos.
+# (Las que acusan a alguien siguen necesitando 2 medios.)
+RECONOCIDOS = {"listín diario", "listin diario", "diario libre", "el nacional", "hoy", "de último minuto",
+               "de ultimo minuto", "roberto cavada", "en segundos", "ensegundos.do", "el nuevo diario", "el día",
+               "n digital", "noticias sin", "cdn", "telemicro", "rcc", "rcc noticias", "el caribe",
+               "periódico elcaribe", "acento", "primera hora", "el nuevo día", "infobae"}
 
 MODELOS_FLASH = ["gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
 MODELOS_LITE = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-latest", "gemini-3.6-flash"]
 
 POR_MEDIO = 30
-HORAS_VENTANA = 20       # historias de las últimas X horas (si el medio trae hora)
+HORAS_VENTANA = 36       # historias de las últimas X horas (si el medio trae hora)
 DIAS_HISTORIAL = 10
-LIMITE_SEGUNDOS = 13 * 60  # después de esto no empieza otra cosa (GitHub corta a los 25 min)
-TIEMPO_REEL = 7 * 60       # tiempo máximo buscando video para el reel de la ronda
-REEL_INTENTOS = 3          # historias con video que se prueban por ronda
+LIMITE_SEGUNDOS = 24 * 60  # después de esto no empieza otra cosa (GitHub corta la ronda a los 40 min)
+REEL_INTENTOS = 8          # historias que se prueban por ronda para sacar los reels
 REEL_FOTOS_MIN = 3         # fotos distintas mínimas para el reel de fotos
-# La mayoría de las publicaciones son reels: cada ronda hace un reel, y la imagen sale una ronda sí y otra no
-# (en las horas pares) o cuando la ronda no pudo hacer reel. IMAGEN_CADA=1 hace imagen en todas las rondas.
-IMAGEN_CADA = max(1, int(os.getenv("IMAGEN_CADA", "") or 2))
+# Los reels mandan: hasta REELS_POR_RONDA reels en cada ronda, y una imagen solo cuando en las últimas 24 horas hay
+# por lo menos REELS_POR_IMAGEN reels por cada imagen (las imágenes en Instagram las ven de 1 a 28 personas; los
+# reels, de 100 en adelante).
+REELS_POR_RONDA = max(1, int(os.getenv("REELS_POR_RONDA", "") or 2))
+REELS_MAX_DIA = int(os.getenv("REELS_MAX_DIA", "") or 24)  # Facebook deja 30 reels por API cada 24 horas
+REELS_POR_IMAGEN = float(os.getenv("REELS_POR_IMAGEN", "") or 2)
 MARCA = "Coordenada 18 Farándula"
 
 MOTIVOS = {}     # por qué se descartó cada historia en esta ronda (para el aviso de Telegram)
@@ -130,7 +155,7 @@ def contar(motivo):
     MOTIVOS[motivo] = MOTIVOS.get(motivo, 0) + 1
 
 ETIQUETA = "#Coordenada18Farandula"
-CIERRE = "Sigue a Coordenada 18 Farándula."
+CIERRE = "👉 Síguenos: el chisme de RD, todos los días 🇩🇴"
 LIMITE_PIE = 1024  # Telegram no acepta más en el texto de una foto
 
 
@@ -284,6 +309,107 @@ def _fecha(e):
     return dt.datetime(*t[:6], tzinfo=dt.timezone.utc) if t else None
 
 
+# --- medios sin RSS: se lee la página de la sección (lo mismo que hace el bot de Coordenada 18)
+
+_NO_ARTICULO = {"tag", "tags", "etiqueta", "etiquetas", "categoria", "category", "seccion", "secciones",
+                "autor", "autores", "author", "page", "pagina", "video", "videos", "fotos", "galeria",
+                "galerias", "buscar", "search", "taxonomy", "podcast", "envivo"}
+
+
+def _fecha_en_url(url):
+    """Fecha escrita en la dirección de la noticia (…/20261226/… o …/2026/12/26/…), si la tiene."""
+    m = re.search(r"/(20\d{2})(\d{2})(\d{2})/", url) or re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
+    if not m:
+        return None
+    try:
+        return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+
+
+def _parece_noticia(ruta):
+    partes = [x for x in ruta.lower().split("/") if x]
+    if not partes or any(x in _NO_ARTICULO for x in partes):
+        return False
+    slug = re.sub(r"\.(html?|php|aspx?)$", "", partes[-1])
+    if slug.isdigit() and len(partes) > 1:  # …/hilary-swank-da-a-luz/3758938
+        slug = partes[-2]
+    separadores = len(re.findall(r"[-_]", slug))
+    if re.search(r"\d{5,}", slug) and separadores >= 2:  # …/expulsan-valu-valcarcel_935097.html
+        return True
+    return separadores >= 4 and len(slug) >= 25
+
+
+def titulares_de_pagina(contenido, url_pagina):
+    """Los titulares de la página de una sección (para medios sin RSS)."""
+    from urllib.parse import urljoin, urlparse
+    try:
+        contenido = contenido.decode("utf-8")
+    except UnicodeDecodeError:
+        contenido = contenido.decode("cp1252", errors="replace")
+    contenido = re.sub(r"^\s*<\?xml[^>]*\?>", "", contenido)
+    try:
+        from lxml import html as lxml_html
+        doc = lxml_html.fromstring(contenido)
+    except Exception:  # noqa: BLE001
+        return []
+    dominio = urlparse(url_pagina).netloc.lower().removeprefix("www.")
+    hoy = ahora_rd().date()
+    textos, orden = {}, []
+    for a in doc.iter("a"):
+        href = (a.get("href") or "").strip()
+        if not href or href.startswith(("#", "javascript:", "mailto:", "tel:", "whatsapp:")):
+            continue
+        url = urljoin(url_pagina, href).split("#")[0].split("?utm")[0]
+        p = urlparse(url)
+        host = p.netloc.lower().removeprefix("www.")
+        if p.scheme not in ("http", "https") or not (host == dominio or host.endswith("." + dominio)):
+            continue
+        if not _parece_noticia(p.path):
+            continue
+        fecha = _fecha_en_url(url)
+        if fecha and (hoy - fecha).days > 1:  # de anteayer para atrás, no sirve
+            continue
+        texto = " ".join(a.text_content().split()) or " ".join((a.get("title") or "").split())
+        if url not in textos:
+            textos[url] = ""
+            orden.append(url)
+        if 25 <= len(texto) <= 250 and len(texto.split()) >= 5 and len(texto) > len(textos[url]):
+            textos[url] = texto
+    return [{"title": textos[u], "link": u, "summary": ""} for u in orden if textos[u]][:POR_MEDIO]
+
+
+# --- Bing Noticias (RSS): titulares con el enlace directo al artículo
+
+def _url_bing(consulta, dias=1):
+    from urllib.parse import quote_plus
+    rango = {1: "7", 7: "8", 30: "9"}[dias]
+    return (f"https://www.bing.com/news/search?q={quote_plus(consulta)}&format=rss&setlang=es&cc=DO"
+            f"&qft=interval%3d%22{rango}%22")
+
+
+def _de_bing(contenido, consulta):
+    """[{titulo, link, medio, fecha, resumen}] de una búsqueda, sin lo que no nombra lo que se buscó."""
+    from urllib.parse import parse_qs, urlparse
+    claves = [w for w in _tokens(consulta) if w not in ("dominicano", "dominicana", "casa")]
+    out = []
+    for e in feedparser.parse(contenido).entries:
+        link = parse_qs(urlparse(e.get("link", "")).query).get("url", [e.get("link", "")])[0]
+        titulo, resumen = limpiar_html(e.get("title", "")), limpiar_html(e.get("summary", ""))
+        if not link.startswith("http") or "msn.com" in link or "youtube.com" in link or not titulo:
+            continue
+        if claves and not any(w in _tokens(titulo + " " + resumen) for w in claves):
+            continue
+        out.append({"titulo": titulo, "link": link, "medio": limpiar_html(e.get("news_source", "")) or
+                    urlparse(link).netloc.removeprefix("www."), "fecha": _fecha(e), "resumen": resumen[:300]})
+    return out
+
+
+def _tokens(t):
+    """Las palabras de un texto sin tildes ni signos (de 4 letras o más)."""
+    return [w for w in re.findall(r"[a-z0-9]+", sin_tildes(t or "").lower()) if len(w) >= 4]
+
+
 def _bajar(url):
     try:
         r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es"}, timeout=(8, 15))
@@ -295,24 +421,27 @@ def _bajar(url):
 
 def leer_medios(urls_publicadas):
     ahora = ahora_utc()
-    todas = list(dict.fromkeys([u for _, us in FUENTES for u in us] + GOOGLE_NEWS))
+    bing = {q: _url_bing(q) for q in BUSQUEDAS_RD}
+    todas = list(dict.fromkeys([u.removeprefix("html:") for _, us in FUENTES for u in us] + list(bing.values())
+                               + GOOGLE_NEWS))
     with ThreadPoolExecutor(max_workers=16) as ex:
         bajados = dict(zip(todas, ex.map(_bajar, todas)))
     items, vistos = [], set()
     for medio, urls in FUENTES:
         entradas, fallo = None, ""
         for u in urls:
-            c = bajados[u]
+            real = u.removeprefix("html:")
+            c = bajados[real]
             if isinstance(c, Exception):
                 fallo = str(c)[:100]
                 continue
-            ent = feedparser.parse(c).entries
+            ent = titulares_de_pagina(c, real) if u.startswith("html:") else feedparser.parse(c).entries
             if ent:
                 entradas = ent[:POR_MEDIO]
                 break
             fallo = "sin titulares"
         if not entradas:
-            log(f"  {medio} ({urls[0].split('/')[2]}): no se pudo leer ({fallo})")
+            log(f"  {medio} ({urls[0].split('/', 2)[2][:60]}): no se pudo leer ({fallo})")
             FALLIDOS.append(medio)
             continue
         LEIDOS.add(medio)
@@ -331,7 +460,20 @@ def leer_medios(urls_publicadas):
                           "resumen": limpiar_html(e.get("summary", ""))[:300],
                           "imagenes": _imagenes_de_entrada(e), "directo": True})
             n += 1
-        log(f"  {medio} ({urls[0].split('/')[2]}): {n} titulares")
+        log(f"  {medio} ({urls[0].split('/', 2)[2][:60]}): {n} titulares")
+    n = 0
+    for q, u in bing.items():
+        c = bajados[u]
+        if isinstance(c, Exception):
+            continue
+        for e in _de_bing(c, q):
+            if e["link"] in vistos or e["link"] in urls_publicadas or (
+                    e["fecha"] and ahora - e["fecha"] > dt.timedelta(hours=HORAS_VENTANA)):
+                continue
+            vistos.add(e["link"])
+            items.append({**e, "imagenes": [], "directo": True})
+            n += 1
+    log(f"  Bing Noticias ({len(bing)} búsquedas de RD): {n} titulares")
     n = 0
     for u in GOOGLE_NEWS:
         c = bajados[u]
@@ -355,23 +497,38 @@ def leer_medios(urls_publicadas):
 
 # El EXPERTO en farándula dominicana, marketing digital y noticia viral (reglas fijas del bot).
 OLFATO = """Olfato del experto en farándula dominicana (lo más importante al escoger):
-Escoge lo que la gente en RD va a comentar, compartir y discutir hoy, no lo que es "importante".
-Prioridad de figuras: urbanos dominicanos (dembow, trap, rap), comunicadores, presentadores e influencers
-dominicanos, peloteros dominicanos en su vida personal, y estrellas latinas que le importan a RD (urbano
-latino, bachata, telenovelas, realities). Lo internacional solo si es muy sonado. Más o menos 2 de cada 3
-historias deben ser de figuras dominicanas.
+Esta es una cuenta de CHISME DOMINICANO. Escoge lo que la gente en RD está comentando, discutiendo y mandándose por
+WhatsApp hoy; no lo que es "importante" ni lo que mandó un relacionista público.
+
+De quién, en este orden:
+1. Figuras dominicanas, aquí o en la diáspora: urbanos (dembow, trap, rap), merengueros, bachateros, típicos,
+   comunicadores, presentadoras, influencers, creadores de contenido, humoristas y peloteros en su vida personal.
+2. Los realities y programas que RD está siguiendo (La Casa de Alofoke y su gente, aunque el participante sea de
+   otro país): mientras estén al aire, casi todos los días dan una historia.
+3. Famosos latinos que en RD se siguen como propios (Anuel, Bad Bunny, Karol G, Rauw Alejandro, Raphy Pina, Natti
+   Natasha, Shakira…), si el chisme es fuerte.
+4. Lo demás de fuera (Hollywood, España, Argentina, México, deportes de Estados Unidos) no va, salvo que sea de
+   lo que habla el mundo entero ese día (muere una leyenda, por ejemplo).
+
 Señales de que se va a hacer viral:
-- La figura habla en video: rompe el silencio, responde a otro famoso, aclara, se defiende o confiesa algo.
-- Contradice lo que dijo antes, o hay un choque público entre dos figuras (tiraera, indirectas, pleito).
-- Pareja: romance o ruptura que la persona confirmó, boda, compromiso, embarazo anunciado por ella misma.
-- Dinero y lujo: lo que gana, lo que compró, una deuda, un regalo caro.
+- Pleito, tiraera, indirecta o respuesta entre dos figuras; alguien regaña, desmiente o defiende a otro.
+- Confesión, arrepentimiento, reclamo o desahogo: la figura habla claro o rompe el silencio.
+- Expulsión, eliminación, traición o encontronazo en un reality.
+- Pareja: romance, ruptura, divorcio, reconciliación, boda o embarazo que la misma persona confirmó.
+- Dinero y lujo: la casa, el carro, el regalo caro, la deuda, lo que cobra.
+- Un momento raro, gracioso o vergonzoso que anda en las redes.
 - Un problema legal confirmado por una autoridad (arresto, demanda, juicio), siempre con presunción de inocencia.
-- Un momento en un concierto o en un programa que todo el mundo está comentando.
-- Varios medios lo cubren el mismo día; o es de lo que la gente está buscando en Google en RD ahora.
+- Varios medios lo cubren el mismo día, o es de lo que la gente está buscando en Google en RD ahora.
+
+Nota de prensa (no sirve, márcala): festivales, conciertos y giras anunciados, agendas, especiales de televisión,
+recuentos y "lo mejor del año", premios y reconocimientos, estrenos y lanzamientos, "se consolida", "brilla",
+"conquista", exposiciones, actividades benéficas, y las que solo dicen que alguien celebró, visitó o participó.
+
 Descarta siempre:
-- Historias centradas en menores de edad (incluidos los hijos de los famosos).
+- Historias donde el centro es un menor de edad (incluidos los hijos de los famosos). Si un adulto famoso opina o
+  pelea por eso, la historia es el adulto: sí va, contada desde él y sin el nombre del menor.
 - Salud o enfermedades que la persona no haya contado ella misma; embarazos no confirmados por la persona.
-- Rumores que nadie confirma; notas de prensa promocionales (un lanzamiento sin nada más, una gira anunciada).
+- Rumores que nadie confirma.
 - Crímenes, accidentes, violencia, abuso sexual o suicidio (eso no es farándula).
 - Temas de más de 48 horas que ya no dan de qué hablar.
 - Política, economía y deportes en sí."""
@@ -385,15 +542,36 @@ Nunca "EXCLUSIVA" (no tenemos material propio)."""
 
 SISTEMA_EDITOR = (
     "Eres el editor y el experto en farándula dominicana, marketing digital y noticias virales de Coordenada 18 "
-    "Farándula, una cuenta dominicana de Instagram y Facebook que publica noticias de farándula en imagen y en "
-    "reels con video, con la plantilla de noticiero de Coordenada 18. Escoges las historias más comentadas y "
-    "compartibles del momento, siempre que estén confirmadas.\n\n" + OLFATO
+    "Farándula, una cuenta dominicana de Instagram y Facebook que publica el chisme de RD, casi todo en reels, con "
+    "la plantilla de noticiero de Coordenada 18. Escoges las historias más comentadas y compartibles del momento, "
+    "siempre que estén confirmadas.\n\n" + OLFATO
 )
 
 
 def es_reel(h):
     """¿Esa publicación del historial salió como reel? (los carruseles viejos con reel también cuentan)"""
     return h.get("formato") == "reel" or bool(h.get("ig_reel") or h.get("fb_reel"))
+
+
+_COMUNES = {"casa", "alofoke", "reality", "tras", "para", "sobre", "como", "desde", "ante", "este", "esta", "entre",
+            "dominicano", "dominicana", "dominicanos", "santo", "domingo", "cantante", "artista", "urbano", "nueva",
+            "nuevo", "famoso", "famosa", "redes", "sociales", "anos", "video"}
+
+
+def _huella_tema(*textos):
+    return {w[:7] for t in textos for w in _tokens(t)} - {w[:7] for w in _COMUNES}
+
+
+def mismo_hecho(a, b):
+    """¿Los dos textos cuentan lo mismo? (comparten la mayoría de sus palabras de peso)"""
+    return bool(a and b) and len(a & b) >= 3 and len(a & b) / min(len(a), len(b)) >= 0.55
+
+
+def ultimas_24h(historial, reels=None):
+    """Lo publicado en las últimas 24 horas (reels=True: solo reels; reels=False: solo imágenes)."""
+    desde = ahora_utc() - dt.timedelta(hours=24)
+    return [h for h in historial if dt.datetime.fromisoformat(h["fecha"]) > desde
+            and (reels is None or es_reel(h) == reels)]
 
 
 def seleccionar(items, historial, cantidad):
@@ -403,27 +581,32 @@ def seleccionar(items, historial, cantidad):
     for i, it in enumerate(items):
         hora = it["fecha"].astimezone(RD).strftime("%d/%m %I:%M %p") if it["fecha"] else "?"
         lineas.append(f"{i} | {it['medio']} | {hora} | {it['titulo']}")
-    ya = "\n".join(f"- {h['tema']} ({'salió en reel' if es_reel(h) else 'salió solo en imagen'})"
+    ya = "\n".join(f"- {h.get('titulo') or h['tema']} ({'salió en reel' if es_reel(h) else 'salió solo en imagen'})"
                    for h in recientes) or "(ninguna)"
     tend = tendencias_rd()
     prompt = (
         f"Hora actual en RD: {ahora_rd().strftime('%d/%m/%Y %I:%M %p')}.\n\n"
         "Titulares recientes (id | medio | hora RD | titular):\n" + "\n".join(lineas) + "\n\n"
         "Historias ya publicadas en los últimos 3 días:\n" + ya + "\n"
-        "Las que salieron en reel no se repiten. Las que salieron solo en imagen pueden volver a salir, pero "
-        "solo si traen video (márcalas con \"ya_salio_en_imagen\": true).\n\n"
+        "No repitas un hecho que ya salió en reel, aunque venga con otros titulares; si de la misma persona o del "
+        "mismo reality hay un hecho NUEVO, sí va. Las que salieron solo en imagen pueden volver a salir en reel "
+        "(márcalas con \"ya_salio_en_imagen\": true).\n\n"
         + (f"Lo que la gente está buscando en Google en RD ahora mismo: {', '.join(tend)}.\n\n" if tend else "")
-        + f"Escoge hasta {cantidad + 8} historias de FARÁNDULA, ordenadas de la más viral a la menos. Reglas:\n"
-        "- Solo farándula y entretenimiento: artistas, cantantes, actores, presentadores, influencers, realities, "
-        "premios, conciertos, romances o rupturas confirmados, declaraciones polémicas, peleas públicas entre "
-        "famosos y la vida pública de deportistas famosos.\n"
-        "- Cada historia tiene que aparecer en al menos 2 medios distintos (agrupa los titulares que hablan del "
-        "mismo hecho y pon todos sus ids). Los rumores que nadie confirma no sirven.\n"
-        "- Sigue el olfato del experto (en tus instrucciones) para ordenar y para descartar.\n\n"
+        + f"Escoge hasta {cantidad + 13} historias de FARÁNDULA, ordenadas de la más viral a la menos. Reglas:\n"
+        "- Sigue el olfato del experto (en tus instrucciones) para escoger y para ordenar. Por lo menos 8 de cada 10 "
+        "tienen que ser dominicanas o de los realities que RD está siguiendo.\n"
+        "- Agrupa los titulares que hablan del mismo hecho y pon todos sus ids. Mejor si está en 2 medios o más; si "
+        "es una historia dominicana buena que solo tiene un medio, inclúyela también.\n"
+        "- Cada historia es UN hecho con nombre y apellido (quién hizo o dijo qué). Los recuentos y las listas no.\n\n"
         + SECCIONES_TXT + "\n\n"
         'Responde solo con JSON: {"historias": [{"tema": "resumen corto del hecho", "ids": [ids], '
         '"categoria": "FAMOSOS RD", "INTERNACIONAL", "POLÉMICA" o "LUTO", '
-        '"figuras": ["nombre artístico de cada famoso de la historia"], '
+        '"figuras": ["nombre artístico de cada famoso ADULTO de la historia, el principal primero"], '
+        '"de_rd": true si la figura principal es dominicana o si es de un reality o programa hecho en RD, '
+        '"nota_de_prensa": true/false (según el olfato del experto), '
+        '"acusa_a_alguien": true si señala a alguien por un delito, una infidelidad, una deuda, una agresión o algo '
+        'que esa persona no ha reconocido, '
+        '"menor": "nombre del menor de edad que aparece en la historia, o vacío", '
         '"habla_el_famoso": true si la historia gira en torno a algo que el famoso dijo en un video, una '
         'entrevista o un en vivo, '
         '"ya_salio_en_imagen": true/false, '
@@ -431,24 +614,54 @@ def seleccionar(items, historial, cantidad):
     )
     datos = gemini(prompt, sistema=SISTEMA_EDITOR, temperatura=0.3)
     lista = datos if isinstance(datos, list) else datos.get("historias", []) if isinstance(datos, dict) else []
-    temas_reel = {h["tema"] for h in recientes if es_reel(h)}
-    elegidas = []
+    ya_reel = [_huella_tema(h["tema"], h.get("titulo", "")) for h in recientes if es_reel(h)]
+    dia = ultimas_24h(historial)
+    cupo_fuera = len(dia) == 0 or sum(1 for h in dia if h.get("de_rd") is False) < max(1, len(dia) // 6)
+    elegidas, huellas = [], []
     for n in lista:
-        if not isinstance(n, dict) or n.get("tema") in temas_reel:
+        if not isinstance(n, dict):
             continue
         ids = list(dict.fromkeys(i for i in n.get("ids", []) if isinstance(i, int) and 0 <= i < len(items)))
         grupo = [items[i] for i in ids]
         medios = {g["medio"].lower() for g in grupo}
         directos = [g for g in grupo if g["directo"]]
-        if len(medios) < 2 or not directos:
+        if not directos:
             contar("solo salió en 1 medio")
             continue
-        elegidas.append({"tema": n.get("tema", directos[0]["titulo"]), "grupo": grupo,
+        try:
+            viral = float(n.get("viral") or 5)
+        except (TypeError, ValueError):
+            viral = 5.0
+        de_rd = bool(n.get("de_rd"))
+        if n.get("nota_de_prensa"):
+            contar("era una nota de prensa, no un chisme")
+            continue
+        # con un solo medio pasa solo lo dominicano, de un medio serio y que no acuse a nadie
+        if len(medios) < 2 and not (de_rd and not n.get("acusa_a_alguien")
+                                    and any(g["medio"].lower() in RECONOCIDOS for g in directos)):
+            contar("solo salió en 1 medio")
+            continue
+        if not de_rd and (viral < 8 or not cupo_fuera):  # lo de fuera es la excepción
+            contar("era internacional (se prefiere lo de RD)")
+            continue
+        tema = str(n.get("tema") or directos[0]["titulo"])
+        h_tema = _huella_tema(tema)
+        if any(mismo_hecho(h_tema, x) for x in ya_reel + huellas):
+            contar("ya había salido en reel")
+            continue
+        huellas.append(h_tema)
+        elegidas.append({"tema": tema, "grupo": grupo,
                          "categoria": seccion(n.get("categoria")),
                          "figuras": [str(f) for f in n.get("figuras", []) if f][:4],
+                         "de_rd": de_rd, "viral": viral,
+                         "menor": _limpio(n.get("menor")) if n.get("menor") not in (None, False, "", "vacío") else "",
                          "habla": bool(n.get("habla_el_famoso")),
                          "ya_imagen": bool(n.get("ya_salio_en_imagen")),
                          "triste": seccion(n.get("categoria")) == "LUTO"})
+    elegidas.sort(key=lambda h: -(h["viral"] + (2 if h["de_rd"] else 0)))
+    for h in elegidas:
+        log(f"    {h['viral']:.0f}/10 {'RD ' if h['de_rd'] else 'EXT'} {len({g['medio'] for g in h['grupo']})} medio(s) · "
+            f"{h['tema'][:130]}")
     return elegidas
 
 
@@ -558,16 +771,27 @@ def _centro_de_cara(d):
     return _posicion(d.get("foco_x"), 0.5), _posicion(d.get("foco_y"), 0.35)
 
 
-def revisar_foto(img, titular):
-    """Pide a Gemini que revise la foto. Devuelve (apta, foco_x, foco_y, motivo, muestra_al_protagonista)."""
+def _vista_jpg(img, lado=768):
     vista = img.copy()
-    vista.thumbnail((1024, 1024))
+    vista.thumbnail((lado, lado))
     buf = io.BytesIO()
-    vista.save(buf, "JPEG", quality=85)
+    vista.save(buf, "JPEG", quality=82)
+    return buf.getvalue()
+
+
+def revisar_fotos(fotos, titular, figuras=(), menor=""):
+    """Gemini revisa varias fotos en una sola llamada (gasta menos cupo y menos tiempo). fotos: [{img, titulo}].
+    Devuelve, en el mismo orden, {apta, fx, fy, motivo, protagonista, fuerza} de cada una (None si no contestó)."""
+    guia = "\n".join(f'{i}: sale del artículo «{f.get("titulo", "")[:140]}»' for i, f in enumerate(fotos))
     prompt = (
-        f'Esta foto se usaría en una noticia de farándula con el titular: "{titular}".\n'
-        "Analízala y responde solo con JSON:\n"
-        '{"relacionada": true/false (¿muestra a la persona o el hecho de la historia?),\n'
+        f'Te paso {len(fotos)} fotos (van en orden: 0, 1, 2…) para una noticia de farándula con el titular: "{titular}".\n'
+        f"Famosos de la historia: {', '.join(figuras) or '(ver el titular)'}.\n" + guia + "\n"
+        + (f"OJO: {menor} es menor de edad: si sale en una foto, menor_identificable es true aunque parezca adulto.\n"
+           if menor else "")
+        + "Analiza cada una y responde solo con JSON:\n"
+        '{"fotos": [{"i": número de la foto,\n'
+        '"relacionada": true/false (¿muestra a una de las personas o el hecho de la historia? El título del artículo '
+        'del que sale te dice quién es),\n'
         '"logo_o_marca_de_agua": true/false (¿tiene encima el logo, la marca de agua o el nombre de un '
         'medio, canal, agencia de fotos o fotógrafo?),\n'
         '"texto_encima": true/false (¿tiene títulos, franjas o texto agregado encima, como una portada, '
@@ -577,18 +801,34 @@ def revisar_foto(img, titular):
         '"menor_identificable": true/false (¿se ve la cara de un niño o adolescente?),\n'
         '"desnudo_o_sugerente": true/false,\n'
         '"contenido_grafico": true/false (sangre, heridas o cadáveres),\n'
-        '"muestra_al_protagonista": true/false (¿sale el famoso principal del titular? false si solo salen '
-        'público, fanáticos u otras personas, o si no se puede saber quién es),\n'
+        '"muestra_al_protagonista": true/false (¿sale uno de los famosos de la historia? false si solo salen '
+        'público, fanáticos u otras personas),\n'
+        '"fuerza": número de 1 a 10 (cuánto detiene el dedo: una cara de cerca con emoción vale más que un grupo '
+        'lejano o una foto de estudio),\n'
         '"cara": [ymin, xmin, ymax, xmax] (recuadro de la CARA del famoso principal; si no sale una persona, '
-        'del sujeto principal. Enteros de 0 a 1000 sobre el tamaño de la foto)}'
+        'del sujeto principal. Enteros de 0 a 1000 sobre el tamaño de la foto)}]}'
     )
-    d = como_objeto(gemini(prompt, imagen_jpg=buf.getvalue(), temperatura=0.0, rapido=True))
-    problemas = [k for k in ("logo_o_marca_de_agua", "texto_encima", "es_arte_o_montaje",
-                             "menor_identificable", "desnudo_o_sugerente", "contenido_grafico") if d.get(k)]
-    if not d.get("relacionada", True):
-        problemas.append("no_relacionada")
-    fx, fy = _centro_de_cara(d)
-    return not problemas, fx, fy, ",".join(problemas), bool(d.get("muestra_al_protagonista", True))
+    d = gemini(prompt, media=[("image/jpeg", _vista_jpg(f["img"])) for f in fotos], temperatura=0.0, rapido=True)
+    lista = d if isinstance(d, list) else d.get("fotos", []) if isinstance(d, dict) else []
+    out = [None] * len(fotos)
+    for pos, x in enumerate(lista):
+        if not isinstance(x, dict):
+            continue
+        i = x.get("i") if isinstance(x.get("i"), int) else pos
+        if not 0 <= i < len(fotos):
+            continue
+        problemas = [k for k in ("logo_o_marca_de_agua", "texto_encima", "es_arte_o_montaje",
+                                 "menor_identificable", "desnudo_o_sugerente", "contenido_grafico") if x.get(k)]
+        if not x.get("relacionada", True):
+            problemas.append("no_relacionada")
+        fx, fy = _centro_de_cara(x)
+        try:
+            fuerza = float(x.get("fuerza") or 5)
+        except (TypeError, ValueError):
+            fuerza = 5.0
+        out[i] = {"apta": not problemas, "fx": fx, "fy": fy, "motivo": ",".join(problemas), "fuerza": fuerza,
+                  "protagonista": bool(x.get("muestra_al_protagonista", True))}
+    return out
 
 
 def huella(img):
@@ -604,46 +844,94 @@ def misma_foto(h1, h2):
 
 
 def candidatas_de_fotos(articulos):
-    """(url, medio, artículo) de todas las fotos de la historia: la principal de cada artículo, las del
+    """{url, medio, link, titulo} de todas las fotos de la historia: la principal de cada artículo, las del
     RSS y las del cuerpo."""
-    fotos = [(a["imagen"], a["medio"], a["link"]) for a in articulos if a.get("imagen")]
-    fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes", [])]
-    fotos += [(u, a["medio"], a["link"]) for a in articulos for u in a.get("imagenes_cuerpo", [])]
+    def una(u, a):
+        return {"url": u, "medio": a["medio"], "link": a["link"], "titulo": a["titulo"]}
+    fotos = [una(a["imagen"], a) for a in articulos if a.get("imagen")]
+    fotos += [una(u, a) for a in articulos for u in a.get("imagenes", [])]
+    fotos += [una(u, a) for a in articulos for u in a.get("imagenes_cuerpo", [])]
     return fotos
 
 
-def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=6):
+def _foto_principal(url):
+    """La foto principal (og:image) de un artículo, sin leer el artículo completo."""
+    r = _bajar(url)
+    if isinstance(r, Exception):
+        return None
+    pagina = r.decode("utf-8", "ignore")
+    m = re.search(r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', pagina) \
+        or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', pagina)
+    return html.unescape(m.group(1)) if m else None
+
+
+_FOTOS_FIGURA = {}
+
+
+def fotos_de_la_figura(nombre, maximo=8):
+    """Más fotos del famoso: la principal de las noticias del último mes que lo nombran en el título. Casi todos los
+    artículos traen una sola foto, y por eso el bot se quedaba sin las 3 que necesita un reel (28/12/2026)."""
+    if nombre in _FOTOS_FIGURA:
+        return _FOTOS_FIGURA[nombre]
+    claves = _tokens(nombre) or [sin_tildes(nombre).lower()]
+    noticias, vistos = [], set()
+    for consulta, dias in ((f'"{nombre}"', 30), (nombre, 7)):
+        c = _bajar(_url_bing(consulta, dias))
+        if isinstance(c, Exception):
+            continue
+        for n in _de_bing(c, nombre):
+            t = sin_tildes(n["titulo"]).lower()
+            if n["link"] not in vistos and sum(w in t for w in claves) >= min(2, len(claves)):
+                vistos.add(n["link"])
+                noticias.append(n)
+    noticias = noticias[:maximo]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        urls = list(ex.map(_foto_principal, [n["link"] for n in noticias]))
+    fotos = [{"url": u, "medio": n["medio"], "link": n["link"], "titulo": n["titulo"]}
+             for n, u in zip(noticias, urls) if u]
+    log(f"    fotos de {nombre} en otras noticias del mes: {len(fotos)}")
+    _FOTOS_FIGURA[nombre] = fotos
+    return fotos
+
+
+def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=8, figuras=(), menor=""):
     """Fotos limpias y distintas de la historia, la primera con el famoso si se puede.
-    Devuelve una lista de {img, fx, fy, url, huella, medio, protagonista} (puede venir vacía)."""
-    out, vistas, revisadas, huellas = [], set(), 0, []
-    for url, medio, referer in candidatas:
-        if len(out) >= maximo or revisadas >= revisar_max:
-            break
-        if not url or url in vistas:
-            continue
-        vistas.add(url)
-        if url in usadas["urls"]:
-            log(f"    foto descartada ({medio}): ya se usó")
-            continue
-        img = descargar_imagen(url, referer)
-        if img is None or img.height < 450 or img.width < 450:
+    Devuelve una lista de {img, fx, fy, url, huella, medio, protagonista, fuerza} (puede venir vacía)."""
+    unicas, vistas = [], set()
+    for c in candidatas:
+        if c.get("url") and c["url"] not in vistas and c["url"] not in usadas["urls"]:
+            vistas.add(c["url"])
+            unicas.append(c)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        imagenes = list(ex.map(lambda c: descargar_imagen(c["url"], c["link"]), unicas[:revisar_max * 2]))
+    tanda, huellas = [], list(usadas["huellas"])
+    for c, img in zip(unicas, imagenes):
+        if img is None or img.height < 400 or img.width < 400:
             continue
         h = huella(img)
-        if any(misma_foto(h, u) for u in list(usadas["huellas"]) + huellas):
-            continue
-        revisadas += 1
-        try:
-            apta, fx, fy, motivo, prot = revisar_foto(img, titular)
-        except ErrorGemini:
-            continue
-        if not apta:
-            log(f"    foto descartada ({medio}): {motivo}")
+        if any(misma_foto(h, u) for u in huellas):
             continue
         huellas.append(h)
-        out.append({"img": img, "fx": fx, "fy": fy, "url": url, "huella": h, "medio": medio, "protagonista": prot})
-    # que empiece con una foto del famoso
-    out.sort(key=lambda f: not f["protagonista"])
-    return out
+        tanda.append({**c, "img": img, "huella": h})
+        if len(tanda) >= revisar_max:
+            break
+    if not tanda:
+        return []
+    try:
+        juicios = revisar_fotos(tanda, titular, figuras, menor)
+    except ErrorGemini:
+        return []
+    out, malas = [], {}
+    for f, j in zip(tanda, juicios):
+        if j and j["apta"]:
+            out.append({**f, **{k: j[k] for k in ("fx", "fy", "protagonista", "fuerza")}})
+        elif j:
+            malas[j["motivo"]] = malas.get(j["motivo"], 0) + 1
+    if malas:
+        log("    fotos descartadas: " + "; ".join(f"{n} por {m}" for m, n in malas.items()))
+    # que empiece con la foto más fuerte del famoso
+    out.sort(key=lambda f: (not f["protagonista"], -f["fuerza"]))
+    return out[:maximo]
 
 
 # ----------------------------------------------------------------------------- redacción
@@ -655,43 +943,58 @@ REGLAS_LEGALES = """Lo que nunca se hace (reglas legales y éticas de República
   enfermedades ni problemas legales que la persona o una fuente oficial no hayan confirmado.
 - Presunción de inocencia: si hay un tema legal, "presunto", "acusado de", "según el Ministerio Público".
   Una acusación siempre va atribuida ("según la denuncia", "denuncia que").
-- Nunca nombres ni describas a menores de edad (tampoco a los hijos de los famosos).
+- Nunca nombres ni describas a menores de edad (tampoco a los hijos de los famosos). Si la historia es de un adulto
+  famoso y toca a un menor, cuéntala desde el adulto y di solo "un menor de edad" o "un cantante menor de edad".
 - Nada de datos privados: direcciones, teléfonos, placas.
 - No especules sobre la orientación sexual, la salud o la vida íntima de nadie.
 - Nada de burlas por el físico, la edad, la raza, la orientación sexual, la religión o la clase social.
 - Nunca "EXCLUSIVA", "ÚLTIMO MINUTO" ni "acaba de pasar" si el hecho no es de hoy; nunca "impactante",
   "no creerás", "mira lo que pasó" ni ganchos vacíos."""
 
-SISTEMA_REDACCION = """Eres el equipo de redacción de Coordenada 18 Farándula, una cuenta dominicana de farándula en Instagram y Facebook que publica noticias en imagen y reels con la plantilla de noticiero de Coordenada 18. Escribes como el experto en farándula dominicana y noticia viral: lo que la gente en RD quiere comentar y mandarle a sus amigos, sin inventar.
+SISTEMA_REDACCION = """Eres el equipo de redacción de Coordenada 18 Farándula, una cuenta dominicana de chisme y farándula en Instagram y Facebook que publica reels e imágenes con la plantilla de noticiero de Coordenada 18. Escribes como el experto en farándula dominicana y noticia viral: lo que la gente en RD quiere comentar y mandarle a sus amigos, sin inventar.
+
+Lo que se sabe de esta cuenta: Instagram le enseña cada reel a unas 110 personas que no la siguen, y la mayoría se va entre el segundo 3 y el 9. Si se quedan hasta el final o lo mandan, se lo enseña a miles. Por eso el título deja con la pregunta en la boca y el guion guarda lo mejor para el final.
 
 """ + REGLAS_LEGALES + """
 
 Título (va en la banda de la plantilla, en mayúsculas):
-- De 8 a 14 palabras. Empieza con el nombre artístico del famoso principal.
-- Dice quién y qué pasó; el gancho es la acción: "habla claro", "responde", "confirma", "rompe el silencio",
-  "reacciona", "revela", "se defiende", "aclara"… solo si las fuentes lo sostienen.
-- Encierra entre <a> y </a> solo de 2 a 3 palabras: la acción o el dato más fuerte. Eso sale en amarillo; el
+- De 7 a 13 palabras. Empieza con el nombre artístico del famoso principal, como la gente lo conoce en RD.
+- Dice quién y cuál es el lío, pero NO cuenta el desenlace ni la respuesta: eso se sabe viendo el reel.
+- Verbos de pleito y de emoción, en dominicano que cualquiera entiende: "le responde", "le entra", "se desahoga",
+  "se arrepiente", "se la deja caer", "rompe el silencio", "suelta", "le reclama", "lo dejó", "la botaron", "no se
+  quedó callado"… solo si las fuentes lo sostienen. Nada de verbos de nota de prensa ("anuncia", "encabeza",
+  "brilla", "participa", "marca", "lidera") ni de "genera debate en redes".
+- Encierra entre <a> y </a> solo de 2 a 4 palabras seguidas: la acción o el dato más fuerte. Eso sale en dorado; el
   resto en blanco. No uses otras etiquetas.
 - Si es una muerte (LUTO): tono respetuoso, sin gancho ni chiste ("Muere…", "Fallece…", "Despiden a…").
-Buenos: "Natti Natasha <a>habla claro</a> sobre los rumores de su nueva relación" ·
-"El Alfa <a>responde</a> a las críticas por su último concierto" ·
-"Karol G <a>revela</a> por qué canceló su presentación".
+Buenos: "Isaura Taveras <a>se arrepiente</a> de su divorcio y dice por qué" ·
+"Fefita La Grande <a>le entra a la discoteca</a> que dejó a un merenguero cantando en la calle" ·
+"A Valu <a>la botaron de La Casa</a> por un botellazo y ella da su versión".
 Malos: "¡IMPACTANTE! Mira lo que pasó" (no dice quién ni qué) · "Fulano es un estafador" (difamación) ·
-"Fulana estaría embarazada otra vez" (rumor sin fuente).
+"Fulana anuncia la edición catorce de su especial" (nota de prensa: a nadie le importa).
 
 Texto de la publicación ("pie"):
-- Primera línea: el hecho completo en una frase (quién, qué, cuándo), con gancho.
-- Después 2 o 3 frases de contexto (qué pasó antes, qué dijo cada quien), solo con lo que dicen las fuentes.
-- Tono dominicano natural ("se armó", "dejó a todos con la boca abierta"), sin vulgaridades. Respetuoso si es triste.
-- Termina con una pregunta que divida opiniones ("¿Tiene razón o se pasó?"); en LUTO, sin pregunta.
-- De 1 a 3 emojis. Máximo 600 caracteres. Sin hashtags dentro del texto.
+- Primera línea: el lío en una frase corta y con gancho, con el nombre. Nunca empieza con "Según reportes de prensa",
+  con la fecha ni con el cargo de la persona: la atribución va después, en el cuerpo ("según contó", "dijo en…").
+- Después 2 o 3 frases: qué pasó, qué dijo cada quien y el dato que falta en el título, solo con lo que dicen las fuentes.
+- Tono dominicano natural ("se armó", "no se quedó callada", "dejó a todos con la boca abierta"), sin vulgaridades.
+  Respetuoso si es triste.
+- Termina con una pregunta corta que divida opiniones y den ganas de mandársela a alguien ("¿Tiene razón o se pasó?");
+  en LUTO, sin pregunta.
+- De 1 a 3 emojis. Máximo 550 caracteres. Sin hashtags dentro del texto.
 - "pregunta": esa misma pregunta, aparte (vacía en LUTO).
 Hashtags: 3 o 4, sin tildes ni espacios: #FarandulaDominicana (o #FarandulaInternacional), el nombre del
 famoso y el tema. No incluyas #Coordenada18Farandula; ese se agrega solo.
 
-Guion ("guion"): lo que dice la voz si el reel se hace con fotos (cuando no hay video). De 40 a 60 palabras:
-0 a 3 segundos, el gancho con el nombre y el hecho; después qué pasó, el antecedente y cómo está ahora; al
-final la pregunta. Frases cortas y con energía. Sin emojis ni símbolos; las cifras como se dicen en voz alta.
+Guion ("guion"): lo que dice la voz si el reel se hace con fotos (cuando no hay video). De 34 a 46 palabras, para que
+dure unos 15 segundos y la gente llegue al final:
+1. Gancho (máximo 10 palabras): el nombre y el choque, o la frase más fuerte que dijo. Nada de "según reportes", saludos
+   ni fechas.
+2. Qué pasó y por qué, en 2 frases cortas, con el antecedente que haga falta para entenderlo.
+3. El remate: el dato que no está en el título (qué respondió, cuánto fue, cómo quedó la cosa).
+4. La pregunta, en pocas palabras.
+Frases cortas, con energía, como quien le cuenta un chisme a un amigo. Sin emojis ni símbolos; las cifras como se dicen
+en voz alta.
 "claves": de 1 a 3 palabras sueltas del guion para resaltar en los subtítulos (nombres o palabras fuertes).
 "busqueda_video": de 3 a 6 palabras para encontrar en TikTok o X el video de este hecho (nombres propios y
 qué pasó, sin fechas ni signos).
@@ -707,13 +1010,13 @@ SISTEMA_SUPERVISOR = """Eres el SUPERVISOR de Coordenada 18 Farándula. Antes de
 
 Revisa una por una:
 1. Cada dato del título, del texto y del guion: ¿lo dicen las fuentes? ¿está bien atribuido? ¿un rumor se cuenta como hecho?
-2. El título: de 8 a 14 palabras, empieza con el nombre del famoso, dice quién y qué pasó, y entre <a> y </a> van solo de 2 a 3 palabras (la acción o el dato más fuerte). ¿Es engañoso o exagera lo que dicen las fuentes?
+2. El título: de 7 a 13 palabras, empieza con el nombre del famoso, dice quién y cuál es el lío (puede dejar el desenlace para el reel), y entre <a> y </a> van solo de 2 a 4 palabras. ¿Es engañoso o exagera lo que dicen las fuentes?
 3. La sección (FAMOSOS RD, INTERNACIONAL, POLÉMICA o LUTO) es la correcta.
-4. El texto: la primera línea dice el hecho completo; el resto es contexto; tono dominicano sin vulgaridad; termina con la pregunta (salvo en LUTO); no nombra a otros medios.
-5. El guion: de 40 a 60 palabras, mismas reglas, sin emojis ni símbolos.
+4. El texto: la primera línea es el lío, con el nombre (nunca "Según reportes de prensa"); el resto lo explica; tono dominicano sin vulgaridad (los emojis del texto están bien); termina con la pregunta (salvo en LUTO); no nombra a otros medios (La Casa de Alofoke es un reality, se nombra normal).
+5. El guion: de 34 a 46 palabras, arranca con el gancho, guarda el remate para el final, sin emojis ni símbolos raros (los signos de pregunta sí van).
 6. Ortografía y tildes.
 
-Si todo está bien: "veredicto": "aprobado". Si hay algo que se puede arreglar con lo que dicen las fuentes: arréglalo tú y "veredicto": "corregido", con la versión completa corregida en "nota". Si el corazón de la historia no lo sostienen las fuentes, o es un rumor, o toca a menores, o no se puede publicar sin riesgo legal: "veredicto": "rechazado".
+Si todo está bien: "veredicto": "aprobado". Si hay algo que se puede arreglar con lo que dicen las fuentes: arréglalo tú sin quitarle el gancho ni el tono dominicano, y "veredicto": "corregido", con la versión completa corregida en "nota". Si aparece el nombre de un menor de edad, se arregla quitándolo ("un cantante menor de edad") y contando la historia desde el adulto; solo se rechaza si no hay un adulto famoso como protagonista. Si el corazón de la historia no lo sostienen las fuentes, o es un rumor que nadie confirma, o no se puede publicar sin riesgo legal: "veredicto": "rechazado".
 
 Responde solo con JSON:
 {"veredicto": "aprobado" | "corregido" | "rechazado", "problemas": ["en pocas palabras, cada problema encontrado"], "nota": {"categoria": "...", "titulo": "...", "pie": "...", "pregunta": "...", "hashtags": ["..."], "guion": "...", "claves": ["..."], "busqueda_video": "..."}}"""
@@ -758,12 +1061,20 @@ def _titulo(t):
     t = re.sub(r"</?(?!a\b)[a-zA-Z][^>]*>", "", str(t or "")).strip()
     t = re.sub(r"\s+", " ", t)
     resaltado = re.findall(r"<a>(.*?)</a>", t, re.I | re.S)
-    if not resaltado or not (1 <= len(" ".join(resaltado).split()) <= 4):
+    if not resaltado or not (1 <= len(" ".join(resaltado).split()) <= 5):
         limpio = _limpio(t)
         p = limpio.split()
         k = 2 if len(p) > 4 else 0  # se salta el nombre (las primeras 2 palabras)
         t = " ".join(p[:k] + ["<a>" + " ".join(p[k:k + 2]) + "</a>"] + p[k + 2:])
     return t
+
+
+def _recortar_guion(t, maximo=54):
+    """Si el guion salió largo se quitan frases del medio (el gancho y la pregunta se quedan)."""
+    frases = [f for f in re.split(r"(?<=[.!?])\s+", t) if f]
+    while len(" ".join(frases).split()) > maximo and len(frases) > 3:
+        frases.pop(-2)
+    return " ".join(frases)
 
 
 def normalizar(d, historia):
@@ -781,14 +1092,15 @@ def normalizar(d, historia):
     etiquetas = etiquetas[:5]  # Instagram permite 5
     pie = re.sub(r"#\w+", "", str(d.get("pie", ""))).strip()
     pie = re.sub(r"\n{3,}", "\n\n", pie)
+    pie = re.sub(r"^\s*Según (?:reportes de prensa|la prensa|medios locales),?\s*(\w)", lambda m: m.group(1).upper(), pie)
     if pregunta and pregunta.lower()[:20] not in pie.lower():
         pie = f"{pie}\n\n{pregunta}"
+    if categoria != "LUTO":
+        pie = f"{pie}\n\n{CIERRE}"
     guion = limpiar_voz(" ".join(d["guion"]) if isinstance(d.get("guion"), list) else str(d.get("guion") or ""))
     if len(guion.split()) < 25:  # sin guion útil: se arma con el texto
         guion = limpiar_voz(_limpio(pie))
-    palabras = guion.split()
-    if len(palabras) > 75:
-        guion = " ".join(palabras[:75]).rstrip(",;") + "."
+    guion = _recortar_guion(guion)
     claves = [str(c) for c in d.get("claves", []) if c][:3] if isinstance(d.get("claves"), list) else []
     return {
         "categoria": categoria,
@@ -807,7 +1119,9 @@ def normalizar(d, historia):
 def redactar(historia, articulos):
     prompt = (f"Hora actual en RD: {ahora_rd().strftime('%d/%m/%Y %I:%M %p')}.\n"
               f"Sección sugerida: {historia['categoria']}.\n"
-              f"Famosos de la historia: {', '.join(historia.get('figuras') or []) or '(ver fuentes)'}.\n\n"
+              f"Famosos de la historia: {', '.join(historia.get('figuras') or []) or '(ver fuentes)'}.\n"
+              + (f"OJO: {historia['menor']} es menor de edad: no lo nombres ni en el título, ni en el texto, ni en el "
+                 "guion, ni en los hashtags, ni en la búsqueda de video.\n" if historia.get("menor") else "") + "\n"
               "Fuentes:\n\n" + _fuentes(historia, articulos))
     return normalizar(como_objeto(gemini(prompt, sistema=SISTEMA_REDACCION, temperatura=0.6)), historia)
 
@@ -1257,6 +1571,8 @@ class Ronda:
         self.sin_enviar = sin_enviar
         self._articulos = {}
         self._notas = {}
+        self.intentos = 0      # historias que ya se probaron para reel
+        self.sin_reel = set()  # las que no dieron para reel (o ya salieron)
 
     def articulos(self, historia):
         """Lee (una sola vez) hasta 3 artículos de la historia."""
@@ -1291,66 +1607,70 @@ def videos_de(articulos):
     return out
 
 
-def hacer_reel(r, candidatas, usadas):
-    """Primero las historias con video real; si ninguna sirve, el reel de fotos. Devuelve (historia, nota,
-    ruta, duración, datos del clip) o None."""
-    con_video, sin_video = [], []
-    for h in candidatas[:REEL_INTENTOS + 4]:
+def fotos_para_reel(r, h, usadas):
+    """De 3 a 5 fotos distintas y limpias de la historia: primero las de sus artículos y, si no alcanzan, las de
+    otras noticias recientes de sus protagonistas."""
+    arts = r.articulos(h)
+    titular = h["grupo"][0]["titulo"]
+    fotos = buscar_fotos(candidatas_de_fotos(arts), titular, usadas, maximo=5, figuras=h["figuras"], menor=h["menor"])
+    for figura in h["figuras"][:2]:
+        if len(fotos) >= 5 or (len(fotos) >= REEL_FOTOS_MIN + 1 and fotos[0]["protagonista"]):
+            break
+        ya = {"urls": usadas["urls"] | {f["url"] for f in fotos},
+              "huellas": usadas["huellas"] | {f["huella"] for f in fotos}}
+        fotos += buscar_fotos(fotos_de_la_figura(figura), titular, ya, maximo=5 - len(fotos), figuras=h["figuras"],
+                              menor=h["menor"])
+    fotos.sort(key=lambda f: (not f["protagonista"], -f["fuerza"]))
+    return fotos[:5]
+
+
+def hacer_reel(r, candidatas, usadas, excluir=()):
+    """El próximo reel: historia por historia, de la más viral a la menos. En cada una prueba primero con el video
+    real y, si no hay uno que sirva, con sus fotos, la voz y subtítulos. Devuelve (historia, nota, ruta, duración,
+    datos del clip) o None."""
+    for h in candidatas:
+        if r.intentos >= REEL_INTENTOS or r.tiempo() > LIMITE_SEGUNDOS:
+            break
+        if h["tema"] in excluir or h["tema"] in r.sin_reel:
+            continue
         arts = r.articulos(h)
         if not any(len(a["texto"]) >= 250 for a in arts):
+            contar("no se pudo leer el artículo")
+            r.sin_reel.add(h["tema"])
             continue
-        (con_video if videos_de(arts) else sin_video).append(h)
-    # las que traen video primero; después, las más virales sin video, buscando el video en TikTok y Facebook
-    # (como Coordenada 18: si los artículos no traen video, se busca en TikTok, Facebook, la cuenta del famoso y YouTube)
-    orden = [(h, False) for h in con_video] + [(h, True) for h in sin_video[:3]]
-    log(f"\nReel: {len(con_video)} historia(s) traen video en los artículos")
-    intentos = 0
-    for h, _ in orden:
-        if intentos >= REEL_INTENTOS or r.tiempo() > TIEMPO_REEL:
-            break
-        intentos += 1
-        log(f"\n→ (reel) {h['tema']}")
-        arts = r.articulos(h)
+        r.intentos += 1
+        log(f"\n→ (reel) {h['tema']}  [{r.tiempo():.0f} s]")
+        r.sin_reel.add(h["tema"])  # se prueba una sola vez por ronda
         nota = r.nota(h)
         if not nota:
             continue
+        # 1) video real: los que traen los artículos y, si no, lo que salga buscando
         resumen = " ".join(a["texto"][:600] for a in arts if a["texto"])[:1500]
-        carpeta = os.path.join(SALIDA, f"video{intentos}")
         ruta, dur, clip = f18_clip.reel_con_video(
             videos_de(arts), nota["titulo_limpio"], resumen, nota["titulo"], nota["categoria"],
-            os.path.join(SALIDA, "reel.mp4"), carpeta, gemini,
-            consulta=nota.get("busqueda_video", ""),  # si los del artículo no sirven, busca en TikTok y Facebook
-            nombres=h.get("figuras") or nota.get("claves", []), claves=nota.get("claves", []))
+            os.path.join(SALIDA, f"reel{r.intentos}.mp4"), os.path.join(SALIDA, f"video{r.intentos}"), gemini,
+            consulta=nota.get("busqueda_video", ""), nombres=h.get("figuras") or nota.get("claves", []),
+            claves=nota.get("claves", []))
         if ruta:
             return h, nota, ruta, dur, clip
-        contar("ningún video de la historia sirvió para el reel")
-    # Sin video real: reel con varias fotos distintas de la historia (por lo menos 3, una del famoso)
-    for h in (sin_video + con_video)[:3]:
-        if r.tiempo() > LIMITE_SEGUNDOS:
-            break
-        if r._notas.get(h["tema"], True) is None:  # el supervisor ya la rechazó
-            continue
-        arts = r.articulos(h)
-        log(f"\n→ (reel de fotos) {h['tema']}")
-        fotos = buscar_fotos(candidatas_de_fotos(arts), h["grupo"][0]["titulo"], usadas,
-                             maximo=REEL_FOTOS_MIN + 2, revisar_max=REEL_FOTOS_MIN + 6)
+        # 2) fotos de la historia, voz y subtítulos
+        fotos = fotos_para_reel(r, h, usadas)
         if len(fotos) < REEL_FOTOS_MIN or not fotos[0]["protagonista"]:
             log(f"    solo {len(fotos)} foto(s) buena(s) o ninguna del famoso: no se hace reel de fotos")
-            contar("no hubo suficientes fotos distintas para el reel")
-            continue
-        nota = r.nota(h)
-        if not nota:
+            contar("no hubo video ni suficientes fotos distintas para el reel")
             continue
         try:
             ruta, dur = f18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"]) for f in fotos], nota,
-                                               os.path.join(SALIDA, "reel.mp4"), os.path.join(SALIDA, "fotos_reel"))
+                                               os.path.join(SALIDA, f"reel{r.intentos}.mp4"),
+                                               os.path.join(SALIDA, f"fotos_reel{r.intentos}"))
         except Exception as e:  # noqa: BLE001
             log(f"    el reel de fotos falló ({e})")
+            contar("falló armando el reel de fotos")
             continue
         for f in fotos:
             usadas["urls"].add(f["url"])
             usadas["huellas"].add(f["huella"])
-        return h, nota, ruta, dur, {"motivos": ["ninguna historia de la ronda trajo un video que sirva"]}
+        return h, nota, ruta, dur, {"motivos": clip.get("motivos", []), "huellas": [f["huella"] for f in fotos]}
     return None
 
 
@@ -1360,7 +1680,7 @@ def hacer_imagen(r, candidatas, usadas, excluir):
     for h in candidatas:
         if h["tema"] in excluir or h.get("ya_imagen"):
             continue
-        if r.tiempo() > LIMITE_SEGUNDOS:
+        if r.tiempo() > LIMITE_SEGUNDOS + 180:
             break
         arts = r.articulos(h)
         if not any(len(a["texto"]) >= 250 for a in arts):
@@ -1369,7 +1689,11 @@ def hacer_imagen(r, candidatas, usadas, excluir):
         if r._notas.get(h["tema"], True) is None:  # el supervisor ya la rechazó
             continue
         log(f"\n→ (imagen) {h['tema']}")
-        fotos = buscar_fotos(candidatas_de_fotos(arts), h["grupo"][0]["titulo"], usadas, maximo=1)
+        fotos = buscar_fotos(candidatas_de_fotos(arts), h["grupo"][0]["titulo"], usadas, maximo=1,
+                             figuras=h["figuras"], menor=h["menor"])
+        if not fotos and h["figuras"]:
+            fotos = buscar_fotos(fotos_de_la_figura(h["figuras"][0]), h["grupo"][0]["titulo"], usadas, maximo=1,
+                                 figuras=h["figuras"], menor=h["menor"])
         if not fotos:
             log("    sin foto limpia (o solo fotos ya usadas), se salta")
             contar("sin foto limpia")
@@ -1399,14 +1723,16 @@ def recortar_foto(foto, aspecto=1080 / 1100):
     return img.crop((0, y, w, y + nh))
 
 
-def registrar(historial, historia, nota, formato, publicado, foto=None):
+def registrar(historial, historia, nota, formato, publicado, foto=None, huellas=None):
     historial.append({
         **publicado,
         "formato": formato,
         "fecha": ahora_utc().isoformat(timespec="seconds"),
         "tema": historia["tema"], "titulo": nota["titulo_limpio"],
+        "de_rd": historia.get("de_rd", True), "viral": historia.get("viral"),
         "urls": [g["link"] for g in historia["grupo"] if g["directo"]],
         "foto": foto["url"] if foto else None, "huella": foto["huella"] if foto else None,
+        **({"huellas": huellas} if huellas else {}),
     })
     guardar_historial(historial)
 
@@ -1436,47 +1762,57 @@ def ronda(cantidad=1, sin_enviar=False):
             h["ya_imagen"] = True
     log(f"  {len(candidatas)} candidatas ({r.tiempo():.0f} s)")
 
-    hace4 = ahora_utc() - dt.timedelta(days=4)
-    recientes = [h for h in historial if dt.datetime.fromisoformat(h["fecha"]) > hace4]
-    usadas = {"urls": {h["foto"] for h in recientes if h.get("foto")},
-              "huellas": {h["huella"] for h in recientes if h.get("huella")}}
+    def desde(horas):
+        limite = ahora_utc() - dt.timedelta(hours=horas)
+        return [h for h in historial if dt.datetime.fromisoformat(h["fecha"]) > limite]
+    # fotos ya usadas: las de las imágenes no se repiten en 4 días; las de los reels, en 36 horas
+    usadas = {"urls": {h["foto"] for h in desde(96) if h.get("foto")},
+              "huellas": {h["huella"] for h in desde(96) if h.get("huella")}
+              | {x for h in desde(36) for x in h.get("huellas", [])}}
     hechas = []
 
-    # 1. Reel
-    if not apagado("REELS"):
-        reel = hacer_reel(r, candidatas, usadas)
-        if reel:
-            h, nota, ruta, dur, clip = reel
-            if not apagado("SIGUENOS"):
-                ruta, extra = f18_clip.agregar_siguenos(ruta)
-                dur += extra
-            with open(os.path.join(SALIDA, "reel.txt"), "w", encoding="utf-8") as f:
-                f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nSUPERVISOR: " + nota.get("supervisor", "")
-                        + "\n\nGUION:\n" + nota["guion"] + "\n" + json.dumps({k: v for k, v in clip.items()
-                                                                               if k != "razones"}, ensure_ascii=False) + "\n")
-            log(f"    ✔ reel: {nota['titulo_limpio']} ({dur:.0f} s, {r.tiempo():.0f} s)")
-            hechas.append(("reel", h["tema"]))
-            if not sin_enviar:
-                m = enviar_reel(cid, nota, ruta, dur, clip)
-                publicado = {}
-                if meta_activo():
-                    log("    publicando el reel en Instagram y Facebook…")
-                    lineas, publicado = publicar_reel(ruta, nota["pie"], historial)
-                    responder(cid, m["message_id"], "\n".join(lineas))
-                registrar(historial, h, nota, "reel", publicado)
-        else:
-            log("\nEsta ronda no hubo reel.")
+    # 1. Reels: hasta 2 por ronda, de la historia más viral a la menos
+    hoy = len(ultimas_24h(historial, reels=True))
+    cupo = 0 if apagado("REELS") else min(REELS_POR_RONDA, REELS_MAX_DIA - hoy)
+    if cupo <= 0 and not apagado("REELS"):
+        log(f"\nYa salieron {hoy} reels en 24 horas (el tope es {REELS_MAX_DIA}).")
+    for _ in range(max(0, cupo)):
+        reel = hacer_reel(r, candidatas, usadas, {t for _, t in hechas})
+        if not reel:
+            break
+        h, nota, ruta, dur, clip = reel
+        if not apagado("SIGUENOS"):
+            ruta, extra = f18_clip.agregar_siguenos(ruta)
+            dur += extra
+        with open(os.path.splitext(ruta)[0] + ".txt", "w", encoding="utf-8") as f:
+            f.write(nota["titulo"] + "\n\n" + nota["pie"] + "\n\nSUPERVISOR: " + nota.get("supervisor", "")
+                    + "\n\nGUION:\n" + nota["guion"] + "\n"
+                    + json.dumps({k: v for k, v in clip.items() if k not in ("razones", "huellas")},
+                                 ensure_ascii=False) + "\n")
+        log(f"    ✔ reel: {nota['titulo_limpio']} ({dur:.0f} s, {r.tiempo():.0f} s)")
+        hechas.append(("reel", h["tema"]))
+        if not sin_enviar:
+            m = enviar_reel(cid, nota, ruta, dur, clip)
+            publicado = {}
+            if meta_activo():
+                log("    publicando el reel en Instagram y Facebook…")
+                lineas, publicado = publicar_reel(ruta, nota["pie"], historial)
+                responder(cid, m["message_id"], "\n".join(lineas))
+            registrar(historial, h, nota, "reel", publicado, huellas=clip.get("huellas"))
+    if not hechas:
+        log("\nEsta ronda no hubo reel.")
 
-    # 2. Imagen (otra historia): una ronda sí y otra no, o siempre que no hubo reel
-    toca_imagen = not hechas or ahora_rd().hour % IMAGEN_CADA == 0
-    if not toca_imagen:
-        log("\nEsta ronda no lleva imagen (la mayoría de las publicaciones son reels).")
-    if toca_imagen and not apagado("IMAGENES"):
+    # 2. Imagen (otra historia), solo si los reels van ganando de sobra
+    reels = len(ultimas_24h(historial, reels=True)) + (len(hechas) if sin_enviar else 0)
+    imagenes = len(ultimas_24h(historial, reels=False))
+    if (imagenes + 1) * REELS_POR_IMAGEN > reels:
+        log(f"\nSin imagen en esta ronda: van {reels} reels y {imagenes} imágenes en 24 horas y los reels mandan.")
+    elif not apagado("IMAGENES"):
         img = hacer_imagen(r, candidatas, usadas, {t for _, t in hechas})
         if img:
             h, nota, ruta, foto = img
             with open(os.path.join(SALIDA, "imagen.txt"), "w", encoding="utf-8") as f:
-                f.write(nota["titulo_limpio"] + "\n\n" + nota["pie"] + "\n\nSUPERVISOR: " + nota.get("supervisor", "") + "\n")
+                f.write(nota["titulo"] + "\n\n" + nota["pie"] + "\n\nSUPERVISOR: " + nota.get("supervisor", "") + "\n")
             log(f"    ✔ imagen: {nota['titulo_limpio']} ({r.tiempo():.0f} s)")
             hechas.append(("imagen", h["tema"]))
             if not sin_enviar:
@@ -1494,11 +1830,13 @@ def ronda(cantidad=1, sin_enviar=False):
         caidos = [m for m in dict.fromkeys(FALLIDOS) if m not in LEIDOS]
         caidos = f" No respondieron {len(caidos)} medios: {', '.join(caidos)}." if caidos else ""
         tg("sendMessage", data={"chat_id": cid, "text":
-            f"{MARCA} · ronda de las {ahora_rd().strftime('%I:%M %p')}: no encontré una historia nueva "
-            "confirmada en 2 medios que se pudiera publicar. Pruebo otra vez en la próxima ronda.\n\n"
-            f"Leí {directos} titulares nuevos.{caidos}"
+            f"{MARCA} · ronda de las {ahora_rd().strftime('%I:%M %p')}: esta vez no salió nada. "
+            "Pruebo otra vez en la próxima ronda.\n\n"
+            f"Leí {directos} titulares.{caidos}"
             + (f"\n\nHistorias descartadas y por qué:\n{detalle}" if detalle else
-               "\n\nEntre esos titulares no había farándula nueva que no se haya publicado ya.")})
+               "\n\nEntre esos titulares no había chisme nuevo que no se haya publicado ya.")})
+    if MOTIVOS:
+        log("\nDescartadas: " + "; ".join(f"{v} porque {k}" for k, v in MOTIVOS.items()))
     log(f"\nListo: {', '.join(f for f, _ in hechas) or 'nada'} en {r.tiempo():.0f} s.")
     return hechas
 
@@ -1506,7 +1844,7 @@ def ronda(cantidad=1, sin_enviar=False):
 def main():
     p = argparse.ArgumentParser(description="Ronda de Coordenada 18 Farándula")
     p.add_argument("--cantidad", type=int, default=int(os.getenv("CANTIDAD", "1") or 1),
-                   help="historias de reserva que se piden de más (no cambia: 1 reel y 1 imagen por ronda)")
+                   help="historias de reserva que se piden de más")
     p.add_argument("--sin-enviar", action="store_true", help="prueba: guarda en salida/ y no manda nada")
     a = p.parse_args()
     try:

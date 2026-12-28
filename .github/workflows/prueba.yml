@@ -5,7 +5,7 @@ on:
     branches: [pruebas]
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: prueba-farandula
@@ -31,7 +31,6 @@ jobs:
       - name: Correr la prueba
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
-          META_IG_ID: ${{ vars.META_IG_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GH_TOKEN: ${{ github.token }}
         run: bash pruebas/correr.sh
