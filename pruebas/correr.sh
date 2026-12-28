@@ -1,0 +1,1 @@
+python pruebas/diag.py

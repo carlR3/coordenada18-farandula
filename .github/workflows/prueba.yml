@@ -1,0 +1,37 @@
+name: Prueba (no publica nada)
+
+on:
+  push:
+    branches: [pruebas]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prueba-farandula
+  cancel-in-progress: true
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Instalar
+        run: |
+          pip install -q -r requirements.txt
+          bash pruebas/instalar.sh
+      - name: Correr la prueba
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_ID: ${{ vars.META_IG_ID }}
+        run: bash pruebas/correr.sh
