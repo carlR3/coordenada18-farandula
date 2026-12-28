@@ -138,7 +138,7 @@ HORAS_VENTANA = 36       # historias de las últimas X horas (si el medio trae h
 DIAS_HISTORIAL = 10
 LIMITE_SEGUNDOS = 24 * 60  # después de esto no empieza otra cosa (GitHub corta la ronda a los 40 min)
 REEL_INTENTOS = 8          # historias que se prueban por ronda para sacar los reels
-REEL_FOTOS_MIN = 3         # fotos distintas mínimas para el reel de fotos
+REEL_FOTOS_MIN = 3         # fotos distintas para el reel de fotos (con 1 o 2 queda de reserva)
 # Los reels mandan: hasta REELS_POR_RONDA reels en cada ronda, y una imagen solo cuando en las últimas 24 horas hay
 # por lo menos REELS_POR_IMAGEN reels por cada imagen (las imágenes en Instagram las ven de 1 a 28 personas; los
 # reels, de 100 en adelante).
@@ -1663,6 +1663,8 @@ class Ronda:
         self._notas = {}
         self.intentos = 0      # historias que ya se probaron para reel
         self.sin_reel = set()  # las que no dieron para reel (o ya salieron)
+        self.reserva = []  # historias con 1 o 2 fotos buenas
+        self.armados = 0
 
     def articulos(self, historia):
         """Lee (una sola vez) hasta 3 artículos de la historia."""
@@ -1754,23 +1756,46 @@ def hacer_reel(r, candidatas, usadas, excluir=()):
             return h, nota, ruta, dur, clip
         # 2) fotos de la historia, voz y subtítulos
         fotos = fotos_para_reel(r, h, usadas, nota["guion"])
-        if len(fotos) < REEL_FOTOS_MIN or not (fotos[0]["protagonista"] or not fotos[0]["quien"]):
-            log(f"    solo {len(fotos)} foto(s) buena(s) o ninguna del famoso: no se hace reel de fotos")
-            contar("no hubo video ni suficientes fotos distintas para el reel")
+        abre_bien = bool(fotos) and (fotos[0]["protagonista"] or (len(fotos) > 1 and not fotos[0]["quien"]))
+        if not abre_bien:
+            log(f"    {len(fotos)} foto(s) buena(s), ninguna del famoso: no se hace reel de fotos")
+            contar("no hubo video ni fotos claras del famoso para el reel")
             continue
-        try:
-            ruta, dur = f18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"], f["quien"]) for f in fotos], nota,
-                                               os.path.join(SALIDA, f"reel{r.intentos}.mp4"),
-                                               os.path.join(SALIDA, f"fotos_reel{r.intentos}"))
-        except Exception as e:  # noqa: BLE001
-            log(f"    el reel de fotos falló ({e})")
-            contar("falló armando el reel de fotos")
+        if len(fotos) < REEL_FOTOS_MIN:  # se guarda por si ninguna otra historia trae más fotos
+            log(f"    solo {len(fotos)} foto(s) buena(s): queda de reserva")
+            r.reserva.append((h, nota, fotos, clip))
             continue
-        for f in fotos:
-            usadas["urls"].add(f["url"])
-            usadas["huellas"].add(f["huella"])
-        return h, nota, ruta, dur, {"motivos": clip.get("motivos", []), "huellas": [f["huella"] for f in fotos]}
+        hecho = _armar_reel_de_fotos(r, h, nota, fotos, clip, usadas)
+        if hecho:
+            return hecho
+    # 3) si ninguna trajo 3 fotos, la de reserva con más fotos (28/12/2026: una ronda no publicó nada y se perdieron
+    # los chismes más fuertes del día por tener 1 o 2 fotos limpias)
+    temas = {h["tema"] for h in candidatas}
+    r.reserva.sort(key=lambda x: -len(x[2]))
+    for x in list(r.reserva):
+        if x[0]["tema"] in temas and x[0]["tema"] not in excluir:
+            r.reserva.remove(x)
+            log(f"\n→ (reel de reserva, {len(x[2])} foto(s)) {x[0]['tema']}  [{r.tiempo():.0f} s]")
+            hecho = _armar_reel_de_fotos(r, *x, usadas)
+            if hecho:
+                return hecho
     return None
+
+
+def _armar_reel_de_fotos(r, h, nota, fotos, clip, usadas):
+    r.armados += 1
+    try:
+        ruta, dur = f18_clip.reel_de_fotos([(f["img"], f["fx"], f["fy"], f["quien"]) for f in fotos], nota,
+                                           os.path.join(SALIDA, f"reel_fotos{r.armados}.mp4"),
+                                           os.path.join(SALIDA, f"fotos_reel{r.armados}"))
+    except Exception as e:  # noqa: BLE001
+        log(f"    el reel de fotos falló ({e})")
+        contar("falló armando el reel de fotos")
+        return None
+    for f in fotos:
+        usadas["urls"].add(f["url"])
+        usadas["huellas"].add(f["huella"])
+    return h, nota, ruta, dur, {"motivos": clip.get("motivos", []), "huellas": [f["huella"] for f in fotos]}
 
 
 def hacer_imagen(r, candidatas, usadas, excluir):
