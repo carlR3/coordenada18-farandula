@@ -1,29 +1,59 @@
 name: Ronda de farándula
 
+# UNA RONDA CADA HORA, de 7:47 a. m. a 10:47 p. m. (hora de RD): 16 rondas al día.
+# GitHub atrasa y se salta los arranques programados (del 25 al 28/12/2026 solo arrancó 4 rondas al día, y algunas
+# de madrugada). Por eso las rondas van en CADENA: cuando una termina, el trabajo «siguiente» espera hasta el
+# próximo :47 y arranca la otra. El horario de abajo solo sirve para prender la cadena por la mañana, o si se corta.
 on:
   schedule:
-    # Cada hora de 9:47 a. m. a 10:47 p. m., hora de RD (13:47 a 02:47 UTC): 14 rondas al día, como Coordenada 18
-    # (minuto 47 para no coincidir con las rondas de Coordenada 18, que usan la misma clave de Gemini).
-    # GitHub a veces atrasa las rondas programadas unos minutos.
-    - cron: "47 13-23 * * *"
-    - cron: "47 0-2 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
+      cadena:
+        description: "Lo usa el bot para encadenar las rondas (a mano, déjalo en «no»)"
+        type: choice
+        options: ["no", "si"]
+        default: "no"
       cantidad:
-        description: "Historias de reserva (cada ronda hace 1 reel y, una sí y otra no, 1 imagen)"
+        description: "Historias de reserva"
         default: "1"
 
 permissions:
   contents: write
+  actions: write   # para arrancar la ronda siguiente
 
+# Una sola cadena a la vez: si GitHub arranca otra mientras hay una andando, espera su turno y sigue desde ahí.
+# Las rondas a mano van aparte, para que salgan enseguida.
 concurrency:
-  group: ronda-farandula
+  group: ${{ (github.event_name == 'schedule' || inputs.cadena == 'si') && 'cadena-farandula' || 'a-mano-farandula' }}
   cancel-in-progress: false
 
 jobs:
-  ronda:
+  reloj:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 5
+    outputs:
+      publicar: ${{ steps.r.outputs.publicar }}
+      seguir: ${{ steps.r.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - id: r
+        env:
+          CADENA: ${{ (github.event_name == 'schedule' || inputs.cadena == 'si') && 'si' || 'no' }}
+          EVENTO: ${{ github.event_name }}
+        run: python3 .github/scripts/reloj.py decidir >> "$GITHUB_OUTPUT"
+
+  ronda:
+    needs: reloj
+    if: needs.reloj.outputs.publicar == 'si'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    # nunca dos rondas trabajando al mismo tiempo (repetirían historias)
+    concurrency:
+      group: trabajo-farandula
+      cancel-in-progress: false
     steps:
       # ref: la rama al día → la ronda arranca con el estado más nuevo
       # (sin esto toma el de cuando se programó y al final GitHub puede rechazar el guardado)
@@ -58,7 +88,7 @@ jobs:
           ffmpeg -version | head -1
           pip install -r requirements.txt
 
-      - name: Preparar y publicar el reel y la imagen
+      - name: Preparar y publicar los reels y la imagen
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -69,7 +99,9 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           VOZ: ${{ vars.VOZ }}
           REELS: ${{ vars.REELS }}
-          IMAGEN_CADA: ${{ vars.IMAGEN_CADA }}
+          REELS_POR_RONDA: ${{ vars.REELS_POR_RONDA }}
+          REELS_MAX_DIA: ${{ vars.REELS_MAX_DIA }}
+          REELS_POR_IMAGEN: ${{ vars.REELS_POR_IMAGEN }}
           IMAGENES: ${{ vars.IMAGENES }}
           SIGUENOS: ${{ vars.SIGUENOS }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
@@ -81,8 +113,34 @@ jobs:
         if: always()
         run: |
           mkdir -p estado
+          date -u +%Y-%m-%dT%H:%M:%SZ > estado/ultima_ronda.txt
           git config user.name "farandula-bot"
           git config user.email "farandula-bot@users.noreply.github.com"
           git add estado/
+          git commit -qm "Historial de la ronda" || true
           # si las alertas de tendencias guardaron algo mientras corría la ronda, primero se trae eso y se vuelve a guardar
-          git diff --cached --quiet || (git commit -m "Historial de la ronda" && (git push || (git pull -q --rebase && git push)))
+          for i in 1 2 3 4; do git push -q && break; git pull -q --rebase; sleep 3; done
+
+  siguiente:
+    needs: [reloj, ronda]
+    if: ${{ !cancelled() && needs.reloj.outputs.seguir == 'si' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          sparse-checkout: .github
+      - name: Esperar la próxima ronda y arrancarla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          espera=$(python3 .github/scripts/reloj.py espera)
+          if [ "$espera" = fin ]; then echo "Fin del día: la cadena se prende otra vez por la mañana."; exit 0; fi
+          echo "La próxima ronda sale en $((espera / 60)) minutos."
+          sleep "$espera"
+          for i in 1 2 3 4 5; do
+            gh workflow run farandula.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f cadena=si && exit 0
+            sleep 30
+          done
+          exit 1

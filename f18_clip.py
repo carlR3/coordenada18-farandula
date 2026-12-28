@@ -39,11 +39,11 @@ MAX_MB = 18               # Telegram deja a los bots bajar hasta 20 MB
 MAX_ORIGINAL = 20 * 60    # no se bajan videos de más de 20 minutos
 MAX_ANALISIS = 10 * 60    # Gemini ve hasta 10 minutos del video
 MAX_INTENTOS = 3          # videos que Gemini revisa por historia
-MAX_BAJADAS = 12          # enlaces que se intentan bajar por noticia
+MAX_BAJADAS = 6           # enlaces que se intentan bajar por noticia
 DIAS_BUSQUEDA = 7         # los videos encontrados buscando tienen que ser de los últimos días
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
-TIEMPO_MAX = 5 * 60       # tiempo máximo buscando video por noticia (la ronda tiene 25 minutos)
+TIEMPO_MAX = 150          # segundos máximos buscando video por noticia: si no aparece, el reel va con fotos
 TOPE_ESCENA, TOPE_ARGUMENTO, TOPE_REEL = 20, 45, 60
 
 
@@ -129,9 +129,16 @@ def _ytdlp(url=""):
     return cmd
 
 
+def con_youtube():
+    """YouTube les pide iniciar sesión a las máquinas de GitHub: sin el secreto YT_COOKIES no vale la pena intentar."""
+    return bool(os.getenv("YT_COOKIES", "").strip())
+
+
 def bajar(url, carpeta, dias_max=None):
     """Baja el video con yt-dlp. Devuelve la ruta o lanza RuntimeError con el motivo.
     dias_max: si se da, el video tiene que ser de esos últimos días."""
+    if re.search(r"youtube\.com|youtu\.be", url) and not con_youtube():
+        raise RuntimeError("YouTube pide iniciar sesión (falta el secreto YT_COOKIES)")
     os.makedirs(carpeta, exist_ok=True)
     for f in os.listdir(carpeta):
         if f.startswith("original."):
@@ -171,6 +178,7 @@ def _enlaces_de_buscador(pagina):
 
 
 PERFILES_TIKTOK = []  # cuentas de TikTok que salieron en el buscador (para «TikTok del famoso»)
+_SIN_SUERTE = {}      # (sitio, buscador): veces seguidas que no trajo nada en esta ronda; a la segunda se deja quieto
 
 
 def buscar_en_web(consulta, sitio, red, maximo=3):
@@ -183,11 +191,14 @@ def buscar_en_web(consulta, sitio, red, maximo=3):
                ("DuckDuckGo", f"https://lite.duckduckgo.com/lite/?q={q}&kl=xl-es"),
                ("Yahoo", f"https://search.yahoo.com/search?p={q}&n=20")]
     for motor, url in motores:
+        if _SIN_SUERTE.get((sitio, motor), 0) >= 2:
+            continue
         try:
-            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es-419,es;q=0.9"}, timeout=20)
+            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "es-419,es;q=0.9"}, timeout=12)
             r.raise_for_status()
         except requests.RequestException as e:
             log(f"    {red} por {motor}: no respondió ({str(e)[:80]})")
+            _SIN_SUERTE[(sitio, motor)] = _SIN_SUERTE.get((sitio, motor), 0) + 1
             continue
         texto = _enlaces_de_buscador(r.text)
         out = [(rd, u) for rd, u in videos_en_pagina(texto) if rd == red]
@@ -201,7 +212,9 @@ def buscar_en_web(consulta, sitio, red, maximo=3):
             pista = f" (respuesta de {len(r.text) // 1024} KB; enlaces de {sitio}: {vistos or 'ninguno'})"
         log(f"    {red} por {motor}: {len(out)} video(s){pista}")
         if out:
+            _SIN_SUERTE.pop((sitio, motor), None)
             return out[:maximo]
+        _SIN_SUERTE[(sitio, motor)] = _SIN_SUERTE.get((sitio, motor), 0) + 1
     return []
 
 
@@ -634,7 +647,7 @@ def armar_reel(video, titulo, categoria, salida, foco_x=0.5, inicio=0.0, largo=N
     if voz:  # la voz y un pulso suave de fondo; nada del audio original
         filtro += (f";[2:a]apad,atrim=0:{dur:.2f}[vz];[3:a]volume=0.10,atrim=0:{dur:.2f},"
                    f"afade=t=out:st={max(0.0, dur - 0.6):.2f}:d=0.6[pl];[vz][pl]amix=inputs=2:duration=first:"
-                   "normalize=0,aresample=44100[a]")
+                   "normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]")  # al volumen de Instagram
     elif info["audio"]:  # entrada y salida suaves para que el corte no suene a golpe
         filtro += (f";[0:a:0]afade=t=in:d=0.15,afade=t=out:st={max(0.0, dur - 0.4):.2f}:d=0.4,"
                    "aresample=44100[a]")
@@ -688,7 +701,7 @@ def reel_con_video(candidatos, historia, resumen, titulo, categoria, salida, car
               ("TikTok", lambda: buscar_tiktok(consulta, nombres), DIAS_BUSQUEDA),
               ("Facebook", lambda: buscar_facebook(consulta, nombres), DIAS_BUSQUEDA),
               ("TikTok del famoso", lambda: tiktok_del_famoso(tiktok_usuario or perfil_del_famoso(nombres)), None),
-              ("YouTube", lambda: buscar_youtube(consulta, nombres), DIAS_BUSQUEDA)]
+              ("YouTube", lambda: buscar_youtube(consulta, nombres) if con_youtube() else [], DIAS_BUSQUEDA)]
 
     def armar(original, info, a, red, url):
         ini, largo, tipo = escoger_corte(a, min(info["dur"], MAX_ANALISIS) or TOPE_REEL)
@@ -798,21 +811,48 @@ def _foto_para_mover(img, fx, fy, ancho, alto, cerca=False):
     return grande.crop((x, y, x + w, y + h))
 
 
+def repartir_fotos(quienes, palabras, n_seg, seg):
+    """Qué foto va en cada cambio: la de la persona que la voz está nombrando; si no nombra a nadie, la del famoso
+    principal, y las demás para no repetir tanto. quienes: el nombre de quien sale en cada foto ("" si no se sabe).
+    Devuelve [(número de foto, de_cerca)]."""
+    nombres = list(dict.fromkeys(q for q in quienes if q))
+    claves = {n: {w for w in _palabras(n) if len(w) >= 4} for n in nombres}
+    menciones = [(p["ini"], n) for p in palabras for n in nombres if "".join(_palabras(p["t"])) in claves[n]]
+    nombrados = {n for _, n in menciones} | {"", quienes[0]}
+    # a quien la voz nunca nombra solo se le pone si sin esas fotos no se llega a 3 distintas
+    ajeno = 5 if sum(q in nombrados for q in quienes) >= 3 else 3
+    usos, out, antes = [0] * len(quienes), [], None
+    for i in range(n_seg):
+        t = i * seg
+        dichas = [(ti, n) for ti, n in menciones if ti <= t + 0.5]
+        actual = dichas[-1][1] if dichas and t - dichas[-1][0] < 2 * seg else quienes[0]
+
+        def costo(j):
+            q = quienes[j]
+            lejos = 0 if q == actual else 1 if q in ("", quienes[0]) else 3 if q in nombrados else ajeno
+            return usos[j] + lejos, usos[j], j
+        j = 0 if i == 0 else min((k for k in range(len(quienes)) if k != antes or len(quienes) == 1), key=costo)
+        out.append((j, usos[j] % 2 == 1))
+        usos[j] += 1
+        antes = j
+    return out
+
+
 def reel_de_fotos(fotos, nota, salida, carpeta, alerta=False):
-    """Reel con las fotos de la historia en movimiento (un cambio cada ~2 segundos; cuando una foto se
+    """Reel con las fotos de la historia en movimiento (un cambio cada 1.8 segundos; cuando una foto se
     repite sale de cerca), la voz con el guion y subtítulos, en la plantilla de Farándula.
-    fotos: [(imagen PIL, foco_x, foco_y)]. Devuelve (ruta, duración)."""
+    fotos: [(imagen PIL, foco_x, foco_y, quién sale)]; la primera abre el reel. Devuelve (ruta, duración)."""
     os.makedirs(carpeta, exist_ok=True)
     audio, palabras, dur_voz = preparar_voz(nota["guion"], carpeta)
     banda_y = medidas_banda(nota["titulo"], alerta)["banda_y"]
     area_h = (banda_y + 10) // 2 * 2
     total = dur_voz + 0.8
-    n_seg = max(1, round(total / 2.2))
+    n_seg = max(1, round(total / 1.8))
     seg = total / n_seg
     partes = []
-    for i in range(n_seg):
-        img, fx, fy = fotos[i % len(fotos)]
-        cerca = (i // len(fotos)) % 2 == 1
+    orden = repartir_fotos([f[3] if len(f) > 3 else "" for f in fotos], palabras, n_seg, seg)
+    for i, (cual, cerca) in enumerate(orden):
+        img, fx, fy = fotos[cual][:3]
         ruta_img = os.path.join(carpeta, f"mov{i}.jpg")
         _foto_para_mover(img, fx, fy, W, area_h, cerca).save(ruta_img, quality=92)
         cuadros = int(round(seg * 30))

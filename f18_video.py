@@ -14,7 +14,7 @@ import requests
 VOZ = os.getenv("VOZ", "").strip() or "es-DO-RamonaNeural"
 VOZ_GEMINI = "Kore"
 MODELOS_TTS = ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-MAX_SEG = 25.0
+MAX_SEG = 19.0  # la gente se va entre el segundo 3 y el 9: el reel tiene que ser corto
 
 
 def log(*a):
@@ -50,7 +50,7 @@ async def _edge(texto, ruta, velocidad):
 
 
 def voz_microsoft(texto, ruta):
-    palabras = asyncio.run(_edge(texto, ruta, "+8%"))
+    palabras = asyncio.run(_edge(texto, ruta, "+10%"))
     if duracion(ruta) > MAX_SEG:
         palabras = asyncio.run(_edge(texto, ruta, "+20%"))
     if os.path.getsize(ruta) < 2000:

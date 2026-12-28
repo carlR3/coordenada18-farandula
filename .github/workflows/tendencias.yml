@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # para prender la cadena de rondas si se apagó
 
 concurrency:
   group: tendencias
@@ -40,3 +41,14 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Tendencias"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+      # Si GitHub no ha arrancado las rondas de farándula, se prenden desde aquí (ver farandula.yml)
+      - name: Prender las rondas si están apagadas
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          hora=$(TZ=America/Santo_Domingo date +%-H)
+          if [ "$hora" -lt 3 ] || [ "$hora" -gt 21 ]; then echo "Fuera de horario."; exit 0; fi
+          vivas=$(gh run list -R "$GITHUB_REPOSITORY" -w farandula.yml -L 30 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$vivas" != 0 ]; then echo "Las rondas están andando."; exit 0; fi
+          gh workflow run farandula.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f cadena=si && echo "Rondas prendidas."
