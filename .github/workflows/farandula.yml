@@ -14,9 +14,8 @@ on:
         type: choice
         options: ["no", "si"]
         default: "no"
-      cantidad:
-        description: "Historias de reserva"
-        default: "1"
+      vueltas:
+        default: "2"
 
 permissions:
   contents: write
@@ -55,71 +54,7 @@ jobs:
       group: trabajo-farandula
       cancel-in-progress: false
     steps:
-      # ref: la rama al día → la ronda arranca con el estado más nuevo
-      # (sin esto toma el de cuando se programó y al final GitHub puede rechazar el guardado)
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-          cache: pip
-
-      # Node: yt-dlp lo usa para bajar los videos de YouTube
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-
-      - name: Instalar
-        run: |
-          # a veces apt no encuentra ffmpeg (falta el repositorio «universe»): se activa y, si aun así
-          # no está, se baja el ffmpeg listo de GitHub (BtbN), para que la ronda no se caiga por esto
-          if ! ffmpeg -version >/dev/null 2>&1 || ! ffprobe -version >/dev/null 2>&1; then
-            (sudo add-apt-repository -y universe >/dev/null 2>&1 || true
-             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) || {
-              echo "apt no tiene ffmpeg: se baja el ffmpeg listo"
-              curl -sSL --retry 3 -o /tmp/ff.tar.xz \
-                https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
-              mkdir -p /tmp/ff && tar -xJf /tmp/ff.tar.xz -C /tmp/ff --strip-components=1
-              sudo cp /tmp/ff/bin/ffmpeg /tmp/ff/bin/ffprobe /usr/local/bin/
-            }
-          fi
-          ffmpeg -version | head -1
-          pip install -r requirements.txt
-
-      - name: Preparar y publicar los reels y la imagen
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
-          META_IG_ID: ${{ vars.META_IG_ID }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          VOZ: ${{ vars.VOZ }}
-          REELS: ${{ vars.REELS }}
-          REELS_POR_RONDA: ${{ vars.REELS_POR_RONDA }}
-          REELS_MAX_DIA: ${{ vars.REELS_MAX_DIA }}
-          REELS_POR_IMAGEN: ${{ vars.REELS_POR_IMAGEN }}
-          IMAGENES: ${{ vars.IMAGENES }}
-          SIGUENOS: ${{ vars.SIGUENOS }}
-          YT_COOKIES: ${{ secrets.YT_COOKIES }}
-          IG_COOKIES: ${{ secrets.IG_COOKIES }}
-          CANTIDAD: ${{ inputs.cantidad || '1' }}
-        run: python bot_farandula.py
-
-      - name: Guardar historial (para no repetir historias)
-        if: always()
-        run: |
-          mkdir -p estado
-          date -u +%Y-%m-%dT%H:%M:%SZ > estado/ultima_ronda.txt
-          git config user.name "farandula-bot"
-          git config user.email "farandula-bot@users.noreply.github.com"
-          git add estado/
-          git commit -qm "Historial de la ronda" || true
-          # si las alertas de tendencias guardaron algo mientras corría la ronda, primero se trae eso y se vuelve a guardar
-          for i in 1 2 3 4; do git push -q && break; git pull -q --rebase; sleep 3; done
+      - run: echo 'ronda simulada'; sleep 20
 
   siguiente:
     needs: [reloj, ronda]
@@ -138,9 +73,10 @@ jobs:
           espera=$(python3 .github/scripts/reloj.py espera)
           if [ "$espera" = fin ]; then echo "Fin del día: la cadena se prende otra vez por la mañana."; exit 0; fi
           echo "La próxima ronda sale en $((espera / 60)) minutos."
-          sleep "$espera"
+          echo "(en la prueba espero 30 segundos)"; sleep 30
+          [ "${{ inputs.vueltas }}" -gt 0 ] || { echo "Fin de la prueba"; exit 0; }
           for i in 1 2 3 4 5; do
-            gh workflow run farandula.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f cadena=si && exit 0
+            gh workflow run farandula.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f cadena=si -f vueltas=$(( ${{ inputs.vueltas }} - 1 )) && exit 0
             sleep 30
           done
           exit 1
