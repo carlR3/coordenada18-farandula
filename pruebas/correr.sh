@@ -1,1 +1,1 @@
-python pruebas/diag2.py
+python pruebas/diag3.py
