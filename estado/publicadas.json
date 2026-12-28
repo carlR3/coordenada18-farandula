@@ -649,5 +649,24 @@
    "e4d4d45ccce4e4f4",
    "e4c8e0c4cccccccc"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T18:51:49+00:00",
+  "tema": "Fiscal Olga Lidia Coss contrae matrimonio con el comunicador Jhossan Capell en La Romana",
+  "titulo": "Jhossan Capell y la fiscal Olga Lidia contraen matrimonio en La Romana",
+  "de_rd": true,
+  "viral": 6.0,
+  "urls": [
+   "https://elnuevodiario.com.do/fiscal-olga-lidia-coss-se-casa-con-el-comunicador-jhossan-capell-en-la-romana/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "326072f9d4ec8c9e",
+   "927261d4cc8c9e3e"
+  ]
  }
 ]
