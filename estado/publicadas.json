@@ -742,5 +742,45 @@
    "0373636b4b735337",
    "1370313270717078"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T21:51:46+00:00",
+  "tema": "Steffany Constanza lidera en Guatemala y cierra un año 2026 para la historia",
+  "titulo": "Steffany Constanza arrasa en Guatemala con dos temas y supera a grandes de la música",
+  "de_rd": true,
+  "viral": 5.0,
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/27/steffany-constanza-lidera-en-guatemala-con-sus-exitos/3759401",
+   "https://robertocavada.com/steffany-constanza-se-impone-a-los-grandes-de-la-musica-latina-y-cierra-un-ano-2026-para-la-historia/",
+   "https://mad.tv/republicadominicana/noticias/steffany-constanza-se-puso-la-corona-en-guatemala-y-cerro-el-2026-a-fuego/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "294fc6d6141e73b1",
+   "1b1939593979697b",
+   "1d1e5e59cdcc8c0e"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-28T21:53:00+00:00",
+  "tema": "Kerry Kambell queda eliminado de La Casa de Alofoke 3 tras recibir más de 143 mil votos",
+  "titulo": "Kerry Kambell queda fuera de La Casa de Alofoke tras recibir miles de votos",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://deultimominuto.com/entretenimiento/kerry-kambell-eliminado-alofoke-3/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "4844004808082426"
+  ]
  }
 ]
