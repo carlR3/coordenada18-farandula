@@ -1,25 +1,24 @@
 #!/usr/bin/env python3
 """Bot de Coordenada 18 Farándula.
 
-Igual que Coordenada 18, pero de farándula: publica noticias en IMAGEN y REELS con VIDEO real, en la
-plantilla de Coordenada 18 con los colores de Farándula (f18_plantilla.py). Ya no hace carruseles.
+El chisme de RD en REELS (y algunas imágenes), en la plantilla de Coordenada 18 con los colores de Farándula
+(f18_plantilla.py). No hace carruseles.
 
-Cada ronda:
-  1. Lee las secciones de farándula de medios dominicanos e internacionales (RSS) y escoge con Gemini las
-     historias que más van a dar de qué hablar en RD (las reglas del experto en farándula dominicana están
-     abajo, en OLFATO), confirmadas en al menos 2 medios y sin repetir.
-  2. REEL: prueba primero las historias que traen video (el famoso hablando, el momento mismo). f18_clip.py
-     baja el video, Gemini lo ve y lo escucha, descarta material con dueño, menores, desnudos o sangre,
-     escoge el pedazo más fuerte y lo monta en la plantilla con su audio original. Si los artículos no traen
-     video, lo busca en TikTok, Facebook, la cuenta del famoso y YouTube (como Coordenada 18). Si ninguno sirve,
-     hace el reel con varias fotos distintas de la historia, la voz de Ramona y subtítulos.
-  3. IMAGEN: una ronda sí y otra no (o cuando no se pudo hacer reel), otra historia con su mejor foto
-     limpia en la plantilla. Así la mayoría de lo que se publica son reels.
-  4. Antes de publicar, el SUPERVISOR (otra pasada de Gemini) revisa el título, el texto y el guion contra
-     los artículos, dato por dato, y contra las reglas legales y de estilo; corrige lo que haga falta y, si
-     algo no se puede sostener con las fuentes, la historia no sale.
-  5. Publica la imagen y el reel en Instagram y en la página de Facebook y te avisa en Telegram con todo y
-     los enlaces (o el motivo si algo falla).
+Cada ronda (una por hora, de 7:47 a. m. a 10:47 p. m.; las encadena .github/workflows/farandula.yml):
+  1. Lee la farándula de los medios de RD (RSS, páginas de sección y Bing Noticias) y Gemini escoge lo que la gente
+     en RD está comentando (las reglas del experto están abajo, en OLFATO). Lo dominicano va primero; lo de fuera
+     es la excepción (1 de cada 6 publicaciones como mucho) y las notas de prensa no salen.
+     Confirmadas en 2 medios; con uno solo basta si es dominicana, la tiene un medio serio (RECONOCIDOS) y no acusa
+     a nadie.
+  2. REELS: hasta 2 por ronda, de la historia más viral a la menos. En cada una busca primero un video real que se
+     pueda usar (f18_clip.py: Gemini lo ve, y descarta material con dueño, menores, desnudos o sangre) y, si no hay,
+     hace el reel con 3 a 5 fotos de los protagonistas, la voz de Ramona y subtítulos (unos 15 segundos).
+  3. IMAGEN: otra historia, solo cuando en las últimas 24 horas hay por lo menos 2 reels por cada imagen.
+  4. Antes de publicar, el SUPERVISOR (otra pasada de Gemini) revisa el título, el texto y el guion contra los
+     artículos, dato por dato, y contra las reglas legales y de estilo; corrige lo que haga falta y, si algo no se
+     puede sostener con las fuentes, la historia no sale.
+  5. Publica en Instagram y en la página de Facebook y te avisa en Telegram con todo y los enlaces (o el motivo si
+     algo falla).
 Una historia que ya salió en reel no sale después en imagen; al revés sí.
 
 Variables de entorno:
@@ -31,7 +30,9 @@ Variables de entorno:
   GEMINI_MODEL      (opcional; modelo de Gemini a usar primero)
   VOZ               (opcional; voz de los reels de fotos; por defecto es-DO-RamonaNeural)
   REELS / IMAGENES  (opcionales; "no" apaga los reels o las imágenes)
-  IMAGEN_CADA       (opcional; 2 = imagen una ronda sí y otra no; 1 = en todas)
+  REELS_POR_RONDA   (opcional; 2)
+  REELS_MAX_DIA     (opcional; 24 reels en 24 horas)
+  REELS_POR_IMAGEN  (opcional; 2 = por lo menos 2 reels por cada imagen)
   SIGUENOS          (opcional; "no" quita la tarjeta final «SÍGUENOS» de los reels)
   YT_COOKIES / IG_COOKIES (opcionales; sesión de una cuenta secundaria si YouTube o Instagram no dejan bajar)
 """
@@ -800,6 +801,27 @@ def _vista_jpg(img, lado=768):
     return buf.getvalue()
 
 
+def quien_sale(foto, juicio, figuras):
+    """El famoso que sale en la foto, solo si está claro: lo dice el nombre del archivo, o el artículo de donde sale
+    nombra a una sola persona. Si el título nombra a varias no se sabe cuál es, y es muy grave ponerle un chisme a la
+    cara de otra persona: devuelve "" y la foto no se usa."""
+    def nombra(figura, texto):
+        t = sin_tildes(texto).lower()
+        claves = _tokens(figura) or [sin_tildes(figura).lower()]
+        return all(w in t for w in claves)
+    archivo = foto["url"].split("?")[0].rsplit("/", 1)[-1]
+    del_archivo = [f for f in figuras if nombra(f, archivo)]
+    if len(del_archivo) == 1:
+        return del_archivo[0]
+    nombrados = juicio.get("nombrados_en_el_titulo")
+    if isinstance(nombrados, list) and len(nombrados) == 1:
+        n = str(nombrados[0])
+        hallados = [f for f in figuras if nombra(f, n) or nombra(n, f)]
+        if len(hallados) == 1:
+            return hallados[0]
+    return ""
+
+
 def revisar_fotos(fotos, titular, figuras=(), menor=""):
     """Gemini revisa varias fotos en una sola llamada (gasta menos cupo y menos tiempo). fotos: [{img, titulo}].
     Devuelve, en el mismo orden, {apta, fx, fy, motivo, protagonista, fuerza} de cada una (None si no contestó)."""
@@ -825,8 +847,9 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
         '"contenido_grafico": true/false (sangre, heridas o cadáveres),\n'
         '"muestra_al_protagonista": true/false (¿sale uno de los famosos de la historia? false si solo salen '
         'público, fanáticos u otras personas),\n'
-        '"quien": número del famoso de la lista que sale solo o en primer plano (-1 si no es ninguno o si es un '
-        'grupo parejo),\n'
+        '"personas": cuántas personas se distinguen en la foto (0, 1, 2…; no cuentes al público de fondo),\n'
+        '"nombrados_en_el_titulo": ["nombre de cada persona que nombra el título del artículo de esa foto, también las '
+        'que no están en la lista de famosos"],\n'
         '"fuerza": número de 1 a 10 (cuánto detiene el dedo en el primer segundo: 9 o 10 = una cara de cerca con una '
         'emoción fuerte, como sorpresa, llanto, rabia o risa; 6 = una persona de cerca posando; 3 = un grupo, un '
         'cuerpo entero o una escena de lejos),\n'
@@ -851,10 +874,18 @@ def revisar_fotos(fotos, titular, figuras=(), menor=""):
             fuerza = float(x.get("fuerza") or 5)
         except (TypeError, ValueError):
             fuerza = 5.0
-        q = x.get("quien")
+        quien = quien_sale(fotos[i], x, figuras)
+        personas = x.get("personas") if isinstance(x.get("personas"), int) else 1
+        en_titulo = bool(figuras) and _tokens(figuras[0])[-1:] and \
+            _tokens(figuras[0])[-1] in _tokens(fotos[i].get("titulo", ""))
+        if personas == 1 and not quien:
+            problemas.append("no_esta_claro_quien_es")
+        elif personas > 1:  # en un grupo no se señala a nadie, y el principal tiene que ser de esa noticia
+            quien = ""
+            if not en_titulo:
+                problemas.append("no_esta_claro_quien_es")
         out[i] = {"apta": not problemas, "fx": fx, "fy": fy, "motivo": ",".join(problemas), "fuerza": fuerza,
-                  "protagonista": bool(x.get("muestra_al_protagonista", True)),
-                  "quien": figuras[q] if isinstance(q, int) and 0 <= q < len(figuras) else ""}
+                  "protagonista": bool(figuras) and quien == figuras[0], "quien": quien}
     return out
 
 
@@ -924,7 +955,7 @@ def fotos_de_la_figura(nombre, maximo=8):
 def ordenar_fotos(fotos, figuras):
     """Que empiece con la foto más fuerte del famoso principal; después, las demás."""
     principal = figuras[0] if figuras else ""
-    return sorted(fotos, key=lambda f: (not f["protagonista"], f["quien"] not in (principal, ""), -f["fuerza"]))
+    return sorted(fotos, key=lambda f: (f["quien"] != principal or not principal, f["quien"] != "", -f["fuerza"]))
 
 
 def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=8, figuras=(), menor=""):
@@ -956,7 +987,7 @@ def buscar_fotos(candidatas, titular, usadas, maximo=1, revisar_max=8, figuras=(
         return []
     out, malas = [], {}
     for f, j in zip(tanda, juicios):
-        if j and j["apta"]:
+        if j and j["apta"] and (maximo > 1 or j["protagonista"]):
             out.append({**f, **{k: j[k] for k in ("fx", "fy", "protagonista", "fuerza", "quien")}})
         elif j:
             malas[j["motivo"]] = malas.get(j["motivo"], 0) + 1
@@ -1646,20 +1677,28 @@ def videos_de(articulos):
     return out
 
 
-def fotos_para_reel(r, h, usadas):
-    """De 3 a 5 fotos distintas y limpias de la historia: primero las de sus artículos y, si no alcanzan, las de
-    otras noticias recientes de sus protagonistas."""
-    arts = r.articulos(h)
-    titular = h["grupo"][0]["titulo"]
-    fotos = buscar_fotos(candidatas_de_fotos(arts), titular, usadas, maximo=5, figuras=h["figuras"], menor=h["menor"])
-    for figura in h["figuras"][:2]:
-        if len(fotos) >= 5 or (len(fotos) >= REEL_FOTOS_MIN + 1 and fotos[0]["protagonista"]):
-            break
+def fotos_para_reel(r, h, usadas, guion=""):
+    """De 3 a 5 fotos distintas y limpias: primero las de los artículos y, si faltan, las de otras noticias recientes
+    del famoso principal y de los demás que nombra la voz (para que salga cada uno cuando lo mencionan)."""
+    titular, figuras = h["grupo"][0]["titulo"], h["figuras"]
+    fotos = buscar_fotos(candidatas_de_fotos(r.articulos(h)), titular, usadas, maximo=5, figuras=figuras,
+                         menor=h["menor"])
+    dicho = _tokens(guion)
+    for i, figura in enumerate(figuras[:3]):
+        suyas = sum(f["quien"] == figura for f in fotos)
+        nombrada = any(w in dicho for w in _tokens(figura))
+        faltan = 3 - suyas if i == 0 else (2 - suyas if nombrada else 0)
+        if faltan <= 0:
+            continue
         ya = {"urls": usadas["urls"] | {f["url"] for f in fotos},
               "huellas": usadas["huellas"] | {f["huella"] for f in fotos}}
-        fotos += buscar_fotos(fotos_de_la_figura(figura), titular, ya, maximo=5 - len(fotos), figuras=h["figuras"],
-                              menor=h["menor"])
-    return ordenar_fotos(fotos, h["figuras"])[:5]
+        nuevas = buscar_fotos(fotos_de_la_figura(figura), titular, ya, maximo=8, figuras=figuras, menor=h["menor"])
+        fotos += [f for f in nuevas if f["quien"] == figura][:faltan]
+    propias = [f for f in ordenar_fotos(fotos, figuras) if f["quien"] == figuras[0]][:3] if figuras else []
+    otras = [f for f in fotos if f["quien"] and f["quien"] != figuras[0]
+             and any(w in dicho for w in _tokens(f["quien"]))] if figuras else []
+    grupos = [f for f in fotos if not f["quien"]]
+    return (propias + otras[:2] + grupos)[:5]
 
 
 def hacer_reel(r, candidatas, usadas, excluir=()):
@@ -1692,7 +1731,7 @@ def hacer_reel(r, candidatas, usadas, excluir=()):
         if ruta:
             return h, nota, ruta, dur, clip
         # 2) fotos de la historia, voz y subtítulos
-        fotos = fotos_para_reel(r, h, usadas)
+        fotos = fotos_para_reel(r, h, usadas, nota["guion"])
         if len(fotos) < REEL_FOTOS_MIN or not fotos[0]["protagonista"]:
             log(f"    solo {len(fotos)} foto(s) buena(s) o ninguna del famoso: no se hace reel de fotos")
             contar("no hubo video ni suficientes fotos distintas para el reel")

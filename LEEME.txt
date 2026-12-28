@@ -1,26 +1,32 @@
-COORDENADA 18 FARÁNDULA — bot de noticias de farándula en imagen y reels
+COORDENADA 18 FARÁNDULA — bot del chisme de RD en reels
 
-Igual que Coordenada 18, pero de farándula y con los colores de Farándula. Ya no hace carruseles.
-
-QUÉ HACE (cada hora de 9:47 a. m. a 10:47 p. m., hora de RD: 14 rondas al día, como Coordenada 18)
-1. Lee las secciones de farándula de los medios de RD y de fuera, y lo que la gente busca en Google en RD.
-2. Escoge las historias que más van a dar de qué hablar en RD, confirmadas en al menos 2 medios
-   (las reglas del experto en farándula dominicana están en bot_farandula.py, en OLFATO).
-3. REEL: prueba primero las historias que traen video (el famoso hablando, el momento mismo). Gemini ve
-   y escucha el video, descarta material con derechos de autor (tráileres, películas, series, videoclips,
-   televisión), menores, desnudos y sangre, escoge el pedazo más fuerte y lo monta en la plantilla con
-   su audio original (los videos con música se quedan con su música, sin voz encima).
-   Si los artículos no traen video, lo busca en TikTok, Facebook, la cuenta del famoso y YouTube.
-   Si ninguna trae un video que sirva: reel con 3 a 5 fotos distintas de la historia (una del famoso),
-   la voz de Ramona y subtítulos. Al final, la tarjeta «SÍGUENOS» de 1.5 segundos.
-4. IMAGEN: una ronda sí y otra no (o cuando no se pudo hacer reel), otra historia con su mejor foto
-   limpia en la plantilla. Así la mayoría de lo que sale son reels (unos 14 reels y 7 imágenes al día).
+QUÉ HACE (una ronda cada hora, de 7:47 a. m. a 10:47 p. m., hora de RD: 16 rondas al día)
+1. Lee la farándula de unos 25 medios de RD y de Puerto Rico, busca en Bing Noticias a los famosos dominicanos
+   (La Casa de Alofoke, Yailin, El Alfa, Fefita…) y mira lo que la gente busca en Google en RD.
+2. Escoge lo que la gente en RD está comentando: pleitos, confesiones, rupturas, realities, dinero. Lo dominicano
+   va primero; lo de fuera es la excepción (1 de cada 6 publicaciones como mucho, y solo si es muy sonado). Las
+   notas de prensa (festivales, giras, premios, recuentos) no salen.
+   Tiene que estar en 2 medios. Con uno solo basta si es dominicana, la tiene un medio serio y no acusa a nadie.
+   (Las reglas del experto están en bot_farandula.py, en OLFATO.)
+3. REELS: hasta 2 por ronda, de cosas distintas. Primero busca un video real (el famoso hablando, el momento
+   mismo): Gemini lo ve y descarta material con derechos de autor, menores, desnudos y sangre. Si no hay uno que
+   sirva: reel de unos 15 segundos con 3 a 5 fotos de los protagonistas (si los artículos no traen suficientes, las
+   saca de otras noticias recientes de esa persona), la voz de Ramona y subtítulos. Sale la foto de la persona que
+   la voz está nombrando. Al final, la tarjeta «SÍGUENOS».
+4. IMAGEN: otra historia, solo cuando en las últimas 24 horas hay por lo menos 2 reels por cada imagen.
 5. SUPERVISOR: antes de publicar, otra pasada de Gemini revisa el título, el texto y el guion contra los
    artículos, dato por dato, y contra las reglas legales y de estilo. Corrige lo que haga falta; si la
-   historia no se sostiene con las fuentes, no sale.
+   historia no se sostiene con las fuentes, no sale. Los menores de edad nunca se nombran ni se enseñan.
 6. Publica el reel y la imagen en Instagram y en la página de Facebook.
 7. Te manda a Telegram el reel, la imagen, el título para copiar, los enlaces y de dónde salió el video.
 Una historia que ya salió en reel no sale después en imagen; al revés sí.
+
+LAS RONDAS VAN EN CADENA
+GitHub atrasa y se salta los arranques programados. Por eso cada ronda, al terminar, espera al próximo :47 y
+arranca la siguiente. Los arranques programados solo prenden la cadena por la mañana, o si se cortó; las alertas
+de tendencias también la prenden si la encuentran apagada. El horario está en .github/scripts/reloj.py.
+En Actions, el trabajo «siguiente» se queda encendido mientras espera: es normal.
+Para parar el bot: Actions → Ronda de farándula → ··· → Disable workflow, y cancela la ronda que esté andando.
 
 LA PLANTILLA (f18_plantilla.py)
 La de Coordenada 18 con los colores de Farándula: foto o video arriba, banda negra con franja dorada,
@@ -30,26 +36,28 @@ La paleta negro y dorado es la de siempre; la variable PALETA puede escoger otra
 f18_plantilla.py (PALETAS).
 
 ARCHIVOS
-- bot_farandula.py: el bot (selección, redacción, supervisor, publicación).
+- bot_farandula.py: el bot (medios, selección, redacción, supervisor, fotos, publicación).
 - f18_plantilla.py: la plantilla (imagen, lo que va encima del video y la tarjeta «SÍGUENOS»).
 - f18_clip.py: el reel con video real y el reel de fotos (viene de los clips de Coordenada 18).
 - f18_video.py: la voz de los reels de fotos.
 - c18_render.py, c18_fonts/, logo_c18.png, logo_circulo.png: letras y logo.
 - tendencias.py: alertas de lo que se busca en Google en RD (cada 15 minutos).
-- .github/workflows/farandula.yml: el horario de las rondas.
+- .github/workflows/farandula.yml y .github/scripts/reloj.py: las rondas y su horario.
 - estado/: historial para no repetir historias (lo llena el bot).
 
 SECRETOS (Settings → Secrets and variables → Actions → New repository secret)
 - GEMINI_API_KEY, TELEGRAM_TOKEN, TELEGRAM_CHAT_ID, META_PAGE_TOKEN: los mismos de antes.
 - YT_COOKIES / IG_COOKIES (opcionales): la sesión de una cuenta secundaria si YouTube o Instagram no
-  dejan bajar videos (como en el bot de Coordenada 18).
+  dejan bajar videos (como en el bot de Coordenada 18). Sin YT_COOKIES no se intenta con YouTube.
 
 CAMBIOS FÁCILES (Settings → Secrets and variables → Actions → pestaña Variables)
+- REELS_POR_RONDA = 1 → un solo reel por ronda (lo normal es hasta 2).
+- REELS_MAX_DIA = 24 → el tope de reels en 24 horas (Facebook deja 30).
+- REELS_POR_IMAGEN = 2 → cuántos reels tiene que haber por cada imagen.
 - SIGUENOS = no → los reels terminan sin la tarjeta «SÍGUENOS».
 - REELS = no o IMAGENES = no → apaga los reels o las imágenes.
-- IMAGEN_CADA = 1 → imagen en todas las rondas (2, lo normal, es una sí y otra no).
 - VOZ = es-DO-EmilioNeural → los reels de fotos salen con la voz de Emilio en vez de Ramona.
-- Para cambiar las horas, edita las líneas "cron" de .github/workflows/farandula.yml.
+- Para buscar a otro famoso, agrega su nombre en BUSQUEDAS_RD, en bot_farandula.py.
 
 PROBAR A MANO
-Actions → Ronda de farándula → Run workflow.
+Actions → Ronda de farándula → Run workflow (deja «cadena» en «no»).
