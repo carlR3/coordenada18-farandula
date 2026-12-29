@@ -1,34 +1,24 @@
 {
- "actualizado": "2026-12-29T06:15:04+00:00",
+ "actualizado": "2026-12-29T18:26:00+00:00",
  "actuales": [
   {
-   "tema": "tiempo de mañana",
-   "busquedas": 10000,
-   "desde": "2026-12-29T03:49:46+00:00",
-   "noticias": [
-    "Lunes con algunas lluvias dispersas y fuerte oleaje",
-    "Vaguada provocará aguaceros y ráfagas de viento este martes en el Gran SD y varias regiones",
-    "¿Cómo estará el tiempo hoy? Esto pronostica Indomet para RD"
-   ]
-  },
-  {
-   "tema": "suns - warriors",
+   "tema": "impuesto sobre la renta",
    "busquedas": 2000,
-   "desde": "2026-12-29T03:49:46+00:00",
+   "desde": "2026-12-29T18:26:00+00:00",
    "noticias": [
-    "Golden State Warriors vs. Phoenix Suns Live Score and Stats - December 28, 2026 Gametracker",
-    "What we learned as Brandon Williams' career-high 34 not enough in Warriors' loss",
-    "Game Recap: Suns 110, Warriors 107 (Dec. 28)"
+    "El salario exento del pago de ISR subirá a 40,000 pesos en 2027",
+    "Ingresos de hasta RD$40,000 quedarán exentos del pago al ISR",
+    "Ingresos de hasta RD$40,000 mensuales no pagarán Impuesto Sobre la Renta en 2027"
    ]
   },
   {
-   "tema": "weather tomorrow",
+   "tema": "tarjeta de crédito",
    "busquedas": 1000,
-   "desde": "2026-12-29T03:49:46+00:00",
+   "desde": "2026-12-29T18:26:00+00:00",
    "noticias": [
-    "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
-    "Here is today's weather by province: Mpumalanga warms quickly through the day before rain showers arrive",
-    "Oudtshoorn heat set to hit 40°C as veld fire danger warning remains in place"
+    "Exministra de Cultura justifica gastos con la tarjeta",
+    "Ricardo Nieves exige explicaciones a Milagros Germán por denuncias sobre el uso de una tarjeta",
+    "Aclara sobre gastos con tarjeta de crédito del Ministerio Cultura"
    ]
   }
  ],
@@ -68,30 +58,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "lluvia": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
-  },
-  "ramón santiago": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
-  },
-  "bronny james": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
-  },
-  "estadio cibao": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T17:12:11+00:00"
   },
   "lanzador": {
    "primera": "2026-12-27T21:26:30+00:00",
@@ -326,6 +292,66 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-29T06:15:04+00:00"
+  },
+  "lotería real": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "real de hoy": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "tarjeta de crédito": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "demar derozan": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "impuesto sobre la renta": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "leones del escogido": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "clima": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "tiempo": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "francisco cervelli": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "x": {
+   "primera": "2026-12-29T18:26:00+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T18:26:00+00:00"
   }
  }
 }
