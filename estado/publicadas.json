@@ -1000,5 +1000,49 @@
   "huellas": [
    "c76733626862632b"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T14:52:06+00:00",
+  "tema": "La mamá de Andrea Valdiri defiende fuertemente a su hija tras los altercados en La Casa de Alofoke 3",
+  "titulo": "Mamá de Andrea Valdiri defiende a su hija tras el pataleo en Alofoke",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://www.semana.com/gente/articulo/mama-de-andrea-valdiri-no-se-quedo-callada-tras-escandalo-de-su-hija-en-la-casa-de-alofoke-3-y-lanzo-duro-mensaje-reaccionen/202647/",
+   "https://www.infobae.com/colombia/2026/12/29/la-mama-de-andrea-valdiri-respaldo-a-su-hija-tras-el-escandalo-de-la-colombiana-en-la-casa-de-alofoke-3-ensene-a-mis-hijas-que-no-se-dejaran-de-nadie/",
+   "https://www.infobae.com/video/entretenimiento/la-mama-de-andrea-valdiri-defiende-el-estallido-de-su-hija-en-la-casa-de-alofoke-3/PEUpRFM3/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "f2f37b191b5b3969",
+   "6a725656121ada5a",
+   "cdcf8d8c9998838f"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T14:54:15+00:00",
+  "tema": "La González se hace viral con el lanzamiento de su nuevo personaje humorístico Mamá Lenka",
+  "titulo": "La González se vuelve viral con su nuevo personaje Mamá Lenka",
+  "de_rd": true,
+  "viral": 8.0,
+  "urls": [
+   "https://hoy.com.do/vivir/alegria/mama-lenka-nuevo-personaje-gonzalez-viraliza-trivialidades-familiares_1113067.html",
+   "https://mad.tv/republicadominicana/noticias/mama-lenka-la-matriarca-digital-que-tiene-a-todo-el-mundo-chequeando-el-grupo-de/",
+   "https://elpregonerord.com/mama-lenka-nuevo-personaje-de-la-gonzalez-que-viraliza-trivialidades-familiares/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "c3dbcbebe9e96cc7",
+   "d3dbebe969c7a512",
+   "66279bd586ec7cf0"
+  ]
  }
 ]
