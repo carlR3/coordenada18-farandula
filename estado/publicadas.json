@@ -926,5 +926,61 @@
   "huellas": [
    "1612d6123038f9f0"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T12:53:32+00:00",
+  "tema": "Vakeró anuncia formalmente su incursión en el merengue típico con nuevo conjunto para 2027",
+  "titulo": "Vakeró deja el rap y se lanza al merengue típico tocando acordeón",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://www.luverdemusic.net/2026/12/vakero-conjunto-tipico-acordeon-2027.html",
+   "https://remolacha.net/2026/12/vakero-21/"
+  ],
+  "foto": null,
+  "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T12:54:52+00:00",
+  "tema": "Juez Raymundo Mejía anuncia acciones legales contra Ramón Tolentino tras polémica por reloj enviado al tribunal",
+  "titulo": "Raymundo Mejía tomará acciones legales contra el comunicador Ramón Tolentino",
+  "de_rd": true,
+  "viral": 10.0,
+  "urls": [
+   "https://elnacional.com.do/nacionales/judicial/juez-raymundo-mejia-anuncia-acciones-legales-ramon-tolentino-pese-disculpas-publicas_589932.html",
+   "https://remolacha.net/2026/12/ramon-tolentino-bajo-presion-y-su-abogado-sale-al-frente/",
+   "https://elpregonerord.com/tolentino-el-reloj-y-el-poder-de-la-influencia/",
+   "https://rccnoticias.com.do/martinez-pozo-respalda-comunicado-del-poder-judicial-por-609023/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "3756563737b34d1d"
+  ]
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-29T12:57:49+00:00",
+  "tema": "Andrea Valdiri decide permanecer en La Casa de Alofoke tras desplante y recibe respaldo público de su madre",
+  "titulo": "Andrea Valdiri rompe su micrófono tras pelea en La casa de Alofoke",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://mad.tv/republicadominicana/noticias/andrea-valdiri-se-queda-en-la-casa-de-alofoke-tras-el-desplante-de-valu/",
+   "https://www.infobae.com/colombia/2026/12/29/la-mama-de-andrea-valdiri-respaldo-a-su-hija-tras-el-escandalo-de-la-colombiana-en-la-casa-de-alofoke-3-ensene-a-mis-hijas-que-no-se-dejaran-de-nadie/",
+   "https://www.infobae.com/video/entretenimiento/la-mama-de-andrea-valdiri-defiende-el-estallido-de-su-hija-en-la-casa-de-alofoke-3/PEUpRFM3/",
+   "https://www.eluniversal.com.co/farandula/2026/12/28/yaya-munoz-respaldo-a-andrea-valdiri-tras-su-polemica-en-reality/",
+   "https://flipr.com.ar/nacionales/ultimo-momento/infobae/yaya-munoz-envio-un-mensaje-de-apoyo-a-andrea-valdiri-tras-el-conflicto-que-protagonizo-la-colombiana-en-la-casa-de-alofoke-guerrera-con-un-corazon-hermoso/"
+  ],
+  "foto": "https://mad.tv/media/a231657.jpg",
+  "huella": "636664711149cbcf"
  }
 ]
