@@ -1,14 +1,54 @@
 {
- "actualizado": "2026-12-29T18:26:00+00:00",
+ "actualizado": "2026-12-29T23:49:54+00:00",
  "actuales": [
   {
-   "tema": "impuesto sobre la renta",
+   "tema": "vaguada",
+   "busquedas": 10000,
+   "desde": "2026-12-29T23:49:54+00:00",
+   "noticias": [
+    "Vaguada incrementará las lluvias en este martes en varias provincias incluido el Gran Santo Domingo",
+    "¿Lloverá hoy en Santo Domingo?",
+    "Vaguada provocará lluvias en varias provincias este martes 29 de diciembre"
+   ]
+  },
+  {
+   "tema": "lotería real",
    "busquedas": 2000,
    "desde": "2026-12-29T18:26:00+00:00",
    "noticias": [
-    "El salario exento del pago de ISR subirá a 40,000 pesos en 2027",
-    "Ingresos de hasta RD$40,000 quedarán exentos del pago al ISR",
-    "Ingresos de hasta RD$40,000 mensuales no pagarán Impuesto Sobre la Renta en 2027"
+    "Lotería Nacional, Leidsa y más: resultados del 28 de diciembre de 2026",
+    "La Primera de las 12 hoy jueves 24 de diciembre: salió 01-29-31 y el Quinielón dio 46",
+    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?"
+   ]
+  },
+  {
+   "tema": "oposición",
+   "busquedas": 1000,
+   "desde": "2026-12-29T23:49:54+00:00",
+   "noticias": [
+    "Inscripción y levantamiento de oposición a vehículos en garantía se realizará de forma automática",
+    "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía",
+    "Ya no habrá que ir a la DGII para levantar oposiciones de vehículos financiados"
+   ]
+  },
+  {
+   "tema": "anthony davis",
+   "busquedas": 1000,
+   "desde": "2026-12-29T23:49:54+00:00",
+   "noticias": [
+    "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
+    "Draymond Green eyeing Sixers, Celtics if Wizards agree to buyout?",
+    "Warriors' Logic on Anthony Davis Trade, NBA Insiders' Reaction to Blockbuster Revealed in New Rumors"
+   ]
+  },
+  {
+   "tema": "real de hoy",
+   "busquedas": 1000,
+   "desde": "2026-12-29T18:26:00+00:00",
+   "noticias": [
+    "Andrés Feliz anota 20 puntos, pero el Real Madrid cae ante el Dubai Basketball en la Euroliga",
+    "Real Madrid - Dubai Basketball en directo | Última hora de Euroliga en vivo hoy",
+    "Pedro Martínez: \"No hemos sido capaces de unirnos ante la dificultad\""
    ]
   },
   {
@@ -17,72 +57,12 @@
    "desde": "2026-12-29T18:26:00+00:00",
    "noticias": [
     "Exministra de Cultura justifica gastos con la tarjeta",
-    "Ricardo Nieves exige explicaciones a Milagros Germán por denuncias sobre el uso de una tarjeta",
-    "Aclara sobre gastos con tarjeta de crédito del Ministerio Cultura"
+    "Aclara sobre gastos con tarjeta de crédito del Ministerio Cultura",
+    "Ricardo Nieves exige explicaciones a Milagros Germán por denuncias sobre el uso de una tarjeta"
    ]
   }
  ],
  "vistas": {
-  "la primera": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "leonel fernández": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "manchester united - nottingham forest": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "al-nassr - al wasl": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "marco rubio": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "héctor borg": {
-   "primera": "2026-12-27T17:12:11+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "lanzador": {
-   "primera": "2026-12-27T21:26:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "rockets - thunder": {
-   "primera": "2026-12-27T21:26:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "crystal palace - arsenal": {
-   "primera": "2026-12-27T21:26:30+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "posiciones de coventry city contra chelsea": {
-   "primera": "2026-12-27T21:26:30+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T21:26:30+00:00"
-  },
   "warriors - timberwolves": {
    "primera": "2026-12-28T01:27:28+00:00",
    "busquedas": 2000,
@@ -297,19 +277,19 @@
    "primera": "2026-12-29T18:26:00+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
+   "ultima": "2026-12-29T23:49:54+00:00"
   },
   "real de hoy": {
    "primera": "2026-12-29T18:26:00+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
+   "ultima": "2026-12-29T23:49:54+00:00"
   },
   "tarjeta de crédito": {
    "primera": "2026-12-29T18:26:00+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
+   "ultima": "2026-12-29T23:49:54+00:00"
   },
   "demar derozan": {
    "primera": "2026-12-29T18:26:00+00:00",
@@ -352,6 +332,48 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-29T18:26:00+00:00"
+  },
+  "carlos robles": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "vaguada": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "oposición": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "jasson domínguez": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "tottenham - brighton": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "everton - manchester city": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "anthony davis": {
+   "primera": "2026-12-29T23:49:54+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T23:49:54+00:00"
   }
  }
 }
