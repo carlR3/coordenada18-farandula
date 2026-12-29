@@ -1103,5 +1103,44 @@
   "huellas": [
    "a595d2f26269c969"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T17:50:08+00:00",
+  "tema": "Yailin La Más Viral es acusada por un empresario de incumplir acuerdo y exigir la devolución de 20,000 dólares",
+  "titulo": "Yailin La Más Viral debe devolver 20 mil dólares por show cancelado",
+  "de_rd": true,
+  "viral": 10.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261229/empresario-acusa-yailin-mas-viral-incumplir-acuerdo-exige-devolucion-20-000-dolares_935418.html",
+   "https://www.luverdemusic.net/2026/12/blog-post_598.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "7153dad9c9494f16",
+   "19393c3cfc383212",
+   "19383c3a9686870d"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T17:53:49+00:00",
+  "tema": "Supremo cobra 10 millones de pesos tras su salida polémica de La Casa de Alofoke 3",
+  "titulo": "Supremo cobra diez millones tras su polémica salida de La Casa de Alofoke",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://mad.tv/republicadominicana/noticias/supremo-cobra-sus-10-millones-de-pesos-tras-salida-polemica-de-la-casa-de-alofok/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "7060e8e1f2387476"
+  ]
  }
 ]
