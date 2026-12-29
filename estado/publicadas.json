@@ -844,5 +844,24 @@
    "6169697979796169",
    "86a7a3a72399d9c9"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T01:50:53+00:00",
+  "tema": "Laura Rivera es diagnosticada con dengue",
+  "titulo": "Laura Rivera pospone sus conciertos tras ser diagnosticada con dengue",
+  "de_rd": true,
+  "viral": 5.0,
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/28/la-cantante-laura-rivera-es-diagnosticada-con-dengue/3760530",
+   "https://remolacha.net/2026/12/laura-rivera-2/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "7248cdcdccc92931"
+  ]
  }
 ]
