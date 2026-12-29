@@ -1,44 +1,14 @@
 {
- "actualizado": "2026-12-28T21:16:36+00:00",
+ "actualizado": "2026-12-29T03:49:46+00:00",
  "actuales": [
   {
-   "tema": "cuba",
+   "tema": "tiempo de mañana",
    "busquedas": 10000,
-   "desde": "2026-12-28T21:16:36+00:00",
+   "desde": "2026-12-29T03:49:46+00:00",
    "noticias": [
-    "Live updates: Trump calls Cuba ‘a direct threat’ in effort to justify US strikes",
-    "Trump’s One Moment of Inadvertent Candor",
-    "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
-   ]
-  },
-  {
-   "tema": "dia de los inocentes",
-   "busquedas": 2000,
-   "desde": "2026-12-28T21:16:36+00:00",
-   "noticias": [
-    "Drama y broma",
-    "¿Por qué se hacen bromas el 28 de diciembre? La historia detrás del Día de los Santos Inocentes",
-    "Hoy es el Día de los Inocentes, una celebración que nació de una matanza de niños"
-   ]
-  },
-  {
-   "tema": "manuel cuesta morúa",
-   "busquedas": 1000,
-   "desde": "2026-12-28T21:16:36+00:00",
-   "noticias": [
-    "Cuba detiene a Manuel Cuesta Morúa horas después de ofensiva estadounidense",
-    "La dictadura cubana detuvo al opositor Manuel Cuesta Morúa después del operativo de EEUU en La Habana",
-    "CUBA: Oposición denuncia despliegue y arresto 4 activistas"
-   ]
-  },
-  {
-   "tema": "perú",
-   "busquedas": 1000,
-   "desde": "2026-12-28T21:16:36+00:00",
-   "noticias": [
-    "Peru declares nationwide electricity emergency until May 2027 over El Niño risks",
-    "Weather squeezes Peru on two fronts: power demand climbs, southern gas stalls",
-    "Peru Electricity Emergency Starts January 1 as El Niño Heat Threatens to Strain the Power Grid"
+    "Lunes con algunas lluvias dispersas y fuerte oleaje",
+    "¿Cómo estará el tiempo hoy? Esto pronostica Indomet para RD",
+    "Vaguada traerá lluvias en inicio de la última semana del año 2026"
    ]
   }
  ],
@@ -54,24 +24,6 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "actor miguel angel robles hercules": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
-  },
-  "hull city - liverpool": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
-  },
-  "viento": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-26T23:53:43+00:00"
   },
   "la primera": {
    "primera": "2026-12-26T20:29:04+00:00",
@@ -342,6 +294,66 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-28T21:16:36+00:00"
+  },
+  "giants vs lions": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "suns - warriors": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "celtics - cavaliers": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "robinson canó": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "tiempo de mañana": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 10000,
+   "avisada": true,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "raptors - pelicans": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "weather tomorrow": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "gobierno": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "juego de hoy lidom": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "junior lake": {
+   "primera": "2026-12-29T03:49:46+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-29T03:49:46+00:00"
   }
  }
 }
