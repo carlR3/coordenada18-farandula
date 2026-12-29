@@ -982,5 +982,23 @@
   ],
   "foto": "https://mad.tv/media/a231657.jpg",
   "huella": "636664711149cbcf"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T13:58:20+00:00",
+  "tema": "Adalgisa Pantaleón estalla y pide a las autoridades enfrentar la crisis social",
+  "titulo": "Adalgisa Pantaleón pide a las autoridades enfrentar la crisis social dominicana",
+  "de_rd": true,
+  "viral": 7.0,
+  "urls": [
+   "https://deultimominuto.com/entretenimiento/adalgisa-pantaleon/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "c76733626862632b"
+  ]
  }
 ]
