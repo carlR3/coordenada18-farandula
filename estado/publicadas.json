@@ -1044,5 +1044,44 @@
    "d3dbebe969c7a512",
    "66279bd586ec7cf0"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-29T15:51:43+00:00",
+  "tema": "Fallece Héctor Peña Pacheco, destacado compositor dominicano de clásicos de la bachata",
+  "titulo": "HÉCTOR PEÑA PACHECO FALLECE Y DEJA UN LEGADO EN LA BACHATA",
+  "de_rd": true,
+  "viral": 7.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/musica/20261229/reportan-muerte-hector-pena-pacheco-compositor-exitos-bachata_935389.html",
+   "https://www.diariolibre.com/revista/musica/2026/12/29/muere-el-compositor-dominicano-hector-pena-pacheco/3761187",
+   "https://remolacha.net/2026/12/muere-hector-pena-pacheco/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "e3db9d9d9c1f2e1e",
+   "a09c9e9e1e8e1e0a",
+   "db9d1f1f8d4d6da9"
+  ]
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-29T15:52:06+00:00",
+  "tema": "Milagros Germán responde públicamente y aclara uso de la tarjeta institucional de Cultura",
+  "titulo": "Milagros Germán enfrenta duras críticas por los gastos de su tarjeta institucional",
+  "de_rd": true,
+  "viral": 8.0,
+  "urls": [
+   "https://remolacha.net/2026/12/milagros-german-explica-sus-gastos-con-la-tarjeta-de-cultura/",
+   "https://elpregonerord.com/ricardo-nieves-exige-explicaciones-a-milagros-german-por-denuncias-sobre-el-uso-de-una-tarjeta/",
+   "https://teleradioamerica.com/2026/12/exministra-de-cultura-defiende-uso-de-la-tarjeta-para-gastos/"
+  ],
+  "foto": "https://remolacha.net/wp-content/uploads/2026/12/milagros-german-600x411.png",
+  "huella": "707276f6f6a43626"
  }
 ]
