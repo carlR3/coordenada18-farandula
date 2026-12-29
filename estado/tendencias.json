@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T03:49:46+00:00",
+ "actualizado": "2026-12-29T06:15:04+00:00",
  "actuales": [
   {
    "tema": "tiempo de mañana",
@@ -7,77 +7,37 @@
    "desde": "2026-12-29T03:49:46+00:00",
    "noticias": [
     "Lunes con algunas lluvias dispersas y fuerte oleaje",
-    "¿Cómo estará el tiempo hoy? Esto pronostica Indomet para RD",
-    "Vaguada traerá lluvias en inicio de la última semana del año 2026"
+    "Vaguada provocará aguaceros y ráfagas de viento este martes en el Gran SD y varias regiones",
+    "¿Cómo estará el tiempo hoy? Esto pronostica Indomet para RD"
+   ]
+  },
+  {
+   "tema": "suns - warriors",
+   "busquedas": 2000,
+   "desde": "2026-12-29T03:49:46+00:00",
+   "noticias": [
+    "Golden State Warriors vs. Phoenix Suns Live Score and Stats - December 28, 2026 Gametracker",
+    "What we learned as Brandon Williams' career-high 34 not enough in Warriors' loss",
+    "Game Recap: Suns 110, Warriors 107 (Dec. 28)"
+   ]
+  },
+  {
+   "tema": "weather tomorrow",
+   "busquedas": 1000,
+   "desde": "2026-12-29T03:49:46+00:00",
+   "noticias": [
+    "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
+    "Here is today's weather by province: Mpumalanga warms quickly through the day before rain showers arrive",
+    "Oudtshoorn heat set to hit 40°C as veld fire danger warning remains in place"
    ]
   }
  ],
  "vistas": {
-  "newcastle - manchester city": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "wizards - trail blazers": {
-   "primera": "2026-12-26T20:29:04+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
   "la primera": {
    "primera": "2026-12-26T20:29:04+00:00",
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-27T21:26:30+00:00"
-  },
-  "jazz - pacers": {
-   "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "hawks - hornets": {
-   "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "diésel": {
-   "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "fefita la grande": {
-   "primera": "2026-12-26T23:53:43+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "mavericks - suns": {
-   "primera": "2026-12-27T04:43:40+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "bulls - pistons": {
-   "primera": "2026-12-27T04:43:40+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "magic - raptors": {
-   "primera": "2026-12-27T04:43:40+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
-  },
-  "nets - pelicans": {
-   "primera": "2026-12-27T04:43:40+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-27T04:43:40+00:00"
   },
   "leonel fernández": {
    "primera": "2026-12-27T17:12:11+00:00",
@@ -299,49 +259,49 @@
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "suns - warriors": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "celtics - cavaliers": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "robinson canó": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 100,
    "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "tiempo de mañana": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 10000,
    "avisada": true,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "raptors - pelicans": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "weather tomorrow": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "gobierno": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
+   "ultima": "2026-12-29T06:15:04+00:00"
   },
   "juego de hoy lidom": {
    "primera": "2026-12-29T03:49:46+00:00",
@@ -354,6 +314,18 @@
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-29T03:49:46+00:00"
+  },
+  "nuggets - timberwolves": {
+   "primera": "2026-12-29T06:15:04+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-29T06:15:04+00:00"
+  },
+  "julián andrés quiñones": {
+   "primera": "2026-12-29T06:15:04+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-29T06:15:04+00:00"
   }
  }
 }
