@@ -1296,5 +1296,67 @@
    "0f8d1d07662d8ecd",
    "08b04e2c0f0d170f"
   ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-30T11:54:22+00:00",
+  "tema": "La Serpiente se convierte en la nueva eliminada de La Casa de Alofoke 3",
+  "titulo": "La Serpiente queda eliminada de La Casa de Alofoke entre lágrimas",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://deultimominuto.com/entretenimiento/serpiente-se-convierte/",
+   "https://www.luverdemusic.net/2026/12/serpiente-eliminada-casa-alofoke-3.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "eb4c4c7d4f469313",
+   "38d5363e96971b19",
+   "e0cd8c8ca6e6eeee",
+   "40948e9cb2928381",
+   "64e4e4e9e8cecfcd"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-30T11:56:24+00:00",
+  "tema": "Aisha Syed brilla y debuta como solista en el prestigioso Teatro Colón",
+  "titulo": "Aisha Syed hace historia en el Teatro Colón de Buenos Aires",
+  "de_rd": true,
+  "viral": 7.0,
+  "urls": [
+   "https://www.diariolibre.com/revista/musica/2026/12/30/violinista-dominicana-aisha-syed-hace-historia-en-el-teatro-colon/3753660",
+   "https://ensegundos.do/2026/12/30/aisha-syed-debuta-como-solista-en-el-teatro-colon-y-adelanta-planes-para-2027-161d7829dd116162/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "79696dc9cdaf6f47",
+   "1f27cfcbc94d531d",
+   "3636badae7da4d74"
+  ]
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-30T11:56:50+00:00",
+  "tema": "Luinny Corporán saca del aire el programa Fogaraté Radio para una reestructuración total",
+  "titulo": "Luinny Corporán saca del aire a Fogaraté y renovará todo el elenco",
+  "de_rd": true,
+  "viral": 10.0,
+  "urls": [
+   "https://elnuevodiario.com.do/luinny-corporan-anuncia-que-el-programa-fogarate-radio-sale-del-aire-y-sera-reestructurado/",
+   "https://mad.tv/republicadominicana/noticias/luinny-corporan-saca-fogarate-del-aire-para-darle-un-giro-total/",
+   "https://remolacha.net/2026/12/fogarate-sale-del-aire/",
+   "https://elnacional.com.do/fama-y-vida/farandula/luinny-corporan-anuncia-salida-aire-programa-fogarate-prepara-renovacion-total_590013.html"
+  ],
+  "foto": "https://robertocavada.com/wp-content/uploads/2026/12/Luinny-Corporan-anuncia-el-cierre-de-Fogarate-Radio-y-confirma-su-salida-del-aire.jpg",
+  "huella": "6c2dcdcfd989ce13"
  }
 ]
