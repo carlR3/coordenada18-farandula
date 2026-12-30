@@ -1358,5 +1358,66 @@
   ],
   "foto": "https://robertocavada.com/wp-content/uploads/2026/12/Luinny-Corporan-anuncia-el-cierre-de-Fogarate-Radio-y-confirma-su-salida-del-aire.jpg",
   "huella": "6c2dcdcfd989ce13"
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-30T12:57:43+00:00",
+  "tema": "Adelantan la fecha de salida de prisión de Sean Diddy Combs para enero de 2028",
+  "titulo": "Sean Diddy Combs ve su fecha de salida de prisión adelantada para enero de 2028",
+  "de_rd": false,
+  "viral": 8.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20261229/adelantan-fecha-salida-prision-sean-diddy-combs-enero-2028_935440.html",
+   "https://www.diariolibre.com/revista/musica/2026/12/29/sean-diddy-combs-saldra-de-prision-el-7-de-enero-de-2028/3761473",
+   "https://deultimominuto.com/entretenimiento/sean-diddy-combs-2/",
+   "https://www.luverdemusic.net/2026/12/diddy-salida-prision-enero-2028.html",
+   "https://www.elnuevodia.com/entretenimiento/farandula/notas/diddy-saldria-antes-de-lo-previsto-de-la-carcel/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "0c4c08080b1b9b93",
+   "0c0c084b9b92864c",
+   "2be9c9cb2a49cccc"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-30T13:06:46+00:00",
+  "tema": "Shakira enfrenta proceso judicial en Brasil por presunto plagio en su colaboración con Bizarrap",
+  "titulo": "Shakira enfrenta proceso judicial en Brasil por presunto plagio con Bizarrap",
+  "de_rd": false,
+  "viral": 8.0,
+  "urls": [
+   "https://deultimominuto.com/entretenimiento/shakira-enfrenta-proceso-judicia/",
+   "https://www.luverdemusic.net/2026/12/shakira-demanda-plagio-brasil-bizarrap.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "3b774b4d0f1b1b1a",
+   "e7c3c5c3d098d0e0",
+   "646666666a4e0e06",
+   "afad2e4e4c646626"
+  ]
+ },
+ {
+  "fb_imagen": true,
+  "ig_imagen": true,
+  "formato": "imagen",
+  "fecha": "2026-12-30T13:07:35+00:00",
+  "tema": "Karla Monroig comparte su primera foto pública junto a su nueva pareja",
+  "titulo": "KARLA MONROIG PRESUMEN A SU NUEVO AMOR EN LA PLAYA TRAS DIVORCIARSE",
+  "de_rd": false,
+  "viral": 8.0,
+  "urls": [
+   "https://www.primerahora.com/entretenimiento/farandula/notas/karla-monroig-comparte-romantica-foto-junto-a-su-nuevo-amor-en-puerto-rico/"
+  ],
+  "foto": "https://bloximages.newyork1.vip.townnews.com/elvocero.com/content/tncms/assets/v3/editorial/f/e9/fe93ed1e-2132-482f-826d-6b597d759f93/6b341cd6814f3.image.png?crop=1348%2C708%2C0%2C156&resize=1200%2C630&order=crop%2Cresize",
+  "huella": "4fcfcfcf8f8b9b19"
  }
 ]
