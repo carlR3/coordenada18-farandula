@@ -1,19 +1,5 @@
 [
  {
-  "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-20T14:10:41+00:00",
-  "tema": "Vicente García conquista al público con sus dos magistrales conciertos sinfónicos en el Teatro Nacional",
-  "titulo": "Vicente García dejó al Teatro Nacional sin aliento en dos noches mágicas",
-  "urls": [
-   "https://n.com.do/2026/12/19/vicente-garcia-lleva-la-esencia-de-sus-raices-a-una-noche-de-musica-sinfonica-en-el-tn/",
-   "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/20/vicente-garcia-llena-dos-noches-el-teatro-nacional-con-sinfonico-2192618/",
-   "https://cdn.com.do/entretenimiento/vicente-garcia-ofrece-dos-conciertos-sinfonicos-en-santo-domingo/"
-  ],
-  "foto": "https://n.com.do/wp-content/uploads/2026/12/DSCF9621-scaled.webp",
-  "huella": "06d51d1d172d3e5a"
- },
- {
   "ig_carrusel": true,
   "fb_album": true,
   "ig_reel": true,
@@ -1440,6 +1426,29 @@
    "64242424b4a6aa98",
    "65a5b559593999d8",
    "13332e320e5b3371"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-30T16:52:53+00:00",
+  "tema": "Luinny Corporán confirma la salida del aire de su programa Fogaraté y promete una reestructuración total",
+  "titulo": "Luinny Corporán saca del aire a Fogaraté y despide a todo el elenco",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://elnuevodiario.com.do/luinny-corporan-anuncia-que-el-programa-fogarate-radio-sale-del-aire-y-sera-reestructurado/",
+   "https://mad.tv/republicadominicana/noticias/luinny-corporan-saca-fogarate-del-aire-para-darle-un-giro-total/",
+   "https://masvip.com.do/2026/12/30/luinny-corporan-anuncia-la-salida-del-aire-de-fogarate/",
+   "https://elnacional.com.do/fama-y-vida/farandula/luinny-corporan-anuncia-salida-aire-programa-fogarate-prepara-renovacion-total_590013.html",
+   "https://cdn.com.do/entretenimiento/luinny-corporan-anuncia-que-fogarate-sale-del-aire/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "264e4c0c6c261698",
+   "4c4c4d071f171717"
   ]
  }
 ]
