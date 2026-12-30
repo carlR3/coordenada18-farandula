@@ -1,146 +1,7 @@
 {
- "actualizado": "2026-12-29T23:49:54+00:00",
- "actuales": [
-  {
-   "tema": "vaguada",
-   "busquedas": 10000,
-   "desde": "2026-12-29T23:49:54+00:00",
-   "noticias": [
-    "Vaguada incrementará las lluvias en este martes en varias provincias incluido el Gran Santo Domingo",
-    "¿Lloverá hoy en Santo Domingo?",
-    "Vaguada provocará lluvias en varias provincias este martes 29 de diciembre"
-   ]
-  },
-  {
-   "tema": "lotería real",
-   "busquedas": 2000,
-   "desde": "2026-12-29T18:26:00+00:00",
-   "noticias": [
-    "Lotería Nacional, Leidsa y más: resultados del 28 de diciembre de 2026",
-    "La Primera de las 12 hoy jueves 24 de diciembre: salió 01-29-31 y el Quinielón dio 46",
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?"
-   ]
-  },
-  {
-   "tema": "oposición",
-   "busquedas": 1000,
-   "desde": "2026-12-29T23:49:54+00:00",
-   "noticias": [
-    "Inscripción y levantamiento de oposición a vehículos en garantía se realizará de forma automática",
-    "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía",
-    "Ya no habrá que ir a la DGII para levantar oposiciones de vehículos financiados"
-   ]
-  },
-  {
-   "tema": "anthony davis",
-   "busquedas": 1000,
-   "desde": "2026-12-29T23:49:54+00:00",
-   "noticias": [
-    "Sources: Warriors land Anthony Davis, ship Draymond Green to Wizards",
-    "Draymond Green eyeing Sixers, Celtics if Wizards agree to buyout?",
-    "Warriors' Logic on Anthony Davis Trade, NBA Insiders' Reaction to Blockbuster Revealed in New Rumors"
-   ]
-  },
-  {
-   "tema": "real de hoy",
-   "busquedas": 1000,
-   "desde": "2026-12-29T18:26:00+00:00",
-   "noticias": [
-    "Andrés Feliz anota 20 puntos, pero el Real Madrid cae ante el Dubai Basketball en la Euroliga",
-    "Real Madrid - Dubai Basketball en directo | Última hora de Euroliga en vivo hoy",
-    "Pedro Martínez: \"No hemos sido capaces de unirnos ante la dificultad\""
-   ]
-  },
-  {
-   "tema": "tarjeta de crédito",
-   "busquedas": 1000,
-   "desde": "2026-12-29T18:26:00+00:00",
-   "noticias": [
-    "Exministra de Cultura justifica gastos con la tarjeta",
-    "Aclara sobre gastos con tarjeta de crédito del Ministerio Cultura",
-    "Ricardo Nieves exige explicaciones a Milagros Germán por denuncias sobre el uso de una tarjeta"
-   ]
-  }
- ],
+ "actualizado": "2026-12-30T05:21:20+00:00",
+ "actuales": [],
  "vistas": {
-  "warriors - timberwolves": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "ministro": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "spurs - hawks": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "luis urueta": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "cavaliers - wizards": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "knicks - nets": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "béisbol": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 5000,
-   "avisada": true,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "accidente": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-28T01:27:28+00:00"
-  },
-  "palace vs arsenal": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
-  },
-  "estados unidos": {
-   "primera": "2026-12-28T01:27:28+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T01:27:28+00:00"
-  },
-  "clippers - 76ers": {
-   "primera": "2026-12-28T05:08:37+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "lakers - grizzlies": {
-   "primera": "2026-12-28T05:08:37+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
-  "karl-anthony towns": {
-   "primera": "2026-12-28T05:08:37+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-28T05:08:37+00:00"
-  },
   "nueva york": {
    "primera": "2026-12-28T21:16:36+00:00",
    "busquedas": 500,
@@ -374,6 +235,66 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-29T23:49:54+00:00"
+  },
+  "lakers - rockets": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "kings - 76ers": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "mavericks - heat": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "thunder - bucks": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "grizzlies - spurs": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "vladimir guerrero": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "aeropuerto internacional las américas": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "rusia": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "ahorro": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
+  },
+  "pacers - clippers": {
+   "primera": "2026-12-30T05:21:20+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T05:21:20+00:00"
   }
  }
 }
