@@ -1,108 +1,18 @@
 {
- "actualizado": "2026-12-30T18:11:48+00:00",
+ "actualizado": "2026-12-30T23:36:48+00:00",
  "actuales": [
-  {
-   "tema": "vehículo",
-   "busquedas": 2000,
-   "desde": "2026-12-30T18:11:48+00:00",
-   "noticias": [
-    "Ya no habrá que ir a la DGII para levantar oposiciones de vehículos financiados",
-    "Inscripción y levantamiento de oposición a vehículos en garantía se realizará de forma automática",
-    "MICM y DGII se interconectan para automatizar la inscripción y el levantamiento de oposición a vehículos en garantía"
-   ]
-  },
   {
    "tema": "lotería la primera",
    "busquedas": 1000,
    "desde": "2026-12-30T18:11:48+00:00",
    "noticias": [
-    "Lotería Nacional hoy, 30 de diciembre de 2026: Gana Más y sorteo de la noche",
     "Resultados de las principales loterías del martes 29 de diciembre del 2026",
+    "Lotería Nacional hoy, 30 de diciembre de 2026: Gana Más y sorteo de la noche",
     "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?"
-   ]
-  },
-  {
-   "tema": "la primera",
-   "busquedas": 1000,
-   "desde": "2026-12-30T18:11:48+00:00",
-   "noticias": [
-    "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-    "Video exclusivo de CNN muestra el momento de los ataques de Estados Unidos cerca del puerto de La Habana",
-    "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump"
-   ]
-  },
-  {
-   "tema": "subsidio",
-   "busquedas": 1000,
-   "desde": "2026-12-30T18:11:48+00:00",
-   "noticias": [
-    "Subsidio para mayores de 52 años en 2027: 480 euros al mes y el nuevo límite de ingresos en España",
-    "Supérate destaca avances en protección social, cuidados y empleabilidad durante 2026",
-    "Supérate amplía cuidados y protección social en 2026"
    ]
   }
  ],
  "vistas": {
-  "nueva york": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "elsa pataky": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "manuel cuesta morúa": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "perú": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "barco": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "dia de los inocentes": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "cuba": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "sonia de noruega": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "rafael castro": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
-  "yaxel lendeborg": {
-   "primera": "2026-12-28T21:16:36+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-28T21:16:36+00:00"
-  },
   "giants vs lions": {
    "primera": "2026-12-29T03:49:46+00:00",
    "busquedas": 100,
@@ -341,7 +251,7 @@
    "primera": "2026-12-30T18:11:48+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2026-12-30T18:11:48+00:00"
+   "ultima": "2026-12-30T23:36:48+00:00"
   },
   "la primera": {
    "primera": "2026-12-30T18:11:48+00:00",
@@ -396,6 +306,60 @@
    "busquedas": 2000,
    "avisada": true,
    "ultima": "2026-12-30T18:11:48+00:00"
+  },
+  "posiciones de aston villa contra liverpool fc": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "estados unidos": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "newcastle - nottingham forest": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "ipswich - chelsea": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "senasa": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "premier league": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "familia real": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "fulham - arsenal": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "resultados de loteria": {
+   "primera": "2026-12-30T23:36:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-30T23:36:48+00:00"
   }
  }
 }
