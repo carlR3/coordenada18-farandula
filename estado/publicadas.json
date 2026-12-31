@@ -2,19 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-21T19:15:45+00:00",
-  "tema": "Shakira cancela su show de Año Nuevo en Brasil por presuntos incumplimientos de contrato",
-  "titulo": "¡Ay, mi madre! Cancelan el concierto de Año Nuevo de Shakira en Brasil",
-  "urls": [
-   "https://eldia.com.do/shakira-cancela-concierto-de-ano-nuevo-en-brasil-por-incumplimientos-contractuales/"
-  ],
-  "foto": "https://eldia.com.do/wp-content/uploads/2026/09/Shakira-y-Amazon-Music-se-uniran-para-residencia-en-Miami-1200x675.webp",
-  "huella": "8c4d2d2d4c0eab69"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-22T01:46:25+00:00",
@@ -1592,5 +1579,25 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-31T19:52:06+00:00",
+  "tema": "Brea Frank revela los integrantes que lo acompañarán en su nuevo proyecto en la mañana",
+  "titulo": "Brea Frank y Manolo Ozuna arrancan programa matutino tras salida de El Boli",
+  "de_rd": true,
+  "viral": 8.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/radio/20261231/manana-bakana-llega-radio-brea-frank-manolo-ozuna_935657.html",
+   "https://elnacional.com.do/fama-y-vida/farandula/arma-coro-brea-frank-anuncia-nuevo-programa-jose-laluz-zoila-luna_590165.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "6263607272521a72",
+   "627252726467471b"
+  ]
  }
 ]
