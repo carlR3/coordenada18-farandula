@@ -2,20 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
-  "fecha": "2026-12-21T14:20:27+00:00",
-  "tema": "Raulín Rosendo sale del coma inducido y continúa internado en cuidados intensivos, manteniendo a sus seguidores y colegas en vilo.",
-  "titulo": "El salsero Raulín Rosendo sale del coma inducido y sigue en cuidados intensivos",
-  "urls": [
-   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/raulin-rosendo-sale-coma-inducido-permanece-cuidados-intensivos_589332.html"
-  ],
-  "foto": "https://imagenes.elnacional.com.do/files/og_thumbnail/uploads/2026/12/21/6b29017fad934.jpeg",
-  "huella": "dc5c767279c9e9f9"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "fb_reel": true,
   "fecha": "2026-12-21T19:15:45+00:00",
   "tema": "Shakira cancela su show de Año Nuevo en Brasil por presuntos incumplimientos de contrato",
@@ -1531,6 +1517,45 @@
   "huella": null,
   "huellas": [
    "1931a5a9f99a8b8b"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-31T14:51:59+00:00",
+  "tema": "Carmen Villalobos se vuelve viral tras tenso altercado con un seguidor en aeropuerto mexicano",
+  "titulo": "Carmen Villalobos enfrenta momento tenso con un seguidor en un aeropuerto de México",
+  "de_rd": false,
+  "viral": 8.0,
+  "urls": [
+   "https://mad.tv/republicadominicana/noticias/carmen-villalobos-en-el-ojo-del-huracan-por-un-encuentro-tenso-en-un-aeropuerto/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "b4726b60626a4969",
+   "9c99998d19084a03",
+   "332ccccc6c65e28a"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-31T14:53:09+00:00",
+  "tema": "Luisín Jiménez reflexiona y ofrece contundente consejo de reflexión antes de despedir el año",
+  "titulo": "Luisín Jiménez lanza dura advertencia al cierre del año y explica por qué",
+  "de_rd": true,
+  "viral": 7.2,
+  "urls": [
+   "https://elnacional.com.do/fama-y-vida/arte-y-espectaculos/consejo-luisin-jimenez-deberian-tomar-cuenta-cerrar-ano_590108.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "c7c7d7d7ce8e9e9e",
+   "9ead2d1b3b67474e"
   ]
  }
 ]
