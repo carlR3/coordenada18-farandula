@@ -1,14 +1,34 @@
 {
- "actualizado": "2026-12-31T03:52:52+00:00",
+ "actualizado": "2026-12-31T05:23:49+00:00",
  "actuales": [
   {
    "tema": "warriors - rockets",
+   "busquedas": 2000,
+   "desde": "2026-12-31T03:52:52+00:00",
+   "noticias": [
+    "【NBA ACTION】++ Golden State vs Houston: Latest Scores, Game Story and Basketball Updates",
+    "Rockets Warriors Basketball",
+    "Rockets vs. Warriors odds and predictions: Houston at 63% with Kevin Durant, Stephen Curry out"
+   ]
+  },
+  {
+   "tema": "lidom",
+   "busquedas": 1000,
+   "desde": "2026-12-31T05:23:49+00:00",
+   "noticias": [
+    "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
+    "LIDOM's round robin postseason features plenty of players with Guardians connections",
+    "There’s Playoff Baseball Right Now — In Dominican Winter League"
+   ]
+  },
+  {
+   "tema": "resultados lidom",
    "busquedas": 1000,
    "desde": "2026-12-31T03:52:52+00:00",
    "noticias": [
-    "Short-handed Warriors host Rockets after Anthony Davis trade",
-    "~!@LIVESTREAMs!]™Golden State Warriors vs Houston Rockets Live FREE NBA Match In 31 December 2026",
-    "Rockets vs Warriors Prediction and Best Bet on the Spread Tonight"
+    "Águilas apalean al Licey para sumar su primer triunfo del round robin",
+    "Boletín de Prensa No.3 – Águilas Cibaeñas – Round Robin 2026-27",
+    "Video| El Escogido viene de atrás en el noveno para mantener invicto en el RR"
    ]
   }
  ],
@@ -351,27 +371,27 @@
   },
   "resultados lidom": {
    "primera": "2026-12-31T03:52:52+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-31T03:52:52+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-31T05:23:49+00:00"
   },
   "warriors - rockets": {
    "primera": "2026-12-31T03:52:52+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2026-12-31T03:52:52+00:00"
+   "ultima": "2026-12-31T05:23:49+00:00"
   },
   "jazz - knicks": {
    "primera": "2026-12-31T03:52:52+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-31T03:52:52+00:00"
+   "ultima": "2026-12-31T05:23:49+00:00"
   },
   "suns - 76ers": {
    "primera": "2026-12-31T03:52:52+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-31T03:52:52+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-31T05:23:49+00:00"
   },
   "guantánamo": {
    "primera": "2026-12-31T03:52:52+00:00",
@@ -408,6 +428,42 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "new year's eve": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T05:23:49+00:00"
+  },
+  "malevy leons": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T05:23:49+00:00"
+  },
+  "yaxel lendeborg": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T05:23:49+00:00"
+  },
+  "lidom": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-31T05:23:49+00:00"
+  },
+  "tabla de posiciones": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-31T05:23:49+00:00"
+  },
+  "licey": {
+   "primera": "2026-12-31T05:23:49+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T05:23:49+00:00"
   }
  }
 }
