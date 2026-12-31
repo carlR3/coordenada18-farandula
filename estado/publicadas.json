@@ -4,21 +4,6 @@
   "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
-  "fecha": "2026-12-21T02:04:56+00:00",
-  "tema": "Julio Iglesias reaparece públicamente en Punta Cana junto al expresidente Hipólito Mejía tras años alejado de las redes",
-  "titulo": "Julio Iglesias reaparece sonriente junto a Hipólito Mejía comiendo mangos",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/20/julio-iglesias-reaparece-en-redes-sociales-junto-a-hipolito-mejia/3754929",
-   "https://noticiassin.com/mundo/2026/12/21/julio-iglesias-reaparece-en-punta-cana-tras-anos-de-escasa-exposicion-publica-2192889/"
-  ],
-  "foto": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/SIN-66-1200x675.webp",
-  "huella": "6e66e64e666e4d95"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
-  "ig_reel": true,
-  "fb_reel": true,
   "fecha": "2026-12-21T14:20:27+00:00",
   "tema": "Raulín Rosendo sale del coma inducido y continúa internado en cuidados intensivos, manteniendo a sus seguidores y colegas en vilo.",
   "titulo": "El salsero Raulín Rosendo sale del coma inducido y sigue en cuidados intensivos",
@@ -1505,6 +1490,29 @@
    "9697b6f4d9dcccfa",
    "dc5c767279c9e9f9",
    "cd9e1e241753e0c3"
+  ]
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2026-12-31T02:50:19+00:00",
+  "tema": "Shadow Blow regresa a La Casa de Alofoke 3 a pocos días de la gran final",
+  "titulo": "Shadow Blow regresa a La Casa de Alofoke a tres días de la final",
+  "de_rd": true,
+  "viral": 8.0,
+  "urls": [
+   "https://deultimominuto.com/entretenimiento/shadow-blow-la-casa-de-alofoke3/",
+   "https://deultimominuto.com/entretenimiento/shadow-blow-casa-de-alofoke-3/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "48949c989e9abb1b",
+   "ecfafbfccccc9cdc",
+   "1e3733c59193a632",
+   "cbd1de8b93dcd48e",
+   "ab7a1e26363fb683"
   ]
  }
 ]
