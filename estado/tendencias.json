@@ -1,14 +1,14 @@
 {
- "actualizado": "2026-12-30T23:36:48+00:00",
+ "actualizado": "2026-12-31T03:52:52+00:00",
  "actuales": [
   {
-   "tema": "lotería la primera",
+   "tema": "warriors - rockets",
    "busquedas": 1000,
-   "desde": "2026-12-30T18:11:48+00:00",
+   "desde": "2026-12-31T03:52:52+00:00",
    "noticias": [
-    "Resultados de las principales loterías del martes 29 de diciembre del 2026",
-    "Lotería Nacional hoy, 30 de diciembre de 2026: Gana Más y sorteo de la noche",
-    "¿Cuáles fueron los números ganadores de las loterías del lunes 21 de diciembre?"
+    "Short-handed Warriors host Rockets after Anthony Davis trade",
+    "~!@LIVESTREAMs!]™Golden State Warriors vs Houston Rockets Live FREE NBA Match In 31 December 2026",
+    "Rockets vs Warriors Prediction and Best Bet on the Spread Tonight"
    ]
   }
  ],
@@ -60,18 +60,6 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-29T06:15:04+00:00"
-  },
-  "juego de hoy lidom": {
-   "primera": "2026-12-29T03:49:46+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
-  },
-  "junior lake": {
-   "primera": "2026-12-29T03:49:46+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-29T03:49:46+00:00"
   },
   "nuggets - timberwolves": {
    "primera": "2026-12-29T06:15:04+00:00",
@@ -360,6 +348,66 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2026-12-30T23:36:48+00:00"
+  },
+  "resultados lidom": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "warriors - rockets": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "jazz - knicks": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "suns - 76ers": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "guantánamo": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "bulls - celtics": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "miguel díaz-canel": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "raptors - wizards": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "leonor de borbón": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
+  },
+  "pistons - pelicans": {
+   "primera": "2026-12-31T03:52:52+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T03:52:52+00:00"
   }
  }
 }
