@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-31T18:20:02+00:00",
- "actuales": [],
+ "actualizado": "2026-12-31T23:47:34+00:00",
+ "actuales": [
+  {
+   "tema": "hornets - spurs",
+   "busquedas": 1000,
+   "desde": "2026-12-31T18:20:02+00:00",
+   "noticias": [
+    "Victor Wembanyama breaks Spurs record, leads rout of Hornets",
+    "Hornets Lose Steam in Second Half, Can't Keep Pace With NBA-Best Spurs",
+    "[LIVE STREAM] Charlotte Hornets vs San Antonio Spurs Live Free NBA 1 January 2027"
+   ]
+  }
+ ],
  "vistas": {
   "lotería real": {
    "primera": "2026-12-29T18:26:00+00:00",
@@ -19,48 +30,6 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "demar derozan": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "impuesto sobre la renta": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "leones del escogido": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "clima": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "tiempo": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "francisco cervelli": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-29T18:26:00+00:00"
-  },
-  "x": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-29T18:26:00+00:00"
   },
   "carlos robles": {
    "primera": "2026-12-29T23:49:54+00:00",
@@ -208,9 +177,9 @@
   },
   "actor": {
    "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 200,
+   "busquedas": 500,
    "avisada": false,
-   "ultima": "2026-12-31T18:20:02+00:00"
+   "ultima": "2026-12-31T23:47:34+00:00"
   },
   "subsidio": {
    "primera": "2026-12-30T18:11:48+00:00",
@@ -376,27 +345,27 @@
   },
   "hornets - spurs": {
    "primera": "2026-12-31T18:20:02+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-31T18:20:02+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2026-12-31T23:47:34+00:00"
   },
   "estrellas orientales": {
    "primera": "2026-12-31T18:20:02+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-31T18:20:02+00:00"
+   "ultima": "2026-12-31T23:47:34+00:00"
   },
   "república dominicana": {
    "primera": "2026-12-31T18:20:02+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-31T18:20:02+00:00"
+   "ultima": "2026-12-31T23:47:34+00:00"
   },
   "frontier airlines": {
    "primera": "2026-12-31T18:20:02+00:00",
-   "busquedas": 100,
+   "busquedas": 200,
    "avisada": false,
-   "ultima": "2026-12-31T18:20:02+00:00"
+   "ultima": "2026-12-31T23:47:34+00:00"
   },
   "powerball": {
    "primera": "2026-12-31T18:20:02+00:00",
@@ -415,6 +384,36 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-31T18:20:02+00:00"
+  },
+  "haití": {
+   "primera": "2026-12-31T23:47:34+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-31T23:47:34+00:00"
+  },
+  "hawks - bucks": {
+   "primera": "2026-12-31T23:47:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-31T23:47:34+00:00"
+  },
+  "timberwolves - nuggets": {
+   "primera": "2026-12-31T23:47:34+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2026-12-31T23:47:34+00:00"
+  },
+  "cavaliers - clippers": {
+   "primera": "2026-12-31T23:47:34+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2026-12-31T23:47:34+00:00"
+  },
+  "florida": {
+   "primera": "2026-12-31T23:47:34+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2026-12-31T23:47:34+00:00"
   }
  }
 }
