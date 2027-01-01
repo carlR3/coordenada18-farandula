@@ -1,14 +1,14 @@
 {
- "actualizado": "2027-01-01T05:44:48+00:00",
+ "actualizado": "2027-01-01T18:39:50+00:00",
  "actuales": [
   {
-   "tema": "pelicans - lakers",
-   "busquedas": 2000,
-   "desde": "2027-01-01T05:44:48+00:00",
+   "tema": "weather",
+   "busquedas": 1000,
+   "desde": "2027-01-01T18:39:50+00:00",
    "noticias": [
-    "Luka Doncic, Austin Reaves lead Lakers past Pelicans, 116-111",
-    "【WESTERN CONFERENCE】++ New Orleans vs Los Angeles: NBA Match Report and Latest Basketball News",
-    "NO.pelicanslakers.010127-.031.jpg"
+    "Southern California Tornado Watch Follows Altadena EF0 as Flood Risk Peaks",
+    "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
+    "Live Updates: Storm Pummels Southern California With Rain, Flooding and Power Outages"
    ]
   },
   {
@@ -18,27 +18,7 @@
    "noticias": [
     "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
     "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15,000",
-    "We got a copy of a scammer’s computer drive. This is what it revealed"
-   ]
-  },
-  {
-   "tema": "suns - knicks",
-   "busquedas": 1000,
-   "desde": "2027-01-01T05:44:48+00:00",
-   "noticias": [
-    "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
-    "The Phoenix Suns pull away with bench depth in fourth quarter",
-    "OG Anunoby Out Jan. 2 Against Nuggets Due To Toe Injury"
-   ]
-  },
-  {
-   "tema": "weather tomorrow",
-   "busquedas": 1000,
-   "desde": "2027-01-01T05:44:48+00:00",
-   "noticias": [
-    "First Day of 2027 Weather: Overcast Jakarta, Light Rain",
-    "Jakarta Weather Today, January 1, 2027 - Evening Storms Possible in South and East Jakarta",
-    "Bihar Weather Today (January 1): Dense Fog In 18 Districts As New Year 2027 Begins, Mercury May Fall Further"
+    "Trapped in a Cambodian Scam Compound, He Turned to ChatGPT to Escape"
    ]
   }
  ],
@@ -49,59 +29,11 @@
    "avisada": true,
    "ultima": "2026-12-30T23:36:48+00:00"
   },
-  "la primera": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "vinicius": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "corrupción": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "diogenes vinicius": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "escudo de las américas": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "espacio aéreo": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
   "actor": {
    "primera": "2026-12-30T18:11:48+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-31T23:47:34+00:00"
-  },
-  "subsidio": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-30T18:11:48+00:00"
-  },
-  "vehículo": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-30T18:11:48+00:00"
   },
   "posiciones de aston villa contra liverpool fc": {
    "primera": "2026-12-30T23:36:48+00:00",
@@ -327,15 +259,15 @@
   },
   "new year's day": {
    "primera": "2027-01-01T05:44:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2027-01-01T05:44:48+00:00"
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2027-01-01T18:39:50+00:00"
   },
   "chatgpt": {
    "primera": "2027-01-01T05:44:48+00:00",
    "busquedas": 1000,
    "avisada": true,
-   "ultima": "2027-01-01T05:44:48+00:00"
+   "ultima": "2027-01-01T18:39:50+00:00"
   },
   "happy new year 2027": {
    "primera": "2027-01-01T05:44:48+00:00",
@@ -384,6 +316,54 @@
    "busquedas": 1000,
    "avisada": true,
    "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "peter walker actor marlboro": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "al-nassr - al hilal": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "bravo": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "raúl castro": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "météo": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "donald trump": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "weather": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "chat gpt": {
+   "primera": "2027-01-01T18:39:50+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T18:39:50+00:00"
   }
  }
 }
