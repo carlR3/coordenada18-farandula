@@ -1,138 +1,48 @@
 {
- "actualizado": "2026-12-31T23:47:34+00:00",
+ "actualizado": "2027-01-01T05:44:48+00:00",
  "actuales": [
   {
-   "tema": "hornets - spurs",
-   "busquedas": 1000,
-   "desde": "2026-12-31T18:20:02+00:00",
+   "tema": "pelicans - lakers",
+   "busquedas": 2000,
+   "desde": "2027-01-01T05:44:48+00:00",
    "noticias": [
-    "Victor Wembanyama breaks Spurs record, leads rout of Hornets",
-    "Hornets Lose Steam in Second Half, Can't Keep Pace With NBA-Best Spurs",
-    "[LIVE STREAM] Charlotte Hornets vs San Antonio Spurs Live Free NBA 1 January 2027"
+    "Luka Doncic, Austin Reaves lead Lakers past Pelicans, 116-111",
+    "【WESTERN CONFERENCE】++ New Orleans vs Los Angeles: NBA Match Report and Latest Basketball News",
+    "NO.pelicanslakers.010127-.031.jpg"
+   ]
+  },
+  {
+   "tema": "chatgpt",
+   "busquedas": 1000,
+   "desde": "2027-01-01T05:44:48+00:00",
+   "noticias": [
+    "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
+    "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15,000",
+    "We got a copy of a scammer’s computer drive. This is what it revealed"
+   ]
+  },
+  {
+   "tema": "suns - knicks",
+   "busquedas": 1000,
+   "desde": "2027-01-01T05:44:48+00:00",
+   "noticias": [
+    "Red-hot Devin Booker, Suns host Karl-Anthony Towns, Knicks",
+    "The Phoenix Suns pull away with bench depth in fourth quarter",
+    "OG Anunoby Out Jan. 2 Against Nuggets Due To Toe Injury"
+   ]
+  },
+  {
+   "tema": "weather tomorrow",
+   "busquedas": 1000,
+   "desde": "2027-01-01T05:44:48+00:00",
+   "noticias": [
+    "First Day of 2027 Weather: Overcast Jakarta, Light Rain",
+    "Jakarta Weather Today, January 1, 2027 - Evening Storms Possible in South and East Jakarta",
+    "Bihar Weather Today (January 1): Dense Fog In 18 Districts As New Year 2027 Begins, Mercury May Fall Further"
    ]
   }
  ],
  "vistas": {
-  "lotería real": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "real de hoy": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "tarjeta de crédito": {
-   "primera": "2026-12-29T18:26:00+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "carlos robles": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "vaguada": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 10000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "oposición": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "jasson domínguez": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "tottenham - brighton": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "everton - manchester city": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "anthony davis": {
-   "primera": "2026-12-29T23:49:54+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-29T23:49:54+00:00"
-  },
-  "lakers - rockets": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "kings - 76ers": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "mavericks - heat": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "thunder - bucks": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "grizzlies - spurs": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "vladimir guerrero": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "aeropuerto internacional las américas": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "rusia": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "ahorro": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
-  "pacers - clippers": {
-   "primera": "2026-12-30T05:21:20+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T05:21:20+00:00"
-  },
   "lotería la primera": {
    "primera": "2026-12-30T18:11:48+00:00",
    "busquedas": 1000,
@@ -414,6 +324,66 @@
    "busquedas": 100,
    "avisada": false,
    "ultima": "2026-12-31T23:47:34+00:00"
+  },
+  "new year's day": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "chatgpt": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "happy new year 2027": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "2027": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "happy new year": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "suns - knicks": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "thunder - heat": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "pelicans - lakers": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 2000,
+   "avisada": true,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "météo demain": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 500,
+   "avisada": false,
+   "ultima": "2027-01-01T05:44:48+00:00"
+  },
+  "weather tomorrow": {
+   "primera": "2027-01-01T05:44:48+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-01T05:44:48+00:00"
   }
  }
 }
