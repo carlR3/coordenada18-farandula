@@ -1669,5 +1669,25 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2027-01-01T18:52:00+00:00",
+  "tema": "Dalvin La Melodía desmiente noticias falsas que circulan en redes utilizando su imagen",
+  "titulo": "Dalvin La Melodía desmiente mentiras virales sobre David Kada y otros colegas",
+  "de_rd": true,
+  "viral": 7.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20270101/dalvin-melodia-alerta-sobre-noticias-falsas-circulan-imagen_935785.html"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "0f0f171797373379",
+   "171779989c7c612b",
+   "255a999e9e96920b"
+  ]
  }
 ]
