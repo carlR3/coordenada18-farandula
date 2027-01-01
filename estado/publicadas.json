@@ -2,19 +2,6 @@
  {
   "ig_carrusel": true,
   "fb_album": true,
-  "fb_reel": true,
-  "fecha": "2026-12-22T14:23:46+00:00",
-  "tema": "Anuel AA anuncia que será padre por quinta vez junto a Fabiana Buitrago y celebra su 'gender reveal'",
-  "titulo": "Anuel AA confirma que será padre por quinta vez junto a su pareja",
-  "urls": [
-   "https://cdn.com.do/entretenimiento/insolito/anuel-aa-sera-padre-por-quinta-vez-y-espera-un-nino/"
-  ],
-  "foto": "https://d2dm3b5jcmxir4.cloudfront.net/wp-content/uploads/2026/12/Pareja-elegante-en-almacen-industrial-1280x720.webp",
-  "huella": "b6525a4ddddd9dbd"
- },
- {
-  "ig_carrusel": true,
-  "fb_album": true,
   "ig_reel": true,
   "fb_reel": true,
   "fecha": "2026-12-22T19:21:48+00:00",
@@ -1641,6 +1628,30 @@
   "huella": null,
   "huellas": [
    "e4c8e0c4cccccccc"
+  ]
+ },
+ {
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2027-01-01T14:51:22+00:00",
+  "tema": "Yailin La Más Viral inicia el 2027 comprometida y con sortija",
+  "titulo": "Yailin La Más Viral aclara el significado de su nueva sortija",
+  "de_rd": true,
+  "viral": 10.0,
+  "urls": [
+   "https://listindiario.com/entretenimiento/farandula/20270101/yailin-mas-viral-inicia-2027-comprometida-pareja_935757.html",
+   "https://www.primerahora.com/entretenimiento/farandula/notas/yailin-la-mas-viral-arranca-el-2027-comprometida-con-su-pareja/",
+   "https://www.elnuevodia.com/entretenimiento/farandula/notas/yailin-la-mas-viral-comienza-el-ano-con-sortija-para-simbolizar-el-amor-con-su-pareja/",
+   "https://elnacional.com.do/fama-y-vida/farandula/yailin-viral-recibe-dos-anillos-aclara-habra-boda_590196.html",
+   "https://www.elnuevodia.com/entretenimiento/farandula/notas/yailin-la-mas-viral-comienza-el-ano-con-con-nueva-pareja-y-sortija-para-simbolizar-su-amor/",
+   "https://listindiario.com/search/listin%20diario%20hoy"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "747474343476767e",
+   "343476767e66f6f6",
+   "74346ef6f7f3d6f5"
   ]
  }
 ]
