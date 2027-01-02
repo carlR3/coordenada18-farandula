@@ -3,37 +3,6 @@
   "ig_reel": true,
   "fb_reel": true,
   "formato": "reel",
-  "fecha": "2026-12-23T02:42:13+00:00",
-  "tema": "Rauw Alejandro confirma públicamente su paternidad y comparte emotivo mensaje navideño junto a su hijo",
-  "titulo": "RAUW ALEJANDRO CONFIRMA PATERNIDAD Y PRESENTA A SU BEBÉ EN REDES SOCIALES",
-  "urls": [
-   "https://www.diariolibre.com/revista/musica/2026/12/22/rauw-alejandro-confirma-paternidad-y-celebra-navidad/3756605",
-   "https://eldia.com.do/se-acabo-el-misterio-rauw-alejandro-confirma-que-es-papa/",
-   "https://n.com.do/2026/12/22/rauw-alejandro-dedica-mensaje-navideno-a-su-hijo-comparte-sus-primeras-fotografias-familiares/"
-  ],
-  "foto": null,
-  "huella": null
- },
- {
-  "fb_imagen": true,
-  "ig_imagen": true,
-  "formato": "imagen",
-  "fecha": "2026-12-23T02:45:28+00:00",
-  "tema": "Muere a los 96 años Clint Eastwood, ícono legendario del cine de Hollywood",
-  "titulo": "Clint Eastwood fallece a los 96 años y deja un gran legado en Hollywood",
-  "urls": [
-   "https://www.tmz.com/2026/12/22/clint-eastwood-dead/",
-   "https://elnuevodiario.com.do/muere-a-los-96-anos-clint-eastwood-icono-del-cine-estadounidense/",
-   "https://n.com.do/2026/12/22/muere-clint-eastwood-a-los-96-anos-leyenda-del-cine-y-de-hollywood/",
-   "https://noticiassin.com/vida-y-estilo/cine/2026/12/23/muere-clint-eastwood-a-los-96-anos-leyenda-de-hollywood-2194524/"
-  ],
-  "foto": "https://imagez.tmz.com/image/f6/16by9/2026/10/09/f63eb6b926a04e3d83688eb837ea58c4_xl.jpg",
-  "huella": "4f4e4d0d0e0e4c4c"
- },
- {
-  "ig_reel": true,
-  "fb_reel": true,
-  "formato": "reel",
   "fecha": "2026-12-23T15:45:19+00:00",
   "tema": "Muere a los 96 años la legendaria estrella de Hollywood Clint Eastwood",
   "titulo": "CLINT EASTWOOD FALLECE A LOS 96 AÑOS DEJANDO UN LEGADO IMBORRABLE EN EL CINE",
@@ -1734,5 +1703,24 @@
   ],
   "foto": null,
   "huella": null
+ },
+ {
+  "ig_reel": true,
+  "fb_reel": true,
+  "formato": "reel",
+  "fecha": "2027-01-02T11:50:36+00:00",
+  "tema": "Cheddy García y Santiago Matías llevan sus disputas y polémicas recientes al terreno legal",
+  "titulo": "Cheddy García inicia acciones legales contra Santiago Matías tras perder su cuenta",
+  "de_rd": true,
+  "viral": 9.0,
+  "urls": [
+   "https://mad.tv/republicadominicana/noticias/cheddy-garcia-y-alofoke-llevaron-su-disputa-al-ambito-judicial/"
+  ],
+  "foto": null,
+  "huella": null,
+  "huellas": [
+   "6d4d4d4c4d48d9db",
+   "33634b4b4b736b6b"
+  ]
  }
 ]
