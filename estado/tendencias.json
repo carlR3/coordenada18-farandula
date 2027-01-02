@@ -1,93 +1,33 @@
 {
- "actualizado": "2027-01-01T18:39:50+00:00",
+ "actualizado": "2027-01-02T00:10:21+00:00",
  "actuales": [
   {
-   "tema": "weather",
-   "busquedas": 1000,
+   "tema": "al-nassr - al hilal",
+   "busquedas": 2000,
    "desde": "2027-01-01T18:39:50+00:00",
    "noticias": [
-    "Southern California Tornado Watch Follows Altadena EF0 as Flood Risk Peaks",
-    "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
-    "Live Updates: Storm Pummels Southern California With Rain, Flooding and Power Outages"
+    "Licensable picture: Al-Nassr v Al-Hilal - Saudi Pro League",
+    "Al Nassr vs. Al Hilal Start Time Today: How to Watch the Riyadh Derby",
+    "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?"
    ]
   },
   {
-   "tema": "chatgpt",
+   "tema": "raúl castro",
    "busquedas": 1000,
-   "desde": "2027-01-01T05:44:48+00:00",
+   "desde": "2027-01-01T18:39:50+00:00",
    "noticias": [
-    "A scam center was about to sell him for $15,000. He asked ChatGPT for help",
-    "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15,000",
-    "Trapped in a Cambodian Scam Compound, He Turned to ChatGPT to Escape"
+    "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+    "Castro urges Cuban unity in first message after US strike"
    ]
   }
  ],
  "vistas": {
-  "lotería la primera": {
-   "primera": "2026-12-30T18:11:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
   "actor": {
    "primera": "2026-12-30T18:11:48+00:00",
    "busquedas": 500,
    "avisada": false,
    "ultima": "2026-12-31T23:47:34+00:00"
-  },
-  "posiciones de aston villa contra liverpool fc": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "estados unidos": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "newcastle - nottingham forest": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 100,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "ipswich - chelsea": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "senasa": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "premier league": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 2000,
-   "avisada": true,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "familia real": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "fulham - arsenal": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 1000,
-   "avisada": true,
-   "ultima": "2026-12-30T23:36:48+00:00"
-  },
-  "resultados de loteria": {
-   "primera": "2026-12-30T23:36:48+00:00",
-   "busquedas": 200,
-   "avisada": false,
-   "ultima": "2026-12-30T23:36:48+00:00"
   },
   "resultados lidom": {
    "primera": "2026-12-31T03:52:52+00:00",
@@ -321,37 +261,37 @@
    "primera": "2027-01-01T18:39:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "al-nassr - al hilal": {
    "primera": "2027-01-01T18:39:50+00:00",
-   "busquedas": 1000,
+   "busquedas": 2000,
    "avisada": true,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "bravo": {
    "primera": "2027-01-01T18:39:50+00:00",
    "busquedas": 200,
    "avisada": false,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "raúl castro": {
    "primera": "2027-01-01T18:39:50+00:00",
-   "busquedas": 500,
-   "avisada": false,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "météo": {
    "primera": "2027-01-01T18:39:50+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "donald trump": {
    "primera": "2027-01-01T18:39:50+00:00",
    "busquedas": 500,
    "avisada": false,
-   "ultima": "2027-01-01T18:39:50+00:00"
+   "ultima": "2027-01-02T00:10:21+00:00"
   },
   "weather": {
    "primera": "2027-01-01T18:39:50+00:00",
@@ -364,6 +304,30 @@
    "busquedas": 200,
    "avisada": false,
    "ultima": "2027-01-01T18:39:50+00:00"
+  },
+  "wizards - spurs": {
+   "primera": "2027-01-02T00:10:21+00:00",
+   "busquedas": 1000,
+   "avisada": true,
+   "ultima": "2027-01-02T00:10:21+00:00"
+  },
+  "arthur sales": {
+   "primera": "2027-01-02T00:10:21+00:00",
+   "busquedas": 100,
+   "avisada": false,
+   "ultima": "2027-01-02T00:10:21+00:00"
+  },
+  "leeds - everton": {
+   "primera": "2027-01-02T00:10:21+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-02T00:10:21+00:00"
+  },
+  "draymond green": {
+   "primera": "2027-01-02T00:10:21+00:00",
+   "busquedas": 200,
+   "avisada": false,
+   "ultima": "2027-01-02T00:10:21+00:00"
   }
  }
 }
